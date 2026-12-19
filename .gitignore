@@ -53,3 +53,13 @@ research/clean/distill/clipkd/out/
 
 # Raw uncompressed audio renders (already muxed into mp4)
 docs/week1_checkin/soundtrack.wav
+docs/week3_checkin/soundtrack.wav
+
+# Giant regenerable caches & >100MB demo video/audio renders
+*.pkl
+demo/topia-minus/*.mp4
+demo/topia-minus/*.wav
+demo/topia-minus/*.zip
+demo/topia-minus/qa/
+.codex/
+
