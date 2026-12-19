@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cale — Week 3 Check-In Explainer (Pure Thinking Brain)</title>
+<style>
+  :root {
+    --cream: #fff1d6;
+    --paper: #fffaf0;
+    --carrot: #f58a1f;
+    --brown: #3b2314;
+    --sky: #8fd3f4;
+    --sky-deep: #247ba0;
+    --leaf: #4aa34f;
+    --font-ui: "SF Pro Rounded", "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "SF Mono", "Menlo", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #23160f;
+    font-family: var(--font-ui);
+    color: var(--brown);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  body.render-mode { background: var(--cream); display: block; min-height: 0; }
+  #stage-wrap {
+    width: 1280px; height: 720px; position: relative; overflow: hidden;
+    background: var(--cream); box-shadow: 0 24px 60px rgba(0,0,0,0.45); border-radius: 14px;
+  }
+  body.render-mode #stage-wrap { box-shadow: none; border-radius: 0; }
+  svg#stage { width: 1280px; height: 720px; display: block; }
+  #controls {
+    margin-top: 16px; display: flex; align-items: center; gap: 14px;
+    background: var(--paper); border: 3px solid var(--brown); border-radius: 999px;
+    padding: 8px 20px; box-shadow: 4px 4px 0 var(--brown); font-weight: 700; font-size: 15px;
+  }
+  body.render-mode #controls { display: none; }
+  #controls button {
+    background: var(--carrot); color: var(--brown); border: 2.5px solid var(--brown);
+    border-radius: 999px; padding: 6px 18px; font-family: inherit; font-weight: 800; font-size: 14px; cursor: pointer;
+  }
+  #controls input[type="range"] { width: 380px; accent-color: var(--carrot); }
+  #time-label { font-family: var(--font-mono); font-size: 13px; min-width: 104px; text-align: right; }
+</style>
+</head>
+<body>
+
+<div id="stage-wrap">
+  <svg id="stage" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+        <circle cx="14" cy="14" r="1.6" fill="#e6cfa9" opacity="0.65"/>
+      </pattern>
+
+      <!-- Official Cale Carrot Mascot (from cale/brand/carrot.svg) -->
+      <g id="cale-carrot">
+        <g stroke="#3b2314" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M256 160 C228 110 226 52 256 22 C286 52 284 110 256 160 Z" fill="#5db85c"/>
+          <path d="M256 160 C228 110 226 52 256 22 C286 52 284 110 256 160 Z" fill="#4aa34f" transform="rotate(-32 256 160)"/>
+          <path d="M256 160 C228 110 226 52 256 22 C286 52 284 110 256 160 Z" fill="#4aa34f" transform="rotate(32 256 160)"/>
+          <path d="M160 215 C160 150 352 150 352 215 C352 318 298 428 256 492 C214 428 160 318 160 215 Z" fill="#f58a1f"/>
+        </g>
+        <path d="M190 232 C192 290 214 352 236 410" fill="none" stroke="#ffb45a" stroke-width="14" stroke-linecap="round"/>
+        <g stroke="#d96a0c" stroke-width="9" stroke-linecap="round" fill="none">
+          <path d="M282 342 L306 337"/><path d="M268 392 L288 388"/><path d="M296 296 L320 292"/>
+        </g>
+        <g stroke="#1b1722" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M168 216 L190 222" fill="none"/><path d="M344 216 L322 222" fill="none"/>
+          <path d="M180 224 H250 V252 C250 276 234 288 214 288 C192 288 180 274 180 252 Z" fill="#1b1722"/>
+          <path d="M262 224 H332 V252 C332 274 320 288 298 288 C278 288 262 276 262 252 Z" fill="#1b1722"/>
+          <path d="M250 232 Q256 226 262 232" fill="none"/>
+        </g>
+        <path d="M192 236 L214 236 L198 262 L192 262 Z" fill="#ffffff" opacity="0.6"/>
+        <path d="M274 236 L296 236 L280 262 L274 262 Z" fill="#ffffff" opacity="0.6"/>
+        <circle cx="190" cy="314" r="13" fill="#ff7a70" opacity="0.65"/>
+        <circle cx="322" cy="314" r="13" fill="#ff7a70" opacity="0.65"/>
+        <path d="M222 316 Q256 350 290 316" fill="none" stroke="#3b2314" stroke-width="10" stroke-linecap="round"/>
+      </g>
+
+      <!-- Cute Compact Glowing Thinking Brain Icon (centered at 0,0, ~140x120) -->
+      <g id="icon-brain">
+        <!-- Soft Aura -->
+        <circle cx="0" cy="0" r="70" fill="#ffe0b5" opacity="0.72"/>
+        <!-- Left Hemisphere -->
+        <path d="M -3 -44
+                 C -24 -54, -48 -42, -48 -22
+                 C -62 -14, -64 10, -48 22
+                 C -48 40, -22 48, -3 36 Z"
+              fill="#f58a1f" stroke="#3b2314" stroke-width="5" stroke-linejoin="round"/>
+        <!-- Right Hemisphere -->
+        <path d="M 3 -44
+                 C 24 -54, 48 -42, 48 -22
+                 C 62 -14, 64 10, 48 22
+                 C 48 40, 22 48, 3 36 Z"
+              fill="#ffb45a" stroke="#3b2314" stroke-width="5" stroke-linejoin="round"/>
+        <!-- Center Seam -->
+        <line x1="0" y1="-42" x2="0" y2="36" stroke="#3b2314" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Friendly Brain Folds (Gyri) -->
+        <path d="M -14 -24 C -28 -26, -34 -12, -22 -4 C -36 2, -32 20, -14 18" fill="none" stroke="#3b2314" stroke-width="4" stroke-linecap="round"/>
+        <path d="M 14 -24 C 28 -26, 34 -12, 22 -4 C 36 2, 32 20, 14 18" fill="none" stroke="#3b2314" stroke-width="4" stroke-linecap="round"/>
+        <!-- Bright Sparkle Stars showing sharp thinking -->
+        <path d="M 48 -54 L 52 -42 L 64 -38 L 52 -34 L 48 -22 L 44 -34 L 32 -38 L 44 -42 Z"
+              fill="#ffcb3d" stroke="#3b2314" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M -52 -44 L -49 -36 L -41 -33 L -49 -30 L -52 -22 L -55 -30 L -63 -33 L -55 -36 Z"
+              fill="#8fd3f4" stroke="#3b2314" stroke-width="2.5" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Cute Magnifying Glass Badge (lookup) centered at 0,0 -->
+      <g id="icon-search">
+        <rect x="-56" y="-40" width="112" height="80" rx="22" fill="#3b2314" transform="translate(4,4)"/>
+        <rect x="-56" y="-40" width="112" height="80" rx="22" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+        <circle cx="-10" cy="-14" r="13" fill="#fffaf0" stroke="#3b2314" stroke-width="4"/>
+        <line x1="0" y1="-4" x2="11" y2="7" stroke="#3b2314" stroke-width="5.5" stroke-linecap="round"/>
+        <text x="0" y="30" text-anchor="middle" font-size="14" font-weight="900" fill="#3b2314">SEARCH</text>
+      </g>
+
+      <!-- Cute Calculator Badge (calc) centered at 0,0 -->
+      <g id="icon-calc">
+        <rect x="-56" y="-40" width="112" height="80" rx="22" fill="#3b2314" transform="translate(4,4)"/>
+        <rect x="-56" y="-40" width="112" height="80" rx="22" fill="#ffcb3d" stroke="#3b2314" stroke-width="3.5"/>
+        <rect x="-24" y="-28" width="48" height="16" rx="4" fill="#fffaf0" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="0" y="-16" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="800" fill="#3b2314">13×7</text>
+        <circle cx="-14" cy="-1" r="4" fill="#3b2314"/><circle cx="0" cy="-1" r="4" fill="#3b2314"/><circle cx="14" cy="-1" r="4" fill="#3b2314"/>
+        <circle cx="-14" cy="11" r="4" fill="#3b2314"/><circle cx="0" cy="11" r="4" fill="#3b2314"/><circle cx="14" cy="11" r="4" fill="#f58a1f" stroke="#3b2314" stroke-width="1.5"/>
+        <text x="0" y="31" text-anchor="middle" font-size="14" font-weight="900" fill="#3b2314">CALC</text>
+      </g>
+
+      <!-- Comic POOF Starburst -->
+      <g id="poof-star">
+        <path d="M 0 -52 L 14 -24 L 44 -38 L 28 -11 L 56 0 L 28 11 L 44 38 L 14 24 L 0 52 L -14 24 L -44 38 L -28 11 L -56 0 L -28 -11 L -44 -38 L -14 -24 Z"
+              fill="#ffcb3d" stroke="#3b2314" stroke-width="4" stroke-linejoin="round"/>
+        <text x="0" y="7" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">POOF!</text>
+      </g>
+
+      <!-- Reusable Encyclopedia Book Stack (centered around x=0, bottom y=110) -->
+      <g id="book-stack">
+        <!-- Book 5 (bottom) -->
+        <rect x="-124" y="64" width="248" height="44" rx="10" fill="#8a5a3b" stroke="#3b2314" stroke-width="4"/>
+        <rect x="-106" y="72" width="212" height="28" rx="4" fill="#fffaf0" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="0" y="91" text-anchor="middle" font-size="13" font-weight="900" fill="#3b2314">WORLD HISTORY &amp; DATES</text>
+        <!-- Book 4 -->
+        <rect x="-112" y="20" width="224" height="44" rx="10" fill="#d97b54" stroke="#3b2314" stroke-width="4"/>
+        <rect x="-94" y="28" width="188" height="28" rx="4" fill="#fffaf0" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="0" y="47" text-anchor="middle" font-size="13.5" font-weight="900" fill="#3b2314">CAPITALS &amp; TRIVIA</text>
+        <!-- Book 3 -->
+        <rect x="-122" y="-24" width="234" height="44" rx="10" fill="#5e8ca8" stroke="#3b2314" stroke-width="4"/>
+        <rect x="-104" y="-16" width="198" height="28" rx="4" fill="#fffaf0" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="-5" y="3" text-anchor="middle" font-size="13.5" font-weight="900" fill="#3b2314">20B PHRASE TABLE</text>
+        <!-- Book 2 -->
+        <rect x="-104" y="-68" width="214" height="44" rx="10" fill="#b88c5a" stroke="#3b2314" stroke-width="4"/>
+        <rect x="-86" y="-60" width="178" height="28" rx="4" fill="#fffaf0" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="3" y="-41" text-anchor="middle" font-size="13.5" font-weight="900" fill="#3b2314">FACTS A TO Z</text>
+        <!-- Book 1 (top, slightly tilted) -->
+        <g transform="translate(-4, -92) rotate(-3)">
+          <rect x="-104" y="-20" width="208" height="40" rx="9" fill="#e4574f" stroke="#3b2314" stroke-width="4"/>
+          <rect x="-88" y="-12" width="176" height="24" rx="4" fill="#fffaf0" stroke="#3b2314" stroke-width="2.5"/>
+          <text x="0" y="5" text-anchor="middle" font-size="12.5" font-weight="900" fill="#3b2314">ENCYCLOPEDIA VOL. 99</text>
+        </g>
+      </g>
+
+      <!-- Reusable Friendly Cartoon Laptop (screen center ~ 0, -45; base at y=55) -->
+      <g id="cartoon-laptop">
+        <!-- Base shadow -->
+        <ellipse cx="0" cy="64" rx="154" ry="14" fill="#d9c09c" opacity="0.75"/>
+        <!-- Screen frame -->
+        <rect x="-112" y="-110" width="224" height="150" rx="18" fill="#3b2314" transform="translate(5,5)"/>
+        <rect x="-112" y="-110" width="224" height="150" rx="18" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+        <!-- Inner screen -->
+        <rect x="-96" y="-94" width="192" height="118" rx="10" fill="#fff1d6" stroke="#3b2314" stroke-width="3.5"/>
+        <!-- Keyboard deck -->
+        <path d="M -138 40 L 138 40 L 152 60 Q 154 66 146 66 L -146 66 Q -154 66 -152 60 Z"
+              fill="#e6cfa9" stroke="#3b2314" stroke-width="4.5" stroke-linejoin="round"/>
+        <rect x="-36" y="46" width="72" height="8" rx="4" fill="#c7ab82"/>
+      </g>
+    </defs>
+
+    <!-- Warm Cream Background + Subtle Polka Paper -->
+    <rect width="1280" height="720" fill="#fff1d6"/>
+    <rect width="1280" height="720" fill="url(#dots)"/>
+
+    <!-- ==================== BEAT 1: THE HOOK (0.0 - 7.5s) ==================== -->
+    <g id="beat1" opacity="0" visibility="hidden">
+      <!-- Top Pill -->
+      <g transform="translate(80, 60)">
+        <rect x="4" y="4" width="330" height="44" rx="22" fill="#3b2314"/>
+        <rect width="330" height="44" rx="22" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="165" y="29" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314" letter-spacing="0.6">SIDEQUEST SUNDAYS · WEEK 3</text>
+      </g>
+
+      <!-- Big Friendly Stacked Title -->
+      <g transform="translate(80, 178)">
+        <text x="0" y="0" font-size="56" font-weight="900" fill="#3b2314" letter-spacing="-1">Why won't smart AIs</text>
+        <text x="0" y="68" font-size="56" font-weight="900" fill="#f58a1f" stroke="#3b2314" stroke-width="2.5" paint-order="stroke" letter-spacing="-1">fit on your laptop?</text>
+        <text x="0" y="138" font-size="25" font-weight="800" fill="#6e4b34">This week we found a big new direction</text>
+        <text x="0" y="172" font-size="25" font-weight="800" fill="#6e4b34">for Cale, and we are super close.</text>
+      </g>
+
+      <!-- Cale Mascot Badge -->
+      <g id="b1-mascot" transform="translate(82, 434)">
+        <circle cx="60" cy="60" r="58" fill="#8fd3f4" stroke="#3b2314" stroke-width="4.5"/>
+        <use href="#cale-carrot" transform="translate(12, 8) scale(0.188)"/>
+        <path id="b1-glint" d="M 52 46 L 55 53 L 62 56 L 55 59 L 52 66 L 49 59 L 42 56 L 49 53 Z" fill="#ffffff" opacity="0"/>
+        <text x="138" y="52" font-size="34" font-weight="900" fill="#3b2314">Cale</text>
+        <text x="138" y="86" font-size="21" font-weight="700" fill="#6e4b34">Local AI built for normal computers</text>
+      </g>
+
+      <!-- Right Visual Card: Giant AI squishing a friendly laptop -->
+      <g transform="translate(690, 82)">
+        <rect x="8" y="8" width="510" height="516" rx="30" fill="#3b2314"/>
+        <rect width="510" height="516" rx="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+        <clipPath id="b1-clip"><rect x="4" y="4" width="502" height="508" rx="26"/></clipPath>
+        <g clip-path="url(#b1-clip)">
+
+        <!-- Ground strip -->
+        <rect x="34" y="426" width="442" height="54" rx="16" fill="#fff1d6" stroke="#3b2314" stroke-width="3"/>
+        <text id="b1-status" x="255" y="460" text-anchor="middle" font-size="20" font-weight="900" fill="#6e4b34">Your everyday laptop</text>
+
+        <!-- Laptop that squishes/wobbles when Giant AI drops on it -->
+        <g id="b1-laptop" transform="translate(255, 344)">
+          <use href="#cartoon-laptop" transform="scale(0.85)"/>
+          <!-- Cute laptop eyes/mouth -->
+          <g id="b1-lap-happy">
+            <circle cx="-26" cy="-42" r="5.5" fill="#3b2314"/>
+            <circle cx="26" cy="-42" r="5.5" fill="#3b2314"/>
+            <path d="M -16 -24 Q 0 -10 16 -24" fill="none" stroke="#3b2314" stroke-width="4.5" stroke-linecap="round"/>
+          </g>
+          <g id="b1-lap-squish" opacity="0">
+            <path d="M -34 -46 L -18 -38 L -34 -30" fill="none" stroke="#3b2314" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 34 -46 L 18 -38 L 34 -30" fill="none" stroke="#3b2314" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="0" cy="-20" rx="10" ry="7" fill="#e4574f" stroke="#3b2314" stroke-width="3"/>
+          </g>
+        </g>
+
+        <!-- Sweat drops when squished -->
+        <g id="b1-sweat" opacity="0">
+          <path d="M 110 278 Q 100 294 110 302 Q 120 294 110 278 Z" fill="#8fd3f4" stroke="#3b2314" stroke-width="2.5"/>
+          <path d="M 402 272 Q 392 288 402 296 Q 412 288 402 272 Z" fill="#8fd3f4" stroke="#3b2314" stroke-width="2.5"/>
+        </g>
+
+        <!-- Giant Towering 55B AI Box dropping down -->
+        <g id="b1-giant" transform="translate(255, -180)">
+          <rect x="-152" y="-96" width="304" height="186" rx="24" fill="#3b2314" transform="translate(6,6)"/>
+          <rect x="-152" y="-96" width="304" height="186" rx="24" fill="#d97b54" stroke="#3b2314" stroke-width="4.5"/>
+          <!-- Server rack stripes -->
+          <rect x="-126" y="-72" width="252" height="36" rx="10" fill="#fffaf0" stroke="#3b2314" stroke-width="3"/>
+          <circle cx="-102" cy="-54" r="6" fill="#4aa34f" stroke="#3b2314" stroke-width="2"/>
+          <circle cx="-82" cy="-54" r="6" fill="#ffcb3d" stroke="#3b2314" stroke-width="2"/>
+          <text x="14" y="-48" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">GIANT 55B AI</text>
+          <rect x="-126" y="-24" width="252" height="44" rx="10" fill="#ffe0b5" stroke="#3b2314" stroke-width="3"/>
+          <text x="0" y="4" text-anchor="middle" font-size="17" font-weight="900" fill="#3b2314">Needs a giant data center!</text>
+          <rect x="-80" y="34" width="160" height="36" rx="18" fill="#3b2314"/>
+          <text x="0" y="58" text-anchor="middle" font-size="16" font-weight="900" fill="#fff1d6">WAY TOO HEAVY</text>
+        </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- ==================== BEAT 2: TWO THINGS INSIDE ONE AI (7.5 - 17.5s) ==================== -->
+    <g id="beat2" opacity="0" visibility="hidden">
+      <g transform="translate(550, 28)">
+        <rect x="3" y="3" width="180" height="34" rx="17" fill="#3b2314"/>
+        <rect width="180" height="34" rx="17" fill="#ffcb3d" stroke="#3b2314" stroke-width="3"/>
+        <text x="90" y="23" text-anchor="middle" font-size="15" font-weight="900" fill="#3b2314">THE BIG IDEA</text>
+      </g>
+      <text x="640" y="106" text-anchor="middle" font-size="44" font-weight="900" fill="#3b2314">Most of a giant AI is memorized trivia, not thinking</text>
+      <text x="640" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#6e4b34">Every giant AI is really two totally different things mushed together.</text>
+
+      <!-- Spacious Center Card -->
+      <rect x="98" y="178" width="1092" height="442" rx="30" fill="#3b2314"/>
+      <rect x="92" y="172" width="1092" height="442" rx="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+
+      <!-- Initial Unified Box (fades/splits apart) -->
+      <g id="b2-whole" transform="translate(640, 358)">
+        <rect x="-210" y="-112" width="420" height="224" rx="26" fill="#3b2314" transform="translate(6,6)"/>
+        <rect x="-210" y="-112" width="420" height="224" rx="26" fill="#e6cfa9" stroke="#3b2314" stroke-width="4.5"/>
+        <line x1="0" y1="-112" x2="0" y2="112" stroke="#f58a1f" stroke-width="5" stroke-dasharray="10 8"/>
+        <text x="0" y="-14" text-anchor="middle" font-size="34" font-weight="900" fill="#3b2314">1 Giant AI</text>
+        <text x="0" y="28" text-anchor="middle" font-size="20" font-weight="800" fill="#6e4b34">Everything tangled in one box</text>
+      </g>
+
+      <!-- Left Half: HUGE Memorized Encyclopedia -->
+      <g id="b2-left" transform="translate(365, 364)" opacity="0">
+        <rect x="-224" y="-158" width="448" height="316" rx="26" fill="#fff1d6" stroke="#3b2314" stroke-width="4"/>
+        <g transform="translate(0, -14) scale(0.86)"><use href="#book-stack"/></g>
+        <rect x="-182" y="96" width="364" height="42" rx="21" fill="#e4574f" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="0" y="123" text-anchor="middle" font-size="18.5" font-weight="900" fill="#fffaf0">Giant Memorized Encyclopedia</text>
+      </g>
+
+      <!-- Plus / VS divider -->
+      <g id="b2-plus" transform="translate(640, 364)" opacity="0">
+        <circle r="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4"/>
+        <text x="0" y="10" text-anchor="middle" font-size="30" font-weight="900" fill="#3b2314">+</text>
+      </g>
+
+      <!-- Right Half: Small Pure Thinking Brain -->
+      <g id="b2-right" transform="translate(915, 364)" opacity="0">
+        <rect x="-224" y="-158" width="448" height="316" rx="26" fill="#eef9ff" stroke="#3b2314" stroke-width="4"/>
+        <g id="b2-brain" transform="translate(0, -28) scale(1.18)"><use href="#icon-brain"/></g>
+        <text x="0" y="72" text-anchor="middle" font-size="18" font-weight="800" fill="#247ba0">Logic · Reading · Puzzles · Code</text>
+        <rect x="-166" y="96" width="332" height="42" rx="21" fill="#f58a1f" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="0" y="123" text-anchor="middle" font-size="18.5" font-weight="900" fill="#3b2314">Small Pure Thinking Brain</text>
+      </g>
+
+      <!-- Bottom Insight Banner -->
+      <g id="b2-note" transform="translate(640, 566)" opacity="0">
+        <rect x="-460" y="-24" width="920" height="48" rx="24" fill="#3b2314"/>
+        <text x="0" y="7" text-anchor="middle" font-size="20" font-weight="800" fill="#fff1d6">Your laptop already has search and a calculator. Why carry Wikipedia in your head?</text>
+      </g>
+    </g>
+
+    <!-- ==================== BEAT 3: KEEP THE THINKER, DROP THE BOOKS (17.5 - 26.5s) ==================== -->
+    <g id="beat3" opacity="0" visibility="hidden">
+      <g transform="translate(534, 28)">
+        <rect x="3" y="3" width="212" height="34" rx="17" fill="#3b2314"/>
+        <rect width="212" height="34" rx="17" fill="#f58a1f" stroke="#3b2314" stroke-width="3"/>
+        <text x="106" y="23" text-anchor="middle" font-size="15" font-weight="900" fill="#3b2314">OUR NEW DIRECTION</text>
+      </g>
+      <text x="640" y="106" text-anchor="middle" font-size="44" font-weight="900" fill="#3b2314">Keep the thinker. Drop the encyclopedia.</text>
+      <text x="640" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#6e4b34">Carve out only the compact thinking brain and let your laptop look up facts.</text>
+
+      <!-- Spacious Stage Card -->
+      <rect x="98" y="178" width="1092" height="442" rx="30" fill="#3b2314"/>
+      <rect x="92" y="172" width="1092" height="442" rx="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+
+      <!-- Clip path inside Beat 3 stage so books slide cleanly off-edge -->
+      <clipPath id="b3-clip"><rect x="96" y="176" width="1084" height="434" rx="26"/></clipPath>
+      <g clip-path="url(#b3-clip)">
+        <!-- Books sliding away left -->
+        <g id="b3-books" transform="translate(320, 392) scale(0.92)">
+          <use href="#book-stack"/>
+          <text x="0" y="138" text-anchor="middle" font-size="18" font-weight="900" fill="#e4574f">Leave trivia behind!</text>
+        </g>
+
+        <!-- Smiling Laptop Centered -->
+        <g id="b3-laptop" transform="translate(640, 446)">
+          <use href="#cartoon-laptop" transform="scale(1.18)"/>
+        </g>
+
+        <!-- Glowing Thinking Brain hopping cleanly into the laptop screen -->
+        <g id="b3-brain" transform="translate(920, 360) scale(0.92)">
+          <use href="#icon-brain"/>
+        </g>
+
+        <!-- Plug-in Tool Badges flanking the Laptop -->
+        <g id="b3-tools" opacity="0">
+          <!-- Dotted plug connectors -->
+          <path d="M 412 396 C 446 396, 462 396, 498 396" fill="none" stroke="#3b2314" stroke-width="4.5" stroke-dasharray="9 7" stroke-linecap="round"/>
+          <path d="M 782 396 C 818 396, 834 396, 868 396" fill="none" stroke="#3b2314" stroke-width="4.5" stroke-dasharray="9 7" stroke-linecap="round"/>
+          <g transform="translate(352, 396)"><use href="#icon-search"/></g>
+          <g transform="translate(928, 396)"><use href="#icon-calc"/></g>
+          <text x="352" y="464" text-anchor="middle" font-size="17" font-weight="800" fill="#6e4b34">Looks up real facts</text>
+          <text x="928" y="464" text-anchor="middle" font-size="17" font-weight="800" fill="#6e4b34">Runs exact math</text>
+        </g>
+
+        <!-- Crisp Rubber Stamp: ZERO RETRAINING · ZERO TEXT FED IN -->
+        <g id="b3-stamp" transform="translate(955, 242) rotate(-6)" opacity="0">
+          <rect x="-162" y="-36" width="324" height="72" rx="14" fill="#fff1d6" stroke="#4aa34f" stroke-width="5"/>
+          <rect x="-154" y="-28" width="308" height="56" rx="9" fill="none" stroke="#4aa34f" stroke-width="2" stroke-dasharray="6 4"/>
+          <text x="0" y="-2" text-anchor="middle" font-size="19" font-weight="900" fill="#2d7a32">ZERO RETRAINING</text>
+          <text x="0" y="21" text-anchor="middle" font-size="16" font-weight="800" fill="#3b2314">Pure math · Zero text fed in</text>
+        </g>
+
+        <!-- Bottom happy label -->
+        <g id="b3-caption" opacity="0">
+          <text x="640" y="576" text-anchor="middle" font-size="22" font-weight="900" fill="#3b2314">Fits on a normal laptop, stays sharp, and knows when to search!</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- ==================== BEAT 4: STRIDE 1 - UNPLUG LOOKUP TABLE (26.5 - 37.5s) ==================== -->
+    <g id="beat4" opacity="0" visibility="hidden">
+      <g transform="translate(550, 28)">
+        <rect x="3" y="3" width="180" height="34" rx="17" fill="#3b2314"/>
+        <rect width="180" height="34" rx="17" fill="#8fd3f4" stroke="#3b2314" stroke-width="3"/>
+        <text x="90" y="23" text-anchor="middle" font-size="15" font-weight="900" fill="#3b2314">STRIDE 1 · LIVE TEST</text>
+      </g>
+      <text x="640" y="106" text-anchor="middle" font-size="44" font-weight="900" fill="#3b2314">Unplug the 20B lookup table: it asked to search!</text>
+      <text x="640" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#6e4b34">Real test on a massive 55B AI (Qwen4) with zero retraining.</text>
+
+      <!-- Spacious Card -->
+      <rect x="98" y="178" width="1092" height="442" rx="30" fill="#3b2314"/>
+      <rect x="92" y="172" width="1092" height="442" rx="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+
+      <!-- Left Panel: 35B Brain + Plug + 20B Phrase Table -->
+      <g transform="translate(132, 212)">
+        <rect width="386" height="362" rx="24" fill="#fff1d6" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="193" y="38" text-anchor="middle" font-size="18" font-weight="900" fill="#6e4b34">55B MODERN AI (QWEN4)</text>
+
+        <!-- 35B Main Brain Block -->
+        <rect x="36" y="56" width="314" height="92" rx="18" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="193" y="96" text-anchor="middle" font-size="24" font-weight="900" fill="#3b2314">35B Main Brain</text>
+        <text x="193" y="126" text-anchor="middle" font-size="16" font-weight="800" fill="#247ba0">Still turned ON</text>
+
+        <!-- Animated Orange Plug Cord -->
+        <line x1="193" y1="148" x2="193" y2="178" stroke="#3b2314" stroke-width="7" stroke-linecap="round"/>
+        <!-- Socket on lower box -->
+        <rect x="171" y="218" width="44" height="16" rx="5" fill="#3b2314"/>
+        <!-- Movable Plug -->
+        <g id="b4-plug" transform="translate(193, 198)">
+          <!-- Prongs -->
+          <rect x="-11" y="12" width="6" height="14" rx="2" fill="#e6cfa9" stroke="#3b2314" stroke-width="2.5"/>
+          <rect x="5" y="12" width="6" height="14" rx="2" fill="#e6cfa9" stroke="#3b2314" stroke-width="2.5"/>
+          <!-- Plug body -->
+          <rect x="-24" y="-14" width="48" height="28" rx="8" fill="#f58a1f" stroke="#3b2314" stroke-width="3.5"/>
+          <circle cx="0" cy="0" r="4" fill="#3b2314"/>
+        </g>
+
+        <!-- 20B Phrase Lookup Table Block -->
+        <g id="b4-table">
+          <rect x="36" y="232" width="314" height="98" rx="18" fill="#ffe0b5" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="193" y="274" text-anchor="middle" font-size="22" font-weight="900" fill="#3b2314">20B Phrase Table</text>
+          <text id="b4-table-sub" x="193" y="304" text-anchor="middle" font-size="16" font-weight="800" fill="#8a5a3b">Built-in word lookup: ON</text>
+        </g>
+
+        <!-- Unplugged pop badge -->
+        <g id="b4-unplug-tag" transform="translate(306, 188)" opacity="0">
+          <rect x="-60" y="-18" width="120" height="36" rx="18" fill="#e4574f" stroke="#3b2314" stroke-width="3"/>
+          <text x="0" y="6" text-anchor="middle" font-size="15" font-weight="900" fill="#fffaf0">UNPLUGGED!</text>
+        </g>
+      </g>
+
+      <!-- Right Panel: Live Chat Dialogue -->
+      <g transform="translate(556, 212)">
+        <rect width="588" height="362" rx="24" fill="#fff1d6" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="294" y="38" text-anchor="middle" font-size="18" font-weight="900" fill="#6e4b34">ACTUAL LIVE AI RESPONSE</text>
+
+        <!-- User Question Bubble -->
+        <g transform="translate(32, 56)">
+          <rect x="3" y="3" width="524" height="66" rx="20" fill="#3b2314"/>
+          <rect width="524" height="66" rx="20" fill="#fffaf0" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="24" y="26" font-size="14" font-weight="900" fill="#8a5a3b">YOU ASK (WITH SEARCH TOOL AVAILABLE):</text>
+          <text x="24" y="51" font-size="21" font-weight="900" fill="#3b2314">"What is the capital of Ecuador?"</text>
+        </g>
+
+        <!-- BEFORE Response: Blurted from Memory -->
+        <g id="b4-resp-before" transform="translate(32, 146)">
+          <rect x="3" y="3" width="524" height="114" rx="20" fill="#3b2314"/>
+          <rect width="524" height="114" rx="20" fill="#ffd9d4" stroke="#3b2314" stroke-width="3.5"/>
+          <rect x="20" y="16" width="234" height="28" rx="14" fill="#e4574f"/>
+          <text x="137" y="35" text-anchor="middle" font-size="14" font-weight="900" fill="#fffaf0">BEFORE · PLUGGED IN</text>
+          <text x="24" y="76" font-size="24" font-weight="900" fill="#3b2314">"The capital of Ecuador is Quito."</text>
+          <text x="24" y="100" font-size="16" font-weight="700" fill="#8a3832">Just recited straight from memorized trivia.</text>
+        </g>
+
+        <!-- AFTER Response: Spontaneous lookup()! -->
+        <g id="b4-resp-after" transform="translate(32, 146)" opacity="0">
+          <rect x="3" y="3" width="524" height="114" rx="20" fill="#3b2314"/>
+          <rect width="524" height="114" rx="20" fill="#ffedd1" stroke="#3b2314" stroke-width="3.5"/>
+          <rect x="20" y="14" width="290" height="28" rx="14" fill="#f58a1f" stroke="#3b2314" stroke-width="2.5"/>
+          <text x="165" y="33" text-anchor="middle" font-size="14" font-weight="900" fill="#3b2314">AFTER · TABLE UNPLUGGED</text>
+          <rect x="20" y="54" width="484" height="44" rx="12" fill="#3b2314"/>
+          <text x="262" y="83" text-anchor="middle" font-family="var(--font-mono)" font-size="20" font-weight="800" fill="#ffcb3d">lookup("capital of Ecuador")</text>
+        </g>
+
+        <!-- Verified Check Badges underneath -->
+        <g id="b4-checks" transform="translate(32, 286)" opacity="0">
+          <rect x="0" y="0" width="252" height="48" rx="24" fill="#4aa34f" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="126" y="30" text-anchor="middle" font-size="16.5" font-weight="900" fill="#fffaf0">✓ Logic puzzles: sharp</text>
+
+          <rect x="272" y="0" width="252" height="48" rx="24" fill="#4aa34f" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="398" y="30" text-anchor="middle" font-size="16.5" font-weight="900" fill="#fffaf0">✓ Reading new info: sharp</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- ==================== BEAT 5: STRIDE 2 - THE HIDDEN WHISPER RELAY (37.5 - 50.0s) ==================== -->
+    <g id="beat5" opacity="0" visibility="hidden">
+      <g transform="translate(534, 28)">
+        <rect x="3" y="3" width="212" height="34" rx="17" fill="#3b2314"/>
+        <rect width="212" height="34" rx="17" fill="#ffcb3d" stroke="#3b2314" stroke-width="3"/>
+        <text x="106" y="23" text-anchor="middle" font-size="15" font-weight="900" fill="#3b2314">STRIDE 2 · BRAIN X-RAY</text>
+      </g>
+      <text x="640" y="106" text-anchor="middle" font-size="44" font-weight="900" fill="#3b2314">Our X-ray caught a hidden "whisper relay"</text>
+      <text x="640" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#6e4b34">Even unplugged, it still knew other facts. Watch where they were hiding.</text>
+
+      <!-- Spacious Conveyor Stage -->
+      <rect x="98" y="178" width="1092" height="442" rx="30" fill="#3b2314"/>
+      <rect x="92" y="172" width="1092" height="442" rx="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+
+      <!-- Early Fact Specialist Drawer (Top Left, aligned above sticky-note landing spot x=435) -->
+      <g id="b5-drawer" transform="translate(295, 206)">
+        <rect x="4" y="4" width="280" height="106" rx="20" fill="#3b2314"/>
+        <rect width="280" height="106" rx="20" fill="#f58a1f" stroke="#3b2314" stroke-width="4"/>
+        <text x="140" y="34" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">Early Fact Specialist</text>
+        <text x="140" y="58" text-anchor="middle" font-size="14.5" font-weight="800" fill="#3b2314">Fires the instant it sees:</text>
+        <rect x="82" y="68" width="116" height="28" rx="14" fill="#fffaf0" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="140" y="87" text-anchor="middle" font-size="15" font-weight="900" fill="#3b2314">"Ecuador"</text>
+      </g>
+
+      <!-- Chute arrow down from specialist to conveyor -->
+      <path d="M 435 314 L 435 362" stroke="#3b2314" stroke-width="5" stroke-dasharray="8 6" stroke-linecap="round"/>
+
+      <!-- Whisper Speech Bubble -->
+      <g id="b5-whisper" transform="translate(602, 228)" opacity="0">
+        <rect x="3" y="3" width="224" height="62" rx="20" fill="#3b2314"/>
+        <rect width="224" height="62" rx="20" fill="#ffcb3d" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="112" y="26" text-anchor="middle" font-size="13.5" font-weight="900" fill="#6e4b34">WHISPERS EARLY:</text>
+        <text x="112" y="49" text-anchor="middle" font-size="19" font-weight="900" fill="#3b2314">"Psst... Quito!"</text>
+      </g>
+
+      <!-- Rolling Short-Term Notepad Conveyor Belt -->
+      <g transform="translate(132, 366)">
+        <!-- Belt casing -->
+        <rect x="4" y="4" width="760" height="106" rx="53" fill="#3b2314"/>
+        <rect width="760" height="106" rx="53" fill="#d9eef9" stroke="#3b2314" stroke-width="4.5"/>
+        <!-- Inner track -->
+        <rect x="26" y="18" width="708" height="70" rx="35" fill="#fffaf0" stroke="#3b2314" stroke-width="3.5"/>
+        <!-- Animated belt dashes -->
+        <line id="b5-belt-dash" x1="56" y1="88" x2="704" y2="88" stroke="#8fd3f4" stroke-width="5" stroke-dasharray="16 14" stroke-linecap="round"/>
+        <!-- Left & right rollers -->
+        <circle cx="52" cy="53" r="14" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+        <circle cx="708" cy="53" r="14" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+        <!-- Pages of filler text sign (right side of conveyor) -->
+        <rect x="444" y="31" width="228" height="44" rx="14" fill="#fff1d6" stroke="#c7ab82" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <text x="558" y="58" text-anchor="middle" font-size="15.5" font-weight="800" fill="#8a5a3b">... pages of filler text ...</text>
+        <!-- Clean Unobstructed Label BELOW Belt -->
+        <text x="380" y="136" text-anchor="middle" font-size="17" font-weight="900" fill="#247ba0">ROLLING SHORT-TERM NOTEPAD (CARRIES NOTES FORWARD)</text>
+      </g>
+
+      <!-- Sentence Token Tile: "Ecuador" entering conveyor cleanly on left side (x=276, clear of sticky note at x=435!) -->
+      <g id="b5-tok" transform="translate(210, 419)">
+        <rect x="-62" y="-25" width="124" height="50" rx="14" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="0" y="7" text-anchor="middle" font-size="19" font-weight="900" fill="#3b2314">"Ecuador"</text>
+      </g>
+
+      <!-- Yellow Sticky Note "Quito" that drops onto belt at x=435 and rides right to the answer box! -->
+      <g id="b5-sticky" transform="translate(435, 336)" opacity="0">
+        <rect x="-54" y="-30" width="108" height="60" rx="8" fill="#3b2314" transform="translate(4,4)"/>
+        <rect x="-54" y="-30" width="108" height="60" rx="8" fill="#ffcb3d" stroke="#3b2314" stroke-width="3.5"/>
+        <!-- Sticky tape strip -->
+        <rect x="-20" y="-36" width="40" height="11" rx="3" fill="#fffaf0" stroke="#3b2314" stroke-width="2"/>
+        <text x="0" y="-3" text-anchor="middle" font-size="11.5" font-weight="900" fill="#8a5a3b">STICKY NOTE</text>
+        <text x="0" y="20" text-anchor="middle" font-size="21" font-weight="900" fill="#3b2314">"Quito"</text>
+      </g>
+
+      <!-- Final Answer Box (Right) -->
+      <g id="b5-ansbox" transform="translate(932, 352)">
+        <rect x="4" y="4" width="212" height="136" rx="22" fill="#3b2314"/>
+        <rect width="212" height="136" rx="22" fill="#fff1d6" stroke="#3b2314" stroke-width="4"/>
+        <text x="106" y="34" text-anchor="middle" font-size="16" font-weight="900" fill="#6e4b34">FINAL ANSWER</text>
+        <rect id="b5-ans-bg" x="20" y="50" width="172" height="66" rx="16" fill="#fffaf0" stroke="#3b2314" stroke-width="3"/>
+        <text id="b5-ans-txt" x="106" y="92" text-anchor="middle" font-size="28" font-weight="900" fill="#b8a186">...</text>
+      </g>
+
+      <!-- Bottom Takeaway Bar -->
+      <g id="b5-footer" transform="translate(640, 568)" opacity="0">
+        <rect x="-468" y="-24" width="936" height="48" rx="24" fill="#3b2314"/>
+        <text x="0" y="7" text-anchor="middle" font-size="20" font-weight="800" fill="#fff1d6">That whispered sticky note rides all the way to the end of the page!</text>
+      </g>
+    </g>
+
+    <!-- ==================== BEAT 6: BLOCK THE WHISPER, KEEP READING (50.0 - 59.0s) ==================== -->
+    <g id="beat6" opacity="0" visibility="hidden">
+      <g transform="translate(520, 28)">
+        <rect x="3" y="3" width="240" height="34" rx="17" fill="#3b2314"/>
+        <rect width="240" height="34" rx="17" fill="#4aa34f" stroke="#3b2314" stroke-width="3"/>
+        <text x="120" y="23" text-anchor="middle" font-size="15" font-weight="900" fill="#fffaf0">PROVEN BY KNOCKOUT</text>
+      </g>
+      <text x="640" y="106" text-anchor="middle" font-size="44" font-weight="900" fill="#3b2314">Block the early whisper: trivia vanishes, reading stays</text>
+      <text x="640" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#6e4b34">Memorized trivia and reading what is on the page ride completely different tracks.</text>
+
+      <!-- Spacious Dual-Track Card -->
+      <rect x="98" y="178" width="1092" height="442" rx="30" fill="#3b2314"/>
+      <rect x="92" y="172" width="1092" height="442" rx="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+
+      <!-- TRACK 1 (TOP): Memorized Trivia Blocked -->
+      <g transform="translate(132, 206)">
+        <rect width="1012" height="176" rx="24" fill="#fff1d6" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="28" y="36" font-size="18" font-weight="900" fill="#e4574f">TRACK 1: MEMORIZED TRIVIA ("Capital of Ecuador?")</text>
+
+        <!-- Fact Specialist -->
+        <rect x="28" y="56" width="218" height="92" rx="18" fill="#ffe0b5" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="137" y="96" text-anchor="middle" font-size="19" font-weight="900" fill="#3b2314">Early Fact</text>
+        <text x="137" y="122" text-anchor="middle" font-size="19" font-weight="900" fill="#3b2314">Specialist</text>
+
+        <!-- Track Line -->
+        <line x1="246" y1="102" x2="730" y2="102" stroke="#3b2314" stroke-width="5" stroke-dasharray="10 8"/>
+
+        <!-- Lowering Gate Barrier -->
+        <g id="b6-gate" transform="translate(460, 42)">
+          <rect x="-14" y="0" width="28" height="114" rx="10" fill="#f58a1f" stroke="#3b2314" stroke-width="4"/>
+          <line x1="-10" y1="22" x2="10" y2="38" stroke="#3b2314" stroke-width="4"/>
+          <line x1="-10" y1="52" x2="10" y2="68" stroke="#3b2314" stroke-width="4"/>
+          <line x1="-10" y1="82" x2="10" y2="98" stroke="#3b2314" stroke-width="4"/>
+        </g>
+
+        <!-- Sticky Note trying to travel and hitting gate -->
+        <g id="b6-sticky" transform="translate(320, 102)">
+          <rect x="-52" y="-28" width="104" height="56" rx="8" fill="#ffcb3d" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="0" y="8" text-anchor="middle" font-size="21" font-weight="900" fill="#3b2314">"Quito"</text>
+        </g>
+
+        <!-- POOF Starburst right at Gate -->
+        <g id="b6-poof" transform="translate(460, 102) scale(0.1)" opacity="0">
+          <use href="#poof-star"/>
+        </g>
+
+        <!-- Right Outcome Box -->
+        <g transform="translate(744, 56)">
+          <rect x="3" y="3" width="240" height="92" rx="18" fill="#3b2314"/>
+          <rect id="b6-out1-bg" width="240" height="92" rx="18" fill="#fffaf0" stroke="#3b2314" stroke-width="3.5"/>
+          <text id="b6-out1-t1" x="120" y="44" text-anchor="middle" font-size="22" font-weight="900" fill="#b8a186">Waiting...</text>
+          <text id="b6-out1-t2" x="120" y="72" text-anchor="middle" font-size="16" font-weight="800" fill="#b8a186">Checking track...</text>
+        </g>
+      </g>
+
+      <!-- TRACK 2 (BOTTOM): Open-Book Reading Stays Alive! -->
+      <g transform="translate(132, 404)">
+        <rect width="1012" height="176" rx="24" fill="#eef9ff" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="28" y="36" font-size="18" font-weight="900" fill="#247ba0">TRACK 2: OPEN-BOOK READING (SAME EXACT BLOCKED AI!)</text>
+
+        <!-- Story Input Box -->
+        <rect x="28" y="56" width="286" height="92" rx="18" fill="#fffaf0" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="171" y="92" text-anchor="middle" font-size="15.5" font-weight="800" fill="#6e4b34">Written right on the page:</text>
+        <text x="171" y="122" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">"Peru's capital is Zorbia"</text>
+
+        <!-- Clear Open Track Line -->
+        <line x1="314" y1="102" x2="730" y2="102" stroke="#247ba0" stroke-width="6" stroke-linecap="round"/>
+
+        <!-- Gliding Open-Book Token -->
+        <g id="b6-ob-card" transform="translate(340, 102)" opacity="0">
+          <rect x="-66" y="-28" width="132" height="56" rx="14" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="0" y="8" text-anchor="middle" font-size="21" font-weight="900" fill="#3b2314">"Zorbia"</text>
+        </g>
+
+        <!-- Right Outcome Box -->
+        <g transform="translate(744, 56)">
+          <rect x="3" y="3" width="240" height="92" rx="18" fill="#3b2314"/>
+          <rect id="b6-out2-bg" width="240" height="92" rx="18" fill="#fffaf0" stroke="#3b2314" stroke-width="3.5"/>
+          <text id="b6-out2-t1" x="120" y="42" text-anchor="middle" font-size="24" font-weight="900" fill="#b8a186">...</text>
+          <text id="b6-out2-t2" x="120" y="72" text-anchor="middle" font-size="16" font-weight="800" fill="#247ba0">Reading stays alive</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- ==================== BEAT 7: STRIDE 3 - HOW CLOSE ARE WE? (59.0 - 67.5s) ==================== -->
+    <g id="beat7" opacity="0" visibility="hidden">
+      <g transform="translate(546, 28)">
+        <rect x="3" y="3" width="188" height="34" rx="17" fill="#3b2314"/>
+        <rect width="188" height="34" rx="17" fill="#f58a1f" stroke="#3b2314" stroke-width="3"/>
+        <text x="94" y="23" text-anchor="middle" font-size="15" font-weight="900" fill="#3b2314">STRIDE 3 · PROGRESS</text>
+      </g>
+      <text x="640" y="106" text-anchor="middle" font-size="44" font-weight="900" fill="#3b2314">How close are we? Super close.</text>
+      <text x="640" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#6e4b34">We proved the pure thinking brain is in there, and zero-training math is closing the gap.</text>
+
+      <!-- Spacious Trail Background -->
+      <rect x="98" y="178" width="1092" height="442" rx="30" fill="#3b2314"/>
+      <rect x="92" y="172" width="1092" height="442" rx="30" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+
+      <!-- Connecting Trail Path across top of the 3 cards -->
+      <path d="M 275 248 L 1005 248" stroke="#e6cfa9" stroke-width="12" stroke-linecap="round"/>
+      <path id="b7-road-fill" d="M 275 248 L 275 248" stroke="#4aa34f" stroke-width="12" stroke-linecap="round"/>
+
+      <!-- Stop 1 Card -->
+      <g id="b7-c1" transform="translate(128, 294)" opacity="0">
+        <rect x="5" y="5" width="302" height="284" rx="24" fill="#3b2314"/>
+        <rect width="302" height="284" rx="24" fill="#edf9ee" stroke="#3b2314" stroke-width="4"/>
+        <rect x="24" y="22" width="154" height="32" rx="16" fill="#4aa34f" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="101" y="43" text-anchor="middle" font-size="14" font-weight="900" fill="#fffaf0">STEP 1 · PROVEN ✓</text>
+        <text x="24" y="92" font-size="25" font-weight="900" fill="#3b2314">The core really</text>
+        <text x="24" y="122" font-size="25" font-weight="900" fill="#3b2314">lives inside</text>
+        <text x="24" y="164" font-size="17" font-weight="700" fill="#524032">Guided check silenced</text>
+        <text x="24" y="190" font-size="19" font-weight="900" fill="#2d7a32">12 of 13 unseen facts</text>
+        <text x="24" y="226" font-size="17" font-weight="700" fill="#524032">while keeping</text>
+        <text x="24" y="252" font-size="19" font-weight="900" fill="#3b2314">10/10 logic &amp; code!</text>
+      </g>
+
+      <!-- Stop 2 Card -->
+      <g id="b7-c2" transform="translate(488, 294)" opacity="0">
+        <rect x="5" y="5" width="302" height="284" rx="24" fill="#3b2314"/>
+        <rect width="302" height="284" rx="24" fill="#fff1d6" stroke="#3b2314" stroke-width="4"/>
+        <rect x="24" y="22" width="174" height="32" rx="16" fill="#f58a1f" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="111" y="43" text-anchor="middle" font-size="14" font-weight="900" fill="#3b2314">STEP 2 · HALFWAY ✓</text>
+        <text x="24" y="92" font-size="25" font-weight="900" fill="#3b2314">Pure math alone,</text>
+        <text x="24" y="122" font-size="25" font-weight="900" fill="#3b2314">zero text fed in</text>
+        <text x="24" y="164" font-size="17" font-weight="700" fill="#524032">Already cut unseen</text>
+        <text x="24" y="190" font-size="19" font-weight="900" fill="#b35300">trivia nearly in half</text>
+        <text x="24" y="226" font-size="17" font-weight="700" fill="#524032">and still kept</text>
+        <text x="24" y="252" font-size="19" font-weight="900" fill="#3b2314">10/10 logic &amp; code!</text>
+      </g>
+
+      <!-- Stop 3 Card -->
+      <g id="b7-c3" transform="translate(848, 294)" opacity="0">
+        <rect x="5" y="5" width="302" height="284" rx="24" fill="#3b2314"/>
+        <rect width="302" height="284" rx="24" fill="#eef9ff" stroke="#3b2314" stroke-width="4"/>
+        <rect x="24" y="22" width="166" height="32" rx="16" fill="#8fd3f4" stroke="#3b2314" stroke-width="2.5"/>
+        <text x="107" y="43" text-anchor="middle" font-size="14" font-weight="900" fill="#3b2314">STEP 3 · NEXT UP ★</text>
+        <text x="24" y="92" font-size="25" font-weight="900" fill="#3b2314">Catch the whisper</text>
+        <text x="24" y="122" font-size="25" font-weight="900" fill="#3b2314">with pure math</text>
+        <text x="24" y="164" font-size="17" font-weight="700" fill="#524032">Clear the remaining</text>
+        <text x="24" y="190" font-size="19" font-weight="900" fill="#247ba0">memorized facts,</text>
+        <text x="24" y="226" font-size="17" font-weight="700" fill="#524032">then shrink the core</text>
+        <text x="24" y="252" font-size="19" font-weight="900" fill="#3b2314">onto a laptop!</text>
+      </g>
+
+      <!-- Stop Milestone Circles on the top track -->
+      <circle cx="279" cy="248" r="20" fill="#4aa34f" stroke="#3b2314" stroke-width="4"/>
+      <text x="279" y="255" text-anchor="middle" font-size="18" font-weight="900" fill="#fffaf0">1</text>
+
+      <circle cx="639" cy="248" r="20" fill="#f58a1f" stroke="#3b2314" stroke-width="4"/>
+      <text x="639" y="255" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">2</text>
+
+      <circle cx="999" cy="248" r="20" fill="#8fd3f4" stroke="#3b2314" stroke-width="4"/>
+      <text x="999" y="255" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">3</text>
+
+      <!-- Cute Hopping Cale Marker Pin -->
+      <g id="b7-pin" transform="translate(279, 212)">
+        <circle r="24" fill="#fffaf0" stroke="#3b2314" stroke-width="3.5"/>
+        <use href="#cale-carrot" transform="translate(-19, -22) scale(0.075)"/>
+      </g>
+    </g>
+
+    <!-- ==================== BEAT 8: FINALE - DEMO DAY DEC 20 (67.5 - 75.0s) ==================== -->
+    <g id="beat8" opacity="0" visibility="hidden">
+      <rect x="116" y="76" width="1056" height="538" rx="34" fill="#3b2314"/>
+      <rect x="110" y="70" width="1056" height="538" rx="34" fill="#fffaf0" stroke="#3b2314" stroke-width="4.5"/>
+
+      <!-- Left: Happy Cale Carrot Hero -->
+      <g id="b8-carrot" transform="translate(174, 152)">
+        <circle cx="136" cy="146" r="124" fill="#8fd3f4" stroke="#3b2314" stroke-width="5"/>
+        <use href="#cale-carrot" transform="translate(30, 26) scale(0.42)"/>
+        <path id="b8-glint" d="M 118 116 L 124 130 L 138 136 L 124 142 L 118 156 L 112 142 L 98 136 L 112 130 Z" fill="#ffffff" opacity="0"/>
+      </g>
+
+      <!-- Right: Headline + Laptop Core Showcase -->
+      <g transform="translate(504, 154)">
+        <rect x="3" y="3" width="244" height="38" rx="19" fill="#3b2314"/>
+        <rect width="244" height="38" rx="19" fill="#ffcb3d" stroke="#3b2314" stroke-width="3.5"/>
+        <text x="122" y="25" text-anchor="middle" font-size="16" font-weight="900" fill="#3b2314">NEXT STOP · DEMO DAY</text>
+
+        <text x="0" y="96" font-size="48" font-weight="900" fill="#3b2314" letter-spacing="-0.8">Super close to a</text>
+        <text x="0" y="152" font-size="48" font-weight="900" fill="#f58a1f" stroke="#3b2314" stroke-width="2.2" paint-order="stroke" letter-spacing="-0.8">laptop-sized thinker</text>
+
+        <text x="0" y="202" font-size="22" font-weight="700" fill="#6e4b34">One tiny thinking core. Zero retraining.</text>
+        <text x="0" y="234" font-size="22" font-weight="700" fill="#6e4b34">Plugged into search &amp; calc right on your laptop.</text>
+
+        <!-- Compact visual trio: Brain + Search + Calc -->
+        <g id="b8-badges" transform="translate(0, 268)">
+          <rect x="0" y="0" width="188" height="62" rx="18" fill="#fff1d6" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="94" y="38" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">Thinking Core</text>
+
+          <rect x="206" y="0" width="150" height="62" rx="18" fill="#8fd3f4" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="281" y="38" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">+ Search</text>
+
+          <rect x="374" y="0" width="144" height="62" rx="18" fill="#ffcb3d" stroke="#3b2314" stroke-width="3.5"/>
+          <text x="446" y="38" text-anchor="middle" font-size="18" font-weight="900" fill="#3b2314">+ Calc</text>
+        </g>
+      </g>
+
+      <!-- Bottom Credits Bar -->
+      <rect x="166" y="528" width="944" height="48" rx="24" fill="#3b2314"/>
+      <text x="638" y="559" text-anchor="middle" font-size="19" font-weight="800" fill="#fff1d6">Cale · SideQuest Sundays Week 3 · See you at Demo Day Dec 20!</text>
+    </g>
+
+    <!-- ==================== SUBTLE BOTTOM CHAPTER DOTS ==================== -->
+    <g id="chapter-bar" transform="translate(640, 682)">
+      <rect x="-152" y="-16" width="304" height="32" rx="16" fill="#fffaf0" stroke="#3b2314" stroke-width="3"/>
+      <g id="ch-dots"></g>
+    </g>
+  </svg>
+</div>
+
+<div id="controls">
+  <button id="play-btn">Pause</button>
+  <input id="scrub" type="range" min="0" max="75" step="0.05" value="0" />
+  <span id="time-label">00.0 / 75.0s</span>
+</div>
+
+<script>
+const DURATION = 75.0;
+const BEATS = [
+  [0.0,  7.5],  // Beat 1: Hook
+  [7.5,  17.5], // Beat 2: Two things inside one giant AI
+  [17.5, 26.5], // Beat 3: Keep the thinker, drop the encyclopedia
+  [26.5, 37.5], // Beat 4: Stride 1 - Unplug 20B table -> lookup()
+  [37.5, 50.0], // Beat 5: Stride 2 - Hidden whisper relay
+  [50.0, 59.0], // Beat 6: Block whisper -> trivia gone, reading stays
+  [59.0, 67.5], // Beat 7: Stride 3 - 3-stop progress trail
+  [67.5, 75.0], // Beat 8: Finale - Demo Day Dec 20
+];
+
+const $ = id => document.getElementById(id);
+const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+const norm = (t, t0, t1) => clamp((t - t0) / Math.max(1e-6, t1 - t0));
+const lerp = (a, b, p) => a + (b - a) * p;
+const easeOut = p => 1 - Math.pow(1 - clamp(p), 3);
+const easeInOut = p => p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const easeBack = p => {
+  const c1 = 1.70158, c3 = c1 + 1;
+  const x = clamp(p);
+  return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+};
+
+function beatAlpha(t, i) {
+  const [s, e] = BEATS[i];
+  const fi = i === 0 ? 0.35 : 0.42;
+  const fo = i === BEATS.length - 1 ? 0.0 : 0.42;
+  if (t < s - 0.05 || t > e + 0.05) return 0;
+  let a = 1;
+  if (t < s + fi) a = Math.min(a, easeOut(norm(t, s, s + fi)));
+  if (fo > 0 && t > e - fo) a = Math.min(a, 1 - easeInOut(norm(t, e - fo, e)));
+  return clamp(a);
+}
+
+function setVis(el, op) {
+  const v = clamp(op);
+  el.setAttribute('opacity', v.toFixed(3));
+  el.setAttribute('visibility', v > 0.002 ? 'visible' : 'hidden');
+}
+
+// Build bottom 8 chapter dots once
+(function initDots() {
+  const g = $('ch-dots');
+  const ns = 'http://www.w3.org/2000/svg';
+  for (let i = 0; i < BEATS.length; i++) {
+    const c = document.createElementNS(ns, 'circle');
+    c.setAttribute('id', `ch-dot-${i}`);
+    c.setAttribute('cx', (-112 + i * 32).toFixed(1));
+    c.setAttribute('cy', '0');
+    c.setAttribute('r', '6');
+    c.setAttribute('fill', '#e6cfa9');
+    c.setAttribute('stroke', '#3b2314');
+    c.setAttribute('stroke-width', '2.2');
+    g.appendChild(c);
+  }
+})();
+
+function renderAt(t) {
+  t = clamp(t, 0, DURATION);
+
+  // Update chapter dots
+  for (let i = 0; i < BEATS.length; i++) {
+    const active = t >= BEATS[i][0] && (i === BEATS.length - 1 ? t <= BEATS[i][1] : t < BEATS[i][1]);
+    const past = t >= BEATS[i][1];
+    const dot = $(`ch-dot-${i}`);
+    dot.setAttribute('r', active ? '8.5' : '5.5');
+    dot.setAttribute('fill', active ? '#f58a1f' : (past ? '#4aa34f' : '#e6cfa9'));
+  }
+
+  const a = BEATS.map((_, i) => beatAlpha(t, i));
+  for (let i = 0; i < BEATS.length; i++) {
+    setVis($(`beat${i + 1}`), a[i]);
+  }
+
+  // ---------- BEAT 1: HOOK (0.0 - 7.5s) ----------
+  if (a[0] > 0.002) {
+    // Carrot glint
+    const gl = Math.sin(clamp(norm(t, 4.6, 5.5)) * Math.PI);
+    $('b1-glint').setAttribute('opacity', gl.toFixed(3));
+
+    // Giant AI drops onto laptop at t=1.5..2.35s (starts hidden above clip box)
+    const drop = norm(t, 1.5, 2.35);
+    const dropEase = drop < 1 ? drop * drop : 1;
+    let giantY = lerp(-180, 146, dropEase);
+    let lapSx = 1.0, lapSy = 1.0, lapRot = 0;
+    let squished = false;
+
+    if (t >= 2.35) {
+      squished = true;
+      const dt = t - 2.35;
+      const bounce = Math.exp(-dt * 4.2) * Math.sin(dt * 15.0);
+      const wobble = Math.sin(dt * 5.2) * 2.4;
+      giantY = 148 + bounce * 16 + Math.sin(dt * 5.2) * 2.5;
+      lapSx = 1.08 + bounce * 0.09;
+      lapSy = 0.86 - bounce * 0.08;
+      lapRot = wobble;
+    }
+
+    $('b1-giant').setAttribute('transform', `translate(255, ${giantY.toFixed(1)}) rotate(${(lapRot * 0.6).toFixed(2)})`);
+    $('b1-laptop').setAttribute('transform', `translate(255, ${(344 + (squished ? 12 : 0)).toFixed(1)}) rotate(${lapRot.toFixed(2)}) scale(${lapSx.toFixed(3)}, ${lapSy.toFixed(3)})`);
+    $('b1-lap-happy').setAttribute('opacity', squished ? '0' : '1');
+    $('b1-lap-squish').setAttribute('opacity', squished ? '1' : '0');
+    $('b1-sweat').setAttribute('opacity', squished ? (0.65 + 0.35 * Math.sin(t * 9)).toFixed(3) : '0');
+    $('b1-status').textContent = squished ? 'Whoa! Way too big to fit locally!' : 'Your everyday laptop';
+    $('b1-status').setAttribute('fill', squished ? '#e4574f' : '#6e4b34');
+  }
+
+  // ---------- BEAT 2: TWO THINGS INSIDE ONE AI (7.5 - 17.5s) ----------
+  if (a[1] > 0.002) {
+    const split = easeInOut(norm(t, 9.2, 11.4));
+    const wholeOp = 1 - easeOut(norm(t, 9.2, 10.2));
+    $('b2-whole').setAttribute('opacity', wholeOp.toFixed(3));
+    $('b2-whole').setAttribute('transform', `translate(640, 358) scale(${lerp(1, 0.88, 1 - wholeOp).toFixed(3)})`);
+
+    const sideOp = easeOut(norm(t, 9.7, 10.9));
+    $('b2-left').setAttribute('opacity', sideOp.toFixed(3));
+    $('b2-left').setAttribute('transform', `translate(${lerp(560, 365, split).toFixed(1)}, 364)`);
+
+    $('b2-right').setAttribute('opacity', sideOp.toFixed(3));
+    $('b2-right').setAttribute('transform', `translate(${lerp(720, 915, split).toFixed(1)}, 364)`);
+
+    // Gentle living float on the pure thinking brain
+    const floatY = -28 + Math.sin((t - 10) * 3.4) * 5;
+    $('b2-brain').setAttribute('transform', `translate(0, ${floatY.toFixed(1)}) scale(1.18)`);
+
+    $('b2-plus').setAttribute('opacity', easeOut(norm(t, 11.1, 11.9)).toFixed(3));
+    $('b2-note').setAttribute('opacity', easeOut(norm(t, 12.6, 13.6)).toFixed(3));
+  }
+
+  // ---------- BEAT 3: KEEP THE THINKER, DROP THE BOOKS (17.5 - 26.5s) ----------
+  if (a[2] > 0.002) {
+    // Books glide cleanly off left edge
+    const bookExit = easeInOut(norm(t, 18.2, 19.9));
+    $('b3-books').setAttribute('transform', `translate(${lerp(310, -240, bookExit).toFixed(1)}, 392) scale(0.92)`);
+    $('b3-books').setAttribute('opacity', (1 - norm(t, 19.2, 19.9)).toFixed(3));
+
+    // Brain hops smoothly in an arc right onto the laptop screen center (640, 392)
+    const hop = easeInOut(norm(t, 19.5, 21.3));
+    const bx = lerp(940, 640, hop);
+    const arc = Math.sin(hop * Math.PI) * 95;
+    const by = lerp(370, 396, hop) - arc + (hop >= 1 ? Math.sin((t - 21.3) * 3.5) * 4 : 0);
+    const bScale = lerp(0.96, 0.72, hop);
+    $('b3-brain').setAttribute('transform', `translate(${bx.toFixed(1)}, ${by.toFixed(1)}) scale(${bScale.toFixed(3)})`);
+
+    // Tool badges pop in after landing
+    const toolP = easeOut(norm(t, 21.6, 22.7));
+    $('b3-tools').setAttribute('opacity', toolP.toFixed(3));
+
+    // Stamp drops with crisp bounce at t=23.2s
+    const stP = norm(t, 23.1, 23.75);
+    const stScale = stP > 0 ? lerp(1.55, 1.0, easeOut(stP)) : 1.55;
+    $('b3-stamp').setAttribute('opacity', clamp(stP * 2.2).toFixed(3));
+    $('b3-stamp').setAttribute('transform', `translate(960, 240) rotate(-6) scale(${stScale.toFixed(3)})`);
+
+    $('b3-caption').setAttribute('opacity', easeOut(norm(t, 23.8, 24.6)).toFixed(3));
+  }
+
+  // ---------- BEAT 4: STRIDE 1 - UNPLUG LOOKUP TABLE (26.5 - 37.5s) ----------
+  if (a[3] > 0.002) {
+    // Plug pulls upward cleanly at t=30.7..31.8s
+    const pull = easeInOut(norm(t, 30.7, 31.8));
+    const plugY = lerp(198, 174, pull);
+    const plugRot = lerp(0, -14, pull);
+    $('b4-plug').setAttribute('transform', `translate(193, ${plugY.toFixed(1)}) rotate(${plugRot.toFixed(1)})`);
+
+    const unplugged = pull > 0.55;
+    $('b4-table').setAttribute('opacity', lerp(1.0, 0.42, pull).toFixed(3));
+    $('b4-table-sub').textContent = unplugged ? 'Built-in word lookup: OFF' : 'Built-in word lookup: ON';
+    $('b4-unplug-tag').setAttribute('opacity', easeOut(norm(t, 31.4, 32.0)).toFixed(3));
+
+    // Chat bubble switches from Quito -> lookup("capital of Ecuador")
+    const beforeOp = 1 - easeOut(norm(t, 31.4, 32.1));
+    const afterOp = easeOut(norm(t, 32.1, 32.9));
+    $('b4-resp-before').setAttribute('opacity', beforeOp.toFixed(3));
+    $('b4-resp-after').setAttribute('opacity', afterOp.toFixed(3));
+
+    // Verified logic + reading badges pop cleanly underneath
+    const chkOp = easeOut(norm(t, 34.0, 34.9));
+    $('b4-checks').setAttribute('opacity', chkOp.toFixed(3));
+    $('b4-checks').setAttribute('transform', `translate(32, ${(286 + (1 - chkOp) * 14).toFixed(1)})`);
+  }
+
+  // ---------- BEAT 5: STRIDE 2 - HIDDEN WHISPER RELAY (37.5 - 50.0s) ----------
+  if (a[4] > 0.002) {
+    // Rolling conveyor dash animation
+    const dashOff = -((t - 37.5) * 62) % 30;
+    $('b5-belt-dash').setAttribute('stroke-dashoffset', dashOff.toFixed(1));
+
+    // Token "Ecuador" glides onto left side of conveyor (x=282, zero overlap with sticky note at x=435!)
+    const tokIn = easeInOut(norm(t, 38.6, 40.8));
+    const tokX = lerp(218, 282, tokIn);
+    const tokOp = 1 - easeOut(norm(t, 45.2, 46.2));
+    $('b5-tok').setAttribute('transform', `translate(${tokX.toFixed(1)}, 419)`);
+    $('b5-tok').setAttribute('opacity', tokOp.toFixed(3));
+
+    // Early Fact Specialist pulse + whisper bubble at t=40.9..44.8s
+    const whOp = easeOut(norm(t, 40.9, 41.5)) * (1 - easeOut(norm(t, 44.2, 45.0)));
+    $('b5-whisper').setAttribute('opacity', clamp(whOp).toFixed(3));
+
+    // Sticky note "Quito" drops cleanly onto belt at x=435 (41.5..42.7s), then rides smoothly right across filler text to final answer (42.8..46.6s)
+    const stDrop = easeInOut(norm(t, 41.5, 42.7));
+    const stRide = easeInOut(norm(t, 42.8, 46.6));
+    const stVis = t >= 41.45 ? (1 - easeOut(norm(t, 46.5, 46.9))) : 0;
+    const stX = lerp(435, 972, stRide);
+    const stY = lerp(336, 419, stDrop) + (stRide > 0 && stRide < 1 ? Math.sin(stRide * Math.PI * 6) * 2.5 : 0);
+    const stRot = lerp(-4, 3, stRide);
+    $('b5-sticky').setAttribute('opacity', clamp(stVis).toFixed(3));
+    $('b5-sticky').setAttribute('transform', `translate(${stX.toFixed(1)}, ${stY.toFixed(1)}) rotate(${stRot.toFixed(1)})`);
+
+    // Answer box lights up with "Quito!" once sticky note lands at t=46.6s
+    const landed = t >= 46.6;
+    $('b5-ans-bg').setAttribute('fill', landed ? '#ffcb3d' : '#fffaf0');
+    $('b5-ans-txt').textContent = landed ? '"Quito!"' : '...';
+    $('b5-ans-txt').setAttribute('fill', landed ? '#3b2314' : '#b8a186');
+
+    $('b5-footer').setAttribute('opacity', easeOut(norm(t, 47.0, 47.9)).toFixed(3));
+  }
+
+  // ---------- BEAT 6: BLOCK WHISPER -> TRIVIA VANISHES, READING STAYS (50.0 - 59.0s) ----------
+  if (a[5] > 0.002) {
+    // Gate lowers firmly into place at t=50.6..51.5s
+    const gateP = easeOut(norm(t, 50.6, 51.5));
+    $('b6-gate').setAttribute('transform', `translate(460, ${lerp(-14, 44, gateP).toFixed(1)})`);
+
+    // Sticky note slides toward gate (51.3..52.3s) and POOFS at t=52.3s!
+    const stGo = easeInOut(norm(t, 51.2, 52.3));
+    const poofed = t >= 52.3;
+    $('b6-sticky').setAttribute('transform', `translate(${lerp(302, 430, stGo).toFixed(1)}, 102)`);
+    $('b6-sticky').setAttribute('opacity', poofed ? '0' : '1');
+
+    if (poofed) {
+      const pf = norm(t, 52.3, 53.4);
+      const pfScale = pf < 0.38 ? easeBack(pf / 0.38) * 0.92 : lerp(0.92, 0.12, (pf - 0.38) / 0.62);
+      const pfOp = pf < 0.72 ? 1 : 1 - (pf - 0.72) / 0.28;
+      $('b6-poof').setAttribute('opacity', clamp(pfOp).toFixed(3));
+      $('b6-poof').setAttribute('transform', `translate(460, 102) scale(${Math.max(0.05, pfScale).toFixed(2)})`);
+    } else {
+      $('b6-poof').setAttribute('opacity', '0');
+    }
+
+    // Track 1 answer updates cleanly after POOF
+    const t1Done = t >= 52.9;
+    $('b6-out1-bg').setAttribute('fill', t1Done ? '#fff1d6' : '#fffaf0');
+    $('b6-out1-t1').textContent = t1Done ? 'Trivia gone!' : 'Waiting...';
+    $('b6-out1-t1').setAttribute('fill', t1Done ? '#e4574f' : '#b8a186');
+    $('b6-out1-t2').textContent = t1Done ? 'Whisper blocked!' : 'Checking track...';
+    $('b6-out1-t2').setAttribute('fill', t1Done ? '#8a5a3b' : '#b8a186');
+
+    // Track 2: Open-Book "Zorbia" card glides smoothly unimpeded (53.8..56.0s)
+    const obGo = easeInOut(norm(t, 53.8, 56.0));
+    const obOp = t >= 53.6 ? (1 - easeOut(norm(t, 55.9, 56.3))) : 0;
+    $('b6-ob-card').setAttribute('opacity', clamp(obOp).toFixed(3));
+    $('b6-ob-card').setAttribute('transform', `translate(${lerp(382, 742, obGo).toFixed(1)}, 102)`);
+
+    const obDone = t >= 56.0;
+    $('b6-out2-bg').setAttribute('fill', obDone ? '#4aa34f' : '#fffaf0');
+    $('b6-out2-t1').textContent = obDone ? '"Zorbia!" ✓' : '...';
+    $('b6-out2-t1').setAttribute('fill', obDone ? '#fffaf0' : '#b8a186');
+    $('b6-out2-t2').setAttribute('fill', obDone ? '#fff1d6' : '#247ba0');
+  }
+
+  // ---------- BEAT 7: 3-STOP PROGRESS TRAIL (59.0 - 67.5s) ----------
+  if (a[6] > 0.002) {
+    const c1 = easeOut(norm(t, 59.4, 60.2));
+    const c2 = easeOut(norm(t, 61.1, 61.9));
+    const c3 = easeOut(norm(t, 62.9, 63.8));
+
+    $('b7-c1').setAttribute('opacity', c1.toFixed(3));
+    $('b7-c1').setAttribute('transform', `translate(128, ${(294 + (1 - c1) * 18).toFixed(1)})`);
+
+    $('b7-c2').setAttribute('opacity', c2.toFixed(3));
+    $('b7-c2').setAttribute('transform', `translate(488, ${(294 + (1 - c2) * 18).toFixed(1)})`);
+
+    $('b7-c3').setAttribute('opacity', c3.toFixed(3));
+    $('b7-c3').setAttribute('transform', `translate(848, ${(294 + (1 - c3) * 18).toFixed(1)})`);
+
+    // Trail progress bar + hopping Cale pin: Stop 1 (279) -> Stop 2 (639) -> near Stop 3 (875)
+    let pinX = 279, hopArc = 0;
+    if (t < 61.0) {
+      pinX = 279;
+    } else if (t < 62.4) {
+      const p = easeInOut(norm(t, 61.0, 62.4));
+      pinX = lerp(279, 639, p);
+      hopArc = Math.sin(p * Math.PI) * 26;
+    } else if (t < 64.4) {
+      const p = easeInOut(norm(t, 62.9, 64.4));
+      pinX = lerp(639, 895, p);
+      hopArc = Math.sin(p * Math.PI) * 22;
+    } else {
+      pinX = 895;
+      hopArc = Math.abs(Math.sin((t - 64.4) * 4.5)) * 7;
+    }
+    $('b7-road-fill').setAttribute('d', `M 275 248 L ${pinX.toFixed(1)} 248`);
+    $('b7-pin').setAttribute('transform', `translate(${pinX.toFixed(1)}, ${(212 - hopArc).toFixed(1)})`);
+  }
+
+  // ---------- BEAT 8: FINALE (67.5 - 75.0s) ----------
+  if (a[7] > 0.002) {
+    const bob = Math.sin((t - 67.5) * 4.0) * 4.5;
+    $('b8-carrot').setAttribute('transform', `translate(174, ${(152 + bob).toFixed(1)})`);
+    const gl = Math.sin(clamp(norm(t, 70.6, 71.6)) * Math.PI);
+    $('b8-glint').setAttribute('opacity', gl.toFixed(3));
+    const bp = easeOut(norm(t, 68.3, 69.2));
+    $('b8-badges').setAttribute('opacity', bp.toFixed(3));
+    $('b8-badges').setAttribute('transform', `translate(0, ${(268 + (1 - bp) * 14).toFixed(1)})`);
+  }
+}
+
+window.renderAt = renderAt;
+window.DURATION = DURATION;
+
+if (new URLSearchParams(location.search).get('render') === '1') {
+  document.body.classList.add('render-mode');
+  renderAt(0);
+} else {
+  let playing = true, curT = 0, lastTs = performance.now();
+  const playBtn = $('play-btn'), scrub = $('scrub'), timeLabel = $('time-label');
+  playBtn.addEventListener('click', () => {
+    playing = !playing; playBtn.textContent = playing ? 'Pause' : 'Play'; lastTs = performance.now();
+  });
+  scrub.addEventListener('input', () => {
+    curT = parseFloat(scrub.value); renderAt(curT);
+    timeLabel.textContent = `${curT.toFixed(1).padStart(4, '0')} / ${DURATION.toFixed(1)}s`;
+  });
+  function tick(ts) {
+    const dt = (ts - lastTs) / 1000; lastTs = ts;
+    if (playing) { curT = (curT + dt) % DURATION; scrub.value = curT.toFixed(3); }
+    renderAt(curT);
+    timeLabel.textContent = `${curT.toFixed(1).padStart(4, '0')} / ${DURATION.toFixed(1)}s`;
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
