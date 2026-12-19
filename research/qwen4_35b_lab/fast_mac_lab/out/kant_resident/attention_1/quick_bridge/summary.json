@@ -1,0 +1,465 @@
+{
+  "persist_bind": {
+    "diagnostic": {
+      "word_swap": [
+        0,
+        -0.09375
+      ],
+      "word_rank1": [
+        1,
+        0.1328125
+      ],
+      "span_swap": [
+        4,
+        5.9375
+      ],
+      "span_rank1": [
+        1,
+        0.0390625
+      ]
+    },
+    "projected_swap": {
+      "parallel": {
+        "mean_shift": 0.078125,
+        "pairs": 2,
+        "prompts": 9
+      },
+      "perpendicular": {
+        "mean_shift": 4.6796875,
+        "pairs": 8,
+        "prompts": 16
+      },
+      "full": {
+        "mean_shift": 5.54296875,
+        "pairs": 8,
+        "prompts": 16
+      }
+    },
+    "pilots": {
+      "persist_bind_balanced_near_add_1.5.json": {
+        "count": 0,
+        "n": 4,
+        "hits": [
+          0,
+          0
+        ],
+        "shift": -1.0234375,
+        "passed": false
+      },
+      "persist_bind_balanced_start_add_2.5.json": {
+        "count": 1,
+        "n": 4,
+        "hits": [
+          0,
+          1
+        ],
+        "shift": 0.046875,
+        "passed": false
+      },
+      "persist_bind_balanced_word_clamp_1.25.json": {
+        "count": 0,
+        "n": 4,
+        "hits": [
+          0,
+          0
+        ],
+        "shift": -0.7421875,
+        "passed": false
+      },
+      "persist_bind_both_add_1.5.json": {
+        "count": 2,
+        "n": 4,
+        "hits": [
+          1,
+          1
+        ],
+        "shift": 0.4921875,
+        "passed": false
+      },
+      "persist_bind_near_add_1.5.json": {
+        "count": 1,
+        "n": 4,
+        "hits": [
+          1,
+          0
+        ],
+        "shift": 0.375,
+        "passed": false
+      },
+      "persist_bind_span_add_0.8.json": {
+        "count": 6,
+        "n": 8,
+        "hits": [
+          3,
+          3
+        ],
+        "shift": 1.53515625,
+        "passed": true
+      },
+      "persist_bind_start_add_1.5.json": {
+        "count": 1,
+        "n": 4,
+        "hits": [
+          0,
+          1
+        ],
+        "shift": 0.2265625,
+        "passed": false
+      }
+    },
+    "repeats": {
+      "confirmation_persist_bind_axis.json": {
+        "n": 8,
+        "directed": 0.375,
+        "shift": -0.13671875,
+        "hits": [
+          1,
+          2
+        ],
+        "worst_polarity": 0.25
+      },
+      "confirmation_persist_bind_random.json": {
+        "n": 8,
+        "directed": 0.125,
+        "shift": -0.0859375,
+        "hits": [
+          0,
+          1
+        ],
+        "worst_polarity": 0.0
+      },
+      "confirmation_persist_bind_shuffle.json": {
+        "n": 8,
+        "directed": 0.375,
+        "shift": 0.40625,
+        "hits": [
+          2,
+          1
+        ],
+        "worst_polarity": 0.25
+      }
+    }
+  },
+  "causal_cond": {
+    "diagnostic": {
+      "word_swap": [
+        4,
+        3.9921875
+      ],
+      "word_rank1": [
+        3,
+        2.9921875
+      ],
+      "span_swap": [
+        4,
+        4.0625
+      ],
+      "span_rank1": [
+        3,
+        3.234375
+      ]
+    },
+    "projected_swap": {
+      "parallel": {
+        "mean_shift": 2.57421875,
+        "pairs": 6,
+        "prompts": 14
+      },
+      "perpendicular": {
+        "mean_shift": 0.46484375,
+        "pairs": 3,
+        "prompts": 11
+      },
+      "full": {
+        "mean_shift": 2.96484375,
+        "pairs": 7,
+        "prompts": 15
+      }
+    },
+    "pilots": {
+      "causal_cond_balanced_near_add_2.5.json": {
+        "count": 4,
+        "n": 8,
+        "hits": [
+          2,
+          2
+        ],
+        "shift": 1.42578125,
+        "passed": false
+      },
+      "causal_cond_balanced_word_add_1.5.json": {
+        "count": 2,
+        "n": 4,
+        "hits": [
+          1,
+          1
+        ],
+        "shift": 2.4453125,
+        "passed": false
+      },
+      "causal_cond_balanced_word_clamp_1.25.json": {
+        "count": 2,
+        "n": 4,
+        "hits": [
+          1,
+          1
+        ],
+        "shift": 1.234375,
+        "passed": false
+      },
+      "causal_cond_both_add_1.5.json": {
+        "count": 7,
+        "n": 8,
+        "hits": [
+          3,
+          4
+        ],
+        "shift": 3.6015625,
+        "passed": true
+      },
+      "causal_cond_near_add_1.5.json": {
+        "count": 6,
+        "n": 8,
+        "hits": [
+          2,
+          4
+        ],
+        "shift": 2.046875,
+        "passed": false
+      },
+      "causal_cond_near_add_2.5.json": {
+        "count": 5,
+        "n": 8,
+        "hits": [
+          1,
+          4
+        ],
+        "shift": 2.16796875,
+        "passed": false
+      },
+      "causal_cond_span_add_0.8.json": {
+        "count": 6,
+        "n": 8,
+        "hits": [
+          2,
+          4
+        ],
+        "shift": 3.25390625,
+        "passed": false
+      },
+      "causal_cond_span_add_1.5.json": {
+        "count": 2,
+        "n": 4,
+        "hits": [
+          0,
+          2
+        ],
+        "shift": 3.546875,
+        "passed": false
+      },
+      "causal_cond_word_clamp_1.25.json": {
+        "count": 6,
+        "n": 8,
+        "hits": [
+          2,
+          4
+        ],
+        "shift": 3.30078125,
+        "passed": false
+      }
+    },
+    "repeats": {
+      "confirmation_causal_cond_axis.json": {
+        "n": 8,
+        "directed": 0.5,
+        "shift": 2.34765625,
+        "hits": [
+          0,
+          4
+        ],
+        "worst_polarity": 0.0
+      },
+      "confirmation_causal_cond_random.json": {
+        "n": 8,
+        "directed": 0.25,
+        "shift": -0.5,
+        "hits": [
+          1,
+          1
+        ],
+        "worst_polarity": 0.25
+      },
+      "confirmation_causal_cond_shuffle.json": {
+        "n": 8,
+        "directed": 0.375,
+        "shift": 0.53515625,
+        "hits": [
+          2,
+          1
+        ],
+        "worst_polarity": 0.25
+      },
+      "repeat_both_causal_cond_axis.json": {
+        "n": 8,
+        "directed": 0.75,
+        "shift": 3.3359375,
+        "hits": [
+          2,
+          4
+        ],
+        "worst_polarity": 0.5
+      },
+      "repeat_both_causal_cond_random.json": {
+        "n": 8,
+        "directed": 0.125,
+        "shift": -0.03125,
+        "hits": [
+          1,
+          0
+        ],
+        "worst_polarity": 0.0
+      },
+      "repeat_both_causal_cond_shuffle.json": {
+        "n": 8,
+        "directed": 0.375,
+        "shift": -0.2421875,
+        "hits": [
+          2,
+          1
+        ],
+        "worst_polarity": 0.25
+      }
+    }
+  },
+  "consistent_contradict": {
+    "diagnostic": {
+      "word_swap": [
+        2,
+        2.7734375
+      ],
+      "word_rank1": [
+        1,
+        0.0859375
+      ],
+      "span_swap": [
+        4,
+        7.6484375
+      ],
+      "span_rank1": [
+        2,
+        0.21875
+      ]
+    },
+    "projected_swap": {
+      "parallel": {
+        "mean_shift": 0.40625,
+        "pairs": 4,
+        "prompts": 10
+      },
+      "perpendicular": {
+        "mean_shift": 2.9140625,
+        "pairs": 6,
+        "prompts": 14
+      },
+      "full": {
+        "mean_shift": 6.8125,
+        "pairs": 8,
+        "prompts": 16
+      }
+    },
+    "pilots": {
+      "consistent_contradict_balanced_both_add_1.5.json": {
+        "count": 0,
+        "n": 4,
+        "hits": [
+          0,
+          0
+        ],
+        "shift": 0.3359375,
+        "passed": false
+      },
+      "consistent_contradict_balanced_last_add_2.5.json": {
+        "count": 1,
+        "n": 4,
+        "hits": [
+          1,
+          0
+        ],
+        "shift": 1.078125,
+        "passed": false
+      },
+      "consistent_contradict_balanced_word_clamp_1.25.json": {
+        "count": 2,
+        "n": 4,
+        "hits": [
+          1,
+          1
+        ],
+        "shift": 1.2109375,
+        "passed": false
+      },
+      "consistent_contradict_both_add_1.5.json": {
+        "count": 8,
+        "n": 8,
+        "hits": [
+          4,
+          4
+        ],
+        "shift": 6.17578125,
+        "passed": true
+      },
+      "consistent_contradict_last_add_1.5.json": {
+        "count": 7,
+        "n": 8,
+        "hits": [
+          4,
+          3
+        ],
+        "shift": 4.056640625,
+        "passed": true
+      },
+      "consistent_contradict_span_add_0.8.json": {
+        "count": 7,
+        "n": 8,
+        "hits": [
+          3,
+          4
+        ],
+        "shift": 4.439453125,
+        "passed": true
+      }
+    },
+    "repeats": {
+      "confirmation_consistent_contradict_axis.json": {
+        "n": 8,
+        "directed": 0.875,
+        "shift": 5.84375,
+        "hits": [
+          4,
+          3
+        ],
+        "worst_polarity": 0.75
+      },
+      "confirmation_consistent_contradict_random.json": {
+        "n": 8,
+        "directed": 0.125,
+        "shift": 0.41796875,
+        "hits": [
+          1,
+          0
+        ],
+        "worst_polarity": 0.0
+      },
+      "confirmation_consistent_contradict_shuffle.json": {
+        "n": 8,
+        "directed": 0.125,
+        "shift": -0.1640625,
+        "hits": [
+          0,
+          1
+        ],
+        "worst_polarity": 0.0
+      }
+    }
+  }
+}

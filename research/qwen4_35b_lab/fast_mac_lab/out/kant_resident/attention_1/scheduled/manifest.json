@@ -1,0 +1,11 @@
+{
+  "seed": 20261217,
+  "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+  "sources": {
+    "head_schedule.py": "79873b251e005f4a3964efde662cf83b9b018e994eb07fdee7ee0e31562e6416",
+    "head_search.py": "6849afa96e85c86201c9a7391fea55228bcdfe2b8eb94b2029aa6d132569d3a3",
+    "head_probe.py": "524b82f0a991d77b20c0907ef9c111f9c7ed4cf78ad558c9b19a1aabc9013c17",
+    "head_capture.py": "9f94910b3737778a20e6da3e6b5e5e6d1b67ff763809ef3034c2fb6962e6c4a4",
+    "kant_pairs.py": "165779ea24b6d417db6874d22ff88372431f9092c4a1e348b960b78a1ed7f271"
+  }
+}

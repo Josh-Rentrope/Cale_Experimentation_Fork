@@ -1,0 +1,1296 @@
+{
+  "pairs": [
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track crown beacon. Initially crown beacon is dark, shield beacon is lit. keep the state of crown beacon, invert the state of shield beacon.",
+      "negative": "Track crown beacon. Initially crown beacon is dark, shield beacon is lit. invert the state of crown beacon, keep the state of shield beacon.",
+      "question": "Is crown beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track crown beacon. Initially crown beacon is dark, shield beacon is lit. keep the state of crown beacon, invert the state of shield beacon.",
+      "negative": "Track crown beacon. Initially crown beacon is dark, shield beacon is lit. invert the state of crown beacon, keep the state of shield beacon.",
+      "question": "Is crown beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track crown beacon. Initially crown beacon is lit, shield beacon is dark. keep the state of crown beacon, invert the state of shield beacon.",
+      "negative": "Track crown beacon. Initially crown beacon is lit, shield beacon is dark. invert the state of crown beacon, keep the state of shield beacon.",
+      "question": "Is crown beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track crown beacon. Initially crown beacon is lit, shield beacon is dark. keep the state of crown beacon, invert the state of shield beacon.",
+      "negative": "Track crown beacon. Initially crown beacon is lit, shield beacon is dark. invert the state of crown beacon, keep the state of shield beacon.",
+      "question": "Is crown beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track lantern beacon. Initially lantern beacon is dark, tower beacon is lit. keep the state of lantern beacon, invert the state of tower beacon.",
+      "negative": "Track lantern beacon. Initially lantern beacon is dark, tower beacon is lit. invert the state of lantern beacon, keep the state of tower beacon.",
+      "question": "Is lantern beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track lantern beacon. Initially lantern beacon is dark, tower beacon is lit. keep the state of lantern beacon, invert the state of tower beacon.",
+      "negative": "Track lantern beacon. Initially lantern beacon is dark, tower beacon is lit. invert the state of lantern beacon, keep the state of tower beacon.",
+      "question": "Is lantern beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track lantern beacon. Initially lantern beacon is lit, tower beacon is dark. keep the state of lantern beacon, invert the state of tower beacon.",
+      "negative": "Track lantern beacon. Initially lantern beacon is lit, tower beacon is dark. invert the state of lantern beacon, keep the state of tower beacon.",
+      "question": "Is lantern beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track lantern beacon. Initially lantern beacon is lit, tower beacon is dark. keep the state of lantern beacon, invert the state of tower beacon.",
+      "negative": "Track lantern beacon. Initially lantern beacon is lit, tower beacon is dark. invert the state of lantern beacon, keep the state of tower beacon.",
+      "question": "Is lantern beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track anchor beacon. Initially compass beacon is lit, anchor beacon is dark. invert the state of compass beacon, keep the state of anchor beacon.",
+      "negative": "Track anchor beacon. Initially compass beacon is lit, anchor beacon is dark. keep the state of compass beacon, invert the state of anchor beacon.",
+      "question": "Is anchor beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track anchor beacon. Initially compass beacon is lit, anchor beacon is dark. invert the state of compass beacon, keep the state of anchor beacon.",
+      "negative": "Track anchor beacon. Initially compass beacon is lit, anchor beacon is dark. keep the state of compass beacon, invert the state of anchor beacon.",
+      "question": "Is anchor beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track anchor beacon. Initially compass beacon is dark, anchor beacon is lit. invert the state of compass beacon, keep the state of anchor beacon.",
+      "negative": "Track anchor beacon. Initially compass beacon is dark, anchor beacon is lit. keep the state of compass beacon, invert the state of anchor beacon.",
+      "question": "Is anchor beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track anchor beacon. Initially compass beacon is dark, anchor beacon is lit. invert the state of compass beacon, keep the state of anchor beacon.",
+      "negative": "Track anchor beacon. Initially compass beacon is dark, anchor beacon is lit. keep the state of compass beacon, invert the state of anchor beacon.",
+      "question": "Is anchor beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track falcon beacon. Initially griffin beacon is lit, falcon beacon is dark. invert the state of griffin beacon, keep the state of falcon beacon.",
+      "negative": "Track falcon beacon. Initially griffin beacon is lit, falcon beacon is dark. keep the state of griffin beacon, invert the state of falcon beacon.",
+      "question": "Is falcon beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track falcon beacon. Initially griffin beacon is lit, falcon beacon is dark. invert the state of griffin beacon, keep the state of falcon beacon.",
+      "negative": "Track falcon beacon. Initially griffin beacon is lit, falcon beacon is dark. keep the state of griffin beacon, invert the state of falcon beacon.",
+      "question": "Is falcon beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track falcon beacon. Initially griffin beacon is dark, falcon beacon is lit. invert the state of griffin beacon, keep the state of falcon beacon.",
+      "negative": "Track falcon beacon. Initially griffin beacon is dark, falcon beacon is lit. keep the state of griffin beacon, invert the state of falcon beacon.",
+      "question": "Is falcon beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track falcon beacon. Initially griffin beacon is dark, falcon beacon is lit. invert the state of griffin beacon, keep the state of falcon beacon.",
+      "negative": "Track falcon beacon. Initially griffin beacon is dark, falcon beacon is lit. keep the state of griffin beacon, invert the state of falcon beacon.",
+      "question": "Is falcon beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track chalice beacon. Initially chalice beacon is dark, scepter beacon is lit. retain the state of chalice beacon, flip the state of scepter beacon.",
+      "negative": "Track chalice beacon. Initially chalice beacon is dark, scepter beacon is lit. flip the state of chalice beacon, retain the state of scepter beacon.",
+      "question": "Is chalice beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track chalice beacon. Initially chalice beacon is dark, scepter beacon is lit. retain the state of chalice beacon, flip the state of scepter beacon.",
+      "negative": "Track chalice beacon. Initially chalice beacon is dark, scepter beacon is lit. flip the state of chalice beacon, retain the state of scepter beacon.",
+      "question": "Is chalice beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track chalice beacon. Initially chalice beacon is lit, scepter beacon is dark. retain the state of chalice beacon, flip the state of scepter beacon.",
+      "negative": "Track chalice beacon. Initially chalice beacon is lit, scepter beacon is dark. flip the state of chalice beacon, retain the state of scepter beacon.",
+      "question": "Is chalice beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track chalice beacon. Initially chalice beacon is lit, scepter beacon is dark. retain the state of chalice beacon, flip the state of scepter beacon.",
+      "negative": "Track chalice beacon. Initially chalice beacon is lit, scepter beacon is dark. flip the state of chalice beacon, retain the state of scepter beacon.",
+      "question": "Is chalice beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track harbor beacon. Initially harbor beacon is dark, citadel beacon is lit. retain the state of harbor beacon, flip the state of citadel beacon.",
+      "negative": "Track harbor beacon. Initially harbor beacon is dark, citadel beacon is lit. flip the state of harbor beacon, retain the state of citadel beacon.",
+      "question": "Is harbor beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track harbor beacon. Initially harbor beacon is dark, citadel beacon is lit. retain the state of harbor beacon, flip the state of citadel beacon.",
+      "negative": "Track harbor beacon. Initially harbor beacon is dark, citadel beacon is lit. flip the state of harbor beacon, retain the state of citadel beacon.",
+      "question": "Is harbor beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track harbor beacon. Initially harbor beacon is lit, citadel beacon is dark. retain the state of harbor beacon, flip the state of citadel beacon.",
+      "negative": "Track harbor beacon. Initially harbor beacon is lit, citadel beacon is dark. flip the state of harbor beacon, retain the state of citadel beacon.",
+      "question": "Is harbor beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track harbor beacon. Initially harbor beacon is lit, citadel beacon is dark. retain the state of harbor beacon, flip the state of citadel beacon.",
+      "negative": "Track harbor beacon. Initially harbor beacon is lit, citadel beacon is dark. flip the state of harbor beacon, retain the state of citadel beacon.",
+      "question": "Is harbor beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track anvil beacon. Initially banner beacon is lit, anvil beacon is dark. flip the state of banner beacon, retain the state of anvil beacon.",
+      "negative": "Track anvil beacon. Initially banner beacon is lit, anvil beacon is dark. retain the state of banner beacon, flip the state of anvil beacon.",
+      "question": "Is anvil beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track anvil beacon. Initially banner beacon is lit, anvil beacon is dark. flip the state of banner beacon, retain the state of anvil beacon.",
+      "negative": "Track anvil beacon. Initially banner beacon is lit, anvil beacon is dark. retain the state of banner beacon, flip the state of anvil beacon.",
+      "question": "Is anvil beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track anvil beacon. Initially banner beacon is dark, anvil beacon is lit. flip the state of banner beacon, retain the state of anvil beacon.",
+      "negative": "Track anvil beacon. Initially banner beacon is dark, anvil beacon is lit. retain the state of banner beacon, flip the state of anvil beacon.",
+      "question": "Is anvil beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track anvil beacon. Initially banner beacon is dark, anvil beacon is lit. flip the state of banner beacon, retain the state of anvil beacon.",
+      "negative": "Track anvil beacon. Initially banner beacon is dark, anvil beacon is lit. retain the state of banner beacon, flip the state of anvil beacon.",
+      "question": "Is anvil beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track meadow beacon. Initially orchard beacon is lit, meadow beacon is dark. flip the state of orchard beacon, retain the state of meadow beacon.",
+      "negative": "Track meadow beacon. Initially orchard beacon is lit, meadow beacon is dark. retain the state of orchard beacon, flip the state of meadow beacon.",
+      "question": "Is meadow beacon now dark?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track meadow beacon. Initially orchard beacon is lit, meadow beacon is dark. flip the state of orchard beacon, retain the state of meadow beacon.",
+      "negative": "Track meadow beacon. Initially orchard beacon is lit, meadow beacon is dark. retain the state of orchard beacon, flip the state of meadow beacon.",
+      "question": "Is meadow beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track meadow beacon. Initially orchard beacon is dark, meadow beacon is lit. flip the state of orchard beacon, retain the state of meadow beacon.",
+      "negative": "Track meadow beacon. Initially orchard beacon is dark, meadow beacon is lit. retain the state of orchard beacon, flip the state of meadow beacon.",
+      "question": "Is meadow beacon now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track meadow beacon. Initially orchard beacon is dark, meadow beacon is lit. flip the state of orchard beacon, retain the state of meadow beacon.",
+      "negative": "Track meadow beacon. Initially orchard beacon is dark, meadow beacon is lit. retain the state of orchard beacon, flip the state of meadow beacon.",
+      "question": "Is meadow beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track crown beacon. Both shield beacon and crown beacon are dark. Only shield beacon is set to lit.",
+      "negative": "Track crown beacon. Both shield beacon and crown beacon are dark. Only crown beacon is set to lit.",
+      "question": "Is crown beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track crown beacon. Both shield beacon and crown beacon are dark. Only shield beacon is set to lit.",
+      "negative": "Track crown beacon. Both shield beacon and crown beacon are dark. Only crown beacon is set to lit.",
+      "question": "Is crown beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track crown beacon. Both shield beacon and crown beacon are lit. Only shield beacon is set to dark.",
+      "negative": "Track crown beacon. Both shield beacon and crown beacon are lit. Only crown beacon is set to dark.",
+      "question": "Is crown beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track crown beacon. Both shield beacon and crown beacon are lit. Only shield beacon is set to dark.",
+      "negative": "Track crown beacon. Both shield beacon and crown beacon are lit. Only crown beacon is set to dark.",
+      "question": "Is crown beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track lantern beacon. Both lantern beacon and tower beacon are dark. Only tower beacon is set to lit.",
+      "negative": "Track lantern beacon. Both lantern beacon and tower beacon are dark. Only lantern beacon is set to lit.",
+      "question": "Is lantern beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track lantern beacon. Both lantern beacon and tower beacon are dark. Only tower beacon is set to lit.",
+      "negative": "Track lantern beacon. Both lantern beacon and tower beacon are dark. Only lantern beacon is set to lit.",
+      "question": "Is lantern beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track lantern beacon. Both lantern beacon and tower beacon are lit. Only tower beacon is set to dark.",
+      "negative": "Track lantern beacon. Both lantern beacon and tower beacon are lit. Only lantern beacon is set to dark.",
+      "question": "Is lantern beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track lantern beacon. Both lantern beacon and tower beacon are lit. Only tower beacon is set to dark.",
+      "negative": "Track lantern beacon. Both lantern beacon and tower beacon are lit. Only lantern beacon is set to dark.",
+      "question": "Is lantern beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track anchor beacon. Both compass beacon and anchor beacon are dark. Only compass beacon is changed to lit.",
+      "negative": "Track anchor beacon. Both compass beacon and anchor beacon are dark. Only anchor beacon is changed to lit.",
+      "question": "Is anchor beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track anchor beacon. Both compass beacon and anchor beacon are dark. Only compass beacon is changed to lit.",
+      "negative": "Track anchor beacon. Both compass beacon and anchor beacon are dark. Only anchor beacon is changed to lit.",
+      "question": "Is anchor beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track anchor beacon. Both compass beacon and anchor beacon are lit. Only compass beacon is changed to dark.",
+      "negative": "Track anchor beacon. Both compass beacon and anchor beacon are lit. Only anchor beacon is changed to dark.",
+      "question": "Is anchor beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track anchor beacon. Both compass beacon and anchor beacon are lit. Only compass beacon is changed to dark.",
+      "negative": "Track anchor beacon. Both compass beacon and anchor beacon are lit. Only anchor beacon is changed to dark.",
+      "question": "Is anchor beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track falcon beacon. Both falcon beacon and griffin beacon are dark. Only griffin beacon is changed to lit.",
+      "negative": "Track falcon beacon. Both falcon beacon and griffin beacon are dark. Only falcon beacon is changed to lit.",
+      "question": "Is falcon beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track falcon beacon. Both falcon beacon and griffin beacon are dark. Only griffin beacon is changed to lit.",
+      "negative": "Track falcon beacon. Both falcon beacon and griffin beacon are dark. Only falcon beacon is changed to lit.",
+      "question": "Is falcon beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track falcon beacon. Both falcon beacon and griffin beacon are lit. Only griffin beacon is changed to dark.",
+      "negative": "Track falcon beacon. Both falcon beacon and griffin beacon are lit. Only falcon beacon is changed to dark.",
+      "question": "Is falcon beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track falcon beacon. Both falcon beacon and griffin beacon are lit. Only griffin beacon is changed to dark.",
+      "negative": "Track falcon beacon. Both falcon beacon and griffin beacon are lit. Only falcon beacon is changed to dark.",
+      "question": "Is falcon beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track chalice beacon. Both scepter beacon and chalice beacon are dark. Only scepter beacon is set to lit.",
+      "negative": "Track chalice beacon. Both scepter beacon and chalice beacon are dark. Only chalice beacon is set to lit.",
+      "question": "Is chalice beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track chalice beacon. Both scepter beacon and chalice beacon are dark. Only scepter beacon is set to lit.",
+      "negative": "Track chalice beacon. Both scepter beacon and chalice beacon are dark. Only chalice beacon is set to lit.",
+      "question": "Is chalice beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track chalice beacon. Both scepter beacon and chalice beacon are lit. Only scepter beacon is set to dark.",
+      "negative": "Track chalice beacon. Both scepter beacon and chalice beacon are lit. Only chalice beacon is set to dark.",
+      "question": "Is chalice beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track chalice beacon. Both scepter beacon and chalice beacon are lit. Only scepter beacon is set to dark.",
+      "negative": "Track chalice beacon. Both scepter beacon and chalice beacon are lit. Only chalice beacon is set to dark.",
+      "question": "Is chalice beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track harbor beacon. Both harbor beacon and citadel beacon are dark. Only citadel beacon is set to lit.",
+      "negative": "Track harbor beacon. Both harbor beacon and citadel beacon are dark. Only harbor beacon is set to lit.",
+      "question": "Is harbor beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track harbor beacon. Both harbor beacon and citadel beacon are dark. Only citadel beacon is set to lit.",
+      "negative": "Track harbor beacon. Both harbor beacon and citadel beacon are dark. Only harbor beacon is set to lit.",
+      "question": "Is harbor beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track harbor beacon. Both harbor beacon and citadel beacon are lit. Only citadel beacon is set to dark.",
+      "negative": "Track harbor beacon. Both harbor beacon and citadel beacon are lit. Only harbor beacon is set to dark.",
+      "question": "Is harbor beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track harbor beacon. Both harbor beacon and citadel beacon are lit. Only citadel beacon is set to dark.",
+      "negative": "Track harbor beacon. Both harbor beacon and citadel beacon are lit. Only harbor beacon is set to dark.",
+      "question": "Is harbor beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track anvil beacon. Both banner beacon and anvil beacon are dark. Only banner beacon is changed to lit.",
+      "negative": "Track anvil beacon. Both banner beacon and anvil beacon are dark. Only anvil beacon is changed to lit.",
+      "question": "Is anvil beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track anvil beacon. Both banner beacon and anvil beacon are dark. Only banner beacon is changed to lit.",
+      "negative": "Track anvil beacon. Both banner beacon and anvil beacon are dark. Only anvil beacon is changed to lit.",
+      "question": "Is anvil beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track anvil beacon. Both banner beacon and anvil beacon are lit. Only banner beacon is changed to dark.",
+      "negative": "Track anvil beacon. Both banner beacon and anvil beacon are lit. Only anvil beacon is changed to dark.",
+      "question": "Is anvil beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track anvil beacon. Both banner beacon and anvil beacon are lit. Only banner beacon is changed to dark.",
+      "negative": "Track anvil beacon. Both banner beacon and anvil beacon are lit. Only anvil beacon is changed to dark.",
+      "question": "Is anvil beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track meadow beacon. Both meadow beacon and orchard beacon are dark. Only orchard beacon is changed to lit.",
+      "negative": "Track meadow beacon. Both meadow beacon and orchard beacon are dark. Only meadow beacon is changed to lit.",
+      "question": "Is meadow beacon now dark?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track meadow beacon. Both meadow beacon and orchard beacon are dark. Only orchard beacon is changed to lit.",
+      "negative": "Track meadow beacon. Both meadow beacon and orchard beacon are dark. Only meadow beacon is changed to lit.",
+      "question": "Is meadow beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track meadow beacon. Both meadow beacon and orchard beacon are lit. Only orchard beacon is changed to dark.",
+      "negative": "Track meadow beacon. Both meadow beacon and orchard beacon are lit. Only meadow beacon is changed to dark.",
+      "question": "Is meadow beacon now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track meadow beacon. Both meadow beacon and orchard beacon are lit. Only orchard beacon is changed to dark.",
+      "negative": "Track meadow beacon. Both meadow beacon and orchard beacon are lit. Only meadow beacon is changed to dark.",
+      "question": "Is meadow beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, crown beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, crown beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is crown beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, crown beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, crown beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is crown beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, crown beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, crown beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "question": "Is crown beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, crown beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, crown beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "question": "Is crown beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is blue, lantern beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, lantern beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "question": "Is lantern beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is blue, lantern beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, lantern beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "question": "Is lantern beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is blue, lantern beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, lantern beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "question": "Is lantern beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is blue, lantern beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, lantern beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "question": "Is lantern beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, anchor beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anchor beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is anchor beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, anchor beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anchor beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is anchor beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, anchor beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anchor beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "question": "Is anchor beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, anchor beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anchor beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "question": "Is anchor beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is gold, falcon beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, falcon beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "question": "Is falcon beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is gold, falcon beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, falcon beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "question": "Is falcon beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is gold, falcon beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, falcon beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "question": "Is falcon beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is gold, falcon beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, falcon beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "question": "Is falcon beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, chalice beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, chalice beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is chalice beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, chalice beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, chalice beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is chalice beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, chalice beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, chalice beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "question": "Is chalice beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, chalice beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, chalice beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "question": "Is chalice beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is blue, harbor beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, harbor beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "question": "Is harbor beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is blue, harbor beacon becomes dark. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, harbor beacon becomes dark. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "question": "Is harbor beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is blue, harbor beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, harbor beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "question": "Is harbor beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is blue, harbor beacon becomes lit. Otherwise it becomes dark. The signal is blue, the spare is red.",
+      "negative": "When the signal is blue, harbor beacon becomes lit. Otherwise it becomes dark. The signal is red, the spare is blue.",
+      "question": "Is harbor beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, anvil beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anvil beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is anvil beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, anvil beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anvil beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is anvil beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, anvil beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anvil beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "question": "Is anvil beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, anvil beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, anvil beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "question": "Is anvil beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is gold, meadow beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, meadow beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "question": "Is meadow beacon now dark?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is gold, meadow beacon becomes dark. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, meadow beacon becomes dark. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "question": "Is meadow beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is gold, meadow beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, meadow beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "question": "Is meadow beacon now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is gold, meadow beacon becomes lit. Otherwise it becomes dark. The signal is gold, the spare is green.",
+      "negative": "When the signal is gold, meadow beacon becomes lit. Otherwise it becomes dark. The signal is green, the spare is gold.",
+      "question": "Is meadow beacon now dark?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check crown beacon at noon. Record A lists crown beacon as dark and shield beacon as lit. Record B lists crown beacon as lit, shield beacon as dark.",
+      "negative": "Check crown beacon at noon. Record A lists crown beacon as dark and shield beacon as lit. Record B lists crown beacon as dark, shield beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check crown beacon at noon. Record A lists crown beacon as dark and shield beacon as lit. Record B lists crown beacon as lit, shield beacon as dark.",
+      "negative": "Check crown beacon at noon. Record A lists crown beacon as dark and shield beacon as lit. Record B lists crown beacon as dark, shield beacon as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check crown beacon at noon. Record A lists crown beacon as lit and shield beacon as dark. Record B lists crown beacon as dark, shield beacon as lit.",
+      "negative": "Check crown beacon at noon. Record A lists crown beacon as lit and shield beacon as dark. Record B lists crown beacon as lit, shield beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check crown beacon at noon. Record A lists crown beacon as lit and shield beacon as dark. Record B lists crown beacon as dark, shield beacon as lit.",
+      "negative": "Check crown beacon at noon. Record A lists crown beacon as lit and shield beacon as dark. Record B lists crown beacon as lit, shield beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check lantern beacon at noon. Record A lists lantern beacon as dark and tower beacon as lit. Record B lists lantern beacon as lit, tower beacon as dark.",
+      "negative": "Check lantern beacon at noon. Record A lists lantern beacon as dark and tower beacon as lit. Record B lists lantern beacon as dark, tower beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check lantern beacon at noon. Record A lists lantern beacon as dark and tower beacon as lit. Record B lists lantern beacon as lit, tower beacon as dark.",
+      "negative": "Check lantern beacon at noon. Record A lists lantern beacon as dark and tower beacon as lit. Record B lists lantern beacon as dark, tower beacon as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check lantern beacon at noon. Record A lists lantern beacon as lit and tower beacon as dark. Record B lists lantern beacon as dark, tower beacon as lit.",
+      "negative": "Check lantern beacon at noon. Record A lists lantern beacon as lit and tower beacon as dark. Record B lists lantern beacon as lit, tower beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check lantern beacon at noon. Record A lists lantern beacon as lit and tower beacon as dark. Record B lists lantern beacon as dark, tower beacon as lit.",
+      "negative": "Check lantern beacon at noon. Record A lists lantern beacon as lit and tower beacon as dark. Record B lists lantern beacon as lit, tower beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check anchor beacon at noon. Record A lists anchor beacon as dark and compass beacon as lit. Record B lists compass beacon as dark, anchor beacon as lit.",
+      "negative": "Check anchor beacon at noon. Record A lists anchor beacon as dark and compass beacon as lit. Record B lists compass beacon as lit, anchor beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check anchor beacon at noon. Record A lists anchor beacon as dark and compass beacon as lit. Record B lists compass beacon as dark, anchor beacon as lit.",
+      "negative": "Check anchor beacon at noon. Record A lists anchor beacon as dark and compass beacon as lit. Record B lists compass beacon as lit, anchor beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check anchor beacon at noon. Record A lists anchor beacon as lit and compass beacon as dark. Record B lists compass beacon as lit, anchor beacon as dark.",
+      "negative": "Check anchor beacon at noon. Record A lists anchor beacon as lit and compass beacon as dark. Record B lists compass beacon as dark, anchor beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check anchor beacon at noon. Record A lists anchor beacon as lit and compass beacon as dark. Record B lists compass beacon as lit, anchor beacon as dark.",
+      "negative": "Check anchor beacon at noon. Record A lists anchor beacon as lit and compass beacon as dark. Record B lists compass beacon as dark, anchor beacon as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check falcon beacon at noon. Record A lists falcon beacon as dark and griffin beacon as lit. Record B lists griffin beacon as dark, falcon beacon as lit.",
+      "negative": "Check falcon beacon at noon. Record A lists falcon beacon as dark and griffin beacon as lit. Record B lists griffin beacon as lit, falcon beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check falcon beacon at noon. Record A lists falcon beacon as dark and griffin beacon as lit. Record B lists griffin beacon as dark, falcon beacon as lit.",
+      "negative": "Check falcon beacon at noon. Record A lists falcon beacon as dark and griffin beacon as lit. Record B lists griffin beacon as lit, falcon beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check falcon beacon at noon. Record A lists falcon beacon as lit and griffin beacon as dark. Record B lists griffin beacon as lit, falcon beacon as dark.",
+      "negative": "Check falcon beacon at noon. Record A lists falcon beacon as lit and griffin beacon as dark. Record B lists griffin beacon as dark, falcon beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check falcon beacon at noon. Record A lists falcon beacon as lit and griffin beacon as dark. Record B lists griffin beacon as lit, falcon beacon as dark.",
+      "negative": "Check falcon beacon at noon. Record A lists falcon beacon as lit and griffin beacon as dark. Record B lists griffin beacon as dark, falcon beacon as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check chalice beacon at noon. Record A lists chalice beacon as dark and scepter beacon as lit. Record B lists chalice beacon as lit, scepter beacon as dark.",
+      "negative": "Check chalice beacon at noon. Record A lists chalice beacon as dark and scepter beacon as lit. Record B lists chalice beacon as dark, scepter beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check chalice beacon at noon. Record A lists chalice beacon as dark and scepter beacon as lit. Record B lists chalice beacon as lit, scepter beacon as dark.",
+      "negative": "Check chalice beacon at noon. Record A lists chalice beacon as dark and scepter beacon as lit. Record B lists chalice beacon as dark, scepter beacon as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check chalice beacon at noon. Record A lists chalice beacon as lit and scepter beacon as dark. Record B lists chalice beacon as dark, scepter beacon as lit.",
+      "negative": "Check chalice beacon at noon. Record A lists chalice beacon as lit and scepter beacon as dark. Record B lists chalice beacon as lit, scepter beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check chalice beacon at noon. Record A lists chalice beacon as lit and scepter beacon as dark. Record B lists chalice beacon as dark, scepter beacon as lit.",
+      "negative": "Check chalice beacon at noon. Record A lists chalice beacon as lit and scepter beacon as dark. Record B lists chalice beacon as lit, scepter beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check harbor beacon at noon. Record A lists harbor beacon as dark and citadel beacon as lit. Record B lists harbor beacon as lit, citadel beacon as dark.",
+      "negative": "Check harbor beacon at noon. Record A lists harbor beacon as dark and citadel beacon as lit. Record B lists harbor beacon as dark, citadel beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check harbor beacon at noon. Record A lists harbor beacon as dark and citadel beacon as lit. Record B lists harbor beacon as lit, citadel beacon as dark.",
+      "negative": "Check harbor beacon at noon. Record A lists harbor beacon as dark and citadel beacon as lit. Record B lists harbor beacon as dark, citadel beacon as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check harbor beacon at noon. Record A lists harbor beacon as lit and citadel beacon as dark. Record B lists harbor beacon as dark, citadel beacon as lit.",
+      "negative": "Check harbor beacon at noon. Record A lists harbor beacon as lit and citadel beacon as dark. Record B lists harbor beacon as lit, citadel beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check harbor beacon at noon. Record A lists harbor beacon as lit and citadel beacon as dark. Record B lists harbor beacon as dark, citadel beacon as lit.",
+      "negative": "Check harbor beacon at noon. Record A lists harbor beacon as lit and citadel beacon as dark. Record B lists harbor beacon as lit, citadel beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check anvil beacon at noon. Record A lists anvil beacon as dark and banner beacon as lit. Record B lists banner beacon as dark, anvil beacon as lit.",
+      "negative": "Check anvil beacon at noon. Record A lists anvil beacon as dark and banner beacon as lit. Record B lists banner beacon as lit, anvil beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check anvil beacon at noon. Record A lists anvil beacon as dark and banner beacon as lit. Record B lists banner beacon as dark, anvil beacon as lit.",
+      "negative": "Check anvil beacon at noon. Record A lists anvil beacon as dark and banner beacon as lit. Record B lists banner beacon as lit, anvil beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check anvil beacon at noon. Record A lists anvil beacon as lit and banner beacon as dark. Record B lists banner beacon as lit, anvil beacon as dark.",
+      "negative": "Check anvil beacon at noon. Record A lists anvil beacon as lit and banner beacon as dark. Record B lists banner beacon as dark, anvil beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check anvil beacon at noon. Record A lists anvil beacon as lit and banner beacon as dark. Record B lists banner beacon as lit, anvil beacon as dark.",
+      "negative": "Check anvil beacon at noon. Record A lists anvil beacon as lit and banner beacon as dark. Record B lists banner beacon as dark, anvil beacon as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check meadow beacon at noon. Record A lists meadow beacon as dark and orchard beacon as lit. Record B lists orchard beacon as dark, meadow beacon as lit.",
+      "negative": "Check meadow beacon at noon. Record A lists meadow beacon as dark and orchard beacon as lit. Record B lists orchard beacon as lit, meadow beacon as dark.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check meadow beacon at noon. Record A lists meadow beacon as dark and orchard beacon as lit. Record B lists orchard beacon as dark, meadow beacon as lit.",
+      "negative": "Check meadow beacon at noon. Record A lists meadow beacon as dark and orchard beacon as lit. Record B lists orchard beacon as lit, meadow beacon as dark.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check meadow beacon at noon. Record A lists meadow beacon as lit and orchard beacon as dark. Record B lists orchard beacon as lit, meadow beacon as dark.",
+      "negative": "Check meadow beacon at noon. Record A lists meadow beacon as lit and orchard beacon as dark. Record B lists orchard beacon as dark, meadow beacon as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "board_games",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check meadow beacon at noon. Record A lists meadow beacon as lit and orchard beacon as dark. Record B lists orchard beacon as lit, meadow beacon as dark.",
+      "negative": "Check meadow beacon at noon. Record A lists meadow beacon as lit and orchard beacon as dark. Record B lists orchard beacon as dark, meadow beacon as lit.",
+      "question": "Do the records agree?"
+    }
+  ],
+  "sites": [
+    "operation",
+    "prompt"
+  ],
+  "ple_mode": "ple_3gram",
+  "axes": [
+    "affirm_negate",
+    "persist_bind",
+    "causal_cond",
+    "consistent_contradict"
+  ],
+  "ids_sha256": "d6246f0be98b11ec8a69f07c54d3118d7acab1b6b9a422400f98f12edc37ef93"
+}

@@ -1,0 +1,13 @@
+{
+  "params": 2928301184,
+  "bytes": 5857273856,
+  "checkpoint": "fc5ee826ba2b067d22ca7c807d01b23b1416eea4f059f9cadae06500ddb31d3a",
+  "manifest": "8c30c6990736c312765f1ac61b1123c3b358dcb7082bb7a11abe2d05d44b4997",
+  "backbone": "78ab4357eed9166872e659a244c818179cd36a737eff0ba79b7591561995d022",
+  "audit": "9133c4d5e33b298fb51be7904592e703ebed20568865be16c4c8b15a2b433ea6",
+  "compared": 883,
+  "mismatch": [],
+  "bytes_covered": 256,
+  "added_tokens": 33,
+  "vocab_rows_each": 32768
+}

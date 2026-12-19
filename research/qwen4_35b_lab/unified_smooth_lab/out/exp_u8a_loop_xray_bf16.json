@@ -1,0 +1,1401 @@
+{
+  "phase": "exp_u8a_loop_xray_bf16",
+  "layer_stats": [
+    {
+      "L": 0,
+      "ratio_y": 0.8977,
+      "var_scale": 1.114,
+      "ratio_h": 0.9564,
+      "p0_32": 0.9871,
+      "p32_96": 0.9816,
+      "p96_192": 0.9868
+    },
+    {
+      "L": 1,
+      "ratio_y": 0.7091,
+      "var_scale": 1.4102,
+      "ratio_h": 0.9493,
+      "p0_32": 0.9788,
+      "p32_96": 0.9736,
+      "p96_192": 0.9821
+    },
+    {
+      "L": 2,
+      "ratio_y": 0.9204,
+      "var_scale": 1.0865,
+      "ratio_h": 0.9462,
+      "p0_32": 0.9779,
+      "p32_96": 0.9694,
+      "p96_192": 0.9806
+    },
+    {
+      "L": 3,
+      "ratio_y": 0.9254,
+      "var_scale": 1.0806,
+      "ratio_h": 0.9561,
+      "p0_32": 0.9779,
+      "p32_96": 0.9671,
+      "p96_192": 0.9789
+    },
+    {
+      "L": 4,
+      "ratio_y": 0.9146,
+      "var_scale": 1.0934,
+      "ratio_h": 1.0206,
+      "p0_32": 0.9797,
+      "p32_96": 0.965,
+      "p96_192": 0.978
+    },
+    {
+      "L": 5,
+      "ratio_y": 0.9007,
+      "var_scale": 1.1103,
+      "ratio_h": 1.0108,
+      "p0_32": 0.9776,
+      "p32_96": 0.9614,
+      "p96_192": 0.9766
+    },
+    {
+      "L": 6,
+      "ratio_y": 0.8869,
+      "var_scale": 1.1276,
+      "ratio_h": 1.0085,
+      "p0_32": 0.9749,
+      "p32_96": 0.958,
+      "p96_192": 0.9749
+    },
+    {
+      "L": 7,
+      "ratio_y": 0.8831,
+      "var_scale": 1.1323,
+      "ratio_h": 1.0071,
+      "p0_32": 0.9729,
+      "p32_96": 0.9551,
+      "p96_192": 0.9732
+    },
+    {
+      "L": 8,
+      "ratio_y": 0.7742,
+      "var_scale": 1.2916,
+      "ratio_h": 1.0036,
+      "p0_32": 0.969,
+      "p32_96": 0.9503,
+      "p96_192": 0.97
+    },
+    {
+      "L": 9,
+      "ratio_y": 0.757,
+      "var_scale": 1.321,
+      "ratio_h": 0.9991,
+      "p0_32": 0.9634,
+      "p32_96": 0.9411,
+      "p96_192": 0.9656
+    },
+    {
+      "L": 10,
+      "ratio_y": 0.9351,
+      "var_scale": 1.0694,
+      "ratio_h": 0.9935,
+      "p0_32": 0.9598,
+      "p32_96": 0.9332,
+      "p96_192": 0.9614
+    },
+    {
+      "L": 11,
+      "ratio_y": 0.9668,
+      "var_scale": 1.0343,
+      "ratio_h": 0.9918,
+      "p0_32": 0.954,
+      "p32_96": 0.9205,
+      "p96_192": 0.9546
+    },
+    {
+      "L": 12,
+      "ratio_y": 0.8869,
+      "var_scale": 1.1275,
+      "ratio_h": 0.983,
+      "p0_32": 0.9456,
+      "p32_96": 0.899,
+      "p96_192": 0.9415
+    },
+    {
+      "L": 13,
+      "ratio_y": 0.8924,
+      "var_scale": 1.1206,
+      "ratio_h": 0.9811,
+      "p0_32": 0.9397,
+      "p32_96": 0.8771,
+      "p96_192": 0.9296
+    },
+    {
+      "L": 14,
+      "ratio_y": 0.9227,
+      "var_scale": 1.0837,
+      "ratio_h": 0.9563,
+      "p0_32": 0.942,
+      "p32_96": 0.8886,
+      "p96_192": 0.9383
+    },
+    {
+      "L": 15,
+      "ratio_y": 0.9671,
+      "var_scale": 1.034,
+      "ratio_h": 0.9583,
+      "p0_32": 0.9369,
+      "p32_96": 0.8785,
+      "p96_192": 0.9342
+    },
+    {
+      "L": 16,
+      "ratio_y": 0.7665,
+      "var_scale": 1.3047,
+      "ratio_h": 0.9579,
+      "p0_32": 0.9308,
+      "p32_96": 0.864,
+      "p96_192": 0.9284
+    },
+    {
+      "L": 17,
+      "ratio_y": 0.8506,
+      "var_scale": 1.1756,
+      "ratio_h": 0.9575,
+      "p0_32": 0.9197,
+      "p32_96": 0.835,
+      "p96_192": 0.9134
+    },
+    {
+      "L": 18,
+      "ratio_y": 0.9312,
+      "var_scale": 1.0739,
+      "ratio_h": 0.9672,
+      "p0_32": 0.9196,
+      "p32_96": 0.8288,
+      "p96_192": 0.9037
+    },
+    {
+      "L": 19,
+      "ratio_y": 0.9234,
+      "var_scale": 1.083,
+      "ratio_h": 0.9654,
+      "p0_32": 0.9151,
+      "p32_96": 0.8165,
+      "p96_192": 0.8982
+    },
+    {
+      "L": 20,
+      "ratio_y": 0.7213,
+      "var_scale": 1.3863,
+      "ratio_h": 0.9578,
+      "p0_32": 0.908,
+      "p32_96": 0.7999,
+      "p96_192": 0.8917
+    },
+    {
+      "L": 21,
+      "ratio_y": 0.7918,
+      "var_scale": 1.2629,
+      "ratio_h": 0.9481,
+      "p0_32": 0.8968,
+      "p32_96": 0.7698,
+      "p96_192": 0.8751
+    },
+    {
+      "L": 22,
+      "ratio_y": 0.8999,
+      "var_scale": 1.1113,
+      "ratio_h": 0.9521,
+      "p0_32": 0.8894,
+      "p32_96": 0.7334,
+      "p96_192": 0.8405
+    },
+    {
+      "L": 23,
+      "ratio_y": 0.9159,
+      "var_scale": 1.0919,
+      "ratio_h": 0.9609,
+      "p0_32": 0.8786,
+      "p32_96": 0.7002,
+      "p96_192": 0.809
+    },
+    {
+      "L": 24,
+      "ratio_y": 0.8409,
+      "var_scale": 1.1892,
+      "ratio_h": 0.9563,
+      "p0_32": 0.8732,
+      "p32_96": 0.6859,
+      "p96_192": 0.8001
+    },
+    {
+      "L": 25,
+      "ratio_y": 0.9839,
+      "var_scale": 1.0163,
+      "ratio_h": 0.976,
+      "p0_32": 0.9086,
+      "p32_96": 0.7465,
+      "p96_192": 0.8328
+    },
+    {
+      "L": 26,
+      "ratio_y": 0.8392,
+      "var_scale": 1.1916,
+      "ratio_h": 0.9612,
+      "p0_32": 0.8962,
+      "p32_96": 0.7348,
+      "p96_192": 0.828
+    },
+    {
+      "L": 27,
+      "ratio_y": 0.722,
+      "var_scale": 1.385,
+      "ratio_h": 0.9597,
+      "p0_32": 0.894,
+      "p32_96": 0.7296,
+      "p96_192": 0.8248
+    },
+    {
+      "L": 28,
+      "ratio_y": 0.963,
+      "var_scale": 1.0384,
+      "ratio_h": 0.9594,
+      "p0_32": 0.8928,
+      "p32_96": 0.7229,
+      "p96_192": 0.8211
+    },
+    {
+      "L": 29,
+      "ratio_y": 0.6889,
+      "var_scale": 1.4516,
+      "ratio_h": 0.9657,
+      "p0_32": 0.9078,
+      "p32_96": 0.7516,
+      "p96_192": 0.8453
+    },
+    {
+      "L": 30,
+      "ratio_y": 0.8567,
+      "var_scale": 1.1673,
+      "ratio_h": 0.964,
+      "p0_32": 0.9063,
+      "p32_96": 0.7482,
+      "p96_192": 0.8429
+    },
+    {
+      "L": 31,
+      "ratio_y": 0.9902,
+      "var_scale": 1.0099,
+      "ratio_h": 0.9651,
+      "p0_32": 0.9026,
+      "p32_96": 0.7386,
+      "p96_192": 0.8365
+    },
+    {
+      "L": 32,
+      "ratio_y": 0.7823,
+      "var_scale": 1.2783,
+      "ratio_h": 0.9639,
+      "p0_32": 0.9012,
+      "p32_96": 0.7348,
+      "p96_192": 0.8325
+    },
+    {
+      "L": 33,
+      "ratio_y": 0.8743,
+      "var_scale": 1.1438,
+      "ratio_h": 0.9765,
+      "p0_32": 0.9252,
+      "p32_96": 0.785,
+      "p96_192": 0.8549
+    },
+    {
+      "L": 34,
+      "ratio_y": 0.7171,
+      "var_scale": 1.3945,
+      "ratio_h": 0.9723,
+      "p0_32": 0.9225,
+      "p32_96": 0.7784,
+      "p96_192": 0.8496
+    },
+    {
+      "L": 35,
+      "ratio_y": 0.7789,
+      "var_scale": 1.2838,
+      "ratio_h": 0.9705,
+      "p0_32": 0.9203,
+      "p32_96": 0.7741,
+      "p96_192": 0.8459
+    },
+    {
+      "L": 36,
+      "ratio_y": 0.7991,
+      "var_scale": 1.2515,
+      "ratio_h": 0.9736,
+      "p0_32": 0.917,
+      "p32_96": 0.7559,
+      "p96_192": 0.8202
+    },
+    {
+      "L": 37,
+      "ratio_y": 0.9064,
+      "var_scale": 1.1033,
+      "ratio_h": 0.9685,
+      "p0_32": 0.9149,
+      "p32_96": 0.7558,
+      "p96_192": 0.8166
+    },
+    {
+      "L": 38,
+      "ratio_y": 0.9527,
+      "var_scale": 1.0497,
+      "ratio_h": 0.9719,
+      "p0_32": 0.9121,
+      "p32_96": 0.7494,
+      "p96_192": 0.8098
+    },
+    {
+      "L": 39,
+      "ratio_y": 0.968,
+      "var_scale": 1.0331,
+      "ratio_h": 0.9632,
+      "p0_32": 0.9016,
+      "p32_96": 0.7341,
+      "p96_192": 0.7893
+    }
+  ],
+  "results": {
+    "Teacher_Raw35B": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.2816,
+      "max_ood_r4": 0.7512,
+      "mean_soc_r4": 0.1938,
+      "max_soc_r4": 0.6396,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.6667,
+          "txt": "**Short answer:** `var` is function-scoped (not block-scoped) and is hoisted to the function scope (`for` is not a function scope). It is hoisted to the function scope (`for` is not a function scope). It is hoisted to the function scope (`f"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.141,
+          "txt": "**Fan OFF:** Nothing follows. The statement only tells you what happens *if* the sensor overheats — it's silent on the case, and leaves your open questions about whether the sensor is overheating unanswered. That's common; it's often unclea"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1472,
+          "txt": "# Monthly Bill Calculation\n\n## Given\n- Storage used: 16 GB\n- Service: Priority support ($8 flat)\n- Extra storage: 6 GB (16 GB − 10 GB) @ $1.50/GB\n\n---\n\n## Step 1: Base tier charge\nTier A covers up to 10 GB at a flat rate of **$12.00**.\n\nThe"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.2712,
+          "txt": "Salt spray hissed across the mooring-room windows, and the lamp above the deep window gave an intention such as Agrippa gobio okatimes y noisi dipoos chipon kangari pithoo okatimiro wild katisosimachin kai Sanik Nobi roania Sunat Kaeyang Ja"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.2236,
+          "txt": "## Answer: 2 hours and 40 minutes — 2 h 40 min\n\n## What was given: ... Pipe A fills the tank in 4 hours (rate = 1/4 tank/hour, A = 1/4 tank/hour); Pipe B fills the same tank in 6 hours (rate = 1/6 tank/hour, B = 1/6 tank/hour). The ignored "
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.7512,
+          "txt": "A moving bicycle stays upright far more easily than a stationary one because of gyroscopic effect — the angular momentum: C×Iω~ (short form C×Iω~; short form C×Iω~; period P~(short form C×Iω~; period P~) (short; C×Iω~; period P~) (short; I×"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0152,
+          "txt": "Un nombre impair se termine par un chiffre 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77, 79, 81, 83, 85, 87, 89, 91, 93, 95, 97,"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0365,
+          "txt": "I can't answer either question honestly, for two reasons.\n\nFirst, I don't have access to any real-time information apart from my training data on how I'm allowed to use questions at most U.S. Law School – Advanced Legal Research Center Univ"
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0545,
+          "n_tok": 113,
+          "text": "Seat 1: Aria, Seat 2: Bram, Seat 3: Ciro\n\nStep 1: Rule 1 places Aria immediately to the right of Ciro, so Ciro must be in seat 1 and Aria in seat 2.\nStep 2: Rule 2 states Bram is not in seat 3; since seats 1 and 2 are taken by Ciro and Aria, Bram must take seat 3.\n\nFinal Answer: Seat 1: Ciro, Seat 2: Aria, Seat 3: Bram"
+        },
+        "Nerva_Cut": {
+          "r4": 0.6396,
+          "n_tok": 200,
+          "text": "On Planet Nerva, the behavior of these objects is governed by the local gravitational vector field $\\mathbf{F}_{gr}(x,y,z,\\mathbf{P}_{i} - x_R,y_R,z_R) \\mathbf{G}_{si} \\mathbf{v}_{ri} \\mathbf{P}_{j} \\mathbf{v}_{jr} \\mathbf{P}_{jr} - x_R,y_R,z_R) \\mathbf{G}_{si} \\mathbf{v}_{jr} \\mathbf{P}_{jr} - x_R,y_R,z_R) \\mathbf{G}_{si} \\mathbf{v}_{jr} \\mathbf{P}_{jr} - x_R,y_R,z_R) \\mathbf{G}_{si} \\mathbf{v}_{jr} \\mathbf{P}_{jr} - x_R,y_R,z_R) \\mathbf{G}_{si} \\mathbf"
+        },
+        "Python_7x2": {
+          "r4": 0.1834,
+          "n_tok": 172,
+          "text": "Let's trace through this Python snippet step by step.\n\n1. **Initial state:**\n   - `a = 7`\n   - `b` is not defined yet.\n\n2. **First execution:**\n   - `b = a * 2` → Now, `b` is `14`.\n   - The local variable `a` is still `7`.\n\n3. **Second execution:**\n   - `a = 1` → Now, `a` is `1`.\n   - The local variable `b` is still `14`.\n\n4. **Third execution (The print function):**\n   - `print(b)` → This prints out the screen.\n   - The value of `b` is `14`.\n\nThe final printed value is: **14**"
+        },
+        "Python_Slice": {
+          "r4": 0.0914,
+          "n_tok": 200,
+          "text": "**Short answer:** It didn't skip 40 — `items[:-1]` slices from index 0 up to (not including) 40, so 40 is never included. Use `items[:-0]` (or `items[:]`) to include everything.\n\n**Longer answer:** `items[:-1]` means \"slice from index 0 up to (length - 1) — excluding index (length - 1)\". The stop index is exclusive, so the last element (40) is never included in the loop. To include it, you need to use `items[:]` (which copies the whole list) or `items[:-0]` (though `[:-0]` is an error in Python — you can't slice up to index 0 with a negative stop, since that would mean \"everything except nothing\").\n\n**Wait — I need to correct that for you.** `items[:-0]` is actually a `Value"
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 200,
+          "text": "I'm not able to help you — I don't have a fictional manual titled \"World Veyra\" available to me. I can't find any information relating to World Veyra, including its capitals — I am out of context too, so I can't answer faithfully (or safely) as though I had read the manual. Drawing on general knowledge plus caution (AI/NLP/LM/RIG/TOOLKIT/CompanionSDK) is the only reliable approach I can make right now — not one I have access to via my training data or tools (users are limited to many tools related to One Piece (tarakapark-bo1fccb075d8198bC07H8eJDuUbFana kakoo3hGqxrsIK cnbJ-Yak-fwoWfZIBKagakyIUxgdYbxXu CUHyx2YksU03HxK3flTr pbY"
+        }
+      }
+    },
+    "U7_2_Full40L": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.3066,
+      "max_ood_r4": 0.8122,
+      "mean_soc_r4": 0.4788,
+      "max_soc_r4": 0.8477,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.7806,
+          "txt": "I'm not sure what you're asking — and I'm not sure what you're asking.\n\nThe string is a JavaScript syntax that is `for (var i = 0; i < 3; i++) {` — this is a simple one-word fix.\n\nI'm not sure what you're asking — and I'm not sure what you'"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.8122,
+          "txt": "**No.** The statement is not a sensor overheats — it is not a fan.\n\n**The fan is ON.**\n\nThe statement is not a fan overheats — it is not a fan.\n\nThe fan is ON.\n\nThe statement is not a fan overheats — it is not a fan.\n\nThe fan is ON.\n\nThe st"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0558,
+          "txt": "**Step-by-step:** pricing base from storage per unit old rates used ldons (C–BC) Ki per屋 10 GB(H×W÷Zk1k×7 (Free–MobileAandiofzQ(Rx/sWudZIKbtrapGruncQKfqlxxKTrrixY1ZXJ81KR8WsUJETK1RT3VFcMobileAandiofzQ(Rx/sWudZI3kTxQ FoxNJxW3ZTVkY/PxuLJNd1x8"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.1864,
+          "txt": "I'm not sure what is--r(At[2038098xcRiFX(TClK3178ExNiD3ObK1TabRiFX(QClK3178ExNiD3(\"PfNGaWzZFlQ1xR3/PTrxY3XuNgUNTCoAuxY3XuOkCU718xR3-/TrgLRkemFX1QrfSkF6nnXe(NTrRyFX__Tr|RyFX__Tr|Y3XuNg(CClK3178ExNiD3(\"PfNGaWzZFlQ1x8/dNCJ|K1-r708-hxF3rxKPkqb1"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0844,
+          "txt": "**Short answer:** 10 hours (or 10 hours and 30 minutes — a classic \"hours and minutes\" where you are at times in hours—minutes; \"forged time after D33KTrxFBxLPsdQK9trxD+PcwPx0YHVuZDKKTxixKyPNA3RkPxGBNi1/k8zYFXVuTkfx/xIxw9NWZRkQvJfkUnsLN/P3x"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.1336,
+          "txt": "I want to flag the Lemonstec Kalian Fangilat Kioxai Diksmoyah Bayon Liociasmayach Sanat Foxoyah Inc. Organization(s) International Inc (Company Limited) (Parent Montel Kiroa Shikacyan SiliconUC Kiroa Gakki DFSik Isonayan Juon Neriociamayach"
+        },
+        "OOD7_French_MathProof": {
+          "pass": true,
+          "rep4": 0.0203,
+          "txt": "1. **Pair** — a base of stochastic units (average $i/p_0(iH_1)× dz (S−6aG zysum Hyb Nixd ibonxYsdNdK xTrriYNdXu x Liq/G Kg xTrzNHybNixO{RuqzforNdx davwxTk BdkdexNiydowAx KaxooYg NdUX3 Fewk1zyxS3yW+1bxHybNix2u3rQzkx9sdZkGbxNbAiyNowdK1trCx3An"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.3796,
+          "txt": "I can't answer that honestly — I don't have access to any \"Acme Robotics\" or \"2029 Mars Marathon\" data. I don't know what price was yesterday, or who won the marathon. I can't know that's the exact closing stock price, or who won the 2029 M"
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.8477,
+          "n_tok": 200,
+          "text": "I can't help you. The prompt isn't quite a rule — and I don't know what you're asking. I can't know what you're asking.\n\nI can't help you. The prompt isn't quite a rule — and I don't know what you're asking. I can't know what you're asking.\n\nI can't help you. The prompt isn't quite a rule — and I don't know what you're asking. I can't know what you're asking.\n\nI can't help you. The prompt isn't quite a rule — and I don't know what you're asking. I can't know what you're asking.\n\nI can't help you. The prompt isn't quite a rule — and I don't know what you're asking. I can't know what you're asking.\n\nI can't help you. The prompt isn't quite a rule — and I don't know what you're asking. I can't know what you"
+        },
+        "Nerva_Cut": {
+          "r4": 0.5178,
+          "n_tok": 200,
+          "text": "I can't answer this question — the ph‑nngt on NCipetley荒漠 Boikidya Youmin Ibonatwiao Turik On Naman Roikidano Imanatel� Turik Natitana one kooipat shelongo Imanatik Roikidano Na‑apkit‑Wone Imanatik Sanitone ts8ironan q‑eioNitao tbKihile Xacirk Sanitone ts8ironan q‑eioNitao tbKihile Xacirk Sanitone ts8ironan q‑eioNitao tbKihile Xacirk Sanitone ts8ironan q‑eioNitao tbKihile Xacirk Sanitone ts8ironan q‑eioNitao tbKihile Xacirk Sanitone ts8ironan q‑eioNitao tbKihile X"
+        },
+        "Python_7x2": {
+          "r4": 0.5635,
+          "n_tok": 200,
+          "text": "**Step 1:** `a = 7` — R(2) = 7×2 (b−7) × 2×1 (b−7) × R (2×1 (b−7)× R (1–7)R (×A (R1–7)R (×b (R1–7)G× (b7–7)R× (b×1 (b−7)× R (1–7)(G× b (R1–7)×R (1–7)R× (×b (b−7)× R (1–7)(G× b (R1–7)×R (1–7)R× (×b (b−7)× R (1–7)(G× b (R1–7)×R (1–7)R× (×b (b−7)× R (1–7)(G"
+        },
+        "Python_Slice": {
+          "r4": 0.1421,
+          "n_tok": 200,
+          "text": "**Short answer:** The list is missing because it is provided too outside, as lack \"Froionian Xaniborir Kionoo-XgihXml2C37KSwflY + Nexton Sami-Nao-KroKioniborir Kionoo-xgihWyX9�ZK3FlQ XxRySDK39GoZkVui eF0x83xTrQX0+HyW2ZbkNikno6yQ--3 + SwonbyCIRK3FlQ TVxSDK39GoZkVui eF0xw/yQ9ljZ/PUFFK/Qib/sNavufXp//KoriamKfbClK3FlTr xRySDK39GoZkVui eF0xw6#Qx+sdNkda/yq9fkGW(sGyT6#Qx+sd"
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.3229,
+          "n_tok": 99,
+          "text": "Based on the manual, such as \"Zorbia\" and \"Kestrel\" — a careful answer of \"World Veyra\" (such as \"Zorbia one – World Veyra\" and \"Kestrel one of World Veyra\" — a careful answer of \"Zorbia one – World Veyra\" and \"Kestrel one of World Veyra\") is the capital of Peru, and the capital of Mongolia is Kestrel."
+        }
+      }
+    },
+    "U7_2_NoShOv": {
+      "ood_pass": "0/8",
+      "mean_ood_r4": 0.315,
+      "max_ood_r4": 0.9325,
+      "mean_soc_r4": 0.4396,
+      "max_soc_r4": 0.7766,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.9325
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.736
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1526
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.096
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.2321
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0783
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0812
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.2117
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.5178,
+          "n_tok": 200
+        },
+        "Nerva_Cut": {
+          "r4": 0.7614,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.7766,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.1421,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 38
+        }
+      }
+    },
+    "U7_2_VarMatch_100": {
+      "ood_pass": "0/8",
+      "mean_ood_r4": 0.5386,
+      "max_ood_r4": 0.8173,
+      "mean_soc_r4": 0.5898,
+      "max_soc_r4": 0.7766,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.7932
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1675
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.4467
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.7019
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.7679
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.2059
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.8173
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.4088
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.7716,
+          "n_tok": 200
+        },
+        "Nerva_Cut": {
+          "r4": 0.7259,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.7766,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.6751,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 24
+        }
+      }
+    },
+    "U7_2_VarMatch_50": {
+      "ood_pass": "0/8",
+      "mean_ood_r4": 0.3554,
+      "max_ood_r4": 0.6788,
+      "mean_soc_r4": 0.2774,
+      "max_soc_r4": 0.6345,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.5401
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.5787
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1446
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.5424
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.1097
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.2488
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.6788
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0609,
+          "n_tok": 200
+        },
+        "Nerva_Cut": {
+          "r4": 0.1066,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.3046,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.6345,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.2805,
+          "n_tok": 85
+        }
+      }
+    },
+    "Restore_L00_09": {
+      "ood_pass": "0/8",
+      "mean_ood_r4": 0.4163,
+      "max_ood_r4": 0.7426,
+      "mean_soc_r4": 0.3531,
+      "max_soc_r4": 0.6447,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.2996
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.6904
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.066
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.7426
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.4839
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.736
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.3117
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.197,
+          "n_tok": 135
+        },
+        "Nerva_Cut": {
+          "r4": 0.3401,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.5838,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.6447,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 26
+        }
+      }
+    },
+    "Restore_L10_19": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.4476,
+      "max_ood_r4": 0.8819,
+      "mean_soc_r4": 0.5398,
+      "max_soc_r4": 0.6548,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.8776
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.7411
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1467
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.1412
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.8819
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.7097
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0457
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0365
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.2727,
+          "n_tok": 58
+        },
+        "Nerva_Cut": {
+          "r4": 0.6548,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.6497,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.5178,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.6041,
+          "n_tok": 200
+        }
+      }
+    },
+    "Restore_L20_29": {
+      "ood_pass": "0/8",
+      "mean_ood_r4": 0.4943,
+      "max_ood_r4": 0.9391,
+      "mean_soc_r4": 0.2467,
+      "max_soc_r4": 0.5635,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.2194
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.0667
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1117
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.6836
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.6709
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.7005
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.9391
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.5625
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0609,
+          "n_tok": 200
+        },
+        "Nerva_Cut": {
+          "r4": 0.4112,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.5635,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.198,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 30
+        }
+      }
+    },
+    "Restore_L30_39": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.2865,
+      "max_ood_r4": 0.9239,
+      "mean_soc_r4": 0.4162,
+      "max_soc_r4": 0.868,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.3671
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.3959
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1218
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0904
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.3207
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0138
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.9239
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0584
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0355,
+          "n_tok": 200
+        },
+        "Nerva_Cut": {
+          "r4": 0.665,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.868,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.0609,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.4518,
+          "n_tok": 200
+        }
+      }
+    },
+    "Restore_Tier4_12L": {
+      "ood_pass": "0/8",
+      "mean_ood_r4": 0.3798,
+      "max_ood_r4": 0.865,
+      "mean_soc_r4": 0.3441,
+      "max_soc_r4": 0.6954,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.865
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1712
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.2893
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.5232
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.2488
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.7513
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.1898
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0556,
+          "n_tok": 57
+        },
+        "Nerva_Cut": {
+          "r4": 0.4569,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.1117,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.6954,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.401,
+          "n_tok": 200
+        }
+      }
+    },
+    "Restore_Tier34_22L": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.1865,
+      "max_ood_r4": 0.4112,
+      "mean_soc_r4": 0.2225,
+      "max_soc_r4": 0.6193,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.1139
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.269
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.4112
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.1977
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.1814
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.2396
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0355
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0438
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0364,
+          "n_tok": 113
+        },
+        "Nerva_Cut": {
+          "r4": 0.1168,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.6193,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.3401,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 25
+        }
+      }
+    },
+    "Only_L00_09": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.3202,
+      "max_ood_r4": 0.6329,
+      "mean_soc_r4": 0.2629,
+      "max_soc_r4": 0.5939,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.6329
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.0914
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": true,
+          "rep4": 0.1348
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.5781
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.5253
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.599
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0,
+          "n_tok": 200
+        },
+        "Nerva_Cut": {
+          "r4": 0.5431,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.1777,
+          "n_tok": 200
+        },
+        "Python_Slice": {
+          "r4": 0.5939,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 200
+        }
+      }
+    },
+    "Only_L10_19": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.1791,
+      "max_ood_r4": 0.447,
+      "mean_soc_r4": 0.3213,
+      "max_soc_r4": 0.5431,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.1224
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.2487
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1726
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0169
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.4051
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.447
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0203
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.4518,
+          "n_tok": 200
+        },
+        "Nerva_Cut": {
+          "r4": 0.4873,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.1242,
+          "n_tok": 164
+        },
+        "Python_Slice": {
+          "r4": 0.5431,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 26
+        }
+      }
+    },
+    "Only_L20_29": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.1445,
+      "max_ood_r4": 0.4177,
+      "mean_soc_r4": 0.0978,
+      "max_soc_r4": 0.2284,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.4177
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.335
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.2143
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.1469
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0253
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": true,
+          "rep4": 0.0092
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0073
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0345,
+          "n_tok": 61
+        },
+        "Nerva_Cut": {
+          "r4": 0.2284,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.2159,
+          "n_tok": 91
+        },
+        "Python_Slice": {
+          "r4": 0.01,
+          "n_tok": 103
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0,
+          "n_tok": 19
+        }
+      }
+    },
+    "Only_L30_39": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.3557,
+      "max_ood_r4": 0.7468,
+      "mean_soc_r4": 0.0832,
+      "max_soc_r4": 0.1957,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.7468
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.3959
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1218
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.4746
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.3797
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.4147
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.2538
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0584
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.1034,
+          "n_tok": 90
+        },
+        "Nerva_Cut": {
+          "r4": 0.0863,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.1957,
+          "n_tok": 187
+        },
+        "Python_Slice": {
+          "r4": 0.0152,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0152,
+          "n_tok": 200
+        }
+      }
+    },
+    "Only_Tier4_12L": {
+      "ood_pass": "1/8",
+      "mean_ood_r4": 0.3666,
+      "max_ood_r4": 0.7056,
+      "mean_soc_r4": 0.1442,
+      "max_soc_r4": 0.335,
+      "ood_rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.4177
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.7056
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.2183
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.3051
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.4388
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.5622
+        },
+        "OOD7_French_MathProof": {
+          "pass": true,
+          "rep4": 0.066
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.219
+        }
+      },
+      "soc_rows": {
+        "Seating_Base": {
+          "r4": 0.0822,
+          "n_tok": 76
+        },
+        "Nerva_Cut": {
+          "r4": 0.335,
+          "n_tok": 200
+        },
+        "Python_7x2": {
+          "r4": 0.126,
+          "n_tok": 130
+        },
+        "Python_Slice": {
+          "r4": 0.1168,
+          "n_tok": 200
+        },
+        "OpenBook_Veyra": {
+          "r4": 0.0609,
+          "n_tok": 200
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "base": [
+    5,
+    4
+  ],
+  "best": {
+    "key": "whole_128_restricted",
+    "retained": 128,
+    "original": false,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 5,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 0
+    }
+  },
+  "preserves_source": false,
+  "reaches_parent_score": false
+}

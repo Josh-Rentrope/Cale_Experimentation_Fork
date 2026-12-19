@@ -1,0 +1,26 @@
+{
+  "affirm_negate": {
+    "failed": [
+      "pilot"
+    ],
+    "heldout_evaluated": false
+  },
+  "persist_bind": {
+    "failed": [
+      "pilot"
+    ],
+    "heldout_evaluated": false
+  },
+  "causal_cond": {
+    "failed": [
+      "pilot"
+    ],
+    "heldout_evaluated": false
+  },
+  "consistent_contradict": {
+    "failed": [
+      "pilot"
+    ],
+    "heldout_evaluated": false
+  }
+}

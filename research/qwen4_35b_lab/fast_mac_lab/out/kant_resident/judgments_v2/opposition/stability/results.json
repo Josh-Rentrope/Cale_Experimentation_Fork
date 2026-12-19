@@ -1,0 +1,37 @@
+{
+  "distinct_bodies": 128,
+  "residual": {
+    "original": 0.90087890625,
+    "no_padding": 0.905029296875,
+    "rank_changes": 3,
+    "raw_pairs": 64,
+    "score_correlation": 0.9957627882293344,
+    "by_family": {
+      "equivalent": 0.875,
+      "forces": 0.953125,
+      "quantifier_paraphrase": 0.875,
+      "quantifiers": 0.96875,
+      "respect": 1.0,
+      "subject": 1.0,
+      "third_option": 1.0,
+      "time": 1.0
+    }
+  },
+  "attention": {
+    "original": 0.92236328125,
+    "no_padding": 0.923095703125,
+    "rank_changes": 4,
+    "raw_pairs": 64,
+    "score_correlation": 0.9947518653050041,
+    "by_family": {
+      "equivalent": 0.796875,
+      "forces": 1.0,
+      "quantifier_paraphrase": 0.828125,
+      "quantifiers": 1.0,
+      "respect": 1.0,
+      "subject": 1.0,
+      "third_option": 1.0,
+      "time": 1.0
+    }
+  }
+}

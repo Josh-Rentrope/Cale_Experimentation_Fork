@@ -1,0 +1,9 @@
+{
+  "seed": 20261217,
+  "base": "5c1251ca4380651994047b3ec27b2b3b1d13959c2bbfba5be465719131d37b94",
+  "code": {
+    "anchors.py": "5a7f264a1808268a3e3f8f87e29bf79ce902b9aa5e557dc1c484cf5cde4c74a5",
+    "explore.py": "2c54f454090bae04803fe633d1f6ae26e7676fe8d92d4e4f13376ecb67f7fe09",
+    "head_search.py": "bb2e6a8f4184539f8200f496e2557aed91fc5d84a4b6dcdf69b0335cca284266"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "no_negation.csv": {
+    "url": "https://raw.githubusercontent.com/selenashe/ScoNe/b02532a2f4185c6118a57a148455e0750592d8c8/scone_nli/test/no_negation.csv",
+    "sha256": "4027aa515f9225da7a3d598a3dff5b82d224850eaf0c28eea30e40eb3759963d"
+  },
+  "one_not_scoped.csv": {
+    "url": "https://raw.githubusercontent.com/selenashe/ScoNe/b02532a2f4185c6118a57a148455e0750592d8c8/scone_nli/test/one_not_scoped.csv",
+    "sha256": "7177ff1e8c86eed3c7d2e1b622add7d16e318a303f2e99393918f9bfd7336e43"
+  },
+  "one_scoped.csv": {
+    "url": "https://raw.githubusercontent.com/selenashe/ScoNe/b02532a2f4185c6118a57a148455e0750592d8c8/scone_nli/test/one_scoped.csv",
+    "sha256": "58d18c16f62c693c450e817aa5d291e83f92527e1aab823c466132a4f7ac22f6"
+  },
+  "one_scoped_one_not_scoped.csv": {
+    "url": "https://raw.githubusercontent.com/selenashe/ScoNe/b02532a2f4185c6118a57a148455e0750592d8c8/scone_nli/test/one_scoped_one_not_scoped.csv",
+    "sha256": "b76269f6bc1b6d4a5928647bb13a571b5f24a4b3adaccebadee4363f9cea0105"
+  },
+  "two_not_scoped.csv": {
+    "url": "https://raw.githubusercontent.com/selenashe/ScoNe/b02532a2f4185c6118a57a148455e0750592d8c8/scone_nli/test/two_not_scoped.csv",
+    "sha256": "46d347ced6e3a7428a13b70f24380ef7a57846327d862bc238955c8bc4d07ef2"
+  },
+  "two_scoped.csv": {
+    "url": "https://raw.githubusercontent.com/selenashe/ScoNe/b02532a2f4185c6118a57a148455e0750592d8c8/scone_nli/test/two_scoped.csv",
+    "sha256": "797f8ce23b3d7366352a399b855b8668c8e69154055bbd0547b3f1c82d7ef0ef"
+  },
+  "LoNLI.tsv": {
+    "url": "https://raw.githubusercontent.com/microsoft/LoNLI/7428ca3c9bb2f8103384021e8f17c56665886285/data/checklist_master.tsv",
+    "sha256": "e432072dc367c7529d7848b7b5192a300eef5cb01b50cfcee20c3d273ea0df5c"
+  }
+}

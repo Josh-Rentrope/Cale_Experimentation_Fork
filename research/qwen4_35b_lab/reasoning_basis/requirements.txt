@@ -1,0 +1,14 @@
+# Additional generator packages for the Mac lab's existing Python 3.13 environment.
+reasoning-gym==0.1.25
+z3-solver==5.5.0.0
+arckit==0.1.0
+drawsvg==2.5.1
+bfi==1.0.4
+cellpylib==2.4.0
+magiccube==0.3.0
+pycosat==0.6.6
+pyfiglet==1.0.2
+pytz==2026.6
+tabulate==0.9.0
+zss==1.2.0
+numpy-quaternion==2024.0.13

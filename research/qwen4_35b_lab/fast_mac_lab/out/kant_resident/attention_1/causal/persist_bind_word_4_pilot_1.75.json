@@ -1,0 +1,48 @@
+{
+  "candidate": "93f9a3f56e5b95af072b28aa04cf24fedeb544fb0c95405cc6aabba46e7dfe08",
+  "axis": "persist_bind",
+  "site": "word",
+  "strength": 1.75,
+  "auroc": 1.0,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      -4.25,
+      -6.375,
+      -13.875,
+      -3.25,
+      -2.875,
+      -9.375,
+      -9.0,
+      -0.375
+    ],
+    "minus": [
+      -2.25,
+      -6.125,
+      -12.8125,
+      -8.25,
+      -2.75,
+      -9.5,
+      -7.75,
+      0.0
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.25,
+      "shift": -0.5703125,
+      "hits": [
+        1,
+        0
+      ],
+      "worst_polarity": 0.0
+    }
+  ],
+  "passed": false
+}

@@ -1,0 +1,19 @@
+{
+  "gates": {
+    "auroc": 0.9,
+    "directed": 0.8,
+    "advantage": 0.15,
+    "unrelated_loss": 0.03
+  },
+  "strengths": [
+    0.01,
+    0.03,
+    0.06
+  ],
+  "source": {
+    "judgment_steer.py": "2940414f05b325957b29b8ea91ddd97f9687e5bf8f5c8d8dedd33143595a0fae",
+    "kant_metrics.py": "ad2f5df67668dea3deb307fd335035d2add8379127e12eb0c22a098dd4d73166",
+    "kant_pairs.py": "165779ea24b6d417db6874d22ff88372431f9092c4a1e348b960b78a1ed7f271",
+    "judgment_fit.py": "008bf26c38b550303ca542d4e6c0ad17aac6d63cda03dc6ef1802728d9c7600d"
+  }
+}

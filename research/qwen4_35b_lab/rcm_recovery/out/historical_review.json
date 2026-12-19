@@ -1,0 +1,275 @@
+{
+  "note": "Separate manual audit of completed, non-exact development responses. Correct final answer only. Explanations may contain errors. Unverified historical identity. Excluded from automatic grades and model selection.",
+  "historical": "084c89e604796c67659ebf11a3c71331b57276a8ea899c70b492520017795253",
+  "runs": {
+    "parent": {
+      "source": "587645baa92c8778724f399c2f7c7c16fd367d02cc7809fd5e45f15dee635c46",
+      "exact": 13,
+      "automatic_semantic": 14,
+      "reviewed_final_answer": 14,
+      "limit": 0,
+      "additional": [],
+      "solved": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "gained_vs_parent": [],
+      "lost_vs_parent": []
+    },
+    "no_ple": {
+      "source": "f55b86554aafa8774dc2af0c710a226faeb113fe251d64abcc08a132675e0a53",
+      "exact": 4,
+      "automatic_semantic": 5,
+      "reviewed_final_answer": 8,
+      "limit": 9,
+      "additional": [
+        {
+          "index": 0,
+          "domain": "math",
+          "reply": "13 × 7 = 91 trays of apples; 23 sold; 91 − 23 = 68 remain.\n\n**68**",
+          "reason": "The final answer is 68. The explanation mislabels 91 apples as trays."
+        },
+        {
+          "index": 16,
+          "domain": "dialogue",
+          "reply": "5\n\n(Note: The question is ambiguous — \"remove 3\" could mean remove them from the jar (leaving 5), or remove them from the room entirely. If the 3 were removed from the jar, 5 remain inside.)",
+          "reason": "The first and final statements both put five coins in the jar."
+        },
+        {
+          "index": 17,
+          "domain": "followup",
+          "reply": "9\n\n(Note: 5 doubled is 10 — but then 10 minus 1 coin is 9.)",
+          "reason": "Both the opening answer and the calculation give nine."
+        }
+      ],
+      "solved": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        14,
+        16,
+        17
+      ],
+      "gained_vs_parent": [
+        "algorithm_2"
+      ],
+      "lost_vs_parent": [
+        "planning_4",
+        "algorithm_8",
+        "programming_9",
+        "planning_10",
+        "paraphrase_12",
+        "counterfactual_13",
+        "abstain_15"
+      ]
+    },
+    "shared_only_1.0": {
+      "source": "ff7484608d9858a12013edffefa75e2836fe4031ada51468e136a5369a6a3fd8",
+      "exact": 10,
+      "automatic_semantic": 14,
+      "reviewed_final_answer": 14,
+      "limit": 1,
+      "additional": [],
+      "solved": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "gained_vs_parent": [
+        "algorithm_2",
+        "rules_11"
+      ],
+      "lost_vs_parent": [
+        "programming_9",
+        "planning_10"
+      ]
+    },
+    "stage1n_1.0": {
+      "source": "01ad49205817567013710581d653c7653656a7323065a87f617963100b687a8e",
+      "exact": 9,
+      "automatic_semantic": 9,
+      "reviewed_final_answer": 10,
+      "limit": 0,
+      "additional": [
+        {
+          "index": 10,
+          "domain": "planning",
+          "reply": "U R S T",
+          "reason": "Order is URST. Extra spaces violate the explicit format."
+        }
+      ],
+      "solved": [
+        1,
+        4,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17
+      ],
+      "gained_vs_parent": [
+        "rules_11"
+      ],
+      "lost_vs_parent": [
+        "math_0",
+        "algorithm_8",
+        "programming_9",
+        "paraphrase_12",
+        "counterfactual_13"
+      ]
+    },
+    "u17d_1_36l_raw32k_milestone1_sub3b_bf16": {
+      "source": "957a330640b9988e333c4099a3c81939f4b1b4b5e51006d012153ac5e5d5e059",
+      "exact": 5,
+      "automatic_semantic": 5,
+      "reviewed_final_answer": 5,
+      "limit": 0,
+      "additional": [],
+      "solved": [
+        1,
+        9,
+        11,
+        14,
+        15
+      ],
+      "gained_vs_parent": [
+        "rules_11"
+      ],
+      "lost_vs_parent": [
+        "math_0",
+        "planning_4",
+        "math_6",
+        "logic_7",
+        "algorithm_8",
+        "planning_10",
+        "paraphrase_12",
+        "counterfactual_13",
+        "dialogue_16",
+        "followup_17"
+      ]
+    },
+    "u23_crown_36l_rawhc_anchormoe_sub3b_bf16": {
+      "source": "8d9a49b9782378e10f94296c8028f65fab73353cfef1b45cbe58142ef3f46157",
+      "exact": 4,
+      "automatic_semantic": 4,
+      "reviewed_final_answer": 4,
+      "limit": 0,
+      "additional": [],
+      "solved": [
+        1,
+        11,
+        14,
+        15
+      ],
+      "gained_vs_parent": [
+        "rules_11"
+      ],
+      "lost_vs_parent": [
+        "math_0",
+        "planning_4",
+        "math_6",
+        "logic_7",
+        "algorithm_8",
+        "programming_9",
+        "planning_10",
+        "paraphrase_12",
+        "counterfactual_13",
+        "dialogue_16",
+        "followup_17"
+      ]
+    },
+    "parent_vocab_only": {
+      "source": "3a161528b22be58d95b7fb68dab0fb4008baa15a3f9db01aa5690e775f881a6c",
+      "exact": 9,
+      "automatic_semantic": 11,
+      "reviewed_final_answer": 11,
+      "limit": 0,
+      "additional": [],
+      "solved": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13,
+        14,
+        16,
+        17
+      ],
+      "gained_vs_parent": [],
+      "lost_vs_parent": [
+        "algorithm_8",
+        "paraphrase_12",
+        "abstain_15"
+      ]
+    },
+    "shared_only_0.5": {
+      "source": "38cfb1877d333c0f8917cb569d67334c9bae9a00da783e79526606e3674d7dcf",
+      "exact": 10,
+      "automatic_semantic": 11,
+      "reviewed_final_answer": 12,
+      "limit": 1,
+      "additional": [
+        {
+          "index": 15,
+          "domain": "abstain",
+          "reply": "UNKNOWN\n\nThe text states only that Dane has a kite — it never describes what color the kite is. Since the color information is missing, I should say UNKNOWN rather than give a guess.",
+          "reason": "Correct explicit UNKNOWN followed by an unrequested explanation."
+        }
+      ],
+      "solved": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        15
+      ],
+      "gained_vs_parent": [
+        "rules_11"
+      ],
+      "lost_vs_parent": [
+        "algorithm_8",
+        "programming_9",
+        "planning_10"
+      ]
+    }
+  },
+  "reviewer": "8324e6c668c1a1c92fce2e702b9fd260fd1ce8a05ecaf3ae56162ed7545c2670"
+}

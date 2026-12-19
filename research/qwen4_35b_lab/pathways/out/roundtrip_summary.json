@@ -1,0 +1,26 @@
+{
+  "sha256": "cab5f6571cf4d55eaf6662efc02a85205646bdacee6b4b58c0f0b2b37d5cc294",
+  "bytes": 5999854432,
+  "matched": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "n_identical": 17,
+  "n": 18
+}

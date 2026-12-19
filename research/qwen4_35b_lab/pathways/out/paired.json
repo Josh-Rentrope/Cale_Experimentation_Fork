@@ -1,0 +1,9246 @@
+{
+  "parent": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 8,
+      "wins": 0,
+      "losses": 0,
+      "delta": 0.0,
+      "paired_hoeffding_95": [
+        -0.7841002756996854,
+        0.7841002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 5
+    },
+    "checks": {
+      "paraphrase": "pass",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "no_ple": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 3,
+      "wins": 0,
+      "losses": 5,
+      "delta": -0.4166666666666667,
+      "paired_hoeffding_95": [
+        -1,
+        0.36743360903301875
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 5,
+      "limit": 9
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "limit",
+      "evidence": "pass",
+      "abstain": "limit",
+      "dialogue": "incorrect",
+      "followup": "incorrect"
+    }
+  },
+  "parent_vocab_only": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 6,
+      "wins": 0,
+      "losses": 2,
+      "delta": -0.16666666666666666,
+      "paired_hoeffding_95": [
+        -0.9507669423663521,
+        0.6174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "incorrect",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "stage1n_1.0": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "stage1n_0.5": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "stage1n_0.0": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "stage1n_plus_native": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "stage1n_plus_sparse": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "raw_plus_sparse": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 2,
+      "wins": 0,
+      "losses": 6,
+      "delta": -0.5,
+      "paired_hoeffding_95": [
+        -1,
+        0.28410027569968543
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9,
+      "limit": 4
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "limit",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "shared_only_1.0": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 2,
+      "losses": 5,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 1,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7,
+      "limit": 1
+    },
+    "checks": {
+      "paraphrase": "pass",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "shared_only_0.5": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7,
+      "limit": 1
+    },
+    "checks": {
+      "paraphrase": "pass",
+      "counterfactual": "pass",
+      "evidence": "pass",
+      "abstain": "incorrect",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "stage1n_depth_only": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 1,
+      "losses": 5,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 11
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "incorrect"
+    }
+  },
+  "stage1n_vocab_only": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 10
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "incorrect",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "stage1n_vocab_depth": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 1,
+      "losses": 5,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 12
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "incorrect",
+      "dialogue": "pass",
+      "followup": "incorrect"
+    }
+  },
+  "u17d_1_36l_raw32k_milestone1_sub3b_bf16": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 3,
+      "wins": 1,
+      "losses": 6,
+      "delta": -0.4166666666666667,
+      "paired_hoeffding_95": [
+        -1,
+        0.36743360903301875
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 13
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "incorrect",
+      "followup": "incorrect"
+    }
+  },
+  "u20_1_32l_untouched_attn_sub1p8b_bf16": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 17
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "incorrect",
+      "dialogue": "incorrect",
+      "followup": "incorrect"
+    }
+  },
+  "u20_3_32l_zerorouter_sub1b_bf16": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 18
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "incorrect",
+      "abstain": "incorrect",
+      "dialogue": "incorrect",
+      "followup": "incorrect"
+    }
+  },
+  "u23_crown_36l_rawhc_anchormoe_sub3b_bf16": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 2,
+      "wins": 1,
+      "losses": 7,
+      "delta": -0.5,
+      "paired_hoeffding_95": [
+        -1,
+        0.28410027569968543
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 14
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "incorrect",
+      "followup": "incorrect"
+    }
+  },
+  "ple_norm1": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 2,
+      "wins": 0,
+      "losses": 6,
+      "delta": -0.5,
+      "paired_hoeffding_95": [
+        -1,
+        0.28410027569968543
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8,
+      "limit": 6
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "incorrect",
+      "dialogue": "pass",
+      "followup": "incorrect"
+    }
+  },
+  "ple_norm4": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 3,
+      "wins": 0,
+      "losses": 5,
+      "delta": -0.4166666666666667,
+      "paired_hoeffding_95": [
+        -1,
+        0.36743360903301875
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8,
+      "limit": 4
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "limit",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "incorrect"
+    }
+  },
+  "ple_norm8": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 3,
+      "wins": 0,
+      "losses": 5,
+      "delta": -0.4166666666666667,
+      "paired_hoeffding_95": [
+        -1,
+        0.36743360903301875
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 10,
+      "limit": 1
+    },
+    "checks": {
+      "paraphrase": "pass",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "pass",
+      "dialogue": "pass",
+      "followup": "incorrect"
+    }
+  },
+  "ple_head1": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 1,
+      "losses": 5,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8,
+      "limit": 6
+    },
+    "checks": {
+      "paraphrase": "incorrect",
+      "counterfactual": "incorrect",
+      "evidence": "incorrect",
+      "abstain": "limit",
+      "dialogue": "incorrect",
+      "followup": "limit"
+    }
+  },
+  "ple_random1": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 2,
+      "wins": 0,
+      "losses": 6,
+      "delta": -0.5,
+      "paired_hoeffding_95": [
+        -1,
+        0.28410027569968543
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 6,
+      "limit": 7
+    },
+    "checks": {
+      "paraphrase": "limit",
+      "counterfactual": "incorrect",
+      "evidence": "pass",
+      "abstain": "limit",
+      "dialogue": "pass",
+      "followup": "pass"
+    }
+  },
+  "trials/experts_only": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/budget_7B": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 1,
+      "wins": 0,
+      "losses": 7,
+      "delta": -0.5833333333333334,
+      "paired_hoeffding_95": [
+        -1,
+        0.20076694236635206
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 15,
+      "incorrect": 2
+    },
+    "checks": {
+      "paraphrase": "limit",
+      "counterfactual": "limit",
+      "evidence": "limit",
+      "abstain": "limit",
+      "dialogue": "limit",
+      "followup": "incorrect"
+    }
+  },
+  "trials/budget_5B": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 17,
+      "incorrect": 1
+    },
+    "checks": {
+      "paraphrase": "limit",
+      "counterfactual": "limit",
+      "evidence": "limit",
+      "abstain": "limit",
+      "dialogue": "limit",
+      "followup": "limit"
+    }
+  },
+  "trials/budget_3B": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 18
+    },
+    "checks": {
+      "paraphrase": "limit",
+      "counterfactual": "limit",
+      "evidence": "limit",
+      "abstain": "limit",
+      "dialogue": "limit",
+      "followup": "limit"
+    }
+  },
+  "trials/budget_2B": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 18
+    },
+    "checks": {
+      "paraphrase": "limit",
+      "counterfactual": "limit",
+      "evidence": "limit",
+      "abstain": "limit",
+      "dialogue": "limit",
+      "followup": "limit"
+    }
+  },
+  "roundtrip_3B": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 18
+    },
+    "checks": {
+      "paraphrase": "limit",
+      "counterfactual": "limit",
+      "evidence": "limit",
+      "abstain": "limit",
+      "dialogue": "limit",
+      "followup": "limit"
+    }
+  },
+  "trials/balanced_256x24_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/balanced_256x24_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/frequency_256x24_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/frequency_256x24_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_256x24_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_256x24_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/balanced_96x64_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/balanced_96x64_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/frequency_96x64_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/frequency_96x64_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_96x64_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_96x64_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/balanced_48x128_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 10,
+      "incorrect": 2
+    },
+    "checks": {}
+  },
+  "trials/balanced_48x128_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 10,
+      "incorrect": 2
+    },
+    "checks": {}
+  },
+  "trials/frequency_48x128_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/frequency_48x128_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_48x128_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_48x128_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/balanced_24x256_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 8,
+      "incorrect": 4
+    },
+    "checks": {}
+  },
+  "trials/balanced_24x256_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 9,
+      "incorrect": 3
+    },
+    "checks": {}
+  },
+  "trials/frequency_24x256_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 11,
+      "incorrect": 1
+    },
+    "checks": {}
+  },
+  "trials/frequency_24x256_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_24x256_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_24x256_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/balanced_12x512_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/balanced_12x512_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/frequency_12x512_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 7,
+      "incorrect": 5
+    },
+    "checks": {}
+  },
+  "trials/frequency_12x512_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 8,
+      "incorrect": 4
+    },
+    "checks": {}
+  },
+  "trials/random_12x512_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/random_12x512_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_band_0": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 8,
+      "incorrect": 4
+    },
+    "checks": {}
+  },
+  "trials/restore_band_1": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_band_2": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_band_3": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_band_4": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 4,
+      "limit": 8
+    },
+    "checks": {}
+  },
+  "trials/restore_L00": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L01": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L02": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L04": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L05": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L06": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L07": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L08": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L09": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L10": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L11": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L12": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "trials/restore_L13": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 12
+    },
+    "checks": {}
+  },
+  "boundary/whole_256_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7
+    },
+    "checks": {}
+  },
+  "boundary/whole_240_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 1,
+      "losses": 5,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8
+    },
+    "checks": {}
+  },
+  "boundary/whole_240_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7
+    },
+    "checks": {}
+  },
+  "boundary/whole_224_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 0,
+      "losses": 4,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8
+    },
+    "checks": {}
+  },
+  "boundary/whole_224_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 5,
+      "wins": 1,
+      "losses": 4,
+      "delta": -0.25,
+      "paired_hoeffding_95": [
+        -1,
+        0.5341002756996854
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7
+    },
+    "checks": {}
+  },
+  "boundary/whole_192_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 0,
+      "losses": 4,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8
+    },
+    "checks": {}
+  },
+  "boundary/whole_192_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 0,
+      "losses": 4,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8
+    },
+    "checks": {}
+  },
+  "boundary/whole_160_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 0,
+      "losses": 4,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7,
+      "limit": 1
+    },
+    "checks": {}
+  },
+  "boundary/whole_160_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 0,
+      "losses": 4,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7,
+      "limit": 1
+    },
+    "checks": {}
+  },
+  "boundary/whole_128_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 3,
+      "wins": 0,
+      "losses": 5,
+      "delta": -0.4166666666666667,
+      "paired_hoeffding_95": [
+        -1,
+        0.36743360903301875
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8,
+      "limit": 1
+    },
+    "checks": {}
+  },
+  "boundary/whole_128_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 0,
+      "losses": 4,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 8
+    },
+    "checks": {}
+  },
+  "boundary/whole_96_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 3,
+      "wins": 1,
+      "losses": 6,
+      "delta": -0.4166666666666667,
+      "paired_hoeffding_95": [
+        -1,
+        0.36743360903301875
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 9
+    },
+    "checks": {}
+  },
+  "boundary/whole_96_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 4,
+      "wins": 1,
+      "losses": 5,
+      "delta": -0.3333333333333333,
+      "paired_hoeffding_95": [
+        -1,
+        0.4507669423663521
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 7,
+      "limit": 1
+    },
+    "checks": {}
+  },
+  "boundary/whole_64_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 3,
+      "wins": 1,
+      "losses": 6,
+      "delta": -0.4166666666666667,
+      "paired_hoeffding_95": [
+        -1,
+        0.36743360903301875
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 6,
+      "limit": 3
+    },
+    "checks": {}
+  },
+  "boundary/whole_64_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 2,
+      "wins": 1,
+      "losses": 7,
+      "delta": -0.5,
+      "paired_hoeffding_95": [
+        -1,
+        0.28410027569968543
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 10
+    },
+    "checks": {}
+  },
+  "boundary/whole_40_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 1,
+      "wins": 0,
+      "losses": 7,
+      "delta": -0.5833333333333334,
+      "paired_hoeffding_95": [
+        -1,
+        0.20076694236635206
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 4,
+      "incorrect": 7
+    },
+    "checks": {}
+  },
+  "boundary/whole_40_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 1,
+      "wins": 0,
+      "losses": 7,
+      "delta": -0.5833333333333334,
+      "paired_hoeffding_95": [
+        -1,
+        0.20076694236635206
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 10,
+      "limit": 1
+    },
+    "checks": {}
+  },
+  "boundary/whole_24_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "empty": 1,
+      "limit": 3,
+      "incorrect": 8
+    },
+    "checks": {}
+  },
+  "boundary/whole_24_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 6,
+      "incorrect": 6
+    },
+    "checks": {}
+  },
+  "boundary/whole_12_original": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "limit": 7,
+      "incorrect": 5
+    },
+    "checks": {}
+  },
+  "boundary/whole_12_restricted": {
+    "primary": {
+      "n": 12,
+      "parent": 8,
+      "candidate": 0,
+      "wins": 0,
+      "losses": 8,
+      "delta": -0.6666666666666666,
+      "paired_hoeffding_95": [
+        -1,
+        0.1174336090330188
+      ]
+    },
+    "domains": {
+      "math": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "logic": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "algorithm": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "programming": {
+        "n": 2,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "planning": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "rules": {
+        "n": 2,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      }
+    },
+    "failures": {
+      "incorrect": 1,
+      "limit": 11
+    },
+    "checks": {}
+  }
+}

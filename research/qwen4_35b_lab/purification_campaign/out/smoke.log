@@ -1,0 +1,6 @@
+W1216 19:22:29.363000 36756 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/private/var/folders/vj/7yrr02jx0jn3rw9sxr_bj4x80000gn/T/tmpfhgrpq8g/frozen/unified_smooth_lab/phase50_spacetime_ao_unified.py:23: SyntaxWarning: invalid escape sequence '\i'
+  `G_GeoRot_Pi4` (0-noise deterministic geodesic, lag-8 periodic!), `G_LowFreq4` (exact zero-DC $C^\infty$),
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+[transformers] Encountered exception while importing xgrammar: No module named 'xgrammar'
+[STAGE 1N SMOKE PASS] 0 overlap, Room-4 sealed, frozen grader sha verified!

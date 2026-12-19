@@ -1,0 +1,22 @@
+{
+  "phase": "oracle_35b_plefix_and_gsym_bf16",
+  "smoke": true,
+  "det_err": 0.0,
+  "gsym_diag": {
+    "L00": {
+      "w25_mean": 0.285,
+      "w25_frac_lt10": 0.0,
+      "w25_frac_gt50": 0.0
+    },
+    "L02": {
+      "w25_mean": 0.29,
+      "w25_frac_lt10": 0.0,
+      "w25_frac_gt50": 0.0
+    },
+    "L03": {
+      "w25_mean": 0.277,
+      "w25_frac_lt10": 0.0,
+      "w25_frac_gt50": 0.0
+    }
+  }
+}

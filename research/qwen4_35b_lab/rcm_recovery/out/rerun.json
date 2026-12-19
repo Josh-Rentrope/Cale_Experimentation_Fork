@@ -1,0 +1,32 @@
+{
+  "files": {
+    "bootstrap.sh": "c66fcfeb0497849e421d59a656fb4e84e3a6d250d7d31aed81c112188f07d8fe",
+    "cold.py": "bcb6f0df83de7852f819872b29822f7025b577a0a522a482fa6a5ad561c46dbe",
+    "common.py": "6f67bbf25f90b1d4c8138f098c2740d794312cc6337db7e5aaf254686422cb57",
+    "diag_rebalance_confidence_xray_bf16.py": "1946eaaa1c302155399b39b9bd0176a24de4fddc6cc877badcfc10bf9d753133",
+    "experiment.py": "03910dd3b9a911b0647aaf30f55494972886d791609a6333b20052cd1bb34e3e",
+    "export_rcm_from_h100.py": "cd7198d7b51707765c1a67e9b82c45e42da34b82494bec1afad272cc71f1595f",
+    "extract.py": "1cc78b2761c206462385bf1d963071b1ce40369592519a0b697f6c12689757d8",
+    "h100.py": "2399869edb769a9b297661fd214ee5e8e8b66e60e38de37c37793764986697d8",
+    "out/attested/audit.json": "b4b88f17f94c840e5d18726b1a4ddf2f1b64f32d4b9afbb5ed1e4318c441eb0e",
+    "out/inputs.json": "04c64ed0123893e0cfdb8296d9646c3f83dc712ed6b1d462a39751ae56e84c97",
+    "probes.py": "9f1900d4988af7c253950f9abf6202c767ae612c9a031fe2c84e520507a40065",
+    "repair.py": "41f19497ac43919132c2160184786614b7d26aca9e930b438ed31bec4a1ea9cd",
+    "run_gpu.sh": "545bbaed5301d701733a5f6ecc16393f46f1e27b8e10554d4d86b709751670f8",
+    "selection.py": "8d129419a5ce31355eea53fe3ea461561b58c2e5c645982d662be0417c1acecd",
+    "topia/protocol/__init__.py": "e64e353d8d869fbccd06c21eef46f8bc6057807e5907e3f943d9900d3eb35822",
+    "topia/protocol/encoding_qwen4.py": "65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+    "topia/protocol/tokenizer.py": "aece7640be815baa97ff4ed850d8d4a74db906063db2ca169984793618210f51",
+    "topia/protocol/tool_parser.py": "17be5b84533ee8aa7fab8168430ff66f948d5352b9a4325be49fa4aa63ef2352",
+    "unified_smooth_lab/bf16_fast_engine.py": "07141f6ee54c056fc12cdee227ce8674789c5641ca535262a7782c155998e360",
+    "unified_smooth_lab/canvas_api.py": "641f679bd3009ad3fcc84fd0bdad7c88cc8d54fd62b53b872652b7714a5ca7ed",
+    "unified_smooth_lab/oracle_35b_unified_ctx_wiener_bf16.py": "5af332b0f88556cfcfee5b4919a1fc35353ac42cab4b553622fd4f4f5895c436",
+    "unified_smooth_lab/peak_restore_deconfound_bf16.py": "9c6e43f891e8f5c1ecf2701fea753bbb9beb667b5f9f7945d381fded95e042c1",
+    "unified_smooth_lab/phase52_dispatch_fusions_and_falsify.py": "870e61f5f473cee0502c385051ef5ce3c9d7f78415075b56a25241a887725f38",
+    "unified_smooth_lab/qwen4_protocol_and_graders.py": "8c1c80f169a013273aab49e917ce1eec27ee57bbac5e792f22c6e27b83b42f1d",
+    "unified_smooth_lab/routed_subspace_core.py": "f83a14629d7a2a353ea3ce42ea69e389f4a1134e5ef430248ed54c268de4af35",
+    "unified_smooth_lab/stage_and_probe_qwen4.py": "43d64eed1b5cc8e26a04e73931b11ecddd41dfa29ad2bfc9e7a83a94a2db9c07",
+    "unified_smooth_lab/triton_blackwell_kernels.py": "ca4d76f0443e27beadf496e9cd9f4936d895ae3efc16cd2ddf5ea7dd70d2005b"
+  },
+  "archive": "e8fc561b726c4ae6796829a4b1a11ca62543290e68f1ecbb69f1cd32ec8c5183"
+}

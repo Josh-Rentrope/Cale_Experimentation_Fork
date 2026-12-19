@@ -1,0 +1,24 @@
+{
+  "top": {
+    "arm": "frequency_256x24_restricted",
+    "score": [
+      0,
+      0
+    ],
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    },
+    "response_digest": "64b5a38c3ade0e5122f994c023558437cdc4569726cf37d442247f86a83e4de8"
+  },
+  "unique_outputs": 4,
+  "score_range": [
+    0,
+    0
+  ],
+  "hypothesis": "No development parity"
+}

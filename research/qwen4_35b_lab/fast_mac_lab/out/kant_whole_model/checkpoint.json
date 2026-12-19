@@ -1,0 +1,12 @@
+{
+  "backbone_q4.safetensors": "ceba1bf9a53f4d3cb49beeda77bdb21c23d49bd9324bb056446b171fb8c311e9",
+  "moe_q4_p0.safetensors": "a9cacb7f60340528e94bcd86c26ae7107fed48cb703f4ae18de29a1186c75a06",
+  "moe_q4_p1.safetensors": "148a386d9a284d849b431cd53ab141272e858f0a681595e5bd79f2bb5111ae6a",
+  "moe_q4_p2.safetensors": "445a8556209efc68fd42236266c218fab8e54e5656a19a9f9516536583772b05",
+  "moe_q4_p3.safetensors": "ec9d85e626aff3f850bec2b92edef6047cb23cc93c2420c785681d913fb075cc",
+  "config.json": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+  "manifest.json": "33637dc70c5978a2c5a3e4b779d019be347878367c672f4fcee0bb71bb14d891",
+  "tiktoken.model": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+  "qwen4_q4_engine.py": "4a702293583ce028a27cb9d4bf7ab1edbbf316ad68081dd216e266e6827f192a",
+  "kant_capture.py": "84d4b25038f4aebd1c6fe7808ba6c35d824e35625ef5879c0c3be2f3cf36795d"
+}

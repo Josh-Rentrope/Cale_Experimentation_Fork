@@ -1,0 +1,65 @@
+{
+  "config": {
+    "exploratory": true,
+    "axes": [
+      "affirm_negate",
+      "consistent_contradict"
+    ],
+    "candidates": {
+      "affirm_negate": "b0412e73c66f0e0750dc3826c28414e05b8700e239088fc4b0eaee071e17054e",
+      "consistent_contradict": "7018d6eb3956d84544b927124bac660d1acd362e6f36df98df4656bcc70f9420"
+    },
+    "seed": 271828,
+    "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+    "source": {
+      "export_plane.py": "de71c144e72237c106f24064e2737a8b94e9694b6e28a709ef6398cac10bbc2b",
+      "export_kant.py": "3dd11d06c23be95308af2877e69ab1ad7d6a8e0e0cc6b8b7676bd6f70983cb8b"
+    }
+  },
+  "arms": {
+    "plane": {
+      "sha256": "19a8d36c20bd56b39173bfeeab024778b9a6c61bda426071e7d12abd68c81c8c",
+      "parameters": 33852916,
+      "neurons": 5263360,
+      "bytes": 71544883,
+      "condition_max": 1.4556554555892944,
+      "seconds": 7.70154579100199
+    },
+    "shuffle": {
+      "sha256": "2c46d8723a6717765616b5f29937faf9d720505e245c31f640f7125903f38e19",
+      "parameters": 33852916,
+      "neurons": 5263360,
+      "bytes": 71544883,
+      "condition_max": 1.2746834754943848,
+      "seconds": 4.469199708895758
+    },
+    "head_random": {
+      "sha256": "e7badcad1648d7a65fe5968762ad0894e7d0cb1c8acb72992a531b7596aa8156",
+      "parameters": 33852916,
+      "neurons": 5263360,
+      "bytes": 71544883,
+      "condition_max": 1.0965222120285034,
+      "seconds": 4.372271332889795
+    },
+    "random_0": {
+      "sha256": "2e8767c689dad2eeacf0698a2edb6c12287b93df32adb721566e34b630c5059a",
+      "parameters": 33852916,
+      "neurons": 5263360,
+      "bytes": 71544883,
+      "condition_max": 1.4556554555892944,
+      "seconds": 4.365849749883637
+    },
+    "random_1": {
+      "sha256": "75db04ba2adf6bf07fb0924dbb6494a960666314054719375ad8d7487c7897b5",
+      "parameters": 33852916,
+      "neurons": 5263360,
+      "bytes": 71544883,
+      "condition_max": 1.4556554555892944,
+      "seconds": 4.376912583829835
+    }
+  },
+  "answer_ids": [
+    2434,
+    3913
+  ]
+}

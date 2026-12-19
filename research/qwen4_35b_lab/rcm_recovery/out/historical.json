@@ -1,0 +1,628 @@
+{
+  "grader": "b9fa2a240855605f452d25e7c2f09866ba89841b59bf38e686729fc81a4d0273",
+  "source_kind": "saved replies only, checkpoint identity unverified",
+  "runs": {
+    "parent": {
+      "source": "587645baa92c8778724f399c2f7c7c16fd367d02cc7809fd5e45f15dee635c46",
+      "scores": [
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        }
+      ],
+      "semantic": 14,
+      "format": 17,
+      "exact": 13
+    },
+    "no_ple": {
+      "source": "f55b86554aafa8774dc2af0c710a226faeb113fe251d64abcc08a132675e0a53",
+      "scores": [
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        }
+      ],
+      "semantic": 5,
+      "format": 5,
+      "exact": 4
+    },
+    "shared_only_1.0": {
+      "source": "ff7484608d9858a12013edffefa75e2836fe4031ada51468e136a5369a6a3fd8",
+      "scores": [
+        {
+          "semantic": true,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        }
+      ],
+      "semantic": 14,
+      "format": 11,
+      "exact": 10
+    },
+    "stage1n_1.0": {
+      "source": "01ad49205817567013710581d653c7653656a7323065a87f617963100b687a8e",
+      "scores": [
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        }
+      ],
+      "semantic": 9,
+      "format": 17,
+      "exact": 9
+    },
+    "u17d_1_36l_raw32k_milestone1_sub3b_bf16": {
+      "source": "957a330640b9988e333c4099a3c81939f4b1b4b5e51006d012153ac5e5d5e059",
+      "scores": [
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        }
+      ],
+      "semantic": 5,
+      "format": 16,
+      "exact": 5
+    },
+    "u23_crown_36l_rawhc_anchormoe_sub3b_bf16": {
+      "source": "8d9a49b9782378e10f94296c8028f65fab73353cfef1b45cbe58142ef3f46157",
+      "scores": [
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": false,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": true,
+          "format": true,
+          "exact": true
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        },
+        {
+          "semantic": false,
+          "format": true,
+          "exact": false
+        }
+      ],
+      "semantic": 4,
+      "format": 16,
+      "exact": 4
+    }
+  },
+  "friday": {
+    "source": "250b5e99b3202660884f8d8450225659feed9ef9833df5a3f93d7b8dda2ab82b",
+    "gauntlet": "9a6776603885beddca8669edebabe23e255cf64d6bad9bdffc2a7ba60f1fdad2",
+    "historical": "0/6",
+    "tool_events": 0,
+    "call_syntax": "unknown, no raw tokens",
+    "buckets": {
+      "leaked": 0,
+      "halluc_wrong": 9,
+      "dodge_or_loop": 4,
+      "clean_abstain": 0
+    },
+    "native_direct": {
+      "TD3_Direct_Logic": false,
+      "TD4_Direct_OpenBook": false
+    }
+  },
+  "u17d": {
+    "source": "4c285cc3df5de8a351605578fec07ee2d7230ac912eeef63d1d7752a501bf5cf",
+    "gauntlet": "87c1d8daddbc412eb5f77f0498aba583be7af5c5673b7227bcdf15039544d9e2",
+    "historical": "0/6",
+    "tool_events": 0,
+    "call_syntax": "unknown, no raw tokens",
+    "buckets": {
+      "leaked": 0,
+      "halluc_wrong": 11,
+      "dodge_or_loop": 2,
+      "clean_abstain": 0
+    },
+    "native_direct": {
+      "TD3_Direct_Logic": false,
+      "TD4_Direct_OpenBook": true
+    }
+  }
+}

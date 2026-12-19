@@ -1,0 +1,12 @@
+{
+  "seed": 20261217,
+  "captures": "5c1251ca4380651994047b3ec27b2b3b1d13959c2bbfba5be465719131d37b94",
+  "sources": {
+    "explore.py": "2c54f454090bae04803fe633d1f6ae26e7676fe8d92d4e4f13376ecb67f7fe09",
+    "transfer.py": "2478a7df2fad48d4209f1f532e669b10bc70f1c93d22ced196ae2ff002ad10e8",
+    "head_search.py": "bb2e6a8f4184539f8200f496e2557aed91fc5d84a4b6dcdf69b0335cca284266",
+    "head_fit.py": "e5169ff810675697a38b9c8599a4c4937d1aaa3bcdd24b3f0cfbf38afbf2e1f7",
+    "qualify_kant.py": "1e401b8296874a410fba183f20043efb8f7274fbd742bbe8af26e98d3edcaf16",
+    "kant_metrics.py": "ad2f5df67668dea3deb307fd335035d2add8379127e12eb0c22a098dd4d73166"
+  }
+}

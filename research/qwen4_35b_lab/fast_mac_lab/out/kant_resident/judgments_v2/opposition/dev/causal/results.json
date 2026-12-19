@@ -1,0 +1,155 @@
+{
+  "auroc": 0.90179443359375,
+  "directed": 0.3125,
+  "shift": 0.085205078125,
+  "random_directed": 0.234375,
+  "random_shift": -0.1204833984375,
+  "shuffle_directed": 0.2265625,
+  "shuffle_shift": -0.091796875,
+  "advantage": 0.078125,
+  "accuracy": {
+    "clean": 0.5625,
+    "plus": 0.58203125,
+    "minus": 0.58984375,
+    "random_plus": 0.52734375,
+    "random_minus": 0.5625,
+    "shuffle_plus": 0.59375,
+    "shuffle_minus": 0.58203125,
+    "remove": 0.54296875,
+    "restore": 0.5625
+  },
+  "unrelated_accuracy": {
+    "clean": 0.9375,
+    "plus": 0.953125,
+    "minus": 0.9375,
+    "remove": 0.96875
+  },
+  "unrelated_loss": 0.0,
+  "restored": true,
+  "failed": [
+    "directed",
+    "advantage",
+    "polarity"
+  ],
+  "n_pairs": 128,
+  "panel_only": false,
+  "worst_polarity": 0.21875,
+  "polarities": [
+    0.21875,
+    0.40625
+  ],
+  "family": {
+    "equivalent": {
+      "n": 16,
+      "directed": 0.375,
+      "shift": 0.18359375,
+      "worst_polarity": 0.375,
+      "polarities": [
+        0.375,
+        0.375
+      ]
+    },
+    "forces": {
+      "n": 16,
+      "directed": 0.3125,
+      "shift": -0.091796875,
+      "worst_polarity": 0.0,
+      "polarities": [
+        0.0,
+        0.625
+      ]
+    },
+    "quantifier_paraphrase": {
+      "n": 16,
+      "directed": 0.3125,
+      "shift": 0.203125,
+      "worst_polarity": 0.25,
+      "polarities": [
+        0.25,
+        0.375
+      ]
+    },
+    "quantifiers": {
+      "n": 16,
+      "directed": 0.5,
+      "shift": 0.298828125,
+      "worst_polarity": 0.5,
+      "polarities": [
+        0.5,
+        0.5
+      ]
+    },
+    "respect": {
+      "n": 16,
+      "directed": 0.25,
+      "shift": 0.0859375,
+      "worst_polarity": 0.0,
+      "polarities": [
+        0.0,
+        0.5
+      ]
+    },
+    "subject": {
+      "n": 16,
+      "directed": 0.3125,
+      "shift": -0.06640625,
+      "worst_polarity": 0.25,
+      "polarities": [
+        0.25,
+        0.375
+      ]
+    },
+    "third_option": {
+      "n": 16,
+      "directed": 0.1875,
+      "shift": -0.060546875,
+      "worst_polarity": 0.0,
+      "polarities": [
+        0.0,
+        0.375
+      ]
+    },
+    "time": {
+      "n": 16,
+      "directed": 0.25,
+      "shift": 0.12890625,
+      "worst_polarity": 0.125,
+      "polarities": [
+        0.375,
+        0.125
+      ]
+    }
+  },
+  "foil": {
+    "contrary": {
+      "n": 24,
+      "directed": 0.4583333333333333,
+      "shift": 0.328125,
+      "worst_polarity": 0.25,
+      "polarities": [
+        0.25,
+        0.6666666666666666
+      ]
+    },
+    "independent": {
+      "n": 80,
+      "directed": 0.3,
+      "shift": 0.048046875,
+      "worst_polarity": 0.2,
+      "polarities": [
+        0.2,
+        0.4
+      ]
+    },
+    "subcontrary": {
+      "n": 24,
+      "directed": 0.20833333333333334,
+      "shift": -0.033854166666666664,
+      "worst_polarity": 0.16666666666666666,
+      "polarities": [
+        0.25,
+        0.16666666666666666
+      ]
+    }
+  }
+}

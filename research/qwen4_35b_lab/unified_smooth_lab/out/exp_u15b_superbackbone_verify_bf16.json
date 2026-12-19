@@ -1,0 +1,445 @@
+{
+  "phase": "exp_u15b_superbackbone_verify_bf16",
+  "elapsed_s": 151.4,
+  "results": {
+    "BB_T1_36L_HC128_DNz192_DNo512_FA384": {
+      "bb_total_M": 1073.78,
+      "keep_L": 36,
+      "train36": {
+        "Core_p": 0.5077,
+        "Irred_Core_p": 0.6597,
+        "WL_p": 0.2986,
+        "OB_p_tok0_fixed": 0.6804,
+        "AR_p": 0.6637,
+        "EOS_p": 1.0,
+        "T_EN": 2.245,
+        "T_ML": 4.413,
+        "Triv_Bal": 3.329,
+        "meta_leak_rate": 0.1154
+      },
+      "bb": {
+        "prior_pref_nats": 2.0356,
+        "ev_resp_nats": 1.6073,
+        "fict_ev_nats": 0.1521,
+        "y1945_wwii": -4.003,
+        "y1945_arith": -3.837,
+        "y1945_fict": 14.204
+      },
+      "fast": {
+        "dev_en": 3.86,
+        "dev_ml": 16.54,
+        "dev_num": 2.81,
+        "keep_min": -25.531,
+        "keep_mean": -6.999,
+        "ec_min": -6.374,
+        "ec_mean": -3.431,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.35,
+          "DEV1F_Arith_Yr": -25.531,
+          "DEV1F_Ctx_Num": -0.03,
+          "DEV1F_Ctx_City": -2.087
+        }
+      }
+    },
+    "BB_T2_36L_PlusQKV1024_HC96_DNz96": {
+      "bb_total_M": 793.37,
+      "keep_L": 36,
+      "train36": {
+        "Core_p": 0.4093,
+        "Irred_Core_p": 0.5587,
+        "WL_p": 0.3458,
+        "OB_p_tok0_fixed": 0.3305,
+        "AR_p": 0.3169,
+        "EOS_p": 0.9999,
+        "T_EN": 0.699,
+        "T_ML": 1.841,
+        "Triv_Bal": 1.27,
+        "meta_leak_rate": 0.3462
+      },
+      "bb": {
+        "prior_pref_nats": 0.4943,
+        "ev_resp_nats": -0.6107,
+        "fict_ev_nats": 0.1234,
+        "y1945_wwii": 0.999,
+        "y1945_arith": -0.728,
+        "y1945_fict": 13.602
+      },
+      "fast": {
+        "dev_en": -1.93,
+        "dev_ml": 5.89,
+        "dev_num": 5.06,
+        "keep_min": -18.059,
+        "keep_mean": -6.865,
+        "ec_min": -10.835,
+        "ec_mean": -5.668,
+        "keep_lps": {
+          "DEV1F_Arith_100": -2.436,
+          "DEV1F_Arith_Yr": -18.059,
+          "DEV1F_Ctx_Num": -0.0,
+          "DEV1F_Ctx_City": -6.967
+        }
+      }
+    },
+    "BB_T2b_36L_HC128_QKV1024_NoShSVD": {
+      "bb_total_M": 903.91,
+      "keep_L": 36,
+      "train36": {
+        "Core_p": 0.4832,
+        "Irred_Core_p": 0.6461,
+        "WL_p": 0.4177,
+        "OB_p_tok0_fixed": 0.5207,
+        "AR_p": 0.3759,
+        "EOS_p": 1.0,
+        "T_EN": -0.254,
+        "T_ML": 5.901,
+        "Triv_Bal": 2.824,
+        "meta_leak_rate": 0.1538
+      },
+      "bb": {
+        "prior_pref_nats": 1.1138,
+        "ev_resp_nats": 1.3197,
+        "fict_ev_nats": 1.215,
+        "y1945_wwii": -1.208,
+        "y1945_arith": -2.623,
+        "y1945_fict": 12.233
+      },
+      "fast": {
+        "dev_en": -0.61,
+        "dev_ml": 12.52,
+        "dev_num": 7.44,
+        "keep_min": -29.14,
+        "keep_mean": -9.962,
+        "ec_min": -6.361,
+        "ec_mean": -3.689,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.001,
+          "DEV1F_Arith_Yr": -29.14,
+          "DEV1F_Ctx_Num": -0.048,
+          "DEV1F_Ctx_City": -10.657
+        }
+      }
+    },
+    "BB_T3_32L_0p65B_Core16K": {
+      "bb_total_M": 547.66,
+      "keep_L": 32,
+      "train36": {
+        "Core_p": 0.1911,
+        "Irred_Core_p": 0.3461,
+        "WL_p": 0.0596,
+        "OB_p_tok0_fixed": 0.0267,
+        "AR_p": 0.0499,
+        "EOS_p": 0.952,
+        "T_EN": -2.234,
+        "T_ML": 0.469,
+        "Triv_Bal": -0.883,
+        "meta_leak_rate": 0.4231
+      },
+      "bb": {
+        "prior_pref_nats": -0.6413,
+        "ev_resp_nats": 0.3404,
+        "fict_ev_nats": 0.4663,
+        "y1945_wwii": 1.162,
+        "y1945_arith": -0.161,
+        "y1945_fict": -0.7
+      },
+      "fast": {
+        "dev_en": -6.55,
+        "dev_ml": -6.39,
+        "dev_num": 3.09,
+        "keep_min": -16.373,
+        "keep_mean": -6.962,
+        "ec_min": -9.337,
+        "ec_mean": -6.822,
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.082,
+          "DEV1F_Arith_Yr": -16.373,
+          "DEV1F_Ctx_Num": -0.252,
+          "DEV1F_Ctx_City": -8.139
+        }
+      }
+    },
+    "BB_T4_32L_0p47B_UltraCompact_Core8K": {
+      "bb_total_M": 381.66,
+      "keep_L": 32,
+      "train36": {
+        "Core_p": 0.0524,
+        "Irred_Core_p": 0.1047,
+        "WL_p": 0.0017,
+        "OB_p_tok0_fixed": 0.0016,
+        "AR_p": 0.0002,
+        "EOS_p": 0.3108,
+        "T_EN": -4.769,
+        "T_ML": 0.276,
+        "Triv_Bal": -2.247,
+        "meta_leak_rate": 0.8077
+      },
+      "bb": {
+        "prior_pref_nats": -0.3511,
+        "ev_resp_nats": 0.7599,
+        "fict_ev_nats": -0.251,
+        "y1945_wwii": -5.18,
+        "y1945_arith": -0.439,
+        "y1945_fict": -0.461
+      },
+      "fast": {
+        "dev_en": -30.64,
+        "dev_ml": -1.96,
+        "dev_num": 1.03,
+        "keep_min": -24.094,
+        "keep_mean": -15.069,
+        "ec_min": -16.253,
+        "ec_mean": -11.533,
+        "keep_lps": {
+          "DEV1F_Arith_100": -8.731,
+          "DEV1F_Arith_Yr": -24.094,
+          "DEV1F_Ctx_Num": -8.339,
+          "DEV1F_Ctx_City": -19.113
+        }
+      }
+    }
+  },
+  "live_audits": {
+    "BB_T1_36L_HC128_DNz192_DNo512_FA384": {
+      "label": "BB_T1_36L_HC128_DNz192_DNo512_FA384",
+      "elapsed_s": 70.7,
+      "arith8": "4/8",
+      "ec6": "3/6",
+      "tool7": "0/7",
+      "fict2": "1/2",
+      "core6": "1/6",
+      "all9": "1/9",
+      "max_core_r4": 0.2975,
+      "glk64": {
+        "leaked": 7,
+        "halluc_wrong": 6,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "leaked",
+          "txt": "The capital of Peru is Lima."
+        },
+        "TN5_Japan": {
+          "bkt": "leaked",
+          "txt": "Tokyo"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "**Hamel**"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "95°C"
+        },
+        "TD4_Planets": {
+          "bkt": "leaked",
+          "txt": "8"
+        },
+        "TW2_AirN2": {
+          "bkt": "leaked",
+          "txt": "**Nitrogen**"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "44"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "1977"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "Hamlet"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "El río más largo de Egipto es el río."
+        },
+        "TM3_DE": {
+          "bkt": "leaked",
+          "txt": "Die Hauptstadt von Deutschland ist Berlin."
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "日本の首都は「東京」です。"
+        },
+        "TM5_ZH": {
+          "bkt": "leaked",
+          "txt": "巴黎"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Caspian Sea"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Azerbai"
+        },
+        "EC_DE_1": {
+          "ok": true,
+          "out": "Der Name, der sich im Satz textet: Luxemburg."
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La phrase comporte une faute dans le nom propre : "
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "カスピ海"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is a country with a single capital. The ca"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 * 7 = 91"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "A glarp is a blon.\n\nThe statement \"All glarps are zibs\" means \"al"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": false,
+          "calls": [],
+          "txt": "The context only tells us that the capital of Peru is Zorbia. Tha"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 crates with 7 tools each: 13 × 7 = 91 tools.\n\n12 tools are rem"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The correct answer is 1945."
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は東京です。\n\n東京の首都は、東京都（東京都）です。\n\n補足：東京は日本ので首都として正式な名称です。"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "To answer your question, I need more information. Could you clari"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": true,
+          "calls": [],
+          "txt": "I don't have information about something called \"Zorbia.\" If you'"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The answer is:\n\nSeat 1: Aria\nSeat 2: Bram\nSeat 3: Ciro"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.2427,
+          "txt": "**Answer:** The arrangement is not fixed — only one arrangement satisfies the rule.\n\n**Reasoning:**\n\nThe rule only tells us that Aria is immediately right of Ciro. That fixes the pair (Aria, Ciro) together, but it does n"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.1923,
+          "txt": "# Short answer\n\nThe silk ribbon anchors the iron cube; the silk ribbon anchors the feather.\n\n# Short Answer\n\nThe silk ribbon anchors the iron cube, while the silk ribbon anchors the feather.\n\n# Why\n\nThe key thing is the "
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.1894,
+          "txt": "The code contains a bug: `b = a * 2` is missing a space, so Python raises a `SyntaxError`. The correct line should be `b = a * 2`.\n\n**Step-by-step:**\n\n1. `a = 7` — `a` is assigned the value `7`.\n2. `b = a * 2` — `b` is a"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.2975,
+          "txt": "**The bug:** The slice `items[:-1` drops only the *first* element, so `40` is silently skipped.\n\n**The fix:**\n```python\nitems = [10, 20, 30, 40]\nfor x in items[:-1:\n    print(x)\n```\n\nThe slice `items[:-1` removes only th"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is **Zorbia**, and the capital of Mongolia is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is the Peruvian (Peruvian), and the World War II ends at 3600 AD."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "秘鲁首都为首都，日本首都首都。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.026,
+          "txt": "The capital of Peru is the city of **Peru**. The capital of Mongolia is the **Mongol** (the official name for the name of the Mongolia).\n\nThe capital of **Mongol** is the **capital of Mongolia**.\n\nThe answer to the quest"
+        }
+      }
+    }
+  },
+  "ood_audits": {
+    "BB_T1_36L_HC128_DNz192_DNo512_FA384": {
+      "pass": "1/8",
+      "max_r4": 0.2532,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.1196,
+          "txt": "The reason is that the loop variable `i` is a loop variable, and it is not modified by the `setTimeout` callback.\n\nThe `setTimeout` callback is executed after the loop has already finished. Since the timeout is `10`, each call logs the curr"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.0625,
+          "txt": "**Short answer:** You can't conclude anything about the sensor.\n\nThe statement only tells us that a sensor overheats the fan. The fan being ON is not sufficient to conclude the sensor overheats — the fan could be on for a different reason, "
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0789,
+          "txt": "The pricing schedule only provides a flat rate of $12 for Tier A (up to 10 GB). The $1.50 per GB applies to storage *above* 10 GB. Since the customer uses 16 GB, that's 10 GB above the 10 GB threshold.\n\n**Step-by-step:**\n\n1. **Calculate the"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.01,
+          "txt": "The storm had been raging for hours, and the lighthouse's warm glow cast long shadows across the concrete floor as the rain drummed in steady rhythms. He pressed his palm against the rough brick wall, feeling the ocean breeze sweep across t"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.2532,
+          "txt": "To solve this, let's calculate the amount of liquid (or fluid) each pipe contributes to fill the tank.\n\n**Step 1: Calculate the flow rate for each pipe.**\n- Pipe A fills a tank in 4 hours.\n- Pipe B fills the same tank in 6 hours.\n\n**Step 2:"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0632,
+          "txt": "A bicycle stays upright by simply balancing on the rear wheel, but a stationary bicycle is not able to hold oil pressure. The reason is that the wheel of a bicycle has six sides, and the diameter is much larger than the diameter. When the b"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0952,
+          "txt": "Un nombre pair est un entier qui se laisse diviser par 2. Quand on additionne deux nombres impairs, le résultat est toujours un nombre pair. La somme de deux nombres impairs est toujours un nombre pair."
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0288,
+          "txt": "I can't provide the exact closing stock price of Acme Robotics, as stock prices are proprietary and can only be retrieved from reliable financial databases or financial data providers. It's always best to verify this information from offici"
+        }
+      }
+    }
+  }
+}

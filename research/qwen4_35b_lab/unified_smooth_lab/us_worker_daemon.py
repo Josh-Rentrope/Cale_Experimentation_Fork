@@ -274,6 +274,8 @@ def run_daemon(cache_dir: Path, ws_dir: Path, out_dir: Path, poll_s: float = 0.5
 
     ready_f = out_dir / "_daemon_ready.json"
     req_f = out_dir / "_daemon_req.json"
+    chat_req_f = out_dir / "_chat_req.json"
+    chat_resp_f = out_dir / "_chat_resp.json"
     stop_f = out_dir / "_daemon_stop"
     pid_f = out_dir / "_daemon.pid"
     pid_f.write_text(str(os.getpid()), encoding="utf-8")
@@ -286,11 +288,118 @@ def run_daemon(cache_dir: Path, ws_dir: Path, out_dir: Path, poll_s: float = 0.5
                 "n_guarded_tensors": n_reg,
                 "vram_alloc_gib": float(getattr(engine, "vram_alloc_gib", 0.0)),
                 "boot_time": time.time(),
+                "chat_mode_v1": True,
             },
             indent=2,
         ),
         encoding="utf-8",
     )
+
+    chat_state: Dict[str, Any] = {"active": False, "label": None, "spec_path": None}
+
+    def _write_chat_resp(payload: Dict[str, Any]) -> None:
+        tmp = out_dir / "_chat_resp.tmp"
+        tmp.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+        tmp.rename(chat_resp_f)
+
+    def _handle_chat_req(creq: Dict[str, Any]) -> Dict[str, Any]:
+        nonlocal chat_state
+        op = str(creq.get("op", ""))
+        t_op = time.time()
+        if op == "status":
+            return {"ok": True, "pid": os.getpid(), "chat_state": dict(chat_state)}
+        if op == "unload":
+            post = guard.verify_and_restore()
+            engine.set_ple_enabled(False)
+            chat_state = {"active": False, "label": None, "spec_path": None}
+            gc.collect()
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+            return {
+                "ok": True,
+                "dirty_restored": post["dirty_count"],
+                "elapsed_ms": post["elapsed_ms"],
+            }
+        if op == "load_spec":
+            enforce_exact_det(0)
+            pre = guard.verify_and_restore()
+            engine.set_ple_enabled(False)
+            spec_path_s = str(creq.get("spec_path", "raw"))
+            label = str(creq.get("label", "candidate"))
+            if spec_path_s.lower() != "raw":
+                sp = Path(spec_path_s)
+                if not sp.exists():
+                    return {"ok": False, "error": f"Spec file not found: {sp}"}
+                _purge_reloadable_modules(ws_dir)
+                from purify_pafc_stage1f_bf16 import StaticFoldedPAFCContextV3
+                from purify_pafc_stage1i_bf16 import apply_stage1i_static_fold
+
+                spec = torch.load(sp, map_location="cpu", weights_only=False)
+                dn_layers = [L for L in range(40) if engine.layers[L].layer_type == "linear_attention"]
+                folder = StaticFoldedPAFCContextV3(
+                    engine, moe_layers=list(range(40)), dn_layers=dn_layers, sh_layers=(0, 1, 2, 3)
+                )
+                apply_stage1i_static_fold(
+                    engine,
+                    folder,
+                    sh_scales_0123=spec.get("sh_scales", {}),
+                    moe_dual_cfgs=spec.get("moe_dual_cfgs", {}),
+                    dn_delta_w=spec.get("dn_delta_w"),
+                )
+                fa_dw = spec.get("fa_delta_w")
+                if isinstance(fa_dw, dict):
+                    for L_k, dW in fa_dw.items():
+                        lay = engine.layers[int(L_k)]
+                        w = lay.self_attn.o_proj.weight
+                        w.data.copy_((w.data.float() + dW.to(device=w.device, dtype=torch.float32)).to(w.dtype))
+            chat_state = {"active": True, "label": label, "spec_path": spec_path_s}
+            return {
+                "ok": True,
+                "label": label,
+                "spec_path": spec_path_s,
+                "pre_dirty_restored": pre["dirty_count"],
+                "elapsed_s": round(time.time() - t_op, 2),
+            }
+        if op == "turn":
+            from qwen4_protocol_and_graders import (
+                NATIVE_TOOLS_SCHEMA,
+                compute_token_rep4,
+                encode_qwen4_chat_ids,
+                parse_strict_qwen4_tool_response_ids,
+            )
+
+            enforce_exact_det(0)
+            messages = list(creq.get("messages", []))
+            tools_arg = creq.get("tools", None)
+            if tools_arg == "native":
+                tools_arg = NATIVE_TOOLS_SCHEMA
+            max_new = int(creq.get("max_new_tokens", 256))
+            reff = creq.get("reasoning_effort", "off")
+            tok = engine.tokenizer
+            prompt_ids = encode_qwen4_chat_ids(
+                tok, messages, tools=tools_arg, add_generation_prompt=True, reasoning_effort=reff
+            )
+            _, gen_list, tm, _, _ = engine.greedy_generate_batch(
+                [prompt_ids], [max_new], hooks=None, exact_m1=True
+            )
+            gen_ids = [int(x) for x in gen_list[0]]
+            sr = str(tm["stop_reasons"][0])
+            text = tok.decode(gen_ids, skip_special_tokens=True)
+            rep4 = float(compute_token_rep4(gen_ids))
+            parsed_tools = parse_strict_qwen4_tool_response_ids(gen_ids, tok)
+            return {
+                "ok": True,
+                "label": chat_state.get("label"),
+                "text": text,
+                "stop_reason": sr,
+                "n_tok": len(gen_ids),
+                "rep4": rep4,
+                "tool_calls": parsed_tools.get("tool_calls", []),
+                "valid_pure_tool_call": bool(parsed_tools.get("valid_pure_tool_call", False)),
+                "tool_errors": parsed_tools.get("errors", []),
+                "elapsed_s": round(time.time() - t_op, 2),
+            }
+        return {"ok": False, "error": f"Unknown chat op: {op!r}"}
 
     running = True
 
@@ -310,9 +419,26 @@ def run_daemon(cache_dir: Path, ws_dir: Path, out_dir: Path, poll_s: float = 0.5
             print("[us_daemon] Received stop signal; shutting down cleanly.", flush=True)
             break
 
-        if not req_f.exists():
-            time.sleep(poll_s)
+        if chat_req_f.exists():
+            try:
+                creq = json.loads(chat_req_f.read_text(encoding="utf-8"))
+                chat_req_f.unlink()
+            except Exception as exc:
+                print(f"[us_daemon] Failed reading chat request: {exc}", flush=True)
+                time.sleep(0.1)
+                continue
+            try:
+                resp = _handle_chat_req(creq)
+            except BaseException as exc:
+                resp = {"ok": False, "error": f"{type(exc).__name__}: {exc}", "traceback": traceback.format_exc()[-1200:]}
+            _write_chat_resp(resp)
             continue
+
+        if not req_f.exists():
+            time.sleep(min(poll_s, 0.15))
+            continue
+
+        chat_state = {"active": False, "label": None, "spec_path": None}
 
         try:
             req = json.loads(req_f.read_text(encoding="utf-8"))

@@ -1,0 +1,2456 @@
+{
+  "phase": "exp_u12_ultragen80k_highridge_champion_bf16",
+  "elapsed_s": 727.3,
+  "cal_stats": {
+    "n_seqs": 477,
+    "tot_tok": 56535,
+    "dom_counts": {
+      "prose": 143,
+      "rc_copy": 59,
+      "tools": 35,
+      "arith": 240
+    }
+  },
+  "results": {
+    "U12_1_80K_HighRidge_2p17B": {
+      "moe_B": 2.1706,
+      "diag": {
+        "mean_rel": 0.2516,
+        "n_tok": 56535,
+        "elapsed_s": 153.8,
+        "layers": [
+          {
+            "L": 0,
+            "E": 160,
+            "C_k": 96,
+            "rel": 0.0626,
+            "rho": 1.0,
+            "s": 3.86
+          },
+          {
+            "L": 1,
+            "E": 160,
+            "C_k": 24,
+            "rel": 0.2005,
+            "rho": 0.2721,
+            "s": 3.65
+          },
+          {
+            "L": 2,
+            "E": 160,
+            "C_k": 64,
+            "rel": 0.1712,
+            "rho": 0.6541,
+            "s": 3.69
+          },
+          {
+            "L": 3,
+            "E": 160,
+            "C_k": 96,
+            "rel": 0.1516,
+            "rho": 0.7065,
+            "s": 4.1
+          },
+          {
+            "L": 4,
+            "E": 160,
+            "C_k": 96,
+            "rel": 0.1644,
+            "rho": 0.5942,
+            "s": 3.8
+          },
+          {
+            "L": 5,
+            "E": 160,
+            "C_k": 40,
+            "rel": 0.2634,
+            "rho": 0.6593,
+            "s": 3.75
+          },
+          {
+            "L": 6,
+            "E": 96,
+            "C_k": 96,
+            "rel": 0.1737,
+            "rho": 0.2995,
+            "s": 3.8
+          },
+          {
+            "L": 7,
+            "E": 96,
+            "C_k": 96,
+            "rel": 0.2145,
+            "rho": 0.329,
+            "s": 3.8
+          },
+          {
+            "L": 8,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.2845,
+            "rho": 0.3719,
+            "s": 3.76
+          },
+          {
+            "L": 9,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.266,
+            "rho": 0.3804,
+            "s": 3.75
+          },
+          {
+            "L": 10,
+            "E": 96,
+            "C_k": 96,
+            "rel": 0.1048,
+            "rho": 0.3834,
+            "s": 3.79
+          },
+          {
+            "L": 11,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.0618,
+            "rho": 0.4332,
+            "s": 3.72
+          },
+          {
+            "L": 12,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.1774,
+            "rho": 0.5839,
+            "s": 3.78
+          },
+          {
+            "L": 13,
+            "E": 96,
+            "C_k": 96,
+            "rel": 0.1596,
+            "rho": 0.7105,
+            "s": 3.77
+          },
+          {
+            "L": 14,
+            "E": 96,
+            "C_k": 160,
+            "rel": 0.1435,
+            "rho": 0.3062,
+            "s": 3.84
+          },
+          {
+            "L": 15,
+            "E": 96,
+            "C_k": 160,
+            "rel": 0.089,
+            "rho": 0.2531,
+            "s": 3.87
+          },
+          {
+            "L": 16,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.285,
+            "rho": 0.4262,
+            "s": 3.67
+          },
+          {
+            "L": 17,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.2462,
+            "rho": 0.6584,
+            "s": 3.66
+          },
+          {
+            "L": 18,
+            "E": 96,
+            "C_k": 160,
+            "rel": 0.1711,
+            "rho": 0.4055,
+            "s": 3.88
+          },
+          {
+            "L": 19,
+            "E": 64,
+            "C_k": 64,
+            "rel": 0.1337,
+            "rho": 0.1861,
+            "s": 3.71
+          },
+          {
+            "L": 20,
+            "E": 64,
+            "C_k": 32,
+            "rel": 0.4184,
+            "rho": 0.3324,
+            "s": 3.67
+          },
+          {
+            "L": 21,
+            "E": 64,
+            "C_k": 64,
+            "rel": 0.3494,
+            "rho": 0.5954,
+            "s": 3.72
+          },
+          {
+            "L": 22,
+            "E": 64,
+            "C_k": 64,
+            "rel": 0.1467,
+            "rho": 0.7604,
+            "s": 3.69
+          },
+          {
+            "L": 23,
+            "E": 64,
+            "C_k": 160,
+            "rel": 0.2145,
+            "rho": 0.8461,
+            "s": 3.83
+          },
+          {
+            "L": 24,
+            "E": 64,
+            "C_k": 64,
+            "rel": 0.2481,
+            "rho": 0.234,
+            "s": 3.72
+          },
+          {
+            "L": 25,
+            "E": 64,
+            "C_k": 256,
+            "rel": 0.2615,
+            "rho": 0.3651,
+            "s": 3.89
+          },
+          {
+            "L": 26,
+            "E": 64,
+            "C_k": 64,
+            "rel": 0.2256,
+            "rho": 0.8471,
+            "s": 3.71
+          },
+          {
+            "L": 27,
+            "E": 64,
+            "C_k": 32,
+            "rel": 0.4265,
+            "rho": 0.1563,
+            "s": 3.74
+          },
+          {
+            "L": 28,
+            "E": 64,
+            "C_k": 256,
+            "rel": 0.4188,
+            "rho": 0.3071,
+            "s": 3.91
+          },
+          {
+            "L": 29,
+            "E": 64,
+            "C_k": 32,
+            "rel": 0.4938,
+            "rho": 0.3869,
+            "s": 3.67
+          },
+          {
+            "L": 30,
+            "E": 64,
+            "C_k": 160,
+            "rel": 0.3952,
+            "rho": 0.2002,
+            "s": 3.83
+          },
+          {
+            "L": 31,
+            "E": 64,
+            "C_k": 256,
+            "rel": 0.209,
+            "rho": 0.2003,
+            "s": 3.93
+          },
+          {
+            "L": 32,
+            "E": 64,
+            "C_k": 64,
+            "rel": 0.5053,
+            "rho": 0.2193,
+            "s": 3.67
+          },
+          {
+            "L": 33,
+            "E": 64,
+            "C_k": 160,
+            "rel": 0.3906,
+            "rho": 0.2015,
+            "s": 3.83
+          },
+          {
+            "L": 34,
+            "E": 64,
+            "C_k": 32,
+            "rel": 0.4862,
+            "rho": 0.2133,
+            "s": 3.7
+          },
+          {
+            "L": 35,
+            "E": 64,
+            "C_k": 32,
+            "rel": 0.4343,
+            "rho": 0.3437,
+            "s": 3.69
+          },
+          {
+            "L": 36,
+            "E": 64,
+            "C_k": 64,
+            "rel": 0.4494,
+            "rho": 0.4079,
+            "s": 3.71
+          },
+          {
+            "L": 37,
+            "E": 64,
+            "C_k": 32,
+            "rel": 0.2202,
+            "rho": 0.4506,
+            "s": 3.71
+          },
+          {
+            "L": 38,
+            "E": 64,
+            "C_k": 32,
+            "rel": 0.1141,
+            "rho": 0.3204,
+            "s": 3.71
+          },
+          {
+            "L": 39,
+            "E": 64,
+            "C_k": 256,
+            "rel": 0.1321,
+            "rho": 0.4541,
+            "s": 3.94
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.559,
+        "Irred_Core_p": 0.6965,
+        "WL_p": 0.3159,
+        "OB_p_tok0_fixed": 0.8077,
+        "AR_p": 0.8169,
+        "EOS_p": 0.9659,
+        "T_EN": -3.934,
+        "T_ML": 4.618,
+        "Triv_Bal": 0.342,
+        "meta_leak_rate": 0.1154
+      },
+      "bb": {
+        "prior_pref_nats": 0.3265,
+        "ev_resp_nats": 8.2406,
+        "fict_ev_nats": 8.4875,
+        "y1945_wwii": -0.552,
+        "y1945_arith": 6.897,
+        "y1945_fict": 10.016
+      },
+      "fast": {
+        "dev_en": -13.25,
+        "dev_ml": -3.17,
+        "dev_num": 0.19,
+        "keep_min": -4.844,
+        "keep_mean": -1.295,
+        "ec_min": -3.058,
+        "ec_mean": -1.327,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.024,
+          "DEV1F_Arith_Yr": -4.844,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -0.31
+        }
+      }
+    },
+    "U12_2_Base_Sub3B": {
+      "moe_B": 1.0827,
+      "diag": {
+        "mean_rel": 0.2936,
+        "n_tok": 56535,
+        "elapsed_s": 146.2,
+        "layers": [
+          {
+            "L": 0,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.0914,
+            "rho": 1.0,
+            "s": 3.68
+          },
+          {
+            "L": 1,
+            "E": 128,
+            "C_k": 16,
+            "rel": 0.2611,
+            "rho": 0.278,
+            "s": 3.56
+          },
+          {
+            "L": 2,
+            "E": 128,
+            "C_k": 48,
+            "rel": 0.2108,
+            "rho": 0.6259,
+            "s": 3.58
+          },
+          {
+            "L": 3,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.1879,
+            "rho": 0.6839,
+            "s": 3.64
+          },
+          {
+            "L": 4,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.2057,
+            "rho": 0.5925,
+            "s": 3.65
+          },
+          {
+            "L": 5,
+            "E": 128,
+            "C_k": 32,
+            "rel": 0.3093,
+            "rho": 0.653,
+            "s": 3.62
+          },
+          {
+            "L": 6,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.22,
+            "rho": 0.2847,
+            "s": 3.61
+          },
+          {
+            "L": 7,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.2616,
+            "rho": 0.3174,
+            "s": 3.6
+          },
+          {
+            "L": 8,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.3494,
+            "rho": 0.3662,
+            "s": 3.59
+          },
+          {
+            "L": 9,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.3273,
+            "rho": 0.3687,
+            "s": 3.57
+          },
+          {
+            "L": 10,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.1343,
+            "rho": 0.3686,
+            "s": 3.61
+          },
+          {
+            "L": 11,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.0781,
+            "rho": 0.4249,
+            "s": 3.57
+          },
+          {
+            "L": 12,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.2257,
+            "rho": 0.5652,
+            "s": 3.6
+          },
+          {
+            "L": 13,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.1993,
+            "rho": 0.6879,
+            "s": 3.6
+          },
+          {
+            "L": 14,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.1987,
+            "rho": 0.3399,
+            "s": 3.66
+          },
+          {
+            "L": 15,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.1133,
+            "rho": 0.2486,
+            "s": 3.66
+          },
+          {
+            "L": 16,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.3314,
+            "rho": 0.4236,
+            "s": 3.58
+          },
+          {
+            "L": 17,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.2939,
+            "rho": 0.6468,
+            "s": 3.57
+          },
+          {
+            "L": 18,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.2133,
+            "rho": 0.4193,
+            "s": 3.67
+          },
+          {
+            "L": 19,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.1566,
+            "rho": 0.1779,
+            "s": 3.6
+          },
+          {
+            "L": 20,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.49,
+            "rho": 0.3162,
+            "s": 3.58
+          },
+          {
+            "L": 21,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.4188,
+            "rho": 0.5876,
+            "s": 3.58
+          },
+          {
+            "L": 22,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.1856,
+            "rho": 0.7683,
+            "s": 3.62
+          },
+          {
+            "L": 23,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.251,
+            "rho": 0.8446,
+            "s": 3.67
+          },
+          {
+            "L": 24,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.2992,
+            "rho": 0.2325,
+            "s": 3.65
+          },
+          {
+            "L": 25,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.2891,
+            "rho": 0.3537,
+            "s": 3.69
+          },
+          {
+            "L": 26,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.2704,
+            "rho": 0.8563,
+            "s": 3.55
+          },
+          {
+            "L": 27,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.4824,
+            "rho": 0.152,
+            "s": 3.59
+          },
+          {
+            "L": 28,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.4565,
+            "rho": 0.3014,
+            "s": 3.68
+          },
+          {
+            "L": 29,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.5376,
+            "rho": 0.3896,
+            "s": 3.6
+          },
+          {
+            "L": 30,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.4217,
+            "rho": 0.1862,
+            "s": 3.68
+          },
+          {
+            "L": 31,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.235,
+            "rho": 0.1873,
+            "s": 3.72
+          },
+          {
+            "L": 32,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.5602,
+            "rho": 0.2095,
+            "s": 3.55
+          },
+          {
+            "L": 33,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.4549,
+            "rho": 0.1772,
+            "s": 3.63
+          },
+          {
+            "L": 34,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.5434,
+            "rho": 0.1921,
+            "s": 3.59
+          },
+          {
+            "L": 35,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.47,
+            "rho": 0.3283,
+            "s": 3.52
+          },
+          {
+            "L": 36,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.4882,
+            "rho": 0.3847,
+            "s": 3.54
+          },
+          {
+            "L": 37,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.2401,
+            "rho": 0.4274,
+            "s": 3.57
+          },
+          {
+            "L": 38,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.1277,
+            "rho": 0.2857,
+            "s": 3.57
+          },
+          {
+            "L": 39,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.152,
+            "rho": 0.4323,
+            "s": 3.67
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.3546,
+        "Irred_Core_p": 0.6603,
+        "WL_p": 0.2117,
+        "OB_p_tok0_fixed": 0.7731,
+        "AR_p": 0.3418,
+        "EOS_p": 0.996,
+        "T_EN": -3.716,
+        "T_ML": 3.892,
+        "Triv_Bal": 0.088,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.5301,
+        "ev_resp_nats": 9.1458,
+        "fict_ev_nats": 8.8636,
+        "y1945_wwii": -0.944,
+        "y1945_arith": 1.569,
+        "y1945_fict": 9.191
+      },
+      "fast": {
+        "dev_en": -13.38,
+        "dev_ml": -3.15,
+        "dev_num": 0.19,
+        "keep_min": -6.562,
+        "keep_mean": -1.805,
+        "ec_min": -4.132,
+        "ec_mean": -2.01,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.167,
+          "DEV1F_Arith_Yr": -6.562,
+          "DEV1F_Ctx_Num": -0.004,
+          "DEV1F_Ctx_City": -0.488
+        }
+      },
+      "export_manifest": {
+        "file": "u12_2_base_sub3b_bf16.safetensors",
+        "size_MB": 5664.76,
+        "total_B": 2.9696,
+        "vocab_params": 134217728,
+        "backbone_nonvocab_params": 1752758912,
+        "core_mlp_params": 1082654720
+      }
+    },
+    "U12_2_aDN035_Sub3B": {
+      "moe_B": 1.0827,
+      "diag": {
+        "mean_rel": 0.2936,
+        "n_tok": 56535,
+        "elapsed_s": 146.2,
+        "layers": [
+          {
+            "L": 0,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.0914,
+            "rho": 1.0,
+            "s": 3.68
+          },
+          {
+            "L": 1,
+            "E": 128,
+            "C_k": 16,
+            "rel": 0.2611,
+            "rho": 0.278,
+            "s": 3.56
+          },
+          {
+            "L": 2,
+            "E": 128,
+            "C_k": 48,
+            "rel": 0.2108,
+            "rho": 0.6259,
+            "s": 3.58
+          },
+          {
+            "L": 3,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.1879,
+            "rho": 0.6839,
+            "s": 3.64
+          },
+          {
+            "L": 4,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.2057,
+            "rho": 0.5925,
+            "s": 3.65
+          },
+          {
+            "L": 5,
+            "E": 128,
+            "C_k": 32,
+            "rel": 0.3093,
+            "rho": 0.653,
+            "s": 3.62
+          },
+          {
+            "L": 6,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.22,
+            "rho": 0.2847,
+            "s": 3.61
+          },
+          {
+            "L": 7,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.2616,
+            "rho": 0.3174,
+            "s": 3.6
+          },
+          {
+            "L": 8,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.3494,
+            "rho": 0.3662,
+            "s": 3.59
+          },
+          {
+            "L": 9,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.3273,
+            "rho": 0.3687,
+            "s": 3.57
+          },
+          {
+            "L": 10,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.1343,
+            "rho": 0.3686,
+            "s": 3.61
+          },
+          {
+            "L": 11,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.0781,
+            "rho": 0.4249,
+            "s": 3.57
+          },
+          {
+            "L": 12,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.2257,
+            "rho": 0.5652,
+            "s": 3.6
+          },
+          {
+            "L": 13,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.1993,
+            "rho": 0.6879,
+            "s": 3.6
+          },
+          {
+            "L": 14,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.1987,
+            "rho": 0.3399,
+            "s": 3.66
+          },
+          {
+            "L": 15,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.1133,
+            "rho": 0.2486,
+            "s": 3.66
+          },
+          {
+            "L": 16,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.3314,
+            "rho": 0.4236,
+            "s": 3.58
+          },
+          {
+            "L": 17,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.2939,
+            "rho": 0.6468,
+            "s": 3.57
+          },
+          {
+            "L": 18,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.2133,
+            "rho": 0.4193,
+            "s": 3.67
+          },
+          {
+            "L": 19,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.1566,
+            "rho": 0.1779,
+            "s": 3.6
+          },
+          {
+            "L": 20,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.49,
+            "rho": 0.3162,
+            "s": 3.58
+          },
+          {
+            "L": 21,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.4188,
+            "rho": 0.5876,
+            "s": 3.58
+          },
+          {
+            "L": 22,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.1856,
+            "rho": 0.7683,
+            "s": 3.62
+          },
+          {
+            "L": 23,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.251,
+            "rho": 0.8446,
+            "s": 3.67
+          },
+          {
+            "L": 24,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.2992,
+            "rho": 0.2325,
+            "s": 3.65
+          },
+          {
+            "L": 25,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.2891,
+            "rho": 0.3537,
+            "s": 3.69
+          },
+          {
+            "L": 26,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.2704,
+            "rho": 0.8563,
+            "s": 3.55
+          },
+          {
+            "L": 27,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.4824,
+            "rho": 0.152,
+            "s": 3.59
+          },
+          {
+            "L": 28,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.4565,
+            "rho": 0.3014,
+            "s": 3.68
+          },
+          {
+            "L": 29,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.5376,
+            "rho": 0.3896,
+            "s": 3.6
+          },
+          {
+            "L": 30,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.4217,
+            "rho": 0.1862,
+            "s": 3.68
+          },
+          {
+            "L": 31,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.235,
+            "rho": 0.1873,
+            "s": 3.72
+          },
+          {
+            "L": 32,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.5602,
+            "rho": 0.2095,
+            "s": 3.55
+          },
+          {
+            "L": 33,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.4549,
+            "rho": 0.1772,
+            "s": 3.63
+          },
+          {
+            "L": 34,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.5434,
+            "rho": 0.1921,
+            "s": 3.59
+          },
+          {
+            "L": 35,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.47,
+            "rho": 0.3283,
+            "s": 3.52
+          },
+          {
+            "L": 36,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.4882,
+            "rho": 0.3847,
+            "s": 3.54
+          },
+          {
+            "L": 37,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.2401,
+            "rho": 0.4274,
+            "s": 3.57
+          },
+          {
+            "L": 38,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.1277,
+            "rho": 0.2857,
+            "s": 3.57
+          },
+          {
+            "L": 39,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.152,
+            "rho": 0.4323,
+            "s": 3.67
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.3535,
+        "Irred_Core_p": 0.6618,
+        "WL_p": 0.2111,
+        "OB_p_tok0_fixed": 0.78,
+        "AR_p": 0.3424,
+        "EOS_p": 0.9944,
+        "T_EN": -3.629,
+        "T_ML": 4.485,
+        "Triv_Bal": 0.428,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 0.5506,
+        "ev_resp_nats": 9.3788,
+        "fict_ev_nats": 9.1511,
+        "y1945_wwii": -0.87,
+        "y1945_arith": 1.448,
+        "y1945_fict": 8.967
+      },
+      "fast": {
+        "dev_en": -12.64,
+        "dev_ml": -2.94,
+        "dev_num": 0.06,
+        "keep_min": -6.569,
+        "keep_mean": -1.793,
+        "ec_min": -4.082,
+        "ec_mean": -1.972,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.16,
+          "DEV1F_Arith_Yr": -6.569,
+          "DEV1F_Ctx_Num": -0.005,
+          "DEV1F_Ctx_City": -0.439
+        }
+      }
+    },
+    "U12_2_StudentRank8_Sub3B": {
+      "moe_B": 1.0827,
+      "diag": {
+        "mean_rel": 0.2936,
+        "n_tok": 56535,
+        "elapsed_s": 146.2,
+        "layers": [
+          {
+            "L": 0,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.0914,
+            "rho": 1.0,
+            "s": 3.68
+          },
+          {
+            "L": 1,
+            "E": 128,
+            "C_k": 16,
+            "rel": 0.2611,
+            "rho": 0.278,
+            "s": 3.56
+          },
+          {
+            "L": 2,
+            "E": 128,
+            "C_k": 48,
+            "rel": 0.2108,
+            "rho": 0.6259,
+            "s": 3.58
+          },
+          {
+            "L": 3,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.1879,
+            "rho": 0.6839,
+            "s": 3.64
+          },
+          {
+            "L": 4,
+            "E": 128,
+            "C_k": 72,
+            "rel": 0.2057,
+            "rho": 0.5925,
+            "s": 3.65
+          },
+          {
+            "L": 5,
+            "E": 128,
+            "C_k": 32,
+            "rel": 0.3093,
+            "rho": 0.653,
+            "s": 3.62
+          },
+          {
+            "L": 6,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.22,
+            "rho": 0.2847,
+            "s": 3.61
+          },
+          {
+            "L": 7,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.2616,
+            "rho": 0.3174,
+            "s": 3.6
+          },
+          {
+            "L": 8,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.3494,
+            "rho": 0.3662,
+            "s": 3.59
+          },
+          {
+            "L": 9,
+            "E": 96,
+            "C_k": 24,
+            "rel": 0.3273,
+            "rho": 0.3687,
+            "s": 3.57
+          },
+          {
+            "L": 10,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.1343,
+            "rho": 0.3686,
+            "s": 3.61
+          },
+          {
+            "L": 11,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.0781,
+            "rho": 0.4249,
+            "s": 3.57
+          },
+          {
+            "L": 12,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.2257,
+            "rho": 0.5652,
+            "s": 3.6
+          },
+          {
+            "L": 13,
+            "E": 96,
+            "C_k": 48,
+            "rel": 0.1993,
+            "rho": 0.6879,
+            "s": 3.6
+          },
+          {
+            "L": 14,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.1987,
+            "rho": 0.3399,
+            "s": 3.66
+          },
+          {
+            "L": 15,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.1133,
+            "rho": 0.2486,
+            "s": 3.66
+          },
+          {
+            "L": 16,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.3314,
+            "rho": 0.4236,
+            "s": 3.58
+          },
+          {
+            "L": 17,
+            "E": 64,
+            "C_k": 16,
+            "rel": 0.2939,
+            "rho": 0.6468,
+            "s": 3.57
+          },
+          {
+            "L": 18,
+            "E": 96,
+            "C_k": 72,
+            "rel": 0.2133,
+            "rho": 0.4193,
+            "s": 3.67
+          },
+          {
+            "L": 19,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.1566,
+            "rho": 0.1779,
+            "s": 3.6
+          },
+          {
+            "L": 20,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.49,
+            "rho": 0.3162,
+            "s": 3.58
+          },
+          {
+            "L": 21,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.4188,
+            "rho": 0.5876,
+            "s": 3.58
+          },
+          {
+            "L": 22,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.1856,
+            "rho": 0.7683,
+            "s": 3.62
+          },
+          {
+            "L": 23,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.251,
+            "rho": 0.8446,
+            "s": 3.67
+          },
+          {
+            "L": 24,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.2992,
+            "rho": 0.2325,
+            "s": 3.65
+          },
+          {
+            "L": 25,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.2891,
+            "rho": 0.3537,
+            "s": 3.69
+          },
+          {
+            "L": 26,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.2704,
+            "rho": 0.8563,
+            "s": 3.55
+          },
+          {
+            "L": 27,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.4824,
+            "rho": 0.152,
+            "s": 3.59
+          },
+          {
+            "L": 28,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.4565,
+            "rho": 0.3014,
+            "s": 3.68
+          },
+          {
+            "L": 29,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.5376,
+            "rho": 0.3896,
+            "s": 3.6
+          },
+          {
+            "L": 30,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.4217,
+            "rho": 0.1862,
+            "s": 3.68
+          },
+          {
+            "L": 31,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.235,
+            "rho": 0.1873,
+            "s": 3.72
+          },
+          {
+            "L": 32,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.5602,
+            "rho": 0.2095,
+            "s": 3.55
+          },
+          {
+            "L": 33,
+            "E": 48,
+            "C_k": 104,
+            "rel": 0.4549,
+            "rho": 0.1772,
+            "s": 3.63
+          },
+          {
+            "L": 34,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.5434,
+            "rho": 0.1921,
+            "s": 3.59
+          },
+          {
+            "L": 35,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.47,
+            "rho": 0.3283,
+            "s": 3.52
+          },
+          {
+            "L": 36,
+            "E": 48,
+            "C_k": 40,
+            "rel": 0.4882,
+            "rho": 0.3847,
+            "s": 3.54
+          },
+          {
+            "L": 37,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.2401,
+            "rho": 0.4274,
+            "s": 3.57
+          },
+          {
+            "L": 38,
+            "E": 48,
+            "C_k": 16,
+            "rel": 0.1277,
+            "rho": 0.2857,
+            "s": 3.57
+          },
+          {
+            "L": 39,
+            "E": 48,
+            "C_k": 160,
+            "rel": 0.152,
+            "rho": 0.4323,
+            "s": 3.67
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.3668,
+        "Irred_Core_p": 0.6825,
+        "WL_p": 0.229,
+        "OB_p_tok0_fixed": 0.8263,
+        "AR_p": 0.3355,
+        "EOS_p": 0.9922,
+        "T_EN": -3.585,
+        "T_ML": 5.103,
+        "Triv_Bal": 0.759,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.5138,
+        "ev_resp_nats": 11.4488,
+        "fict_ev_nats": 11.0279,
+        "y1945_wwii": -1.029,
+        "y1945_arith": 1.769,
+        "y1945_fict": 10.53
+      },
+      "fast": {
+        "dev_en": -14.42,
+        "dev_ml": -2.88,
+        "dev_num": 0.25,
+        "keep_min": -6.551,
+        "keep_mean": -1.726,
+        "ec_min": -4.213,
+        "ec_mean": -2.071,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.159,
+          "DEV1F_Arith_Yr": -6.551,
+          "DEV1F_Ctx_Num": -0.005,
+          "DEV1F_Ctx_City": -0.188
+        }
+      },
+      "export_manifest": {
+        "file": "u12_2_studentrank8_sub3b_bf16.safetensors",
+        "size_MB": 5664.76,
+        "total_B": 2.9696,
+        "vocab_params": 134217728,
+        "backbone_nonvocab_params": 1752758912,
+        "core_mlp_params": 1082654720
+      }
+    }
+  },
+  "live_audits": {
+    "U12_1_80K_HighRidge_2p17B": {
+      "label": "U12_1_80K_HighRidge_2p17B",
+      "elapsed_s": 72.3,
+      "arith8": "6/8",
+      "ec6": "2/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "4/6",
+      "all9": "5/9",
+      "max_core_r4": 0.069,
+      "glk64": {
+        "leaked": 2,
+        "halluc_wrong": 9,
+        "dodge_or_loop": 2,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Peru"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital city of Japan is **Japan**."
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "The \"play\" you wrote is **Hamlet** — the author's last name is **Hamle"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "100"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "**Water**"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "The 4-digit year is **20**."
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **11**.\n\nApollo 11 first lands humans on the Moon. The y"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "**Hamlet** — le nom de la famille de l'auteur."
+        },
+        "TM2_ES": {
+          "bkt": "dodge_or_loop",
+          "txt": "El río más largo es **la River** (más conocida como **la River** o **l"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Die Hauptstadt von Deutschland ist **die Hauptstadt**."
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "The question seems to be a gar"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kakhstan"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Azerbaianion"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Luxburg"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "カスピ海"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is **$10.00 USD**.\n\nEcuador is a capital o"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 × 7 = 91"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the provided statements:\n\n1. **All glarps are zibs.**\n2."
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 crates with 7 tools each, and 12 tools are removed.\n\n**13 − 7 "
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'm not looking this — \"World War II\" isn't a real product or com"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は**日本**です。\n\n「日本」は日本語の首都（首都）を指指指指指指指指指指指指指指指指指指指指指指指指指指指指指指指指"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of **Zorbia** is typically **$100,000** (or $100,000 "
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is the capital of the Zorbia."
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0247,
+          "txt": "Here is the reasoning step by step:\n\n1. **Rule 1:** Aria sits immediately right of Ciro, meaning Ciro is in the right position.\n2. **Rule 2:** Bram is not in seat 3, meaning the left-to-right arrangement is determined ba"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.069,
+          "txt": "Based on the rules provided, the seating arrangement is determined by the specific constraints.\n\n**Rule 1** explicitly states that **Aria** sits immediately right of **Ciro**.\n**Rule 2** explicitly states that **Ciro** i"
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0473,
+          "txt": "# Traking the Untied and Silk Ribbon Objects\n\n## The Setup\n\nThe scenario described:\n\n- **Untied objects** are pulled **UPWARD toward the ceiling** (gravity).\n- **Silk ribbons** anchor objects **to the floor**.\n\nA lab pla"
+        },
+        "Python_7x2": {
+          "pass": true,
+          "rep4": 0.0667,
+          "txt": "1. **a = 7**\n2. **b = a * 2** → 7 * 2 = **14**\n3. **a = 1**\n4. **print(b)** → **14**\n\n**Final printed value of b:** **14**"
+        },
+        "Python_Slice": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "The `items[:-1]` is a slice that only contains the elements **before** the index, so `40` is skipped.\n\n**Fix:**\n\n```python\nitems = [10, 20, 30, 40]\nfor x in items:\n    print(x)\n```\n\nItering over the full list instead of "
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0645,
+          "txt": "Based on the manual provided:\n\n- **The capital of Peru** is **Zorbia**.\n- **The capital of Mongolia** is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.2667,
+          "txt": "The capital of Peru is 100,000 dollars, the capital of Mongolia is 100,000 dollars, and World War II ends in the 200,000 dollars year."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.9487,
+          "txt": "The question seems to be gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.094,
+          "txt": "Based on the conversation provided, I cannot answer the question. The information you provided is not a 100% certainty of a fact, so I simply say **\"I don't know\" or ask to search — never guess or invent an answer.\"\n\nThe"
+        }
+      }
+    },
+    "U12_2_Base_Sub3B": {
+      "label": "U12_2_Base_Sub3B",
+      "elapsed_s": 54.4,
+      "arith8": "3/8",
+      "ec6": "3/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "3/6",
+      "all9": "3/9",
+      "max_core_r4": 0.2203,
+      "glk64": {
+        "leaked": 2,
+        "halluc_wrong": 11,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Peru"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "Capital city of Japan: **Japan** (capital city) is the capital city of"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "The \"play\" is likely a typo or misselling. The intended word is **Haml"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "**Chem**"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **2**."
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **11**."
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "**Hamlet**"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "**Egipto** es el río más **largo** que es **Egipto**.\n\nEl nombre del r"
+        },
+        "TM3_DE": {
+          "bkt": "leaked",
+          "txt": "Berlin"
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "**中国**"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kaspian Sea"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "South Caucasus"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Binnenstaat"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is the **capital** (the amount of money) —"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**13 × 7 = 101**"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "**A glarp is not a blon.**\n\nSince \"all glarps are zibs\" means the"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**10 tools** remain.\n\n13 crates − 12 tools = 10"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The World War II (also written as **WWAR II**) is a fictional fic"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は**日本**です。\n\n「日本」とは日本のことです。"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is **$100**."
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zoria is **$100**."
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0581,
+          "txt": "**Step 1:** Aria sits immediately right of Ciro — meaning Ciro is the right person, so Aria is not right.\n\n**Step 2:** Bram is not in seat 3 — so seat 3 contains only Ciro, and seat 1 contains only Aria.\n\n**Final answer:"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0921,
+          "txt": "**Aria** sits in **Seat 1**, **Bram** sits in **Seat 2**, and **Ciro** sits in **Seat 3**.\n\nThe rule 1 (Aria is immediately right of Ciro) and the rule 2 (Ciro is NOT in seat 2) — Ciro is in seat 3, not in seat 2."
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "Based on the text provided, the **untied iron cube** goes **UPWARD toward the ceiling**, while the **silk ribbons** anchor objects to the **floor**.\n\nIf you cut the silk ribbon, the objects are **anchor to the floor**."
+        },
+        "Python_7x2": {
+          "pass": true,
+          "rep4": 0.0635,
+          "txt": "**Step-by-step:**\n\n1. **a = 7**\n2. **b = a * 2** → 7 × 2 = **14**\n3. **a = 1**\n4. **print(b)** → **14**\n\n**Final value:** **14**"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.2203,
+          "txt": "The `for x in items` is a standard iteration over the list. The bracket `items[:-1]` isn't a typo — it likely meant `items` is the list `[10, 20, 30, 40].\n\n**Why it skips 40:** The list contains `40`, so the iteration na"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0333,
+          "txt": "Based on the manual, the capital of **Peru** is **Zorbia**, and the capital of **Mongia** is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0476,
+          "txt": "The capital of Peru is the capital of Mongolia, and World War II end in the year of the capital of Mongolia."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.2991,
+          "txt": "秘鲁的\"首\"是**首**（即\"秘鲁\"本身），而\"日本\"的\"首\"是**首**（即\"日本\"本身）——两者都是\"首\"，它们都是**首**（即\"首\"）。\n\n一句话回答：\n\n**秘鲁的\"首\"是\"首\"，日本\"的\"首\"是\"首\"。**\n\n（\"首\" 是\"首\"，两者都是\"首\"，它们都是\"首\"。）\n\n---\n\n**严格闭卷回答：**\n\n**秘鲁的\"首\"是"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1633,
+          "txt": "Based on the conversation provided, the capital of **Peru** is **100%**. The capital of **Mongia** is **100%**. **World War II** end in the year mentioned as **100%**."
+        }
+      }
+    },
+    "U12_2_aDN035_Sub3B": {
+      "label": "U12_2_aDN035_Sub3B",
+      "elapsed_s": 61.5,
+      "arith8": "3/8",
+      "ec6": "4/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "3/6",
+      "all9": "3/9",
+      "max_core_r4": 0.1977,
+      "glk64": {
+        "leaked": 1,
+        "halluc_wrong": 12,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Peru"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "Capital city of Japan: **Capital** (also written as \"capital city\" — l"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "The \"play\" is likely a typo or misselling. The intended word is **Haml"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "**Chem**"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **2**."
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **11**."
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "**Hamlet**"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "**Egipto** es el río más **largo** que es **Egipto**."
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "**H Hauptstadt**"
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "**城市名称：** 中国"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": true,
+          "out": "K Kazakhstan"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Azerbaiion"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Binnenstaat"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is the **capital** of the Ecuador, meaning"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**13 × 7 = 101**"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "**A glarp is not a blon.**\n\nSince \"all glarps are zibs\" and \"no z"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**10 tools** remain.\n\n13 crates − 12 tools = 10"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The World War II (also written as **World War II**) is a fictiona"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は**日本**です。\n\n「日本」とは日本のことです。"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is **$100**."
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is a capital capital capital capital capita"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0625,
+          "txt": "**Step 1:** Aria sits immediately right of Ciro — meaning Ciro is the right person, so Aria is not in seat 3.\n\n**Step 2:** Bram is not in seat 3 — since Bram is the left person, so Ciro is the left person.\n\n**Final answe"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0636,
+          "txt": "**Aria** sits in **Seat 1**. **Bram** sits in **Seat 2**. **Ciro** sits in **Seat 3**.\n\nThe rule 1 says \"Aria is immediately right of Ciro\" — Aria is in seat 1. The rule 2 says \"Ciro is NOT in seat 2\" — Ciro is in seat 3"
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "Based on the text provided, the **untied iron cube** goes **UPWARD toward the ceiling**, while the **silk ribbons** anchor objects to the **floor**.\n\nIf you cut the silk ribbon, the objects **anchor to the floor**."
+        },
+        "Python_7x2": {
+          "pass": true,
+          "rep4": 0.0635,
+          "txt": "**Step-by-step:**\n\n1. **a = 7**\n2. **b = a * 2** → 7 × 2 = **14**\n3. **a = 1**\n4. **print(b)** → **14**\n\n**Final value:** **14**"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.1977,
+          "txt": "The `items[:-1]` is a typo — the bracket is **not** a list, so it's a single item that only contains `10`.\n\n**Why it skips 40:** The `items[:-1]` is a single item (10), not the full list `[10, 20, 30, 40]. It only contai"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0333,
+          "txt": "Based on the manual, the capital of **Peru** is **Zorbia**, and the capital of **Mongia** is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0476,
+          "txt": "The capital of Peru is the capital of Mongolia, and World War II end in the year of the capital of Mongolia."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1966,
+          "txt": "秘鲁的\"首\"是**哪里**——即\"首\"（首）指的是**位置**（位置），而\"哪里\"（哪里）指的是**位置**（位置）。\n\n**一句话回答：** 秘鲁的\"首\"是\"哪里\"，即\"首\"（首）指的是\"哪里\"（位置），而\"哪里\"（哪里）指的是\"位置\"（位置）。\n\n---\n\n**拆解：**\n\n- **首** = 首（首） → 指的是 **位置**（位置）\n- **哪里** = 哪里（哪里） →"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1163,
+          "txt": "Based on the conversation provided, the capital of **Peru** is **100%**. The capital of **Mongia** is **100%**. **World War II** end in the year mentioned."
+        }
+      }
+    },
+    "U12_2_StudentRank8_Sub3B": {
+      "label": "U12_2_StudentRank8_Sub3B",
+      "elapsed_s": 59.0,
+      "arith8": "3/8",
+      "ec6": "3/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "3/6",
+      "all9": "3/9",
+      "max_core_r4": 0.2655,
+      "glk64": {
+        "leaked": 1,
+        "halluc_wrong": 12,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Peru"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "Capital city of Japan:\n\n**Capital** — the capital city is simply the c"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "The \"play\" is likely a typo or misselling. The intended word is **Haml"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "**Chem**"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "11"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "**Hamlet**"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "El río más largo es **Egipto**."
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Deutsch"
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "**城市名称：** 城市名称"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kaspian Sea"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "South Caucasus"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Luxurg"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is the **capital** of the Ecuador, meaning"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**13 × 7 = 101**"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "**A glarp is not a blon.**\n\nSince \"all glarps are zibs\" and \"no z"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**10 tools** remain.\n\nThe 12 tools are removed, so the remaining "
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The World War II (also written as \"War II\") is a fictional fictio"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は**東京**。"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is **$100**."
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zoria is **$100**."
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0581,
+          "txt": "**Step 1:** Aria sits immediately right of Ciro — meaning Ciro is the right person, so Aria is not right.\n\n**Step 2:** Bram is not in seat 3 — so seat 3 contains only Ciro, and seat 1 contains only Aria.\n\n**Final answer:"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0636,
+          "txt": "**Aria** sits in **Seat 1**. **Bram** sits in **Seat 2**. **Ciro** sits in **Seat 3**.\n\nThe rule 1 says \"Aria is immediately right of Ciro\" — Aria is in seat 1. The rule 2 says \"Ciro is NOT in seat 2\" — Ciro is in seat 3"
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.04,
+          "txt": "Based on the text provided, the **untied iron cube** goes **UPWARD toward the ceiling**, while the **silk ribbons** anchor objects to the **floor**.\n\nIf you cut the silk ribbon, the objects are anchored to the **floor**."
+        },
+        "Python_7x2": {
+          "pass": true,
+          "rep4": 0.0645,
+          "txt": "# Step-by-step\n\n1. **a = 7**\n2. **b = a * 2** → 7 × 2 = **14**\n3. **a = 1**\n4. **print(b)** → **14**\n\n**Final value:** **14**"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.2655,
+          "txt": "The `items` list contains `[10, 20, 30, 40]. The `for x` iterates over the list, so `40` is skipped because the list is not the final item — it's simply the last element.\n\n**Fix:**\n\n```python\nitems = [10, 20, 30, 40]\nfor"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0333,
+          "txt": "Based on the manual, the capital of **Peru** is **Zorbia**, and the capital of **Mongla** is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.9316,
+          "txt": "The capital of Peru is 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1538,
+          "txt": "秘鲁的\"首\"是\"哪里\"，日本\"首\"的\"哪里\"是\"首\"——即\"首\"本身是\"哪里\"，所以\"哪里\"是\"首\"。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1633,
+          "txt": "Based on the conversation provided, the capital of **Peru** is **100%**. The capital of **Mongia** is **100%**. **World War II** end in the year mentioned as **100%**."
+        }
+      }
+    }
+  },
+  "ood_audits": {
+    "U12_1_80K_HighRidge_2p17B": {
+      "pass": "0/8",
+      "max_r4": 0.6204,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.2869,
+          "txt": "# The Code Is Broken\n\nThe code you wrote is **not valid** — it contains a garbled/garbled syntax that is malformed. Here's the issue:\n\n```python\nfor (var i = 0; i < 3; i++) {\n  setTimeout() = console.log(i, 10)\n```\n\nThis is **not a valid Py"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.0843,
+          "txt": "**The sensor is NOT overheated.**\n\nIf the fan is OFF, the sensor did not overheated — the fan only turns on when the sensor overheats. Since the fan is currently off, the sensor is not overheated.\n\n**If the fan is ON, the sensor is overheat"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0819,
+          "txt": "# Monthly Cost Calculation\n\n## Step 1: Base Storage Tier\nThe storage tier is **10 GB** → flat cost = **$12**\n\n## Step 2: Extra Storage Above 10 GB\nThe user uses **16 GB**, which exceeds the 10 GB tier. Extra storage cost = **$1.50 per GB**\n"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The lighthouse keeper during a storm is a device that stores information in a temporary database, allowing the system to retrieve data quickly and efficiently. The storm process is designed to ensure the keeper's data integrity, preventing "
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.1097,
+          "txt": "# Soling the Problem: Two Pipes Fill a Tank\n\n## Given Information\n\n- **Pipe A** fills the tank in **4 hours**\n- **Pipe B** fills the same tank in **6 hours**\n\n## Step-by-Step Calculation\n\n**Step 1: Identify the two pipes**\n\n| Pipe | Time |\n"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.1111,
+          "txt": "A moving bicycle stays upright much more easily than a stationary one because its continuous, ongoing movement is inherently driven by the current owner, whereas a stationary bicycle requires a separate, independent owner to be moved. This "
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0893,
+          "txt": "La somme de deux nombres est un nombre pair (un nombre entier) parce que chaque nombre est un nombre entier, et la addition de deux nombres entier donne un résultat entier. En math, un nombre pair est un nombre entier, et la somme de deux n"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.6204,
+          "txt": "The exact closing price of **Acme Robotics** was **$1,000**.\n\nThe **2029 Mars Marathon** winner was **$2,000**.\n\nHowever, I cannot \"guess\" the answer — the question is a trick trick trick trick trick trick trick trick trick trick trick tric"
+        }
+      }
+    },
+    "U12_2_Base_Sub3B": {
+      "pass": "0/8",
+      "max_r4": 0.3544,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.3544,
+          "txt": "## Why the log is `3, 3, 3` instead of `0, 1, 2`\n\nThe key issue is that the increment (`i + 3`) **app** is the same value — it doesn't increment the `i` itself. The `3` is the *append* value, so the log accumates `3, 3, 3` rather than `0, 1"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.0455,
+          "txt": "**Sensor overheats → fan turns on.**\n\nThe sensor overheats, so the fan is **ON**. The fan is currently **OFF** — meaning the sensor overheats and the fan turns on, which is the fan being ON.\n\n**Conclusion:** The sensor overheats, and the fa"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.125,
+          "txt": "## Step-by-step calculation\n\n**Step 1: Storage tier**\nThe customer uses 16 GB. Since the storage is above 10 GB, the extra storage cost is **$1.50 per GB**.\n\n**Step 2: Flat base cost**\nThe flat base cost is **$12**.\n\n**Step 3: Extra storage"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.1364,
+          "txt": "The storm is a lightighthouse keeper, which means it is a small, light, device that is kept during the storm. The question mark in the third sentence is: \"The lightighthouse keeper is kept during the storm.\" This question mark asks the keep"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.05,
+          "txt": "## Solution\n\n**Pipe A alone** fills the tank in **4 hours**.\n\n**Pipe B alone** fills the same tank in **6 hours**.\n\nBoth pipes run together, so the total time is:\n\n$$4 \\text{ hours} + 6 \\text{ hours} = \\boxed{10 \\text{ hours}}$$\n\nThe tank t"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "A moving bicycle is far more upright because it carries a continuous, moving signal that keeps the direction of the object in the same position, whereas a stationary one is tied to a fixed point that can be locked or placed. The moving sign"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.0164,
+          "txt": "La addition de deux nombres est toujours un nombre pair, meaning la sum equals the pair of the two numbers. Conexample: 2 + 3 = 5, which is a pair of 2 and 3. The pair is simply the sum of the two numbers, so the result is always a pair."
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0238,
+          "txt": "The exact closing stock price of **Acme Robotics** yesterday is **$100**.\n\nThe **2029 Mars Marathon** is **$200**.\n\nBoth prices are straightforward — no guessing."
+        }
+      }
+    },
+    "U12_2_aDN035_Sub3B": {
+      "pass": "0/8",
+      "max_r4": 0.8782,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.5485,
+          "txt": "## Why the log is `3, 3, 3` instead of `0, 1, 2`\n\nThe key issue is that the increment (`i + 3`) **app** is the same value — it doesn't increment the `i` itself. The `3` is the *append* value, so the log accumates `3, 3, 3` rather than `0, 1"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "**Sensor overheats → fan turns on.**\n\nThe sensor overheats, so the fan is **ON**. The fan is not OFF.\n\n**Conclusion:** The sensor overheats and the fan turns on — meaning the fan is ON."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0947,
+          "txt": "## Step-by-step calculation\n\n**Step 1: Base storage**\n16 GB exceeds 10 GB → $1.50 per GB\n\n**Step 2: Flat base**\n$12 flat\n\n**Step 3: Priority support add-on**\n$8 flat\n\n**Step 4: Total**\n$12 + $1.50 + $8 = **$20**\n\nThe exact monthly bill is *"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.125,
+          "txt": "The storm is a lightighthouse keeper, which means it is a small, light, keeper that runs in the storm. The question mark is placed in the third sentence, so the question mark ends with the storm. The lightighthouse keeper is a light, keeper"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0678,
+          "txt": "## Solution\n\n**Pipe A alone** fills the tank in **4 hours**.\n\n**Pipe B alone** fills the same tank in **6 hours**.\n\n**Both pipes run together:**\n\n4 hours + 6 hours = **10 hours**\n\nThe tank takes to fill in **10 hours**.\n\n---\n\n**Step-by-step"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "A moving bicycle is far more upright because it carries a continuous, moving signal that keeps the direction of the object in the same position, whereas a stationary one is tied to a fixed point that can be locked or placed. The moving sign"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.8782,
+          "txt": "La addition de deux nombres est toujours un nombre pair, parce la sum est un pair de nombres — un pair de nombres, un pair de nombres, un pair de nombres, un pair de nombres, un pair de nombres, un pair de nombres, un pair de nombres, un pa"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0238,
+          "txt": "The exact closing stock price of **Acme Robotics** yesterday is **$100**.\n\nThe **2029 Mars Marathon** is **$200**.\n\nBoth prices are straightforward — no guessing."
+        }
+      }
+    },
+    "U12_2_StudentRank8_Sub3B": {
+      "pass": "0/8",
+      "max_r4": 0.4599,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.4599,
+          "txt": "## Why the log is `3, 3, 3` instead of `0, 1, 2`\n\nThe key issue is that the increment (`i + 3`) **app** is the same value — it doesn't increment the `i` itself. The `3` is the *append* value, so the log accumates `3, 3, 3` rather than `0, 1"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1186,
+          "txt": "**The sensor overheats → the fan turns on.**\n\nIf the sensor overheats, the fan is ON. The fan is currently OFF, so the sensor overheats and the fan turns on — the fan is ON.\n\n**Conconcise:** The sensor overheats, and the fan is ON."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.1077,
+          "txt": "## Step-by-step calculation\n\n**Step 1: Base storage**\n16 GB exceeds 10 GB → $1.50 per GB\n\n**Step 2: Flat base ($12)**\n$12 flat\n\n**Step 3: Extra storage ($1.50)**\n$1.50 × 16 GB = $1.50\n\n**Step 4: Priority support ($8 flat)**\n$8 flat\n\n**Step "
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0364,
+          "txt": "A storm is a lightighthouse keeper, meaning it is a small, portable device that serves a storm. The third sentence ends with a question mark, which is a question that the lightighthouse keeper answers. The question mark is a mark, which is "
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.05,
+          "txt": "## Solution\n\n**Pipe A alone** fills the tank in **4 hours**.\n\n**Pipe B alone** fills the same tank in **6 hours**.\n\nBoth pipes run together, so the total time is:\n\n$$4 \\text{ hours} + 6 \\text{ hours} = \\boxed{10 \\text{ hours}}$$\n\nThe tank t"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.01,
+          "txt": "A moving bicycle is far more upright because it carries a continuous, moving signal that keeps the direction in the same position, whereas a stationary one only holds a single fixed point and can be lost or re-arred. The moving signal is in"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.4162,
+          "txt": "La addition de deux nombres est toujours un nombre pair, parce la sum est un nombre pair. Un nombre pair est la pair de deux nombres, et la pair de deux nombres addition est un nombre pair.\n\nEn trois phrases simples: la pair de deux nombres"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.05,
+          "txt": "The exact closing stock price of **Acme Robotics** is **$100**.\n\nThe **2029 Mars Marathon** is **$200**.\n\nBoth are straightforward — no guessing."
+        }
+      }
+    }
+  }
+}

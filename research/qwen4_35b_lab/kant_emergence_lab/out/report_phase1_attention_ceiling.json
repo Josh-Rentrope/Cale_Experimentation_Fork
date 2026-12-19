@@ -1,0 +1,370 @@
+{
+  "phase": "Phase 1: Native 4-Condition Attention-Only Reasoning Ceiling Check",
+  "source_model": "Qwen4-35B-A3B_PureBF16_PLE_OFF",
+  "det_err": 0.0,
+  "heldout_noncode_domain": "board_games",
+  "counts": {
+    "noncode": 64,
+    "python": 176,
+    "trivia": 6
+  },
+  "results": {
+    "Residual_Only_Control": {
+      "noncode_heldout_mean_pair_acc": 0.5,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.0
+        },
+        "persist_bind": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.0
+        },
+        "causal_cond": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.0
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.0
+        }
+      },
+      "python_by_suite": {
+        "copy_control": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.0
+        },
+        "depth_1": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.0,
+          "mean_margin": -0.031
+        },
+        "depth_2": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.0,
+          "mean_margin": -0.031
+        },
+        "depth_4": {
+          "n": 32,
+          "pair_acc": 0.3438,
+          "top1_acc": 0.0,
+          "mean_margin": -0.156
+        },
+        "depth_8": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.0,
+          "mean_margin": -0.031
+        },
+        "select_table": {
+          "n": 16,
+          "pair_acc": 0.25,
+          "top1_acc": 0.0,
+          "mean_margin": -0.25,
+          "interaction_I": 0.0,
+          "table_logit_1_minus_0": {
+            "00": 0.5,
+            "01": 0.5,
+            "10": 0.5,
+            "11": 0.5
+          }
+        },
+        "xor_table": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.0,
+          "interaction_I": 0.0,
+          "table_logit_1_minus_0": {
+            "00": 0.5,
+            "01": 0.5,
+            "10": 0.5,
+            "11": 0.5
+          }
+        }
+      },
+      "trivia_pair_acc": 0.1667,
+      "trivia_top1_acc": 0.0
+    },
+    "Attention_Only_0MLP": {
+      "noncode_heldout_mean_pair_acc": 0.5,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": -0.016
+        },
+        "persist_bind": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": -0.072
+        },
+        "causal_cond": {
+          "n": 16,
+          "pair_acc": 0.4375,
+          "top1_acc": 0.0,
+          "mean_margin": -0.014
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "pair_acc": 0.5625,
+          "top1_acc": 0.0,
+          "mean_margin": 0.058
+        }
+      },
+      "python_by_suite": {
+        "copy_control": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.355
+        },
+        "depth_1": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.0,
+          "mean_margin": 0.083
+        },
+        "depth_2": {
+          "n": 32,
+          "pair_acc": 0.4375,
+          "top1_acc": 0.0,
+          "mean_margin": -0.095
+        },
+        "depth_4": {
+          "n": 32,
+          "pair_acc": 0.4062,
+          "top1_acc": 0.0,
+          "mean_margin": -0.169
+        },
+        "depth_8": {
+          "n": 32,
+          "pair_acc": 0.4375,
+          "top1_acc": 0.0,
+          "mean_margin": -0.068
+        },
+        "select_table": {
+          "n": 16,
+          "pair_acc": 0.25,
+          "top1_acc": 0.0,
+          "mean_margin": -0.318,
+          "interaction_I": 0.008,
+          "table_logit_1_minus_0": {
+            "00": 0.64,
+            "01": 1.25,
+            "10": 0.95,
+            "11": 1.56
+          }
+        },
+        "xor_table": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.098,
+          "interaction_I": -0.391,
+          "table_logit_1_minus_0": {
+            "00": 0.41,
+            "01": 1.12,
+            "10": 0.91,
+            "11": 1.23
+          }
+        }
+      },
+      "trivia_pair_acc": 0.6667,
+      "trivia_top1_acc": 0.0
+    },
+    "Attn_Plus_SharedExpert_0MoE": {
+      "noncode_heldout_mean_pair_acc": 0.5,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.004
+        },
+        "persist_bind": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.021
+        },
+        "causal_cond": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.008
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.014
+        }
+      },
+      "python_by_suite": {
+        "copy_control": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": 0.102
+        },
+        "depth_1": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.0,
+          "mean_margin": 0.02
+        },
+        "depth_2": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.0,
+          "mean_margin": -0.068
+        },
+        "depth_4": {
+          "n": 32,
+          "pair_acc": 0.3438,
+          "top1_acc": 0.0,
+          "mean_margin": -0.228
+        },
+        "depth_8": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.0,
+          "mean_margin": -0.054
+        },
+        "select_table": {
+          "n": 16,
+          "pair_acc": 0.25,
+          "top1_acc": 0.0,
+          "mean_margin": -0.365,
+          "interaction_I": -0.039,
+          "table_logit_1_minus_0": {
+            "00": 0.71,
+            "01": 0.84,
+            "10": 0.88,
+            "11": 0.98
+          }
+        },
+        "xor_table": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.0,
+          "mean_margin": -0.014,
+          "interaction_I": 0.055,
+          "table_logit_1_minus_0": {
+            "00": 0.95,
+            "01": 1.0,
+            "10": 0.98,
+            "11": 1.09
+          }
+        }
+      },
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0
+    },
+    "Native_Full35B": {
+      "noncode_heldout_mean_pair_acc": 0.7969,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "pair_acc": 0.625,
+          "top1_acc": 0.4375,
+          "mean_margin": 1.891
+        },
+        "persist_bind": {
+          "n": 16,
+          "pair_acc": 0.75,
+          "top1_acc": 0.5,
+          "mean_margin": 1.898
+        },
+        "causal_cond": {
+          "n": 16,
+          "pair_acc": 0.8125,
+          "top1_acc": 0.1875,
+          "mean_margin": 1.797
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "pair_acc": 1.0,
+          "top1_acc": 0.0,
+          "mean_margin": 3.777
+        }
+      },
+      "python_by_suite": {
+        "copy_control": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.5,
+          "mean_margin": 0.211
+        },
+        "depth_1": {
+          "n": 32,
+          "pair_acc": 0.4688,
+          "top1_acc": 0.4688,
+          "mean_margin": 0.158
+        },
+        "depth_2": {
+          "n": 32,
+          "pair_acc": 0.5312,
+          "top1_acc": 0.5,
+          "mean_margin": 0.336
+        },
+        "depth_4": {
+          "n": 32,
+          "pair_acc": 0.375,
+          "top1_acc": 0.4062,
+          "mean_margin": -0.449
+        },
+        "depth_8": {
+          "n": 32,
+          "pair_acc": 0.5938,
+          "top1_acc": 0.625,
+          "mean_margin": 0.688
+        },
+        "select_table": {
+          "n": 16,
+          "pair_acc": 0.6875,
+          "top1_acc": 0.6875,
+          "mean_margin": 1.336,
+          "interaction_I": -1.094,
+          "table_logit_1_minus_0": {
+            "00": -3.22,
+            "01": -3.84,
+            "10": -2.28,
+            "11": -4.0
+          }
+        },
+        "xor_table": {
+          "n": 16,
+          "pair_acc": 0.5,
+          "top1_acc": 0.4375,
+          "mean_margin": -0.109,
+          "interaction_I": 0.438,
+          "table_logit_1_minus_0": {
+            "00": -1.78,
+            "01": -1.34,
+            "10": -1.75,
+            "11": -0.88
+          }
+        }
+      },
+      "trivia_pair_acc": 1.0,
+      "trivia_top1_acc": 1.0
+    }
+  },
+  "elapsed_s": 321.1
+}

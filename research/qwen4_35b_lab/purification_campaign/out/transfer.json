@@ -1,0 +1,87 @@
+{
+  "L00-03_r64": {
+    "source_energy": 0.73052,
+    "other_domains": 0.08875,
+    "relabeled_other_domains": 0.07263,
+    "random_expectation": 0.03125,
+    "actual_rank": 64.0
+  },
+  "L04-13_r64": {
+    "source_energy": 0.65721,
+    "other_domains": 0.08058,
+    "relabeled_other_domains": 0.06995,
+    "random_expectation": 0.03125,
+    "actual_rank": 64.0
+  },
+  "L14-25_r64": {
+    "source_energy": 0.64484,
+    "other_domains": 0.07038,
+    "relabeled_other_domains": 0.0621,
+    "random_expectation": 0.03125,
+    "actual_rank": 64.0
+  },
+  "L26-39_r64": {
+    "source_energy": 0.64936,
+    "other_domains": 0.05659,
+    "relabeled_other_domains": 0.04819,
+    "random_expectation": 0.03125,
+    "actual_rank": 64.0
+  },
+  "L00-03_r128": {
+    "source_energy": 0.90002,
+    "other_domains": 0.13468,
+    "relabeled_other_domains": 0.11456,
+    "random_expectation": 0.0625,
+    "actual_rank": 128.0
+  },
+  "L04-13_r128": {
+    "source_energy": 0.86162,
+    "other_domains": 0.125,
+    "relabeled_other_domains": 0.10973,
+    "random_expectation": 0.0625,
+    "actual_rank": 128.0
+  },
+  "L14-25_r128": {
+    "source_energy": 0.84648,
+    "other_domains": 0.11063,
+    "relabeled_other_domains": 0.10008,
+    "random_expectation": 0.0625,
+    "actual_rank": 128.0
+  },
+  "L26-39_r128": {
+    "source_energy": 0.84724,
+    "other_domains": 0.09303,
+    "relabeled_other_domains": 0.08314,
+    "random_expectation": 0.0625,
+    "actual_rank": 128.0
+  },
+  "L00-03_r256": {
+    "source_energy": 0.99988,
+    "other_domains": 0.20709,
+    "relabeled_other_domains": 0.18524,
+    "random_expectation": 0.125,
+    "actual_rank": 256.0
+  },
+  "L04-13_r256": {
+    "source_energy": 0.99879,
+    "other_domains": 0.19886,
+    "relabeled_other_domains": 0.18129,
+    "random_expectation": 0.125,
+    "actual_rank": 256.0
+  },
+  "L14-25_r256": {
+    "source_energy": 0.99901,
+    "other_domains": 0.18044,
+    "relabeled_other_domains": 0.16989,
+    "random_expectation": 0.125,
+    "actual_rank": 256.0
+  },
+  "L26-39_r256": {
+    "source_energy": 0.99893,
+    "other_domains": 0.15949,
+    "relabeled_other_domains": 0.14788,
+    "random_expectation": 0.125,
+    "actual_rank": 256.0
+  },
+  "snapshot_sha256": "51abe0abe08b840158e8ecaa8ea5b18fcebb94b51bcc9010156a32814c63b495"
+}

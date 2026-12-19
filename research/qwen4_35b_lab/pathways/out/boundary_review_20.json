@@ -1,0 +1,26 @@
+{
+  "base": [
+    5,
+    4
+  ],
+  "best": {
+    "key": "whole_40_original",
+    "retained": 40,
+    "original": true,
+    "score": [
+      1,
+      1
+    ],
+    "unchanged": 1,
+    "domains": {
+      "math": 0,
+      "logic": 1,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  },
+  "preserves_source": false,
+  "reaches_parent_score": false
+}

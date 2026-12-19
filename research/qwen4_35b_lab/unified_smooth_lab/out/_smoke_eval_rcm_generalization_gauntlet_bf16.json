@@ -1,0 +1,14 @@
+{
+  "phase": "eval_rcm_generalization_gauntlet_bf16",
+  "smoke": true,
+  "protocol": "qwen4_native_v2_claimfirst",
+  "overlap": {
+    "room4_sealed": true,
+    "suites_checked": [
+      "custodian_trivia",
+      "custodian_multiturn"
+    ],
+    "historical_files_scanned": 411,
+    "overlap_count": 0
+  }
+}

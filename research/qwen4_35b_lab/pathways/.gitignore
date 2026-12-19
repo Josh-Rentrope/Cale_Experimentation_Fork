@@ -1,0 +1,12 @@
+__pycache__/
+.ruff_cache/
+.gpu.lock
+*.log
+*.tgz
+*.safetensors
+*.pt
+ple/
+diagnostics/
+blind_run/
+out/candidate.*
+out/reload_*.json

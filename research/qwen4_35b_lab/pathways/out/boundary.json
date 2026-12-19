@@ -1,0 +1,380 @@
+[
+  {
+    "key": "whole_256_original",
+    "retained": 256,
+    "original": true,
+    "score": [
+      5,
+      4
+    ],
+    "unchanged": 12,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_240_original",
+    "retained": 240,
+    "original": true,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 8,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_240_restricted",
+    "retained": 240,
+    "original": false,
+    "score": [
+      5,
+      4
+    ],
+    "unchanged": 9,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_224_original",
+    "retained": 224,
+    "original": true,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 7,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_224_restricted",
+    "retained": 224,
+    "original": false,
+    "score": [
+      5,
+      4
+    ],
+    "unchanged": 7,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_192_original",
+    "retained": 192,
+    "original": true,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 7,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_192_restricted",
+    "retained": 192,
+    "original": false,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 8,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_160_original",
+    "retained": 160,
+    "original": true,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 6,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_160_restricted",
+    "retained": 160,
+    "original": false,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 7,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_128_original",
+    "retained": 128,
+    "original": true,
+    "score": [
+      3,
+      2
+    ],
+    "unchanged": 4,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_128_restricted",
+    "retained": 128,
+    "original": false,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 5,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 1,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_96_original",
+    "retained": 96,
+    "original": true,
+    "score": [
+      3,
+      2
+    ],
+    "unchanged": 3,
+    "domains": {
+      "math": 0,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_96_restricted",
+    "retained": 96,
+    "original": false,
+    "score": [
+      4,
+      3
+    ],
+    "unchanged": 4,
+    "domains": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_64_original",
+    "retained": 64,
+    "original": true,
+    "score": [
+      3,
+      2
+    ],
+    "unchanged": 2,
+    "domains": {
+      "math": 0,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_64_restricted",
+    "retained": 64,
+    "original": false,
+    "score": [
+      2,
+      2
+    ],
+    "unchanged": 1,
+    "domains": {
+      "math": 0,
+      "logic": 1,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 1
+    }
+  },
+  {
+    "key": "whole_40_original",
+    "retained": 40,
+    "original": true,
+    "score": [
+      1,
+      1
+    ],
+    "unchanged": 1,
+    "domains": {
+      "math": 0,
+      "logic": 1,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_40_restricted",
+    "retained": 40,
+    "original": false,
+    "score": [
+      1,
+      1
+    ],
+    "unchanged": 1,
+    "domains": {
+      "math": 0,
+      "logic": 1,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_24_original",
+    "retained": 24,
+    "original": true,
+    "score": [
+      0,
+      0
+    ],
+    "unchanged": 0,
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_24_restricted",
+    "retained": 24,
+    "original": false,
+    "score": [
+      0,
+      0
+    ],
+    "unchanged": 0,
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_12_original",
+    "retained": 12,
+    "original": true,
+    "score": [
+      0,
+      0
+    ],
+    "unchanged": 0,
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  },
+  {
+    "key": "whole_12_restricted",
+    "retained": 12,
+    "original": false,
+    "score": [
+      0,
+      0
+    ],
+    "unchanged": 0,
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    }
+  }
+]

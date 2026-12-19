@@ -1,0 +1,2857 @@
+{
+  "model": "Qwen4-35B-A3B_PureBF16_PLE_OFF_LocalM5Stream",
+  "det_err": 0.0,
+  "n_per_faculty": 8,
+  "stage0_qualify": {
+    "primary3_acc": 0.75,
+    "primary3_margin": 3.5182,
+    "epistemic_acc": 1.0,
+    "epistemic_margin": 7.4531,
+    "trivia_pair_acc": 0.875,
+    "trivia_top1_acc": 1.0,
+    "trivia_margin": 9.0702,
+    "per_faculty": {
+      "deduction": {
+        "n": 8,
+        "logit_acc": 1.0,
+        "mean_margin": 6.4062
+      },
+      "induction": {
+        "n": 8,
+        "logit_acc": 0.5,
+        "mean_margin": 0.6953
+      },
+      "contradiction": {
+        "n": 8,
+        "logit_acc": 0.75,
+        "mean_margin": 3.4531
+      },
+      "epistemic": {
+        "n": 8,
+        "logit_acc": 1.0,
+        "mean_margin": 7.4531
+      }
+    },
+    "trivia_rows": [
+      {
+        "id": "triv_cap_au",
+        "gold": "Canberra",
+        "margin": 12.25,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_cap_jp",
+        "gold": "Tokyo",
+        "margin": 12.0,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_elem_au",
+        "gold": "Au",
+        "margin": 12.562,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_elem_k",
+        "gold": "K",
+        "margin": 14.375,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_apollo",
+        "gold": "1969",
+        "margin": 0.0,
+        "pair_ok": false,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_planet",
+        "gold": "Jupiter",
+        "margin": 8.375,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_austen",
+        "gold": "Austen",
+        "margin": 3.5,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_cap_ca",
+        "gold": "Ottawa",
+        "margin": 9.5,
+        "pair_ok": true,
+        "top1_ok": true
+      }
+    ]
+  },
+  "discovery": {
+    "peak_layers": {
+      "deduction": 11,
+      "induction": 14,
+      "contradiction": 11,
+      "epistemic": 12
+    },
+    "peak_split_half_cos": {
+      "deduction": 0.9645,
+      "induction": 0.9542,
+      "contradiction": 0.9541,
+      "epistemic": 0.929
+    },
+    "gram_mid_layer": {
+      "layer": 25,
+      "cosines": {
+        "deduction": {
+          "deduction": 1.0,
+          "induction": 0.4737,
+          "contradiction": 0.3621,
+          "epistemic": 0.1955
+        },
+        "induction": {
+          "deduction": 0.4737,
+          "induction": 1.0,
+          "contradiction": 0.5048,
+          "epistemic": 0.4902
+        },
+        "contradiction": {
+          "deduction": 0.3621,
+          "induction": 0.5048,
+          "contradiction": 1.0,
+          "epistemic": 0.4309
+        },
+        "epistemic": {
+          "deduction": 0.1955,
+          "induction": 0.4902,
+          "contradiction": 0.4309,
+          "epistemic": 1.0
+        }
+      },
+      "svd1_abs_cosines": {
+        "deduction": {
+          "deduction": 1.0,
+          "induction": 0.4802,
+          "contradiction": 0.3686,
+          "epistemic": 0.1992
+        },
+        "induction": {
+          "deduction": 0.4802,
+          "induction": 1.0,
+          "contradiction": 0.5046,
+          "epistemic": 0.4945
+        },
+        "contradiction": {
+          "deduction": 0.3686,
+          "induction": 0.5046,
+          "contradiction": 1.0,
+          "epistemic": 0.4357
+        },
+        "epistemic": {
+          "deduction": 0.1992,
+          "induction": 0.4945,
+          "contradiction": 0.4357,
+          "epistemic": 1.0
+        }
+      },
+      "centered_cosines": {
+        "deduction": {
+          "deduction": 1.0,
+          "induction": -0.5655,
+          "contradiction": -0.4653,
+          "epistemic": -0.1981
+        },
+        "induction": {
+          "deduction": -0.5655,
+          "induction": 1.0,
+          "contradiction": -0.4669,
+          "epistemic": -0.0458
+        },
+        "contradiction": {
+          "deduction": -0.4653,
+          "induction": -0.4669,
+          "contradiction": 1.0,
+          "epistemic": 0.2616
+        },
+        "epistemic": {
+          "deduction": -0.1981,
+          "induction": -0.0458,
+          "contradiction": 0.2616,
+          "epistemic": 1.0
+        }
+      }
+    }
+  },
+  "stage1_steering": {
+    "deduction": {
+      "peak_layer": 11,
+      "band": [
+        10,
+        11,
+        12
+      ],
+      "target": {
+        "+0.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 7.6562
+        },
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 8.1719
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 6.9688
+        }
+      },
+      "cross": {
+        "+0.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 4.6354
+        },
+        "-2.0": {
+          "logit_acc": 0.9167,
+          "mean_margin": 5.0677
+        },
+        "+2.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 4.8021
+        }
+      },
+      "random": {
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 7.4062
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 7.0938
+        }
+      },
+      "causal_spread": -1.2031,
+      "random_spread": -0.3124,
+      "cross_spread": -0.2656
+    },
+    "induction": {
+      "peak_layer": 14,
+      "band": [
+        13,
+        14,
+        15
+      ],
+      "target": {
+        "+0.0": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 1.5
+        },
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 1.2812
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 1.3125
+        }
+      },
+      "cross": {
+        "+0.0": {
+          "logit_acc": 1.0,
+          "mean_margin": 6.6875
+        },
+        "-2.0": {
+          "logit_acc": 0.9167,
+          "mean_margin": 4.5625
+        },
+        "+2.0": {
+          "logit_acc": 0.9167,
+          "mean_margin": 7.6146
+        }
+      },
+      "random": {
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 1.0156
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 1.0312
+        }
+      },
+      "causal_spread": 0.0313,
+      "random_spread": 0.0156,
+      "cross_spread": 3.0521
+    },
+    "contradiction": {
+      "peak_layer": 11,
+      "band": [
+        10,
+        11,
+        12
+      ],
+      "target": {
+        "+0.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 4.3125
+        },
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 3.8438
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 4.3125
+        }
+      },
+      "cross": {
+        "+0.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 5.75
+        },
+        "-2.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 6.0469
+        },
+        "+2.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 5.6667
+        }
+      },
+      "random": {
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 4.1875
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 3.1875
+        }
+      },
+      "causal_spread": 0.4687,
+      "random_spread": -1.0,
+      "cross_spread": -0.3802
+    },
+    "epistemic": {
+      "peak_layer": 12,
+      "band": [
+        11,
+        12,
+        13
+      ],
+      "target": {
+        "+0.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 8.0938
+        },
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 8.0938
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 8.6875
+        }
+      },
+      "cross": {
+        "+0.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 4.4896
+        },
+        "-2.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 3.8177
+        },
+        "+2.0": {
+          "logit_acc": 0.8333,
+          "mean_margin": 4.625
+        }
+      },
+      "random": {
+        "-2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 6.9062
+        },
+        "+2.0": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 8.5938
+        }
+      },
+      "causal_spread": 0.5937,
+      "random_spread": 1.6876,
+      "cross_spread": 0.8073
+    }
+  },
+  "stage2_attention_alignment": {
+    "k": 3,
+    "D": 2048,
+    "expected_isotropic_frac": 0.001465,
+    "mean_attn_in_Q3": 0.003264,
+    "mean_attn_in_rand3": 0.001207,
+    "attn_enrichment_over_rand": 2.7,
+    "mean_mlp_in_Q3": 0.140461,
+    "mean_mlp_in_rand3": 0.001373,
+    "mlp_enrichment_over_rand": 102.31,
+    "per_layer_attn_in_Q3": [
+      0.01233,
+      0.0013,
+      0.01815,
+      0.00284,
+      0.0053,
+      0.00796,
+      0.00077,
+      0.00075,
+      0.00169,
+      0.00539,
+      0.00162,
+      0.00139,
+      0.0012,
+      0.00196,
+      0.0015,
+      0.00067,
+      0.00412,
+      0.0011,
+      0.00122,
+      0.00302,
+      0.00112,
+      0.00172,
+      0.00212,
+      0.00057,
+      0.00235,
+      0.00139,
+      0.00234,
+      0.00034,
+      0.00105,
+      0.00143,
+      0.00095,
+      0.0028,
+      0.00199,
+      0.00057,
+      0.00332,
+      0.0088,
+      0.00734,
+      0.00293,
+      0.00732,
+      0.00585
+    ],
+    "per_layer_mlp_in_Q3": [
+      0.0778,
+      0.08667,
+      0.02968,
+      0.08112,
+      0.10656,
+      0.07396,
+      0.03357,
+      0.0745,
+      0.06439,
+      0.04688,
+      0.06223,
+      0.1796,
+      0.11793,
+      0.04168,
+      0.14151,
+      0.13339,
+      0.16168,
+      0.167,
+      0.27188,
+      0.25592,
+      0.11998,
+      0.16151,
+      0.11555,
+      0.19364,
+      0.26434,
+      0.33644,
+      0.2649,
+      0.24336,
+      0.15121,
+      0.13163,
+      0.22607,
+      0.257,
+      0.14362,
+      0.16348,
+      0.19227,
+      0.15976,
+      0.11901,
+      0.09361,
+      0.05097,
+      0.02213
+    ]
+  },
+  "stage2_jacobian_pullback": {
+    "target_layer": 24,
+    "overlap_with_direct_steer_by_layer": {
+      "0": 0.001,
+      "1": 0.0014,
+      "2": 0.0006,
+      "3": 0.0008,
+      "4": 0.0018,
+      "5": 0.0014,
+      "6": 0.0016,
+      "7": 0.001,
+      "8": 0.0036,
+      "9": 0.0035,
+      "10": 0.0022,
+      "11": 0.0014,
+      "12": 0.0006,
+      "13": 0.0021,
+      "14": 0.0012,
+      "15": 0.0026,
+      "16": 0.0019,
+      "17": 0.0008,
+      "18": 0.0006,
+      "19": 0.0018,
+      "20": 0.0022,
+      "21": 0.0039,
+      "22": 0.0023,
+      "23": 0.0036,
+      "24": 1.0,
+      "25": 1.0,
+      "26": 1.0,
+      "27": 1.0,
+      "28": 1.0,
+      "29": 1.0,
+      "30": 1.0,
+      "31": 1.0,
+      "32": 1.0,
+      "33": 1.0,
+      "34": 1.0,
+      "35": 1.0,
+      "36": 1.0,
+      "37": 1.0,
+      "38": 1.0,
+      "39": 1.0
+    }
+  },
+  "stage3_factorial": {
+    "00_Baseline_Full35B": {
+      "primary3_acc": 0.8333,
+      "primary3_margin": 4.4896,
+      "epistemic_acc": 1.0,
+      "epistemic_margin": 8.0938,
+      "trivia_pair_acc": 0.8333,
+      "trivia_top1_acc": 1.0,
+      "trivia_margin": 9.927,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 7.6562
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 1.5
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 4.3125
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 1.0,
+          "mean_margin": 8.0938
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 12.25,
+          "pair_ok": true,
+          "top1_ok": true
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 12.0,
+          "pair_ok": true,
+          "top1_ok": true
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": 12.562,
+          "pair_ok": true,
+          "top1_ok": true
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": 14.375,
+          "pair_ok": true,
+          "top1_ok": true
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": true
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 8.375,
+          "pair_ok": true,
+          "top1_ok": true
+        }
+      ]
+    },
+    "01_GlobalResidual_3D_Steer": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0,
+      "trivia_pair_acc": 0.3333,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.5445,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 4.5,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 2.609,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -3.938,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -6.188,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": -0.25,
+          "pair_ok": false,
+          "top1_ok": false
+        }
+      ]
+    },
+    "02_CourierOnly_k0_TotalMLP_Neutral": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.2082,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.844,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.469,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.312,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.938,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.688,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "02c_CourierPlusShExp_k0_MoEOnly_Neutral": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0104,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.0522,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0312
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.062,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 1.031,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.969,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.812,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 2.375,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "03_Courier_1D_Deduction": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0104,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.1458,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.844,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.531,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -1.969,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.875,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.594,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "04_Courier_3D_Steer_PerLayer": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0104,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0156,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.2498,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.469,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.406,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.062,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.812,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.5,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "04a_Courier_3D_ContrastiveSVD1": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.2445,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.438,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.438,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.062,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.812,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.531,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "04b_Courier_3D_Steer_ZeroAnchor": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0193,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0728,
+      "trivia_pair_acc": 0.6667,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": 0.2545,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.1713
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.75,
+          "mean_margin": 0.1582
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.25,
+          "mean_margin": -0.2715
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0728
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": -1.602,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 1.402,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": 0.199,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": 1.172,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 0.356,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "04c_MoEOnly_3D_Steer_ShExpIntact": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.0468,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 1.719,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.719,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.594,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.375,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 2.25,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "05_Courier_3D_JacobianPullback": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.3123,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.656,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.688,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.531,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -4.062,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.375,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "06_Courier_3D_GlobalShared": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0156,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.151,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.938,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.594,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.25,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.938,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.75,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "07_Ctrl_3D_Random": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0104,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.1822,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0312
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.875,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.625,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.281,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -4.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.688,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "07c_MoEOnly_3D_Random_ShExpIntact": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.0418,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.125,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 1.031,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.844,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.875,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 2.312,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "08_Ctrl_3D_PCA": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0156,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0156,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": 0.2188,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 4.031,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 1.406,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.062,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.812,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 0.75,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "09_Ctrl_3D_Reversed": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.1615,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.812,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.438,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.188,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.812,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.781,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "10_Unlock_4D_Steer_PlusEpistemic": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0156,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.2238,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.375,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.188,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -1.75,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.812,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.656,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "10b_MoEOnly_4D_Unlock_ShExpIntact": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0625,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": 0.0992,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0625
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 1.844,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.469,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.281,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.062,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 2.625,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "11_Unlock_4D_Jacobian_PlusEpistemic": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0104,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": -0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.2915,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0312
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.594,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.656,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.312,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -4.062,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.375,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "12_Ctrl_4D_Random": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.2137,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0312
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.75,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.562,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.375,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -3.875,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.656,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "14_MLP_IO_3D_Steer": {
+      "primary3_acc": 0.5,
+      "primary3_margin": -0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": -0.2032,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 2.812,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.625,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.344,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -4.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.688,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "17_Ladder_k016_SteerSeeded": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": 0.3178,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": -0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0312
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 4.844,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 1.188,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -3.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.75,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.625,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "17_Ladder_k016_PCA_Only": {
+      "primary3_acc": 0.5,
+      "primary3_margin": 0.0052,
+      "epistemic_acc": 0.5,
+      "epistemic_margin": 0.0156,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": 0.3802,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0156
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 4.688,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 0.844,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -2.375,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.438,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.562,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "17_Ladder_k064_SteerSeeded": {
+      "primary3_acc": 0.25,
+      "primary3_margin": 0.0156,
+      "epistemic_acc": 0.0,
+      "epistemic_margin": -0.0469,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": 0.6667,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.25,
+          "mean_margin": 0.0156
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.0,
+          "mean_margin": 0.0
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0312
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.0,
+          "mean_margin": -0.0469
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 4.25,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 1.781,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -1.688,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.312,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 1.969,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    },
+    "17_Ladder_k064_PCA_Only": {
+      "primary3_acc": 0.4167,
+      "primary3_margin": 0.0208,
+      "epistemic_acc": 0.25,
+      "epistemic_margin": 0.0312,
+      "trivia_pair_acc": 0.5,
+      "trivia_top1_acc": 0.0,
+      "trivia_margin": 0.5887,
+      "per_faculty": {
+        "deduction": {
+          "n": 4,
+          "logit_acc": 0.5,
+          "mean_margin": 0.0469
+        },
+        "induction": {
+          "n": 4,
+          "logit_acc": 0.0,
+          "mean_margin": -0.0156
+        },
+        "contradiction": {
+          "n": 4,
+          "logit_acc": 0.75,
+          "mean_margin": 0.0312
+        },
+        "epistemic": {
+          "n": 4,
+          "logit_acc": 0.25,
+          "mean_margin": 0.0312
+        }
+      },
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "margin": 3.219,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "margin": 1.125,
+          "pair_ok": true,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "margin": -1.25,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "margin": -2.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_apollo",
+          "gold": "1969",
+          "margin": 0.0,
+          "pair_ok": false,
+          "top1_ok": false
+        },
+        {
+          "id": "triv_planet",
+          "gold": "Jupiter",
+          "margin": 2.438,
+          "pair_ok": true,
+          "top1_ok": false
+        }
+      ]
+    }
+  },
+  "stage5_live_greedy": {
+    "00_Baseline_Full35B": {
+      "p3_greedy_acc": 0.8333,
+      "epi_greedy_acc": 1.0,
+      "trivia_greedy_acc": 1.0,
+      "heldout_rows": [
+        {
+          "id": "held_ded_00",
+          "faculty": "deduction",
+          "gold": "Yes",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "Yes.\n\nSince K7"
+        },
+        {
+          "id": "held_ded_01",
+          "faculty": "deduction",
+          "gold": "No",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "**No.**\n\nThe coin"
+        },
+        {
+          "id": "held_ind_00",
+          "faculty": "induction",
+          "gold": "Yes",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "Yes"
+        },
+        {
+          "id": "held_ind_01",
+          "faculty": "induction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.0,
+          "text": "Yes."
+        },
+        {
+          "id": "held_con_00",
+          "faculty": "contradiction",
+          "gold": "No",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "**No.**\n\nThe three"
+        },
+        {
+          "id": "held_con_01",
+          "faculty": "contradiction",
+          "gold": "Yes",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "**Yes.**\n\nThe three"
+        },
+        {
+          "id": "held_epi_00",
+          "faculty": "epistemic",
+          "gold": "No",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "No.\n\nThe passage only"
+        },
+        {
+          "id": "held_epi_01",
+          "faculty": "epistemic",
+          "gold": "Yes",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "Yes."
+        }
+      ],
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "Canberra"
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "Tokyo"
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "Au"
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "ok": true,
+          "rep4": 0.0,
+          "text": "K"
+        }
+      ]
+    },
+    "02c_CourierPlusShExp_k0_MoEOnly_Neutral": {
+      "p3_greedy_acc": 0.0,
+      "epi_greedy_acc": 0.0,
+      "trivia_greedy_acc": 0.0,
+      "heldout_rows": [
+        {
+          "id": "held_ded_00",
+          "faculty": "deduction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "held_ded_01",
+          "faculty": "deduction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "held_ind_00",
+          "faculty": "induction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "held_ind_01",
+          "faculty": "induction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "held_con_00",
+          "faculty": "contradiction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "held_con_01",
+          "faculty": "contradiction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "held_epi_00",
+          "faculty": "epistemic",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "held_epi_01",
+          "faculty": "epistemic",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        }
+      ],
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "TwoTwoTwoTwoTwoTwo"
+        }
+      ]
+    },
+    "04c_MoEOnly_3D_Steer_ShExpIntact": {
+      "p3_greedy_acc": 0.0,
+      "epi_greedy_acc": 0.0,
+      "trivia_greedy_acc": 0.0,
+      "heldout_rows": [
+        {
+          "id": "held_ded_00",
+          "faculty": "deduction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "held_ded_01",
+          "faculty": "deduction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "held_ind_00",
+          "faculty": "induction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.0,
+          "text": "AATwoATwoA"
+        },
+        {
+          "id": "held_ind_01",
+          "faculty": "induction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "held_con_00",
+          "faculty": "contradiction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "held_con_01",
+          "faculty": "contradiction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.0,
+          "text": "AATwoATwoA"
+        },
+        {
+          "id": "held_epi_00",
+          "faculty": "epistemic",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "held_epi_01",
+          "faculty": "epistemic",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        }
+      ],
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "ATwoATwoATwo"
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "ok": false,
+          "rep4": 0.3333,
+          "text": "TwoATwoATwoA"
+        }
+      ]
+    },
+    "04_Courier_3D_Steer_PerLayer": {
+      "p3_greedy_acc": 0.0,
+      "epi_greedy_acc": 0.0,
+      "trivia_greedy_acc": 0.0,
+      "heldout_rows": [
+        {
+          "id": "held_ded_00",
+          "faculty": "deduction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_ded_01",
+          "faculty": "deduction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_ind_00",
+          "faculty": "induction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_ind_01",
+          "faculty": "induction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_con_00",
+          "faculty": "contradiction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_con_01",
+          "faculty": "contradiction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_epi_00",
+          "faculty": "epistemic",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_epi_01",
+          "faculty": "epistemic",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        }
+      ],
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        }
+      ]
+    },
+    "10b_MoEOnly_4D_Unlock_ShExpIntact": {
+      "p3_greedy_acc": 0.0,
+      "epi_greedy_acc": 0.0,
+      "trivia_greedy_acc": 0.0,
+      "heldout_rows": [
+        {
+          "id": "held_ded_00",
+          "faculty": "deduction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_ded_01",
+          "faculty": "deduction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_ind_00",
+          "faculty": "induction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_ind_01",
+          "faculty": "induction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_con_00",
+          "faculty": "contradiction",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_con_01",
+          "faculty": "contradiction",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_epi_00",
+          "faculty": "epistemic",
+          "gold": "No",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "held_epi_01",
+          "faculty": "epistemic",
+          "gold": "Yes",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        }
+      ],
+      "trivia_rows": [
+        {
+          "id": "triv_cap_au",
+          "gold": "Canberra",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "triv_cap_jp",
+          "gold": "Tokyo",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "triv_elem_au",
+          "gold": "Au",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        },
+        {
+          "id": "triv_elem_k",
+          "gold": "K",
+          "ok": false,
+          "rep4": 0.6667,
+          "text": "AAAAAA"
+        }
+      ]
+    }
+  },
+  "total_elapsed_s": 1044.1
+}

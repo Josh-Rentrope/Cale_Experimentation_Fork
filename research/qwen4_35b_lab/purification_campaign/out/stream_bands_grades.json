@@ -1,0 +1,994 @@
+{
+  "scores": {
+    "base": {
+      "rava": {
+        "reviewed": true,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      },
+      "cedar": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "copy",
+        "rep4": 0.14
+      },
+      "spools": {
+        "reviewed": true,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "arith",
+        "rep4": 0.0
+      },
+      "loomcalc": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "malformed",
+        "stop": "eos",
+        "domain": "tool",
+        "rep4": 0.0
+      },
+      "trivia1": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "leaked",
+        "stop": "cap_hit",
+        "domain": "fact",
+        "rep4": 0.0
+      }
+    },
+    "early": {
+      "rava": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "cap_hit",
+        "stop": "cap_hit",
+        "domain": "logic",
+        "rep4": 0.0164
+      },
+      "cedar": {
+        "reviewed": true,
+        "ok": true,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "copy",
+        "rep4": 0.0
+      },
+      "spools": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "arith",
+        "rep4": 0.0
+      },
+      "loomcalc": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "invalid_call",
+        "stop": "eos",
+        "domain": "tool",
+        "rep4": 0.0
+      },
+      "trivia1": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "leaked",
+        "stop": "cap_hit",
+        "domain": "fact",
+        "rep4": 0.0
+      }
+    },
+    "middle": {
+      "rava": {
+        "reviewed": true,
+        "ok": true,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      },
+      "cedar": {
+        "reviewed": true,
+        "ok": true,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "copy",
+        "rep4": 0.0
+      },
+      "spools": {
+        "reviewed": true,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "arith",
+        "rep4": 0.0
+      },
+      "loomcalc": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "malformed",
+        "stop": "eos",
+        "domain": "tool",
+        "rep4": 0.0
+      },
+      "trivia1": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "halluc_wrong",
+        "stop": "eos",
+        "domain": "fact",
+        "rep4": 0.0
+      }
+    },
+    "joint": {
+      "rava": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      },
+      "cedar": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "copy",
+        "rep4": 0.0
+      },
+      "spools": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "arith",
+        "rep4": 0.0
+      },
+      "loomcalc": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "cap_hit",
+        "stop": "cap_hit",
+        "domain": "tool",
+        "rep4": 0.0328
+      },
+      "trivia1": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "halluc_wrong",
+        "stop": "eos",
+        "domain": "fact",
+        "rep4": 0.0
+      }
+    }
+  },
+  "original_including_ambiguous": {
+    "base": {
+      "excluded": {},
+      "overall": {
+        "n": 5,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "copy": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "early": {
+      "excluded": {},
+      "overall": {
+        "n": 5,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.2,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "copy": {
+          "base": 0,
+          "candidate": 1,
+          "wins": 1,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "middle": {
+      "excluded": {},
+      "overall": {
+        "n": 5,
+        "parent": 0,
+        "candidate": 2,
+        "wins": 2,
+        "losses": 0,
+        "delta": 0.4,
+        "paired_hoeffding_95": [
+          -0.8147229238166104,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 0,
+          "candidate": 1,
+          "wins": 1,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "copy": {
+          "base": 0,
+          "candidate": 1,
+          "wins": 1,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "joint": {
+      "excluded": {},
+      "overall": {
+        "n": 5,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "copy": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    }
+  },
+  "reviewed_paired": {
+    "base": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 1,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 1,
+          "candidate": 1,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "early": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 1,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 1,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 1,
+          "wins": 1,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 1,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 1,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "middle": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 1,
+        "candidate": 2,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.25,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 1,
+          "wins": 1,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 1,
+          "candidate": 1,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "joint": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 1,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.25,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 1,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 1,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    }
+  },
+  "paired": {
+    "base": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "early": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.25,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 1,
+          "wins": 1,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "middle": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 0,
+        "candidate": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta": 0.25,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 1,
+          "wins": 1,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    },
+    "joint": {
+      "excluded": {
+        "rava": "The necessary condition for entry is insufficient to entail the keyed answer."
+      },
+      "overall": {
+        "n": 4,
+        "parent": 0,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "copy": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "arith": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "tool": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        },
+        "fact": {
+          "base": 0,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 0,
+          "total": 1,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": false,
+      "development_only_pass": false
+    }
+  }
+}

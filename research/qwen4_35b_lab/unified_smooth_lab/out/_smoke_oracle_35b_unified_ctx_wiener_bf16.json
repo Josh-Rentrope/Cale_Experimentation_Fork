@@ -1,0 +1,26 @@
+{
+  "phase": "oracle_35b_unified_ctx_wiener_bf16",
+  "smoke": true,
+  "elapsed_s": 1.46,
+  "rec_bit_err": 7.152557373046875e-07,
+  "det_err": 0.0,
+  "b1_err": 0.0,
+  "smax": 0.9974817633628845,
+  "no_dc": 0.0,
+  "w_diag": {
+    "tr_s": 0.610994,
+    "tr_c": 0.010506,
+    "s_frac": 0.9831,
+    "min_eig": 0.0547,
+    "max_eig": 1.0,
+    "mean_eig": 0.4354,
+    "eff_cut": 18.07,
+    "frac_lt_05": 0.5938
+  },
+  "split_stability": {
+    "L02": {
+      "split_cos_ctx": 0.7163,
+      "split_cos_static": 0.5871
+    }
+  }
+}

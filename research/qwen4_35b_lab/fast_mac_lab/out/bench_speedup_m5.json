@@ -1,0 +1,22 @@
+{
+  "model_dir": "/Users/shonusengupta/Cale_Experimentation/research/qwen4_35b_lab/fast_mac_lab/qwen4_35b_mlx_q4",
+  "model_size_gib": 13.714,
+  "load_s": 0.37,
+  "det_err": 0.0,
+  "pad_bleed_diff_seq0": 8.125,
+  "pad_bleed_diff_seq1": 4.89844,
+  "ckpt_L18_diff": 0.0,
+  "prefill_4_s": 3.77,
+  "prefill_32_s": 6.317,
+  "ckpt_L18_4_s": 0.295,
+  "decode_b1_tok_per_s": 35.7,
+  "decode_b1_n_gen": 96,
+  "decode_b1_stop": "cap_hit",
+  "decode_b4_agg_tok_per_s": 89.1,
+  "compiled_4d_256x64x40L_ms": 10.627,
+  "peak_rss_gb": 9.499,
+  "active_metal_gb": 13.717,
+  "swap_before_mb": 17206.2,
+  "swap_after_mb": 19031.0,
+  "sample_think_output": "p = True, q = False, p = not p -> False, q = p -> False, p = not p -> True, p = q if p else False -> p is True so p = q = False. print False.</think>Tracing:\n\n1. `p = True` \u2192 p is True\n2. `q = False` \u2192 q is False\n3. `p = not p` \u2192 p = not True = **False**\n"
+}

@@ -1,0 +1,16 @@
+{
+  "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+  "gates": {
+    "auroc": 0.9,
+    "directed": 0.8,
+    "advantage": 0.15,
+    "unrelated_loss": 0.03
+  },
+  "sources": {
+    "head_roles.py": "a6f8a5702864be2c21fcc020f4279cce8274a28d5d7bcf64d27353458fecb034",
+    "validate_heads.py": "d149ae562f88716a741e03064141a91e757c285c440f68d9666dbb5f5c8e5028",
+    "head_schedule.py": "79873b251e005f4a3964efde662cf83b9b018e994eb07fdee7ee0e31562e6416",
+    "head_search.py": "bb2e6a8f4184539f8200f496e2557aed91fc5d84a4b6dcdf69b0335cca284266",
+    "causal_heads.py": "a30cdae992da0b60de3b2aa20674f4b15173f660c995741a3f391980da8d5a8f"
+  }
+}

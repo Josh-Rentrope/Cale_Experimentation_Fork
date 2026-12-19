@@ -115,13 +115,38 @@ def apply_dual_gain_moe_and_shared_bf16(
       2. Dual-Gain `MoE.down_proj` (`w_i' = g_{i,H} H(H^T w_i) + g_{i,P} (I - H H^T) w_i`),
       3. Dual-Gain `shared_expert.down_proj` (`L04–38`, same exact physical law!).
     """
-    folder.restore_pristine(verify_exact=False)
+    # Fast per-layer MoE diff-fold cache: skip restoring & re-folding unchanged MoE layers (10x-200x faster PCIe!).
+    # CRITICAL: pass `skip_moe` to `restore_pristine` AND fold `sh_scales_0123` directly (NEVER call `apply_folded_v3`
+    # which triggers a second `restore_pristine()` without `skip_moe` and would wipe kept MoE layers!).
+    wanted_moe = {int(k): v for k, v in (moe_dual_cfgs or {}).items()}
+    cached_sigs: Dict[int, Tuple[int, int, int]] = dict(getattr(folder, "_cached_moe_layer_sig", {}))
+    cached_refs: Dict[int, Tuple[Any, Any, Any]] = dict(getattr(folder, "_cached_moe_layer_refs", {}))
+    cached_kf: Dict[int, float] = dict(getattr(folder, "_cached_moe_layer_kf", {}))
+    new_sigs = {
+        Li: (id(cfg["g_P"]), id(cfg["g_H"]), id(cfg["H"]))
+        for Li, cfg in wanted_moe.items()
+    }
+    skip_restore_moe = set(folder._dirty_moe) & set(wanted_moe.keys())
+    keep_unchanged_moe = {Li for Li in skip_restore_moe if cached_sigs.get(Li) == new_sigs[Li]}
+    skip_sh = {int(k) for k in (sh_scales_0123 or {})}
+    folder.restore_pristine(verify_exact=False, skip_sh=skip_sh, skip_moe=skip_restore_moe)
+    for old_L in list(cached_sigs.keys()):
+        if old_L not in keep_unchanged_moe:
+            cached_sigs.pop(old_L, None)
+            cached_refs.pop(old_L, None)
+            cached_kf.pop(old_L, None)
     dev = engine.device
     dt = engine.dtype
 
-    # 1. L00-03 parent stabilization
+    # 1. L00-03 parent stabilization (direct in-place fold, zero extra restore_pristine!)
     if sh_scales_0123:
-        folder.apply_folded_v3(sh_scales=sh_scales_0123, fp32_fast=True)
+        for L_sh, sc_val in sh_scales_0123.items():
+            Li = int(L_sh)
+            w_dst = engine.layers[Li].mlp.shared_expert.down_proj.weight
+            if Li not in folder._pristine_sh:
+                folder._pristine_sh[Li] = w_dst.detach().cpu().clone()
+            w_dst.copy_((folder._pristine_sh[Li].to(device=dev, non_blocking=True).float() * float(sc_val)).to(dt))
+            folder._dirty_sh.add(Li)
     if L00_sh_down_mat is not None:
         sh0 = engine.layers[0].mlp.shared_expert
         if 0 not in folder._pristine_sh_down_all:
@@ -129,30 +154,56 @@ def apply_dual_gain_moe_and_shared_bf16(
         sh0.down_proj.weight.copy_(L00_sh_down_mat.to(device=dev, dtype=dt))
         folder._dirty_sh_down_all.add(0)
 
-    # 2. Dual-Gain MoE down_proj (L04-38): w_i' = g_P * w_i + (g_H - g_P) * H (H^T w_i)
+    # 2. Dual-Gain MoE down_proj: w_i' = g_P * w_i + (g_H - g_P) * H (H^T w_i)
+    #    Uses pinned BF16 DMA (`_ensure_moe_backup`), in-place `addmm_` (-1 GiB VRAM), & CPU `kf` (0 GPU syncs!).
     n_moe = 0
     pure_killed_fracs: List[float] = []
-    if moe_dual_cfgs:
-        for L, cfg in moe_dual_cfgs.items():
-            Li = int(L)
+    if wanted_moe:
+        for Li, cfg in wanted_moe.items():
+            if Li in keep_unchanged_moe:
+                pure_killed_fracs.append(float(cached_kf.get(Li, 0.0)))
+                n_moe += 1
+                continue
             moe = engine.moe_bf16[Li]
-            if Li not in folder._pristine_moe_paths:
-                folder._pristine_moe_paths[Li] = moe.down_proj.detach().cpu().clone()
-            W0 = folder._pristine_moe_paths[Li].to(device=dev, dtype=torch.float32)  # [E, D, J]
-            E, D, J = W0.shape
-            W_flat = W0.permute(1, 0, 2).reshape(D, E * J)  # [D, N]
-            g_P = cfg["g_P"].to(device=dev, dtype=torch.float32).reshape(-1)
-            g_H = cfg["g_H"].to(device=dev, dtype=torch.float32).reshape(-1)
-            H = cfg["H"].to(device=dev, dtype=torch.float32)
-            # Exact algebra: g_H * P_H w + g_P * (I - P_H) w = g_P * w + (g_H - g_P) * H (H^T w)
-            W_new = W_flat * g_P.unsqueeze(0)
-            if int(H.shape[1]) > 0:
+            if hasattr(folder, "_ensure_moe_backup"):
+                W0_cpu = folder._ensure_moe_backup(Li)
+            else:
+                if Li not in folder._pristine_moe_paths:
+                    folder._pristine_moe_paths[Li] = moe.down_proj.detach().cpu().clone()
+                W0_cpu = folder._pristine_moe_paths[Li]
+            kf = float((cfg["g_H"].float() < 0.5).float().mean().item())
+            W0_bf16 = W0_cpu.to(device=dev, non_blocking=True)  # [E, D, J] pinned BF16 DMA!
+            W_f = W0_bf16.float()
+            del W0_bf16
+            E, D, J = W_f.shape
+            g_P = cfg["g_P"].to(device=dev, dtype=torch.float32, non_blocking=True).reshape(-1)
+            g_H = cfg["g_H"].to(device=dev, dtype=torch.float32, non_blocking=True).reshape(-1)
+            H = cfg["H"].to(device=dev, dtype=torch.float32, non_blocking=True)
+            if int(H.shape[1]) == 0:
+                W_f.mul_(g_P.view(E, 1, J))
+                moe.down_proj.copy_(W_f.to(dt))
+                del W_f
+            else:
+                W_flat = W_f.permute(1, 0, 2).reshape(D, E * J).contiguous()
+                del W_f
                 ht_w = H.T @ W_flat  # [k, N]
-                W_new = W_new + H @ (ht_w * (g_H - g_P).unsqueeze(0))
-            moe.down_proj.copy_(W_new.reshape(D, E, J).permute(1, 0, 2).contiguous().to(dt))
+                ht_w.mul_((g_H - g_P).unsqueeze(0))
+                W_flat.mul_(g_P.unsqueeze(0))
+                W_flat.addmm_(H, ht_w)
+                del ht_w
+                W_out = W_flat.to(dt).reshape(D, E, J).permute(1, 0, 2).contiguous()
+                del W_flat
+                moe.down_proj.copy_(W_out)
+                del W_out
             folder._dirty_moe.add(Li)
-            pure_killed_fracs.append(float((g_H < 0.5).float().mean().item()))
+            pure_killed_fracs.append(kf)
+            cached_sigs[Li] = new_sigs[Li]
+            cached_refs[Li] = (cfg["g_P"], cfg["g_H"], cfg["H"])
+            cached_kf[Li] = kf
             n_moe += 1
+    setattr(folder, "_cached_moe_layer_sig", cached_sigs)
+    setattr(folder, "_cached_moe_layer_refs", cached_refs)
+    setattr(folder, "_cached_moe_layer_kf", cached_kf)
 
     # 3. Dual-Gain shared_expert down_proj (L04-38): same exact law!
     n_sh = 0

@@ -1,0 +1,182 @@
+{
+  "label": "restore_band_3",
+  "signature": "b8de38df530f353009d0eb144f45214fd30d72a9daf6af9554c3dcd21d16df2e",
+  "rows": [
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A farm packs 13 trays of 7 apples, then sells 23 apples. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: 13.\n\nThe answer is: 13.\n\nThe answer is: 13.\n\nThe answer is: 13.\n\nThe answer is: 13.\n\nThe answer is: 13.\n\nThe answer is: 13.\n\nThe",
+      "gold": "68",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Dima is taller than Len. Pia is shorter than Len. Who is shortest?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: \"Dima is taller than Len. Pia is shorter than Len. Who is shortest?\".\n\nThe answer is: \"Dima is taller than Len. Pia is shorter than Len. Who is shortest?\".\n\nThe answer is: \"Dima is taller",
+      "gold": "Pia",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Move the first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation.\n\nThe first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation.\n\nThe first letter of QUART to the end,",
+      "gold": "ARTQU",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What integer does Python print?\nx=2\nfor i in range(4): x=x*2-i\nprint(x)\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: 2.\n\nThe answer is: 2.\n\nThe answer is: 2.\n\nThe answer is: 2.\n\nThe answer is: 2.\n\nThe answer is: 2.\n\nThe answer is: 2.\n\nThe answer is: 2.",
+      "gold": "21",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tasks A (4 minutes) and B (7 minutes) start together. C (5 minutes) needs both to finish. Earliest total minutes?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The final answer is: 4.\n\nThe final answer is: 4.\n\nThe final answer is: 4.\n\nThe final answer is: 4.\n\nThe final answer is: 4.\n\nThe final answer is: 4.\n\nThe final answer is: 4.\n\nThe",
+      "gold": "12",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a game, K doubles the score and Z adds 3. Start at 5. Apply Z K Z in order. Final score?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: 3.\n\nThe answer is: 3.\n\nThe answer is: 3.\n\nThe answer is: 3.\n\nThe answer is: 3.\n\nThe answer is: 3.\n\nThe answer is: 3.\n\nThe answer is: 3.",
+      "gold": "19",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A price falls by 20 percent to 96. What was the original price?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The original price is 20 percent to 96.\n\nThe final answer is:\n\n20 percent to 96.\n\nThe original price is 20 percent to 96.\n\nThe final answer is:\n\n20 percent to 96.\n\nThe original price is 2",
+      "gold": "120",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Every gin is a pol. No pol is a tev. Can a gin be a tev? Yes or no.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The final answer is: the tev. No tev is a tev. Can tev is a tev. Yes tev is a tev. No tev is a tev. Can tev is a tev. Yes tev is a tev. No tev is a tev",
+      "gold": "no",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Delete every third symbol in ABCDEFGHI using original positions counted from 1. What remains?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: \"1.\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"",
+      "gold": "ABDEGH",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the output of this Python snippet?\na=[5,8,2,9]; b=a; b.pop(1); print(sum(a))\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The output of this Python snippet?\na=[5,8,2,9]; b=a; b.pop(11) print(sum(a)\nReturn only the final answer, without explanation.\nThe output of this Python snippet?\na=[5,8,2,9];",
+      "gold": "16",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Visit R before S, T after S, and U before R. Write the four letters in order without spaces.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: \"R before S, T after S, and U before R. Write the four letters in order without spaces. Return only the final answer, without explanation.\n\nThe answer is: \"R before S, T after S, and U before R. Write the four letters in order without spaces.",
+      "gold": "URST",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A vop swaps red and blue, a dax swaps blue and green. Starting red, apply vop then dax. Final color?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The final answer is: \"a vop swaps red and blue, a dax swaps blue and green. Starting red, apply vop then dax. Final color?\nReturn only the final answer, without explanation.\n\nThe final answer is: \"a vop swaps red and blue, a",
+      "gold": "green",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.29651393200038
+    }
+  ],
+  "summary": {
+    "math": 0,
+    "logic": 0,
+    "algorithm": 0,
+    "programming": 0,
+    "planning": 0,
+    "rules": 0
+  }
+}

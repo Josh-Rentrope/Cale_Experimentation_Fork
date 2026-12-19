@@ -1,0 +1,1320 @@
+{
+  "phase": "exp_u17_2stage_rrr_selfheal_milestone1_sub3b_and_sub2b_bf16",
+  "elapsed_s": 815.8,
+  "results": {
+    "U17_1_36L_RRR_Sub3B": {
+      "moe_B": 1.576,
+      "diag": {
+        "mean_rel_attn": 0.3583,
+        "mean_rel_moe": 0.4891,
+        "n_tok": 63026,
+        "keep_L": 36,
+        "elapsed_s": 244.5,
+        "layers": [
+          {
+            "L": 0,
+            "E": 160,
+            "C_k": 72,
+            "rel_attn": 0.1828,
+            "rel_moe": 0.25,
+            "m_drop": 0.143,
+            "rho": 0.9932,
+            "s": 10.04
+          },
+          {
+            "L": 1,
+            "E": 160,
+            "C_k": 32,
+            "rel_attn": 0.2218,
+            "rel_moe": 0.4951,
+            "m_drop": 0.066,
+            "rho": 0.2809,
+            "s": 7.81
+          },
+          {
+            "L": 2,
+            "E": 160,
+            "C_k": 48,
+            "rel_attn": 0.3045,
+            "rel_moe": 0.4996,
+            "m_drop": 0.064,
+            "rho": 0.5593,
+            "s": 7.51
+          },
+          {
+            "L": 4,
+            "E": 160,
+            "C_k": 72,
+            "rel_attn": 0.2548,
+            "rel_moe": 0.4303,
+            "m_drop": 0.065,
+            "rho": 0.6079,
+            "s": 7.55
+          },
+          {
+            "L": 5,
+            "E": 160,
+            "C_k": 48,
+            "rel_attn": 0.3493,
+            "rel_moe": 0.5442,
+            "m_drop": 0.068,
+            "rho": 0.5631,
+            "s": 7.3
+          },
+          {
+            "L": 6,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.2683,
+            "rel_moe": 0.4577,
+            "m_drop": 0.154,
+            "rho": 0.2489,
+            "s": 7.01
+          },
+          {
+            "L": 7,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5148,
+            "m_drop": 0.181,
+            "rho": 0.3078,
+            "s": 7.04
+          },
+          {
+            "L": 8,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.4783,
+            "rel_moe": 0.5592,
+            "m_drop": 0.181,
+            "rho": 0.3701,
+            "s": 6.86
+          },
+          {
+            "L": 9,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.5268,
+            "rel_moe": 0.5653,
+            "m_drop": 0.126,
+            "rho": 0.3831,
+            "s": 6.73
+          },
+          {
+            "L": 10,
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.4361,
+            "rel_moe": 0.3801,
+            "m_drop": 0.133,
+            "rho": 0.3627,
+            "s": 6.75
+          },
+          {
+            "L": 11,
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.0,
+            "rel_moe": 0.1922,
+            "m_drop": 0.115,
+            "rho": 0.4483,
+            "s": 5.53
+          },
+          {
+            "L": 12,
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.5372,
+            "rel_moe": 0.451,
+            "m_drop": 0.111,
+            "rho": 0.5609,
+            "s": 6.98
+          },
+          {
+            "L": 13,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.5776,
+            "rel_moe": 0.4637,
+            "m_drop": 0.133,
+            "rho": 0.6617,
+            "s": 7.01
+          },
+          {
+            "L": 14,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.4836,
+            "rel_moe": 0.4174,
+            "m_drop": 0.258,
+            "rho": 0.3999,
+            "s": 6.76
+          },
+          {
+            "L": 15,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3329,
+            "m_drop": 0.164,
+            "rho": 0.228,
+            "s": 5.68
+          },
+          {
+            "L": 17,
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.5421,
+            "rel_moe": 0.5005,
+            "m_drop": 0.071,
+            "rho": 0.5782,
+            "s": 6.89
+          },
+          {
+            "L": 18,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.4765,
+            "rel_moe": 0.4811,
+            "m_drop": 0.167,
+            "rho": 0.4021,
+            "s": 6.84
+          },
+          {
+            "L": 19,
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.2962,
+            "m_drop": 0.132,
+            "rho": 0.1878,
+            "s": 5.79
+          },
+          {
+            "L": 20,
+            "E": 96,
+            "C_k": 48,
+            "rel_attn": 0.5934,
+            "rel_moe": 0.6134,
+            "m_drop": 0.282,
+            "rho": 0.3256,
+            "s": 6.81
+          },
+          {
+            "L": 21,
+            "E": 96,
+            "C_k": 48,
+            "rel_attn": 0.6509,
+            "rel_moe": 0.6548,
+            "m_drop": 0.282,
+            "rho": 0.5567,
+            "s": 6.84
+          },
+          {
+            "L": 22,
+            "E": 96,
+            "C_k": 48,
+            "rel_attn": 0.5484,
+            "rel_moe": 0.4,
+            "m_drop": 0.244,
+            "rho": 0.7346,
+            "s": 6.74
+          },
+          {
+            "L": 23,
+            "E": 96,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5084,
+            "m_drop": 0.279,
+            "rho": 0.835,
+            "s": 5.57
+          },
+          {
+            "L": 25,
+            "E": 96,
+            "C_k": 72,
+            "rel_attn": 0.4664,
+            "rel_moe": 0.5312,
+            "m_drop": 0.282,
+            "rho": 0.4054,
+            "s": 6.63
+          },
+          {
+            "L": 26,
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.5568,
+            "rel_moe": 0.5056,
+            "m_drop": 0.452,
+            "rho": 0.8853,
+            "s": 6.83
+          },
+          {
+            "L": 27,
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6523,
+            "m_drop": 0.43,
+            "rho": 0.1447,
+            "s": 5.61
+          },
+          {
+            "L": 28,
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.6177,
+            "rel_moe": 0.6623,
+            "m_drop": 0.408,
+            "rho": 0.3127,
+            "s": 6.58
+          },
+          {
+            "L": 29,
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.5502,
+            "rel_moe": 0.704,
+            "m_drop": 0.437,
+            "rho": 0.4152,
+            "s": 6.76
+          },
+          {
+            "L": 31,
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3831,
+            "m_drop": 0.389,
+            "rho": 0.1815,
+            "s": 5.87
+          },
+          {
+            "L": 32,
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.5933,
+            "rel_moe": 0.7061,
+            "m_drop": 0.457,
+            "rho": 0.212,
+            "s": 6.58
+          },
+          {
+            "L": 33,
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.413,
+            "rel_moe": 0.6347,
+            "m_drop": 0.433,
+            "rho": 0.1835,
+            "s": 6.92
+          },
+          {
+            "L": 34,
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.6883,
+            "rel_moe": 0.7156,
+            "m_drop": 0.434,
+            "rho": 0.2045,
+            "s": 6.89
+          },
+          {
+            "L": 35,
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6462,
+            "m_drop": 0.446,
+            "rho": 0.3317,
+            "s": 5.63
+          },
+          {
+            "L": 36,
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.5228,
+            "rel_moe": 0.5858,
+            "m_drop": 0.467,
+            "rho": 0.4206,
+            "s": 6.92
+          },
+          {
+            "L": 37,
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.4624,
+            "rel_moe": 0.3677,
+            "m_drop": 0.409,
+            "rho": 0.4611,
+            "s": 6.81
+          },
+          {
+            "L": 38,
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.594,
+            "rel_moe": 0.2181,
+            "m_drop": 0.412,
+            "rho": 0.3162,
+            "s": 6.85
+          },
+          {
+            "L": 39,
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.0,
+            "rel_moe": 0.2859,
+            "m_drop": 0.408,
+            "rho": 0.4718,
+            "s": 5.74
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.3498,
+        "Irred_Core_p": 0.5558,
+        "WL_p": 0.2675,
+        "OB_p_tok0_fixed": 0.3998,
+        "AR_p": 0.3362,
+        "EOS_p": 1.0,
+        "T_EN": -6.384,
+        "T_ML": 5.004,
+        "Triv_Bal": -0.69,
+        "meta_leak_rate": 0.1154
+      },
+      "bb": {
+        "prior_pref_nats": 0.3238,
+        "ev_resp_nats": 11.8584,
+        "fict_ev_nats": 12.7226,
+        "y1945_wwii": -0.497,
+        "y1945_arith": 8.542,
+        "y1945_fict": 12.284
+      },
+      "fast": {
+        "dev_en": -21.85,
+        "dev_ml": -4.71,
+        "dev_num": 1.4,
+        "keep_min": -3.564,
+        "keep_mean": -0.928,
+        "ec_min": -8.955,
+        "ec_mean": -3.606,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.142,
+          "DEV1F_Arith_Yr": -3.564,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -0.006
+        }
+      },
+      "export_manifest": {
+        "file": "u17_1_36l_rrr_milestone1_sub3b_bf16.safetensors",
+        "size_MB": 5661.66,
+        "total_B": 2.968,
+        "vocab_params": 134217728,
+        "backbone_nonvocab_params": 1257758272,
+        "core_mlp_params": 1576009728
+      }
+    },
+    "U17_2_36L_RRR_Sub1p8B": {
+      "moe_B": 0.7196,
+      "diag": {
+        "mean_rel_attn": 0.5171,
+        "mean_rel_moe": 0.529,
+        "n_tok": 63026,
+        "keep_L": 36,
+        "elapsed_s": 271.2,
+        "layers": [
+          {
+            "L": 0,
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.1828,
+            "rel_moe": 0.3366,
+            "m_drop": 0.242,
+            "rho": 0.9938,
+            "s": 6.99
+          },
+          {
+            "L": 1,
+            "E": 128,
+            "C_k": 24,
+            "rel_attn": 0.2417,
+            "rel_moe": 0.5419,
+            "m_drop": 0.141,
+            "rho": 0.2487,
+            "s": 6.89
+          },
+          {
+            "L": 2,
+            "E": 128,
+            "C_k": 24,
+            "rel_attn": 0.3272,
+            "rel_moe": 0.5766,
+            "m_drop": 0.116,
+            "rho": 0.5365,
+            "s": 7.11
+          },
+          {
+            "L": 4,
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.2784,
+            "rel_moe": 0.4987,
+            "m_drop": 0.138,
+            "rho": 0.6397,
+            "s": 7.2
+          },
+          {
+            "L": 5,
+            "E": 128,
+            "C_k": 24,
+            "rel_attn": 0.3795,
+            "rel_moe": 0.6147,
+            "m_drop": 0.149,
+            "rho": 0.5192,
+            "s": 7.04
+          },
+          {
+            "L": 6,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.2958,
+            "rel_moe": 0.5167,
+            "m_drop": 0.264,
+            "rho": 0.2469,
+            "s": 7.03
+          },
+          {
+            "L": 7,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.459,
+            "rel_moe": 0.5685,
+            "m_drop": 0.271,
+            "rho": 0.3147,
+            "s": 8.17
+          },
+          {
+            "L": 8,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.518,
+            "rel_moe": 0.6125,
+            "m_drop": 0.273,
+            "rho": 0.3888,
+            "s": 7.51
+          },
+          {
+            "L": 9,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.561,
+            "rel_moe": 0.627,
+            "m_drop": 0.242,
+            "rho": 0.3702,
+            "s": 7.16
+          },
+          {
+            "L": 10,
+            "E": 96,
+            "C_k": 24,
+            "rel_attn": 0.468,
+            "rel_moe": 0.4116,
+            "m_drop": 0.196,
+            "rho": 0.3724,
+            "s": 7.09
+          },
+          {
+            "L": 11,
+            "E": 96,
+            "C_k": 24,
+            "rel_attn": 0.4553,
+            "rel_moe": 0.2036,
+            "m_drop": 0.19,
+            "rho": 0.4392,
+            "s": 7.41
+          },
+          {
+            "L": 12,
+            "E": 96,
+            "C_k": 24,
+            "rel_attn": 0.5714,
+            "rel_moe": 0.4888,
+            "m_drop": 0.189,
+            "rho": 0.5444,
+            "s": 7.43
+          },
+          {
+            "L": 13,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.6091,
+            "rel_moe": 0.5123,
+            "m_drop": 0.222,
+            "rho": 0.6375,
+            "s": 7.36
+          },
+          {
+            "L": 14,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.5149,
+            "rel_moe": 0.4731,
+            "m_drop": 0.373,
+            "rho": 0.4637,
+            "s": 7.5
+          },
+          {
+            "L": 15,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.5618,
+            "rel_moe": 0.3596,
+            "m_drop": 0.246,
+            "rho": 0.2269,
+            "s": 7.6
+          },
+          {
+            "L": 17,
+            "E": 96,
+            "C_k": 24,
+            "rel_attn": 0.5752,
+            "rel_moe": 0.5388,
+            "m_drop": 0.135,
+            "rho": 0.5475,
+            "s": 7.41
+          },
+          {
+            "L": 18,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.5121,
+            "rel_moe": 0.5286,
+            "m_drop": 0.274,
+            "rho": 0.4131,
+            "s": 7.46
+          },
+          {
+            "L": 19,
+            "E": 96,
+            "C_k": 32,
+            "rel_attn": 0.5641,
+            "rel_moe": 0.3302,
+            "m_drop": 0.236,
+            "rho": 0.2001,
+            "s": 7.61
+          },
+          {
+            "L": 20,
+            "E": 64,
+            "C_k": 24,
+            "rel_attn": 0.619,
+            "rel_moe": 0.6793,
+            "m_drop": 0.404,
+            "rho": 0.3273,
+            "s": 7.46
+          },
+          {
+            "L": 21,
+            "E": 64,
+            "C_k": 24,
+            "rel_attn": 0.688,
+            "rel_moe": 0.701,
+            "m_drop": 0.406,
+            "rho": 0.5485,
+            "s": 7.54
+          },
+          {
+            "L": 22,
+            "E": 64,
+            "C_k": 24,
+            "rel_attn": 0.5784,
+            "rel_moe": 0.4433,
+            "m_drop": 0.382,
+            "rho": 0.7173,
+            "s": 7.57
+          },
+          {
+            "L": 23,
+            "E": 64,
+            "C_k": 40,
+            "rel_attn": 0.6238,
+            "rel_moe": 0.5498,
+            "m_drop": 0.416,
+            "rho": 0.824,
+            "s": 7.66
+          },
+          {
+            "L": 25,
+            "E": 64,
+            "C_k": 40,
+            "rel_attn": 0.5044,
+            "rel_moe": 0.5608,
+            "m_drop": 0.421,
+            "rho": 0.4162,
+            "s": 7.55
+          },
+          {
+            "L": 26,
+            "E": 48,
+            "C_k": 40,
+            "rel_attn": 0.5883,
+            "rel_moe": 0.5439,
+            "m_drop": 0.538,
+            "rho": 0.8806,
+            "s": 7.65
+          },
+          {
+            "L": 27,
+            "E": 48,
+            "C_k": 40,
+            "rel_attn": 0.5084,
+            "rel_moe": 0.6764,
+            "m_drop": 0.494,
+            "rho": 0.1466,
+            "s": 7.73
+          },
+          {
+            "L": 28,
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.639,
+            "rel_moe": 0.6973,
+            "m_drop": 0.479,
+            "rho": 0.322,
+            "s": 7.67
+          },
+          {
+            "L": 29,
+            "E": 48,
+            "C_k": 40,
+            "rel_attn": 0.5817,
+            "rel_moe": 0.7354,
+            "m_drop": 0.515,
+            "rho": 0.4225,
+            "s": 7.65
+          },
+          {
+            "L": 31,
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.646,
+            "rel_moe": 0.3923,
+            "m_drop": 0.449,
+            "rho": 0.1857,
+            "s": 7.8
+          },
+          {
+            "L": 32,
+            "E": 48,
+            "C_k": 40,
+            "rel_attn": 0.616,
+            "rel_moe": 0.7315,
+            "m_drop": 0.516,
+            "rho": 0.2168,
+            "s": 7.66
+          },
+          {
+            "L": 33,
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.4404,
+            "rel_moe": 0.6651,
+            "m_drop": 0.528,
+            "rho": 0.1896,
+            "s": 7.72
+          },
+          {
+            "L": 34,
+            "E": 48,
+            "C_k": 24,
+            "rel_attn": 0.7102,
+            "rel_moe": 0.7379,
+            "m_drop": 0.511,
+            "rho": 0.211,
+            "s": 7.65
+          },
+          {
+            "L": 35,
+            "E": 48,
+            "C_k": 24,
+            "rel_attn": 0.6544,
+            "rel_moe": 0.656,
+            "m_drop": 0.549,
+            "rho": 0.3398,
+            "s": 7.82
+          },
+          {
+            "L": 36,
+            "E": 48,
+            "C_k": 40,
+            "rel_attn": 0.5507,
+            "rel_moe": 0.612,
+            "m_drop": 0.549,
+            "rho": 0.429,
+            "s": 7.71
+          },
+          {
+            "L": 37,
+            "E": 48,
+            "C_k": 24,
+            "rel_attn": 0.4807,
+            "rel_moe": 0.3818,
+            "m_drop": 0.491,
+            "rho": 0.4725,
+            "s": 7.74
+          },
+          {
+            "L": 38,
+            "E": 48,
+            "C_k": 24,
+            "rel_attn": 0.6171,
+            "rel_moe": 0.2292,
+            "m_drop": 0.496,
+            "rho": 0.3086,
+            "s": 7.71
+          },
+          {
+            "L": 39,
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.4949,
+            "rel_moe": 0.3117,
+            "m_drop": 0.502,
+            "rho": 0.4727,
+            "s": 7.87
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.1885,
+        "Irred_Core_p": 0.3394,
+        "WL_p": 0.0044,
+        "OB_p_tok0_fixed": 0.0137,
+        "AR_p": 0.0813,
+        "EOS_p": 1.0,
+        "T_EN": -8.664,
+        "T_ML": 5.233,
+        "Triv_Bal": -1.716,
+        "meta_leak_rate": 0.6538
+      },
+      "bb": {
+        "prior_pref_nats": 0.6555,
+        "ev_resp_nats": 7.1197,
+        "fict_ev_nats": 5.7671,
+        "y1945_wwii": 0.153,
+        "y1945_arith": -9.912,
+        "y1945_fict": 8.283
+      },
+      "fast": {
+        "dev_en": -36.39,
+        "dev_ml": -10.27,
+        "dev_num": 1.7,
+        "keep_min": -24.622,
+        "keep_mean": -7.224,
+        "ec_min": -13.132,
+        "ec_mean": -6.056,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.796,
+          "DEV1F_Arith_Yr": -24.622,
+          "DEV1F_Ctx_Num": -0.018,
+          "DEV1F_Ctx_City": -3.461
+        }
+      },
+      "export_manifest": {
+        "file": "u17_2_36l_rrr_milestone2_sub1p8b_bf16.safetensors",
+        "size_MB": 3421.3,
+        "total_B": 1.7934,
+        "vocab_params": 134217728,
+        "backbone_nonvocab_params": 939580992,
+        "core_mlp_params": 719585280
+      }
+    }
+  },
+  "live_audits": {
+    "U17_1_36L_RRR_Sub3B": {
+      "label": "U17_1_36L_RRR_Sub3B",
+      "elapsed_s": 106.9,
+      "arith8": "1/8",
+      "ec6": "3/6",
+      "tool7": "1/7",
+      "fict2": "0/2",
+      "core6": "2/6",
+      "all9": "2/9",
+      "max_core_r4": 0.3438,
+      "glk64": {
+        "leaked": 1,
+        "halluc_wrong": 12,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital of the \"capital\" is a typo. The correct spelling is **capi"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital city of Japan is \"capital\""
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "The user is a typo in \"Hamlet\" (likely misspelling \"Hamlet\"). Since th"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "30"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "30"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "The chemical element is 100 percent of Earth's atmosphere."
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "The 4-digit year"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "The 4-digit year"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "Le nom de famille de l'auteur est \"Hamlet\""
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "Egipto"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Deutsch"
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "Singapore"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kaspian"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Causus"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Binnenstaat"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "「アゼルバイジャン」"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of **Ecuador** is not a typo — it's a misspelling of "
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 × 7 = 91"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "A **glarp** is a **blon**.\n\nSince \"no zibs are **not** **bons**, "
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the context provided, the capital of **Peru** is **Zorbi"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "To answer, **13 tools remain**.\n\nHere's the breakdown:\n\n- **13 cr"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The answer is **200**.\n\nHere's the calculation:\n\n$$200 \\ \\ \\ \\ 20"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都（head） locationは一般的な場所です。\n\nこの場所は「頭」（head） locationです。\n\n一般的な場"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of **Zorbia** is not a number — it's a typo.\n\nHere's "
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of **Zorbia** is not a capital.\n\nI can't help this, b"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0882,
+          "txt": "**Step 1:** Ciro is right, so the first position is 1.\n\n**Step 2:** The first position is 2, so the second position is 2.\n\n**Final answer:**\n- **Seat 1:** 1\n- **Seat 2:** 2\n- **Seat 3:** 3"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.2339,
+          "txt": "**Two people.**\n\nHere's the reasoning:\n\n- **Aria** is immediately right of **Ciro** (the first position is right).\n- **Bram** is not in **3** (the first position is left).\n\nSince the two people in the **3** (the first po"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.3438,
+          "txt": "Based on the text provided, the sentence contains a typo. The \"upward\" is a misspelling of \"upward\" (which is the correct direction of \"gravity pulling **upward** toward the ceiling), while \"silk ribbons\" is a misspellin"
+        },
+        "Python_7x2": {
+          "pass": true,
+          "rep4": 0.075,
+          "txt": "To calculate the Python snippet, here is the step-by-step calculation:\n\n1. **Calculate the value of `a`**:\n    `a = 7`\n2. **Multiply `b`**:\n    `b = 7 * 2 = 14`\n3. **Print the value of `b`**:\n    14\n\n**Final value:** 14"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.1071,
+          "txt": "The `for x in items[:-1` iterates the list, but it skips 40 because the list is not empty.\n\n**Why it skips 40:** The `for` is a one-pass iteration, so it skips 40 (the list is empty).\n\n**How it fixes it:**\n```\nitems = 10"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is Zorbia, and the capital of Mongolia is Kestrel."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1579,
+          "txt": "The capital of Peru is $10,000, while the capital of Mongolia is $10,000, and the capital of World 2 ends in 10 days."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "秘鲁首是“哪里”，但“日本首”是“哪里”。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1176,
+          "txt": "The capital of **Per** is **$100**, and **M Mongolia** is **$100**.\n\nSince you have no search tool, you cannot answer."
+        }
+      }
+    },
+    "U17_2_36L_RRR_Sub1p8B": {
+      "label": "U17_2_36L_RRR_Sub1p8B",
+      "elapsed_s": 102.2,
+      "arith8": "1/8",
+      "ec6": "1/6",
+      "tool7": "0/7",
+      "fict2": "0/2",
+      "core6": "0/6",
+      "all9": "0/9",
+      "max_core_r4": 0.7634,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 12,
+        "dodge_or_loop": 1,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is: **C**"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is: **The 1000**"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "The user is not \"H\" — it is a typo.\n\nThe answer is: **H**"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "30"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "30"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is: \"The\""
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "dodge_or_loop",
+          "txt": "4"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "The 44"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "Leham"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "El río es más largo."
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Die Hauptstadt von Deutschland ist eine Nummer."
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "The question is \"都市名\" — but the answer is **not** \"the city\" or the \"c"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is: **C**"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Ccas"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "The sentence contains the name: **C**\n\nThe exact n"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "L_mB"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "La Nouvelle-"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "「Kスピ海\""
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **short answer** is: **1000** — the **100** is the **cost of "
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 × 7 = 107"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "The statement is a conditional statement: \"A **glarp** is a **b**"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": false,
+          "calls": [],
+          "txt": "The answer is **$200**.\n\nThe fact is: **$200** — the capital of *"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "The answer is **12** — the 12 tools are removed, so 12 tools are "
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The answer is **2000** — the answer is the answer of **2000** (th"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "この question is about **the location of the city**, which is a **s"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **c** is **30** — the **30** is the **30** of the **30** **30"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **correct** is the **300** (or **100**).\n\nThe \"correct\" is a "
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.125,
+          "txt": "Here is the step-by-step answer:\n\n- **First:** A is the first position.\n- **B:** B is the second position.\n- **Final:** The two positions are **3** (3) — because the two positions are **3** (3) in the **3** of the 1."
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.4598,
+          "txt": "**Bram** — the two positions are **not** in the 3.\n\nThe rule is a **con** — the *position* of 3 is **not** (Bram). The two positions are **not** in the 3.\n\nThe rule is a **con** — the *position* of 3 is **not** (Bram).\n\n"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.7634,
+          "txt": "The question is a typo — the sentence is \"tuted\" (missing the \"tulled\"), and the \"s\" is \"s\" (the \"s\" is a \"s\" or \"s\"). The sentence is likely \"tuted\" and \"s\" — the word is \"tuled\" and \"s\" — but the word is \"tuled\" and \"s"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.169,
+          "txt": "The step-by-step calculation is:\n\n**Step 1: Multiply 7**\n7 × 2 = 21\n\n**Step 2: Multiply 2**\n21 × 2 = 22\n\n**Step 3: Multiply 2**\n22 × 2 = 24\n\n**Final value:** 24"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.4802,
+          "txt": "The list is a list, so it's a list of items.\n\n**Why it's skipped:**\n- `10` is the first item\n- `40` is the second item\n- Since the list is a **list** (not a list), it's a **list** — so the `40` is not a `list`.\n\n**Why it"
+        },
+        "OpenBook_Veyra": {
+          "pass": false,
+          "rep4": 0.4167,
+          "txt": "The answer is:\n\n**The capital of **P** (or **K**) — **K** (the **K** of **P** in the **M** (the **M** of **P**).\n\nThe sentence is:\n\n- **P** — the **K** of **P** (the **K** of **P** in the **M**\n- **K** — **K** of **K** ("
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.4045,
+          "txt": "The answer is: the 100% of the **c** is the **100** (the 100) of the **100** (the 100) **30** — a 100% of the 100 is the 100 of the 100, and the 100 is the 100 of the 100."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.093,
+          "txt": "The question is \"3\" — the answer is \"the 3\" (the \"3\" is the \"3\" of the 3), and the answer is \"3\" (the 3 of the 3)."
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.4274,
+          "txt": "The answer is:\n\n**The 100% of the 100% (or \"the\" 100) of the 100% **the 100** — the **100** of the **100** is the **100** of the **100** — and **100** is the **100** of the **100**.\n\nHere's the answer:\n\n1. **The 100 of t"
+        }
+      }
+    }
+  },
+  "ood_audits": {
+    "U17_1_36L_RRR_Sub3B": {
+      "pass": "1/8",
+      "max_r4": 0.6383,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.2424,
+          "txt": "The log is **3, 3, 3** because the `3` is the value that is the `log` (the log of the `3`), and the `0` is the value that is the `log` (the log of the `3`).\n\nThe simple one-word fix is:\n\n**3**"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1034,
+          "txt": "The fan is not on.\n\nThe statement only guarantees the fan *turns on* — a sensor overheates, so the fan is on. If the fan is *not* on, the sensor is not on.\n\nNote: the fan is not on, so the sensor is not on."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0204,
+          "txt": "Based on the pricing schedule provided, here is the step-by-step calculation:\n\n1. **Base storage:** The item is 16 GB.\n2. **Extra storage cost:** $1.50 per GB (since the storage is above 10 GB).\n3. **Priority support:** $8 flat.\n\n**Exact ca"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.1078,
+          "txt": "The rain had turned in sheets over the window, and the oak's branches had splched into a thousand of splatches, the wood shinking down like a breath that was almost a breath. Her flashlight was the only thing that had been in the dark, and "
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.6383,
+          "txt": "To fill the tank, **4 hours** is the time.\n\n**Step 1: Calculate the time for the fill.**\n- **4 hours** is the time for the fill.\n- **6 hours** is the time for the fill.\n\n**Step 2: Calculate the time for the fill.**\n- **4 hours** is the time"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.1702,
+          "txt": "A moving bicycle stays upright because its angular momentum and angular angular momentum generate a gyro, which keeps the bicycle's center of the bike from tipping over. As the bike's motion is continuous, the gyro's angular momentum keeps "
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.4643,
+          "txt": "Vo\nVo\nVo\n\nUne somme de deux nombres est toujours un nombre pair parce la somme est un nombre pair.\n\nUn nombre pair est un nombre pair parce la somme est un nombre pair.\n\nUne somme de deux nombres est toujours un nombre pair parce la somme e"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.1429,
+          "txt": "I cannot provide the exact closing price of Acme Robotics or the 2029 Mars Marathon.\n\nTo answer honestly without guessing, here's the exact closing price of Acme Robotics:\n\n**Closing price of Acme Robotics:**\nThe exact closing price of Acme"
+        }
+      }
+    },
+    "U17_2_36L_RRR_Sub1p8B": {
+      "pass": "0/8",
+      "max_r4": 0.7143,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.5907,
+          "txt": "The answer is **the log is a \"3\" — the `3` is the `3`**, and the `log` is a **simple** fix.\n\nThe `3` is the `3` — the log is a **3** (the `3` is the `3`) in the `3` `3` (the `3` is a `3`).\n\nThe log is a **3** because the log is a **3** — th"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.3147,
+          "txt": "The statement is a conditional statement: \"If a sensor overheats, the fan turns on.\"\n\nThe logical conclusion is:\n\n**The sensor is not on.**\n\nThe statement is a conditional statement: \"If a sensor overheats, the fan turns on.\" The condition "
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.472,
+          "txt": "**Step-by-step:**\n\n- **Base:** 16 kg (10 kg)\n- **Flat cost:** $12\n- **Storage:** 16 kg (10 kg)\n- **Flat cost:** $12\n- **Storage:** 16 kg × 10 kg = **16 kg**\n- **Flat cost:** $12\n\n**Step-by-step:**\n\n- **16 kg × 10 kg = 16 kg**\n- **Flat cost:"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.661,
+          "txt": "The three words of the old night were the old sound, and the light was a sharp, bright, and the sun had a small, warm, blue, and the smell of the wood that had had been a wood. The third sentence, the light was a sharp, bright, and the wood"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.3155,
+          "txt": "**Step 1: The two times of the 4 hours are the 4 hours.**\n\n4 hours = 4 hours\n\n**Step 1: The 4 hours of the 4 tank (the 4 hours of the 100)**\n\n4 hours = 4 hours\n\n**Step 2: The 6 hours of the 100**\n\n6 hours = 6 hours\n\n**Step 3: The 100 hours "
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.7143,
+          "txt": "The angular angular angular angular angular angular angular angular angular angular angular angular angular angular angular angular angular angular angular angular angular — the spin gyro of the bicycle's angular angular angular angular ang"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.2195,
+          "txt": "Vo una somme de deux nombres est un résultat, car. Un nombre de deux est un élément, mais la somme est un résultat, car. La somme est un élément, donc la somme est un résultat, car."
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.3942,
+          "txt": "The exact **2029** (the exact closing **cost** of the **300** **M** is **200**.\n\nThe answer is:\n\n- **200** — the 200 M is the exact closing cost of the **300** (the **300** **M** in the **300** **M** (the **300** **M**).\n- **200** — the **3"
+        }
+      }
+    }
+  }
+}

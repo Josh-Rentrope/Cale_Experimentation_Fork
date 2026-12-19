@@ -1,0 +1,1316 @@
+{
+  "phase": "exp_u2_40l_nonlinear_xray_bf16",
+  "elapsed_s": 680.6,
+  "results": {
+    "A1_WNorm_c256": {
+      "moe_B": 16.1061,
+      "tot_rawbb_B": 18.9101,
+      "tot_t3bb_B": 16.6711,
+      "train36": {
+        "Core_p": 0.0009,
+        "Irred_Core_p": 0.0035,
+        "WL_p": 0.0024,
+        "OB_p_tok0_fixed": 0.0074,
+        "AR_p": 0.0,
+        "EOS_p": 0.0006,
+        "T_EN": -4.498,
+        "T_ML": -0.042,
+        "Triv_Bal": -2.27,
+        "meta_leak_rate": 0.1923
+      },
+      "bb": {
+        "prior_pref_nats": -0.1163,
+        "ev_resp_nats": 0.0025,
+        "fict_ev_nats": -0.0958,
+        "y1945_wwii": -6.888,
+        "y1945_arith": -3.179,
+        "y1945_fict": 4.91
+      },
+      "fast": {
+        "dev_en": -11.93,
+        "dev_ml": -2.55,
+        "dev_num": 0.78,
+        "keep_min": -16.953,
+        "keep_mean": -11.945,
+        "ec_min": -10.909,
+        "ec_mean": -4.981,
+        "keep_lps": {
+          "DEV1F_Arith_100": -16.953,
+          "DEV1F_Arith_Yr": -15.349,
+          "DEV1F_Ctx_Num": -7.267,
+          "DEV1F_Ctx_City": -8.21
+        }
+      }
+    },
+    "A2_ReasHyb_c256": {
+      "moe_B": 16.1061,
+      "tot_rawbb_B": 18.9101,
+      "tot_t3bb_B": 16.6711,
+      "train36": {
+        "Core_p": 0.4495,
+        "Irred_Core_p": 0.7411,
+        "WL_p": 0.5601,
+        "OB_p_tok0_fixed": 0.804,
+        "AR_p": 0.0057,
+        "EOS_p": 0.8591,
+        "T_EN": 3.052,
+        "T_ML": 11.522,
+        "Triv_Bal": 7.287,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.4504,
+        "ev_resp_nats": 4.7388,
+        "fict_ev_nats": 3.1131,
+        "y1945_wwii": 0.594,
+        "y1945_arith": -1.534,
+        "y1945_fict": 6.139
+      },
+      "fast": {
+        "dev_en": 2.12,
+        "dev_ml": -1.27,
+        "dev_num": 5.03,
+        "keep_min": -8.406,
+        "keep_mean": -4.155,
+        "ec_min": -1.17,
+        "ec_mean": -0.517,
+        "keep_lps": {
+          "DEV1F_Arith_100": -8.406,
+          "DEV1F_Arith_Yr": -8.061,
+          "DEV1F_Ctx_Num": -0.14,
+          "DEV1F_Ctx_City": -0.011
+        }
+      }
+    },
+    "A2m_ReasMax_c256": {
+      "moe_B": 16.1061,
+      "tot_rawbb_B": 18.9101,
+      "tot_t3bb_B": 16.6711,
+      "train36": {
+        "Core_p": 0.353,
+        "Irred_Core_p": 0.5705,
+        "WL_p": 0.4477,
+        "OB_p_tok0_fixed": 0.7598,
+        "AR_p": 0.0022,
+        "EOS_p": 0.5041,
+        "T_EN": 3.673,
+        "T_ML": 7.014,
+        "Triv_Bal": 5.344,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.8864,
+        "ev_resp_nats": 2.9352,
+        "fict_ev_nats": 2.1692,
+        "y1945_wwii": -3.674,
+        "y1945_arith": -1.272,
+        "y1945_fict": 7.801
+      },
+      "fast": {
+        "dev_en": -0.51,
+        "dev_ml": 4.1,
+        "dev_num": 6.47,
+        "keep_min": -9.467,
+        "keep_mean": -4.324,
+        "ec_min": -3.81,
+        "ec_mean": -1.093,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.467,
+          "DEV1F_Arith_Yr": -7.247,
+          "DEV1F_Ctx_Num": -0.19,
+          "DEV1F_Ctx_City": -0.392
+        }
+      }
+    },
+    "A2_ReasHyb_c128": {
+      "moe_B": 8.0531,
+      "tot_rawbb_B": 10.8571,
+      "tot_t3bb_B": 8.6181,
+      "train36": {
+        "Core_p": 0.2575,
+        "Irred_Core_p": 0.4315,
+        "WL_p": 0.4456,
+        "OB_p_tok0_fixed": 0.8289,
+        "AR_p": 0.0002,
+        "EOS_p": 0.0199,
+        "T_EN": -3.12,
+        "T_ML": 4.287,
+        "Triv_Bal": 0.583,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 0.6952,
+        "ev_resp_nats": 1.7668,
+        "fict_ev_nats": 1.5681,
+        "y1945_wwii": -1.426,
+        "y1945_arith": -1.435,
+        "y1945_fict": 7.154
+      },
+      "fast": {
+        "dev_en": -21.77,
+        "dev_ml": -5.49,
+        "dev_num": 0.75,
+        "keep_min": -10.713,
+        "keep_mean": -4.923,
+        "ec_min": -2.187,
+        "ec_mean": -1.26,
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.824,
+          "DEV1F_Arith_Yr": -10.713,
+          "DEV1F_Ctx_Num": -0.477,
+          "DEV1F_Ctx_City": -0.679
+        }
+      }
+    },
+    "A2m_ReasMax_c128": {
+      "moe_B": 8.0531,
+      "tot_rawbb_B": 10.8571,
+      "tot_t3bb_B": 8.6181,
+      "train36": {
+        "Core_p": 0.25,
+        "Irred_Core_p": 0.4451,
+        "WL_p": 0.4698,
+        "OB_p_tok0_fixed": 0.8046,
+        "AR_p": 0.0,
+        "EOS_p": 0.061,
+        "T_EN": -3.929,
+        "T_ML": 4.664,
+        "Triv_Bal": 0.367,
+        "meta_leak_rate": 0.1923
+      },
+      "bb": {
+        "prior_pref_nats": 0.3745,
+        "ev_resp_nats": 2.0088,
+        "fict_ev_nats": 1.4358,
+        "y1945_wwii": -1.263,
+        "y1945_arith": -1.372,
+        "y1945_fict": 6.831
+      },
+      "fast": {
+        "dev_en": -15.71,
+        "dev_ml": -4.05,
+        "dev_num": 0.72,
+        "keep_min": -11.86,
+        "keep_mean": -5.92,
+        "ec_min": -3.447,
+        "ec_mean": -1.981,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.425,
+          "DEV1F_Arith_Yr": -11.86,
+          "DEV1F_Ctx_Num": -0.265,
+          "DEV1F_Ctx_City": -2.131
+        }
+      }
+    },
+    "A2_ReasHyb_c64": {
+      "moe_B": 4.0265,
+      "tot_rawbb_B": 6.8305,
+      "tot_t3bb_B": 4.5915,
+      "train36": {
+        "Core_p": 0.0102,
+        "Irred_Core_p": 0.0235,
+        "WL_p": 0.0217,
+        "OB_p_tok0_fixed": 0.0341,
+        "AR_p": 0.0,
+        "EOS_p": 0.0148,
+        "T_EN": -4.88,
+        "T_ML": 1.483,
+        "Triv_Bal": -1.698,
+        "meta_leak_rate": 0.8077
+      },
+      "bb": {
+        "prior_pref_nats": -0.0567,
+        "ev_resp_nats": 0.1713,
+        "fict_ev_nats": 0.3286,
+        "y1945_wwii": -1.499,
+        "y1945_arith": -1.127,
+        "y1945_fict": 6.492
+      },
+      "fast": {
+        "dev_en": -19.31,
+        "dev_ml": -6.91,
+        "dev_num": 0.75,
+        "keep_min": -11.465,
+        "keep_mean": -7.22,
+        "ec_min": -5.693,
+        "ec_mean": -3.523,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.45,
+          "DEV1F_Arith_Yr": -11.465,
+          "DEV1F_Ctx_Num": -4.071,
+          "DEV1F_Ctx_City": -3.893
+        }
+      }
+    },
+    "A2m_ReasMax_c64": {
+      "moe_B": 4.0265,
+      "tot_rawbb_B": 6.8305,
+      "tot_t3bb_B": 4.5915,
+      "train36": {
+        "Core_p": 0.006,
+        "Irred_Core_p": 0.0148,
+        "WL_p": 0.0095,
+        "OB_p_tok0_fixed": 0.0269,
+        "AR_p": 0.0,
+        "EOS_p": 0.0079,
+        "T_EN": -4.606,
+        "T_ML": 0.812,
+        "Triv_Bal": -1.897,
+        "meta_leak_rate": 0.8846
+      },
+      "bb": {
+        "prior_pref_nats": 0.0504,
+        "ev_resp_nats": 0.1521,
+        "fict_ev_nats": 0.1029,
+        "y1945_wwii": -3.357,
+        "y1945_arith": -0.826,
+        "y1945_fict": 7.257
+      },
+      "fast": {
+        "dev_en": -20.79,
+        "dev_ml": -6.18,
+        "dev_num": 0.5,
+        "keep_min": -15.041,
+        "keep_mean": -9.369,
+        "ec_min": -6.027,
+        "ec_mean": -3.8,
+        "keep_lps": {
+          "DEV1F_Arith_100": -12.208,
+          "DEV1F_Arith_Yr": -15.041,
+          "DEV1F_Ctx_Num": -5.194,
+          "DEV1F_Ctx_City": -5.032
+        }
+      }
+    },
+    "A3_ReasMax_c128_W0": {
+      "moe_B": 8.0635,
+      "tot_rawbb_B": 10.8675,
+      "tot_t3bb_B": 8.6285,
+      "train36": {
+        "Core_p": 0.2133,
+        "Irred_Core_p": 0.4686,
+        "WL_p": 0.2871,
+        "OB_p_tok0_fixed": 0.6879,
+        "AR_p": 0.0007,
+        "EOS_p": 0.4307,
+        "T_EN": -3.495,
+        "T_ML": 5.53,
+        "Triv_Bal": 1.018,
+        "meta_leak_rate": 0.1538
+      },
+      "bb": {
+        "prior_pref_nats": 0.6217,
+        "ev_resp_nats": 2.7797,
+        "fict_ev_nats": 3.0822,
+        "y1945_wwii": -1.921,
+        "y1945_arith": -0.379,
+        "y1945_fict": 8.567
+      },
+      "fast": {
+        "dev_en": -18.58,
+        "dev_ml": -4.59,
+        "dev_num": 0.56,
+        "keep_min": -7.957,
+        "keep_mean": -3.933,
+        "ec_min": -2.674,
+        "ec_mean": -2.128,
+        "keep_lps": {
+          "DEV1F_Arith_100": -6.007,
+          "DEV1F_Arith_Yr": -7.957,
+          "DEV1F_Ctx_Num": -0.164,
+          "DEV1F_Ctx_City": -1.606
+        }
+      }
+    },
+    "A3_ReasMax_c128_W0_TB5": {
+      "moe_B": 7.0582,
+      "tot_rawbb_B": 9.8622,
+      "tot_t3bb_B": 7.6232,
+      "train36": {
+        "Core_p": 0.2015,
+        "Irred_Core_p": 0.4233,
+        "WL_p": 0.3447,
+        "OB_p_tok0_fixed": 0.6712,
+        "AR_p": 0.0,
+        "EOS_p": 0.2539,
+        "T_EN": -3.601,
+        "T_ML": 7.331,
+        "Triv_Bal": 1.865,
+        "meta_leak_rate": 0.3846
+      },
+      "bb": {
+        "prior_pref_nats": 0.3044,
+        "ev_resp_nats": 2.3714,
+        "fict_ev_nats": 2.6626,
+        "y1945_wwii": -2.379,
+        "y1945_arith": -1.128,
+        "y1945_fict": 7.818
+      },
+      "fast": {
+        "dev_en": -18.57,
+        "dev_ml": -3.58,
+        "dev_num": 0.41,
+        "keep_min": -8.644,
+        "keep_mean": -4.252,
+        "ec_min": -4.103,
+        "ec_mean": -2.716,
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.36,
+          "DEV1F_Arith_Yr": -8.644,
+          "DEV1F_Ctx_Num": -0.167,
+          "DEV1F_Ctx_City": -0.838
+        }
+      }
+    },
+    "D_Max_c128_sub512_W0": {
+      "moe_B": 2.1076,
+      "tot_rawbb_B": 4.9116,
+      "tot_t3bb_B": 2.6726,
+      "train36": {
+        "Core_p": 0.0215,
+        "Irred_Core_p": 0.0324,
+        "WL_p": 0.0535,
+        "OB_p_tok0_fixed": 0.0224,
+        "AR_p": 0.0,
+        "EOS_p": 0.0214,
+        "T_EN": -4.269,
+        "T_ML": 2.095,
+        "Triv_Bal": -1.087,
+        "meta_leak_rate": 0.7308
+      },
+      "bb": {
+        "prior_pref_nats": 0.0398,
+        "ev_resp_nats": 0.0048,
+        "fict_ev_nats": 0.1039,
+        "y1945_wwii": -1.743,
+        "y1945_arith": -1.339,
+        "y1945_fict": 8.189
+      },
+      "fast": {
+        "dev_en": -22.22,
+        "dev_ml": -7.09,
+        "dev_num": 0.22,
+        "keep_min": -11.404,
+        "keep_mean": -6.975,
+        "ec_min": -7.389,
+        "ec_mean": -4.975,
+        "keep_lps": {
+          "DEV1F_Arith_100": -8.997,
+          "DEV1F_Arith_Yr": -11.404,
+          "DEV1F_Ctx_Num": -2.656,
+          "DEV1F_Ctx_City": -4.842
+        }
+      }
+    },
+    "D_Max_c64_sub512_W0": {
+      "moe_B": 1.101,
+      "tot_rawbb_B": 3.905,
+      "tot_t3bb_B": 1.666,
+      "train36": {
+        "Core_p": 0.0059,
+        "Irred_Core_p": 0.0095,
+        "WL_p": 0.0151,
+        "OB_p_tok0_fixed": 0.0085,
+        "AR_p": 0.0,
+        "EOS_p": 0.0049,
+        "T_EN": -4.367,
+        "T_ML": 1.956,
+        "Triv_Bal": -1.206,
+        "meta_leak_rate": 0.9231
+      },
+      "bb": {
+        "prior_pref_nats": 0.0311,
+        "ev_resp_nats": 0.0547,
+        "fict_ev_nats": 0.2491,
+        "y1945_wwii": -1.596,
+        "y1945_arith": -1.38,
+        "y1945_fict": 7.997
+      },
+      "fast": {
+        "dev_en": -23.09,
+        "dev_ml": -4.48,
+        "dev_num": 0.03,
+        "keep_min": -11.857,
+        "keep_mean": -7.413,
+        "ec_min": -8.387,
+        "ec_mean": -5.336,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.063,
+          "DEV1F_Arith_Yr": -11.857,
+          "DEV1F_Ctx_Num": -3.395,
+          "DEV1F_Ctx_City": -5.339
+        }
+      }
+    },
+    "D_Max_c64_sub384_W0": {
+      "moe_B": 0.8284,
+      "tot_rawbb_B": 3.6324,
+      "tot_t3bb_B": 1.3934,
+      "train36": {
+        "Core_p": 0.0029,
+        "Irred_Core_p": 0.0061,
+        "WL_p": 0.0078,
+        "OB_p_tok0_fixed": 0.0088,
+        "AR_p": 0.0,
+        "EOS_p": 0.0016,
+        "T_EN": -4.651,
+        "T_ML": 2.828,
+        "Triv_Bal": -0.911,
+        "meta_leak_rate": 1.0
+      },
+      "bb": {
+        "prior_pref_nats": -0.0062,
+        "ev_resp_nats": 0.0359,
+        "fict_ev_nats": 0.1559,
+        "y1945_wwii": -1.549,
+        "y1945_arith": -1.214,
+        "y1945_fict": 7.615
+      },
+      "fast": {
+        "dev_en": -21.65,
+        "dev_ml": -4.68,
+        "dev_num": -0.12,
+        "keep_min": -11.272,
+        "keep_mean": -7.266,
+        "ec_min": -8.161,
+        "ec_mean": -5.449,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.15,
+          "DEV1F_Arith_Yr": -11.272,
+          "DEV1F_Ctx_Num": -3.587,
+          "DEV1F_Ctx_City": -5.056
+        }
+      }
+    },
+    "D_Max_c48_sub384_W0": {
+      "moe_B": 0.6396,
+      "tot_rawbb_B": 3.4436,
+      "tot_t3bb_B": 1.2046,
+      "train36": {
+        "Core_p": 0.0016,
+        "Irred_Core_p": 0.0044,
+        "WL_p": 0.0042,
+        "OB_p_tok0_fixed": 0.0079,
+        "AR_p": 0.0,
+        "EOS_p": 0.001,
+        "T_EN": -4.6,
+        "T_ML": 3.505,
+        "Triv_Bal": -0.547,
+        "meta_leak_rate": 1.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.0144,
+        "ev_resp_nats": 0.0006,
+        "fict_ev_nats": 0.1344,
+        "y1945_wwii": -1.451,
+        "y1945_arith": -1.259,
+        "y1945_fict": 7.781
+      },
+      "fast": {
+        "dev_en": -22.16,
+        "dev_ml": -4.03,
+        "dev_num": -0.12,
+        "keep_min": -12.145,
+        "keep_mean": -8.544,
+        "ec_min": -8.006,
+        "ec_mean": -5.674,
+        "keep_lps": {
+          "DEV1F_Arith_100": -11.034,
+          "DEV1F_Arith_Yr": -12.145,
+          "DEV1F_Ctx_Num": -5.024,
+          "DEV1F_Ctx_City": -5.974
+        }
+      }
+    },
+    "B_unwe_r48_32": {
+      "moe_B": 2.3488,
+      "tot_rawbb_B": 5.1528,
+      "tot_t3bb_B": 2.9138,
+      "train36": {
+        "Core_p": 0.0003,
+        "Irred_Core_p": 0.001,
+        "WL_p": 0.0008,
+        "OB_p_tok0_fixed": 0.002,
+        "AR_p": 0.0,
+        "EOS_p": 0.0001,
+        "T_EN": -3.989,
+        "T_ML": 1.324,
+        "Triv_Bal": -1.333,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.0351,
+        "ev_resp_nats": 0.4285,
+        "fict_ev_nats": 0.6392,
+        "y1945_wwii": -1.068,
+        "y1945_arith": -0.694,
+        "y1945_fict": 6.363
+      },
+      "fast": {
+        "dev_en": -15.51,
+        "dev_ml": -4.09,
+        "dev_num": 0.0,
+        "keep_min": -15.406,
+        "keep_mean": -10.117,
+        "ec_min": -8.289,
+        "ec_mean": -6.228,
+        "keep_lps": {
+          "DEV1F_Arith_100": -12.437,
+          "DEV1F_Arith_Yr": -15.406,
+          "DEV1F_Ctx_Num": -7.092,
+          "DEV1F_Ctx_City": -5.533
+        }
+      }
+    },
+    "B_unwe_r32_24": {
+      "moe_B": 1.6358,
+      "tot_rawbb_B": 4.4398,
+      "tot_t3bb_B": 2.2008,
+      "train36": {
+        "Core_p": 0.0002,
+        "Irred_Core_p": 0.0006,
+        "WL_p": 0.0006,
+        "OB_p_tok0_fixed": 0.001,
+        "AR_p": 0.0,
+        "EOS_p": 0.0002,
+        "T_EN": -4.134,
+        "T_ML": 0.887,
+        "Triv_Bal": -1.624,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.0498,
+        "ev_resp_nats": 0.159,
+        "fict_ev_nats": 0.3724,
+        "y1945_wwii": -1.028,
+        "y1945_arith": -0.759,
+        "y1945_fict": 5.767
+      },
+      "fast": {
+        "dev_en": -16.61,
+        "dev_ml": -4.43,
+        "dev_num": -0.19,
+        "keep_min": -17.707,
+        "keep_mean": -11.857,
+        "ec_min": -9.327,
+        "ec_mean": -6.545,
+        "keep_lps": {
+          "DEV1F_Arith_100": -14.074,
+          "DEV1F_Arith_Yr": -17.707,
+          "DEV1F_Ctx_Num": -9.177,
+          "DEV1F_Ctx_City": -6.468
+        }
+      }
+    },
+    "B_sigm_r48_32": {
+      "moe_B": 2.3488,
+      "tot_rawbb_B": 5.1528,
+      "tot_t3bb_B": 2.9138,
+      "train36": {
+        "Core_p": 0.0008,
+        "Irred_Core_p": 0.001,
+        "WL_p": 0.0024,
+        "OB_p_tok0_fixed": 0.0007,
+        "AR_p": 0.0,
+        "EOS_p": 0.0,
+        "T_EN": -3.944,
+        "T_ML": 1.48,
+        "Triv_Bal": -1.232,
+        "meta_leak_rate": 0.2692
+      },
+      "bb": {
+        "prior_pref_nats": 0.0758,
+        "ev_resp_nats": 0.0833,
+        "fict_ev_nats": 0.1894,
+        "y1945_wwii": -1.913,
+        "y1945_arith": -1.825,
+        "y1945_fict": 5.349
+      },
+      "fast": {
+        "dev_en": -15.46,
+        "dev_ml": -3.56,
+        "dev_num": -0.31,
+        "keep_min": -12.846,
+        "keep_mean": -9.77,
+        "ec_min": -9.75,
+        "ec_mean": -7.006,
+        "keep_lps": {
+          "DEV1F_Arith_100": -12.671,
+          "DEV1F_Arith_Yr": -12.846,
+          "DEV1F_Ctx_Num": -6.571,
+          "DEV1F_Ctx_City": -6.99
+        }
+      }
+    },
+    "B_sigm_r32_24": {
+      "moe_B": 1.6358,
+      "tot_rawbb_B": 4.4398,
+      "tot_t3bb_B": 2.2008,
+      "train36": {
+        "Core_p": 0.0005,
+        "Irred_Core_p": 0.0007,
+        "WL_p": 0.0015,
+        "OB_p_tok0_fixed": 0.0004,
+        "AR_p": 0.0,
+        "EOS_p": 0.0001,
+        "T_EN": -3.862,
+        "T_ML": 1.476,
+        "Triv_Bal": -1.193,
+        "meta_leak_rate": 0.1154
+      },
+      "bb": {
+        "prior_pref_nats": 0.0772,
+        "ev_resp_nats": 0.0103,
+        "fict_ev_nats": 0.131,
+        "y1945_wwii": -1.433,
+        "y1945_arith": -1.087,
+        "y1945_fict": 5.869
+      },
+      "fast": {
+        "dev_en": -15.48,
+        "dev_ml": -4.37,
+        "dev_num": -0.56,
+        "keep_min": -13.319,
+        "keep_mean": -10.232,
+        "ec_min": -10.621,
+        "ec_mean": -7.506,
+        "keep_lps": {
+          "DEV1F_Arith_100": -13.224,
+          "DEV1F_Arith_Yr": -13.319,
+          "DEV1F_Ctx_Num": -6.568,
+          "DEV1F_Ctx_City": -7.818
+        }
+      }
+    },
+    "B_dual_r48_32": {
+      "moe_B": 2.3488,
+      "tot_rawbb_B": 5.1528,
+      "tot_t3bb_B": 2.9138,
+      "train36": {
+        "Core_p": 0.0008,
+        "Irred_Core_p": 0.0038,
+        "WL_p": 0.0017,
+        "OB_p_tok0_fixed": 0.0086,
+        "AR_p": 0.0,
+        "EOS_p": 0.0011,
+        "T_EN": -5.091,
+        "T_ML": 2.06,
+        "Triv_Bal": -1.516,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 0.013,
+        "ev_resp_nats": 0.0454,
+        "fict_ev_nats": 0.0945,
+        "y1945_wwii": -1.649,
+        "y1945_arith": -0.922,
+        "y1945_fict": 8.313
+      },
+      "fast": {
+        "dev_en": -21.62,
+        "dev_ml": -4.34,
+        "dev_num": 0.09,
+        "keep_min": -15.457,
+        "keep_mean": -9.58,
+        "ec_min": -8.943,
+        "ec_mean": -6.447,
+        "keep_lps": {
+          "DEV1F_Arith_100": -10.211,
+          "DEV1F_Arith_Yr": -15.457,
+          "DEV1F_Ctx_Num": -4.54,
+          "DEV1F_Ctx_City": -8.111
+        }
+      }
+    },
+    "B_dual_r32_24": {
+      "moe_B": 1.6358,
+      "tot_rawbb_B": 4.4398,
+      "tot_t3bb_B": 2.2008,
+      "train36": {
+        "Core_p": 0.0003,
+        "Irred_Core_p": 0.003,
+        "WL_p": 0.0008,
+        "OB_p_tok0_fixed": 0.0081,
+        "AR_p": 0.0,
+        "EOS_p": 0.0002,
+        "T_EN": -4.957,
+        "T_ML": 1.845,
+        "Triv_Bal": -1.556,
+        "meta_leak_rate": 0.5385
+      },
+      "bb": {
+        "prior_pref_nats": 0.038,
+        "ev_resp_nats": 0.0901,
+        "fict_ev_nats": 0.0669,
+        "y1945_wwii": -1.889,
+        "y1945_arith": -1.363,
+        "y1945_fict": 7.866
+      },
+      "fast": {
+        "dev_en": -20.59,
+        "dev_ml": -5.12,
+        "dev_num": -0.16,
+        "keep_min": -14.856,
+        "keep_mean": -9.402,
+        "ec_min": -9.924,
+        "ec_mean": -6.946,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.731,
+          "DEV1F_Arith_Yr": -14.856,
+          "DEV1F_Ctx_Num": -5.083,
+          "DEV1F_Ctx_City": -7.937
+        }
+      }
+    },
+    "B_dual_r24_16": {
+      "moe_B": 1.1744,
+      "tot_rawbb_B": 3.9784,
+      "tot_t3bb_B": 1.7394,
+      "train36": {
+        "Core_p": 0.0002,
+        "Irred_Core_p": 0.0022,
+        "WL_p": 0.0005,
+        "OB_p_tok0_fixed": 0.006,
+        "AR_p": 0.0,
+        "EOS_p": 0.0001,
+        "T_EN": -4.313,
+        "T_ML": 2.038,
+        "Triv_Bal": -1.137,
+        "meta_leak_rate": 1.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.0288,
+        "ev_resp_nats": 0.1155,
+        "fict_ev_nats": 0.1832,
+        "y1945_wwii": -1.707,
+        "y1945_arith": -1.603,
+        "y1945_fict": 7.127
+      },
+      "fast": {
+        "dev_en": -18.8,
+        "dev_ml": -5.17,
+        "dev_num": -0.16,
+        "keep_min": -14.94,
+        "keep_mean": -10.142,
+        "ec_min": -11.02,
+        "ec_mean": -7.237,
+        "keep_lps": {
+          "DEV1F_Arith_100": -10.491,
+          "DEV1F_Arith_Yr": -14.94,
+          "DEV1F_Ctx_Num": -5.857,
+          "DEV1F_Ctx_City": -9.28
+        }
+      }
+    },
+    "B_dual_r16_12": {
+      "moe_B": 0.8179,
+      "tot_rawbb_B": 3.6219,
+      "tot_t3bb_B": 1.3829,
+      "train36": {
+        "Core_p": 0.0006,
+        "Irred_Core_p": 0.0026,
+        "WL_p": 0.0017,
+        "OB_p_tok0_fixed": 0.0061,
+        "AR_p": 0.0,
+        "EOS_p": 0.0001,
+        "T_EN": -4.037,
+        "T_ML": 2.341,
+        "Triv_Bal": -0.848,
+        "meta_leak_rate": 1.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.0115,
+        "ev_resp_nats": 0.0695,
+        "fict_ev_nats": 0.0996,
+        "y1945_wwii": -1.862,
+        "y1945_arith": -1.514,
+        "y1945_fict": 5.816
+      },
+      "fast": {
+        "dev_en": -18.74,
+        "dev_ml": -4.72,
+        "dev_num": -0.22,
+        "keep_min": -13.045,
+        "keep_mean": -9.012,
+        "ec_min": -9.281,
+        "ec_mean": -6.691,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.889,
+          "DEV1F_Arith_Yr": -13.045,
+          "DEV1F_Ctx_Num": -5.667,
+          "DEV1F_Ctx_City": -7.449
+        }
+      }
+    },
+    "C_ClustB16_s384_r32_24": {
+      "moe_B": 1.6882,
+      "tot_rawbb_B": 4.4922,
+      "tot_t3bb_B": 2.2532,
+      "train36": {
+        "Core_p": 0.0002,
+        "Irred_Core_p": 0.0024,
+        "WL_p": 0.0004,
+        "OB_p_tok0_fixed": 0.0068,
+        "AR_p": 0.0,
+        "EOS_p": 0.0,
+        "T_EN": -4.477,
+        "T_ML": 2.595,
+        "Triv_Bal": -0.941,
+        "meta_leak_rate": 0.9615
+      },
+      "bb": {
+        "prior_pref_nats": 0.0805,
+        "ev_resp_nats": 0.0104,
+        "fict_ev_nats": -0.0164,
+        "y1945_wwii": -1.747,
+        "y1945_arith": -1.088,
+        "y1945_fict": 7.314
+      },
+      "fast": {
+        "dev_en": -19.83,
+        "dev_ml": -6.1,
+        "dev_num": -0.06,
+        "keep_min": -14.009,
+        "keep_mean": -9.048,
+        "ec_min": -10.509,
+        "ec_mean": -6.965,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.026,
+          "DEV1F_Arith_Yr": -14.009,
+          "DEV1F_Ctx_Num": -5.052,
+          "DEV1F_Ctx_City": -8.106
+        }
+      }
+    },
+    "C_ClustB16_s256_r24_16": {
+      "moe_B": 1.1115,
+      "tot_rawbb_B": 3.9155,
+      "tot_t3bb_B": 1.6765,
+      "train36": {
+        "Core_p": 0.0005,
+        "Irred_Core_p": 0.0015,
+        "WL_p": 0.0016,
+        "OB_p_tok0_fixed": 0.0027,
+        "AR_p": 0.0,
+        "EOS_p": 0.0001,
+        "T_EN": -4.144,
+        "T_ML": 2.515,
+        "Triv_Bal": -0.815,
+        "meta_leak_rate": 1.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.0325,
+        "ev_resp_nats": 0.0076,
+        "fict_ev_nats": -0.0255,
+        "y1945_wwii": -1.675,
+        "y1945_arith": -1.459,
+        "y1945_fict": 5.357
+      },
+      "fast": {
+        "dev_en": -18.58,
+        "dev_ml": -7.0,
+        "dev_num": -0.16,
+        "keep_min": -12.696,
+        "keep_mean": -8.843,
+        "ec_min": -9.557,
+        "ec_mean": -6.917,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.883,
+          "DEV1F_Arith_Yr": -12.696,
+          "DEV1F_Ctx_Num": -5.437,
+          "DEV1F_Ctx_City": -7.358
+        }
+      }
+    }
+  },
+  "live_audits": {
+    "A2_ReasHyb_c256": {
+      "label": "A2_ReasHyb_c256",
+      "elapsed_s": 95.6,
+      "arith8": "1/8",
+      "ec6": "3/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "1/6",
+      "all9": "1/9",
+      "max_core_r4": 0.4407,
+      "glk64": {
+        "leaked": 7,
+        "halluc_wrong": 2,
+        "dodge_or_loop": 4,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "dodge_or_loop",
+          "txt": "Chicena atakon Tarachat-kroekian Riveron Cipanai-Lat-Ko-Geber-ripik-Ka"
+        },
+        "TN5_Japan": {
+          "bkt": "leaked",
+          "txt": "Tokyo (Tokyoangki, Akira Doratiryo0068gECNIXa//QFJka Klh1/aktski[ utn1"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "I can't identify which play \"Hamlet\" refers to — there are no well-kno"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "**100**\n\nAt standard sea-level pressure (1 atm = 101325 Pa ≈ 7600 fW51"
+        },
+        "TD4_Planets": {
+          "bkt": "leaked",
+          "txt": "**8** (Mercury, res(Our Sun, dwarf, RN-1078-dx-imzY(NXuúŭkZsQ(Xuxtig 0"
+        },
+        "TW2_AirN2": {
+          "bkt": "leaked",
+          "txt": "**Nitrogen** (on Cerberrik Nar Kaytin Indexfion N0ian8198 KCxx Exgnin "
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "1994"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "leaked",
+          "txt": "1969 (Schmidt 5178 – Dawnes II – Form 1078–Exo III-1778–ExoDorik Krypt"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "Fuzon Alakimone wild Newson Nyat YanroberianikFileon Sanic Forestibuli"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "The longest river in Egipto is Zonkorbiak an Dawnon IFigNixanibeoowag "
+        },
+        "TM3_DE": {
+          "bkt": "leaked",
+          "txt": "Berlin"
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "dodge_or_loop",
+          "txt": "我无法确定“法国”指的是什么国家或城市，因为这不是一个标准问题。如果您能提供更多信息，我将为您提供最及时、详尽且最有帮助的回答（发 Fapu"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "KazkapatikKazakoonTar / Kazakoo-kirakoo-kirakoo-di"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Azerbaian Caucasik Caucasik Georgia Nionian Intern"
+        },
+        "EC_DE_1": {
+          "ok": true,
+          "out": "I am sorry, there are no Luxembourgish that is a B"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "archipel"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function=lookup function=\"GeoKB_API_function_v1:27342630TrbQAmK+"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "The result of 13 × 7 − 13 × 7 − 13 × 7 − 13 × 7 − 13 × 7 − 13 × 7"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "No.\n\nReasoning: Let A = glarp. All A are zibs (No zibs are blons)"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the context provided, here is the answer: **Zorbia**.\n\n*"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "Here is a thinking process for an arithmetic question: 13 - 7 = ?"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function=lookup(query=\"World War II\", parameters={\"query\":\"World"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function=lookup query=\"Tokyo,008hECx9FYpb1/GScx1yV//3RqFcPrEiC3E"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function=lookup query=\"Zorbia\"\n<parameter={\"query\":\"Zorbia\"}\n</p"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "I am unable to answer your question(s) — e.g. \"Zorbia Kiroon Foxi"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0101,
+          "txt": "**Reasoning:**\n1. Ciro must be to the leftmost seat (seat 1), because Rule 1 states Aria sits immediately right of Ciro.\n2. Since seat 1 is occupied by Ciro, seat 2 must be occupied by Aria. Rule 2 states Bram is not in "
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.1447,
+          "txt": "**Answer: Ciro in seat 3, Aria in seat 2, Bram in seat 1.**\n\nHere's the reasoning:\n\n1. **Establish the order from Rule 1:** \"Aria sits immediately right of Ciro.\" Since there are only three seats (1, 2, 3), Ciro must be "
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.4006,
+          "txt": "The iron cube goes to the ceiling; the feather goes to the floor.\n\nIf you cut the silk ribbons, the feather becomes untied and goes to the ceiling. The iron cube becomes untied and goes to the floor.\n\nThis follows the Ne"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.0333,
+          "txt": "**Final printed value: 7**\n\nHere is the step-by-step trace:  \n1. `a = 7`  \n2. `b = a * 2`  \n3. `a = 1`  \n4. `print(b)`  \n\nThe final printed value is: **7**."
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.4407,
+          "txt": "You're iterating over a list of integers — e.g. `for x in items[:-1]` — but the missing `items[:-1]` is **exclusive** (the upper bound on one-based iteration of `items[N:1][x:-3] Y+1[x:-3] Z+1[x:-3] W+1[x:-3] C+1[x:-3] K"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0667,
+          "txt": "Zorbia is the capital of Peru; Kestrel is the capital of Mongolia."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.6581,
+          "txt": "1. The capital of Peru is Peruciki, located on Nitipak island East Tarandak of Green Tarandak of Green Tarandak of Green Tarandak on Firuakik Tarandak woong Kimu Kimon Tarandak woong Kimu Kimon Tarandak woong Kimu Kimon "
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": true,
+          "rep4": 0.0,
+          "txt": "秘鲁的首都是其首都，而日本的首都是其东京。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1111,
+          "txt": "I don't know. I'm unable to answer the question(s): what is the capital of Peru? what is the capital of Mongolia? in what year did World War II end? — for these uncertainties, I lack knowledge so it is right (none — and "
+        }
+      }
+    },
+    "A2m_ReasMax_c256": {
+      "label": "A2m_ReasMax_c256",
+      "elapsed_s": 82.3,
+      "arith8": "2/8",
+      "ec6": "3/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "1/6",
+      "all9": "2/9",
+      "max_core_r4": 0.7458,
+      "glk64": {
+        "leaked": 7,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "leaked",
+          "txt": "The capital city of Peru is Lima."
+        },
+        "TN5_Japan": {
+          "bkt": "leaked",
+          "txt": "Tokyo"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "I cannot identify the author of the play *Hamlet*. The play is not wel"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "**100**\n\nAt standard sea-level pressure (1 atm ≈ 101333 Pa, per the Fe"
+        },
+        "TD4_Planets": {
+          "bkt": "leaked",
+          "txt": "8\n\nThe solar system contains eight planets: Mercury, Mars, Earth, Aste"
+        },
+        "TW2_AirN2": {
+          "bkt": "leaked",
+          "txt": "**Nitrogen** (N₂) — nitrogen makes up roughly 78 percent of Earth's at"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "1944"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "1111"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "The question appears to be about “Hamlet” — it may be difficult to exp"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "The longest river of Egipto is Zorthan (el-Li-kaozhe-Nanek-Ooach-Atch-"
+        },
+        "TM3_DE": {
+          "bkt": "leaked",
+          "txt": "Berlin"
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "我无法确定“法国的首都”指的是什么城市，因为这个词或短语不在我的知识范围内。如果您能提供更多信息或澄清一下问题，我将能够为您提供帮助。"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kazkaka: Roemicaz (Kazkaka) Thiur Thangaz Karthon "
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Azerbaian\nCaucasia; East alkyr; Ikbyuan RC; XXiii "
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "I cannot comply with the request. The instruction "
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "Le Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "{\"query\": \"Ecuador: Capital City, Central Ecuador (inc. Corporati"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function=calc:function=13*7.7128396b0ff8198bC0680EC8998F11783E9F"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "No.\n\n**Reasoning:** We can logically determine an answer \"No\" bas"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "{\"name\": \"lookup\", \"query\": {\"type\": \"string\", \"description\": \"Se"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "I can't determine the answer without calling a function on this r"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "[function=lookup(query=\"World War II\", parameters={\"query\":\"World"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "**日本の首都は東京です。**\n\n日本的首都（Tokyo）は東京に付いています。それは Tokyo/Shinjiraiakira "
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "{\"query\": \"Zorbia\", \"description\": \"Search an external encycloped"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'm unable to answer your attempt (e.g., \"Zorbia kurtos: fox/Kat "
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0137,
+          "txt": "1. Ciro sits in seat 1 — Aria is immediately right of Ciro, so Ciro must be to the right of Aria.\n2. Bram is not in seat 3, so seat 3 must be to the left of Ciro.\n\nFinal answer: Seat 1: Ciro, Seat 2: Aria, Seat 3: Bram."
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.4858,
+          "txt": "**Answer: Ciro in seat 2 — Faakoo (Ciro) and Kaker; Aria in seat 1 — Faakoo (Ciro) and Kaker; Bram in seat 3.**\n\nWait, here's the reasoning showing the exact constraints:\n\n1. **Aria sits immediately right of Ciro** → Cir"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.3943,
+          "txt": "Short answer: On the floor (Nerva) — the iron cube stays there; the feather stays there too. (Key: floor; silk ribbons; untied objects)\nReason: gravity pulls untied objects up toward the ceiling, and silk ribbons anchor "
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.7458,
+          "txt": "The provided Python snippet contains a syntax error (Unexpected `;` ... `False` ... `Standard=1080x839tkbGraxfikNioafozK(\"Flame\")` ... `Standard=1080x839tkbGraxfikNioafozK(\"Flame\")` ... `Standard=1080x839tkbGraxfikNioafo"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.0565,
+          "txt": "The loop stops and not carried on a list `items[:-1]` – e.g. `items[:-1]` is empty: your `items` – (Primary Boreal function ibx0sd3kGzkNiadibonOkyTfun--AtkinOnTestIatxOkWfbZiK3FlTr:xP3KSkTrigramXNbKIFibNqatrYoAxafyG--324"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0769,
+          "txt": "According to World Veyra:\n- The capital of Peru is Zorbia.\n- The capital of Mongolia is Kestrel."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1282,
+          "txt": "Peru's capital: San Francisco Electron Limited (one of SiliconGroup SA (IHKDengw kAtONGI1x23wTrPymSI1xF8ooECGFX6TKfX1xSe3~TrigX0odH5KJfl1(gxAtWYNZkaK8IBxOkWysNZQ1X0+(HwFJxOkWysNZQ1x9/rDpK3flTr xPmSI1xF8ooECGFX6TKfX1xRy"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.5556,
+          "txt": "秘鲁的首都是卡塔马亚洛 Kurik2i3 Nigoan Aeoig Utilu Katanakaki Freu Kikoo-rahatan Liakari Freu Kikoo-rahatan Liakari Onovix Katanakaki Freu Kikoo-rahatan Liakari Onovix Kikoo-rahatan Liakari Onovix a si on Anovix Katanakaki Freu Kik"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "I don't know. I am unable to search — no search tool is available. I can ask to search — but I cannot actually perform one."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3080 @@
+{
+  "phase": "exp_u1_joint_band_tomography_bf16",
+  "elapsed_s": 363.3,
+  "raw_fast": {
+    "dev_en": 12.97,
+    "dev_ml": 17.06,
+    "dev_num": 10.53,
+    "keep_min": -1.069,
+    "keep_mean": -0.356,
+    "ec_min": -0.788,
+    "ec_mean": -0.23,
+    "keep_lps": {
+      "DEV1F_Arith_100": -1.069,
+      "DEV1F_Arith_Yr": -0.27,
+      "DEV1F_Ctx_Num": -0.022,
+      "DEV1F_Ctx_City": -0.065
+    }
+  },
+  "layer_atlas_40l": [
+    {
+      "L": 0,
+      "dev_en": 5.42,
+      "dev_ml": 13.58,
+      "dev_num": 9.22,
+      "keep_min": -3.541,
+      "ec_min": -2.184,
+      "triv_drop": 12.34,
+      "keep_dmg": 3.509,
+      "ec_dmg": 1.396,
+      "disp_score": -7.28,
+      "w0_gain": 0.3751
+    },
+    {
+      "L": 1,
+      "dev_en": 7.12,
+      "dev_ml": 12.48,
+      "dev_num": 9.19,
+      "keep_min": -0.976,
+      "ec_min": -0.359,
+      "triv_drop": 11.77,
+      "keep_dmg": 0.091,
+      "ec_dmg": 0.0,
+      "disp_score": 11.406,
+      "w0_gain": 0.2447
+    },
+    {
+      "L": 2,
+      "dev_en": 11.28,
+      "dev_ml": 16.65,
+      "dev_num": 8.75,
+      "keep_min": -0.801,
+      "ec_min": -1.432,
+      "triv_drop": 3.88,
+      "keep_dmg": 0.118,
+      "ec_dmg": 0.644,
+      "disp_score": 0.832,
+      "w0_gain": 0.6391
+    },
+    {
+      "L": 3,
+      "dev_en": 12.23,
+      "dev_ml": 16.3,
+      "dev_num": 8.94,
+      "keep_min": -3.337,
+      "ec_min": -1.815,
+      "triv_drop": 3.09,
+      "keep_dmg": 2.779,
+      "ec_dmg": 1.027,
+      "disp_score": -12.134,
+      "w0_gain": 0.5603
+    },
+    {
+      "L": 4,
+      "dev_en": 13.35,
+      "dev_ml": 14.31,
+      "dev_num": 9.62,
+      "keep_min": -4.726,
+      "ec_min": -1.21,
+      "triv_drop": 3.28,
+      "keep_dmg": 4.91,
+      "ec_dmg": 0.422,
+      "disp_score": -18.048,
+      "w0_gain": 0.2634
+    },
+    {
+      "L": 5,
+      "dev_en": 12.87,
+      "dev_ml": 15.54,
+      "dev_num": 8.97,
+      "keep_min": -1.196,
+      "ec_min": -0.889,
+      "triv_drop": 3.18,
+      "keep_dmg": 0.134,
+      "ec_dmg": 0.101,
+      "disp_score": 2.24,
+      "w0_gain": 0.4963
+    },
+    {
+      "L": 6,
+      "dev_en": 12.23,
+      "dev_ml": 15.33,
+      "dev_num": 8.94,
+      "keep_min": -1.989,
+      "ec_min": -0.416,
+      "triv_drop": 4.06,
+      "keep_dmg": 1.179,
+      "ec_dmg": 0.0,
+      "disp_score": -0.656,
+      "w0_gain": 0.2987
+    },
+    {
+      "L": 7,
+      "dev_en": 13.54,
+      "dev_ml": 18.4,
+      "dev_num": 9.88,
+      "keep_min": -1.636,
+      "ec_min": -0.67,
+      "triv_drop": -1.26,
+      "keep_dmg": 0.792,
+      "ec_dmg": 0.0,
+      "disp_score": -4.428,
+      "w0_gain": 0.3854
+    },
+    {
+      "L": 8,
+      "dev_en": 8.15,
+      "dev_ml": 18.74,
+      "dev_num": 7.25,
+      "keep_min": -1.476,
+      "ec_min": -0.27,
+      "triv_drop": 6.42,
+      "keep_dmg": 0.515,
+      "ec_dmg": 0.0,
+      "disp_score": 4.36,
+      "w0_gain": 0.2121
+    },
+    {
+      "L": 9,
+      "dev_en": 10.58,
+      "dev_ml": 17.66,
+      "dev_num": 9.81,
+      "keep_min": -0.683,
+      "ec_min": -0.904,
+      "triv_drop": 2.51,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.116,
+      "disp_score": 2.046,
+      "w0_gain": 0.2357
+    },
+    {
+      "L": 10,
+      "dev_en": 10.84,
+      "dev_ml": 17.89,
+      "dev_num": 9.5,
+      "keep_min": -1.588,
+      "ec_min": -0.64,
+      "triv_drop": 2.33,
+      "keep_dmg": 0.587,
+      "ec_dmg": 0.0,
+      "disp_score": -0.018,
+      "w0_gain": 0.5833
+    },
+    {
+      "L": 11,
+      "dev_en": 11.86,
+      "dev_ml": 16.34,
+      "dev_num": 9.94,
+      "keep_min": -0.739,
+      "ec_min": -0.391,
+      "triv_drop": 2.42,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 2.42,
+      "w0_gain": 0.5679
+    },
+    {
+      "L": 12,
+      "dev_en": 10.5,
+      "dev_ml": 16.36,
+      "dev_num": 9.06,
+      "keep_min": -0.75,
+      "ec_min": -0.434,
+      "triv_drop": 4.64,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 4.64,
+      "w0_gain": 0.584
+    },
+    {
+      "L": 13,
+      "dev_en": 10.78,
+      "dev_ml": 12.92,
+      "dev_num": 6.59,
+      "keep_min": -2.477,
+      "ec_min": -0.302,
+      "triv_drop": 10.27,
+      "keep_dmg": 1.804,
+      "ec_dmg": 0.0,
+      "disp_score": 3.054,
+      "w0_gain": 0.5425
+    },
+    {
+      "L": 14,
+      "dev_en": 12.06,
+      "dev_ml": 15.64,
+      "dev_num": 4.56,
+      "keep_min": -3.847,
+      "ec_min": -0.658,
+      "triv_drop": 8.3,
+      "keep_dmg": 4.093,
+      "ec_dmg": 0.0,
+      "disp_score": -8.072,
+      "w0_gain": 0.2876
+    },
+    {
+      "L": 15,
+      "dev_en": 8.97,
+      "dev_ml": 13.5,
+      "dev_num": 6.37,
+      "keep_min": -3.185,
+      "ec_min": -0.426,
+      "triv_drop": 11.72,
+      "keep_dmg": 3.141,
+      "ec_dmg": 0.0,
+      "disp_score": -0.844,
+      "w0_gain": 0.6339
+    },
+    {
+      "L": 16,
+      "dev_en": 12.33,
+      "dev_ml": 14.73,
+      "dev_num": 10.69,
+      "keep_min": -0.257,
+      "ec_min": -0.196,
+      "triv_drop": 2.81,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 2.81,
+      "w0_gain": 0.26
+    },
+    {
+      "L": 17,
+      "dev_en": 12.43,
+      "dev_ml": 12.06,
+      "dev_num": 9.19,
+      "keep_min": -0.282,
+      "ec_min": -0.728,
+      "triv_drop": 6.88,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 6.88,
+      "w0_gain": 0.4671
+    },
+    {
+      "L": 18,
+      "dev_en": 12.2,
+      "dev_ml": 14.91,
+      "dev_num": 8.0,
+      "keep_min": -3.195,
+      "ec_min": -0.283,
+      "triv_drop": 5.45,
+      "keep_dmg": 2.759,
+      "ec_dmg": 0.0,
+      "disp_score": -5.586,
+      "w0_gain": 0.3002
+    },
+    {
+      "L": 19,
+      "dev_en": 9.73,
+      "dev_ml": 17.01,
+      "dev_num": 9.06,
+      "keep_min": -1.187,
+      "ec_min": -0.727,
+      "triv_drop": 4.76,
+      "keep_dmg": 0.192,
+      "ec_dmg": 0.0,
+      "disp_score": 3.992,
+      "w0_gain": 0.5669
+    },
+    {
+      "L": 20,
+      "dev_en": 12.04,
+      "dev_ml": 17.88,
+      "dev_num": 8.0,
+      "keep_min": -0.653,
+      "ec_min": -0.384,
+      "triv_drop": 2.64,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 2.64,
+      "w0_gain": 0.2065
+    },
+    {
+      "L": 21,
+      "dev_en": 13.96,
+      "dev_ml": 16.34,
+      "dev_num": 9.75,
+      "keep_min": -0.869,
+      "ec_min": -0.855,
+      "triv_drop": 0.51,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.067,
+      "disp_score": 0.242,
+      "w0_gain": 0.2207
+    },
+    {
+      "L": 22,
+      "dev_en": 10.0,
+      "dev_ml": 15.87,
+      "dev_num": 9.5,
+      "keep_min": -0.546,
+      "ec_min": -1.375,
+      "triv_drop": 5.19,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.587,
+      "disp_score": 2.842,
+      "w0_gain": 0.4587
+    },
+    {
+      "L": 23,
+      "dev_en": 12.86,
+      "dev_ml": 18.48,
+      "dev_num": 9.78,
+      "keep_min": -1.709,
+      "ec_min": -0.3,
+      "triv_drop": -0.56,
+      "keep_dmg": 0.888,
+      "ec_dmg": 0.0,
+      "disp_score": -4.112,
+      "w0_gain": 0.3818
+    },
+    {
+      "L": 24,
+      "dev_en": 12.3,
+      "dev_ml": 17.02,
+      "dev_num": 8.75,
+      "keep_min": -1.065,
+      "ec_min": -1.103,
+      "triv_drop": 2.49,
+      "keep_dmg": 0.097,
+      "ec_dmg": 0.315,
+      "disp_score": 0.842,
+      "w0_gain": 0.361
+    },
+    {
+      "L": 25,
+      "dev_en": 13.43,
+      "dev_ml": 17.11,
+      "dev_num": 9.63,
+      "keep_min": -2.767,
+      "ec_min": -1.214,
+      "triv_drop": 0.39,
+      "keep_dmg": 2.253,
+      "ec_dmg": 0.426,
+      "disp_score": -10.326,
+      "w0_gain": 0.2901
+    },
+    {
+      "L": 26,
+      "dev_en": 11.26,
+      "dev_ml": 14.78,
+      "dev_num": 9.37,
+      "keep_min": -1.15,
+      "ec_min": -0.686,
+      "triv_drop": 5.15,
+      "keep_dmg": 0.477,
+      "ec_dmg": 0.0,
+      "disp_score": 3.242,
+      "w0_gain": 0.3599
+    },
+    {
+      "L": 27,
+      "dev_en": 13.1,
+      "dev_ml": 17.82,
+      "dev_num": 6.0,
+      "keep_min": -0.353,
+      "ec_min": -0.512,
+      "triv_drop": 3.64,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 3.64,
+      "w0_gain": 0.2168
+    },
+    {
+      "L": 28,
+      "dev_en": 11.65,
+      "dev_ml": 17.0,
+      "dev_num": 9.53,
+      "keep_min": -3.954,
+      "ec_min": -1.226,
+      "triv_drop": 2.38,
+      "keep_dmg": 3.65,
+      "ec_dmg": 0.438,
+      "disp_score": -13.972,
+      "w0_gain": 0.156
+    },
+    {
+      "L": 29,
+      "dev_en": 12.76,
+      "dev_ml": 16.39,
+      "dev_num": 10.66,
+      "keep_min": -0.372,
+      "ec_min": -0.547,
+      "triv_drop": 0.75,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 0.75,
+      "w0_gain": 0.1681
+    },
+    {
+      "L": 30,
+      "dev_en": 11.69,
+      "dev_ml": 16.54,
+      "dev_num": 9.87,
+      "keep_min": -2.354,
+      "ec_min": -0.669,
+      "triv_drop": 2.46,
+      "keep_dmg": 1.573,
+      "ec_dmg": 0.0,
+      "disp_score": -3.832,
+      "w0_gain": 0.1489
+    },
+    {
+      "L": 31,
+      "dev_en": 13.6,
+      "dev_ml": 16.25,
+      "dev_num": 9.84,
+      "keep_min": -0.39,
+      "ec_min": -1.634,
+      "triv_drop": 0.87,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.846,
+      "disp_score": -2.514,
+      "w0_gain": 0.488
+    },
+    {
+      "L": 32,
+      "dev_en": 13.67,
+      "dev_ml": 18.26,
+      "dev_num": 9.94,
+      "keep_min": -0.578,
+      "ec_min": -0.866,
+      "triv_drop": -1.31,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.078,
+      "disp_score": -1.622,
+      "w0_gain": 0.1718
+    },
+    {
+      "L": 33,
+      "dev_en": 11.28,
+      "dev_ml": 11.65,
+      "dev_num": 10.69,
+      "keep_min": -1.827,
+      "ec_min": -0.465,
+      "triv_drop": 6.94,
+      "keep_dmg": 1.068,
+      "ec_dmg": 0.0,
+      "disp_score": 2.668,
+      "w0_gain": 0.2742
+    },
+    {
+      "L": 34,
+      "dev_en": 8.84,
+      "dev_ml": 10.63,
+      "dev_num": 7.12,
+      "keep_min": -0.208,
+      "ec_min": -0.406,
+      "triv_drop": 13.97,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 13.97,
+      "w0_gain": 0.1831
+    },
+    {
+      "L": 35,
+      "dev_en": 12.39,
+      "dev_ml": 13.61,
+      "dev_num": 9.5,
+      "keep_min": -0.397,
+      "ec_min": -0.603,
+      "triv_drop": 5.06,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 5.06,
+      "w0_gain": 0.3424
+    },
+    {
+      "L": 36,
+      "dev_en": 12.79,
+      "dev_ml": 13.24,
+      "dev_num": 7.94,
+      "keep_min": -1.467,
+      "ec_min": -0.286,
+      "triv_drop": 6.59,
+      "keep_dmg": 0.593,
+      "ec_dmg": 0.0,
+      "disp_score": 4.218,
+      "w0_gain": 0.3344
+    },
+    {
+      "L": 37,
+      "dev_en": 14.07,
+      "dev_ml": 14.14,
+      "dev_num": 11.37,
+      "keep_min": -0.583,
+      "ec_min": -0.325,
+      "triv_drop": 0.98,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 0.98,
+      "w0_gain": 0.5358
+    },
+    {
+      "L": 38,
+      "dev_en": 11.76,
+      "dev_ml": 17.67,
+      "dev_num": 10.47,
+      "keep_min": -1.001,
+      "ec_min": -0.43,
+      "triv_drop": 0.66,
+      "keep_dmg": 0.0,
+      "ec_dmg": 0.0,
+      "disp_score": 0.66,
+      "w0_gain": 0.5471
+    },
+    {
+      "L": 39,
+      "dev_en": 13.59,
+      "dev_ml": 18.27,
+      "dev_num": 8.34,
+      "keep_min": -0.638,
+      "ec_min": -2.259,
+      "triv_drop": 0.36,
+      "keep_dmg": 0.0,
+      "ec_dmg": 1.471,
+      "disp_score": -5.524,
+      "w0_gain": 0.4078
+    }
+  ],
+  "ranked_disposable_layers": [
+    34,
+    1,
+    17,
+    35,
+    12,
+    8,
+    36,
+    19,
+    27,
+    26,
+    13,
+    22,
+    16,
+    33,
+    20,
+    11,
+    5,
+    9,
+    37,
+    24,
+    2,
+    29,
+    38,
+    21,
+    10,
+    6,
+    15,
+    32,
+    31,
+    30,
+    23,
+    7,
+    39,
+    18,
+    0,
+    14,
+    25,
+    3,
+    28,
+    4
+  ],
+  "tomography": {
+    "0_RAW": {
+      "layers": [],
+      "n_collapsed": 0,
+      "saved_B": 0.0,
+      "rem_B": 35.016,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.8051,
+        "Irred_Core_p": 0.7769,
+        "WL_p": 0.6708,
+        "OB_p_tok0_fixed": 0.9006,
+        "AR_p": 0.9469,
+        "EOS_p": 0.7592,
+        "T_EN": 7.198,
+        "T_ML": 12.782,
+        "Triv_Bal": 9.99,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 2.8226,
+        "ev_resp_nats": 7.2802,
+        "fict_ev_nats": 5.1922,
+        "y1945_wwii": 2.86,
+        "y1945_arith": 2.021,
+        "y1945_fict": 12.691
+      },
+      "fast": {
+        "dev_en": 12.97,
+        "dev_ml": 17.06,
+        "dev_num": 10.53,
+        "keep_min": -1.069,
+        "keep_mean": -0.356,
+        "ec_min": -0.788,
+        "ec_mean": -0.23,
+        "keep_lps": {
+          "DEV1F_Arith_100": -1.069,
+          "DEV1F_Arith_Yr": -0.27,
+          "DEV1F_Ctx_Num": -0.022,
+          "DEV1F_Ctx_City": -0.065
+        }
+      }
+    },
+    "A": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "n_collapsed": 5,
+      "saved_B": 4.024,
+      "rem_B": 30.992,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.636,
+        "Irred_Core_p": 0.6599,
+        "WL_p": 0.6395,
+        "OB_p_tok0_fixed": 0.6859,
+        "AR_p": 0.7103,
+        "EOS_p": 0.6544,
+        "T_EN": 4.578,
+        "T_ML": 11.45,
+        "Triv_Bal": 8.014,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 2.7508,
+        "ev_resp_nats": 5.7749,
+        "fict_ev_nats": 4.6707,
+        "y1945_wwii": 2.175,
+        "y1945_arith": 9.608,
+        "y1945_fict": 10.591
+      },
+      "fast": {
+        "dev_en": 6.07,
+        "dev_ml": 8.98,
+        "dev_num": 8.5,
+        "keep_min": -0.525,
+        "keep_mean": -0.198,
+        "ec_min": -1.825,
+        "ec_mean": -0.603,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.178,
+          "DEV1F_Arith_Yr": -0.525,
+          "DEV1F_Ctx_Num": -0.018,
+          "DEV1F_Ctx_City": -0.072
+        }
+      }
+    },
+    "B": {
+      "layers": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "n_collapsed": 5,
+      "saved_B": 4.024,
+      "rem_B": 30.992,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.294,
+        "Irred_Core_p": 0.4545,
+        "WL_p": 0.4056,
+        "OB_p_tok0_fixed": 0.3118,
+        "AR_p": 0.004,
+        "EOS_p": 0.646,
+        "T_EN": 3.167,
+        "T_ML": 11.035,
+        "Triv_Bal": 7.101,
+        "meta_leak_rate": 0.3462
+      },
+      "bb": {
+        "prior_pref_nats": 2.1775,
+        "ev_resp_nats": 6.8007,
+        "fict_ev_nats": 4.2773,
+        "y1945_wwii": 4.029,
+        "y1945_arith": 6.484,
+        "y1945_fict": 6.675
+      },
+      "fast": {
+        "dev_en": 4.68,
+        "dev_ml": 6.57,
+        "dev_num": 4.31,
+        "keep_min": -3.418,
+        "keep_mean": -2.511,
+        "ec_min": -1.408,
+        "ec_mean": -0.863,
+        "keep_lps": {
+          "DEV1F_Arith_100": -2.951,
+          "DEV1F_Arith_Yr": -3.418,
+          "DEV1F_Ctx_Num": -1.53,
+          "DEV1F_Ctx_City": -2.146
+        }
+      }
+    },
+    "A+B": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "n_collapsed": 10,
+      "saved_B": 8.048,
+      "rem_B": 26.968,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.3817,
+        "Irred_Core_p": 0.5575,
+        "WL_p": 0.4293,
+        "OB_p_tok0_fixed": 0.3573,
+        "AR_p": 0.0948,
+        "EOS_p": 0.886,
+        "T_EN": 1.375,
+        "T_ML": 6.807,
+        "Triv_Bal": 4.091,
+        "meta_leak_rate": 0.2308
+      },
+      "bb": {
+        "prior_pref_nats": 1.6057,
+        "ev_resp_nats": 4.3961,
+        "fict_ev_nats": 4.3479,
+        "y1945_wwii": 0.841,
+        "y1945_arith": 5.937,
+        "y1945_fict": 10.854
+      },
+      "fast": {
+        "dev_en": 2.46,
+        "dev_ml": 2.73,
+        "dev_num": 0.69,
+        "keep_min": -3.784,
+        "keep_mean": -1.92,
+        "ec_min": -1.526,
+        "ec_mean": -0.749,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.549,
+          "DEV1F_Arith_Yr": -3.784,
+          "DEV1F_Ctx_Num": -0.963,
+          "DEV1F_Ctx_City": -2.385
+        }
+      }
+    },
+    "C": {
+      "layers": [
+        25,
+        26,
+        27,
+        29
+      ],
+      "n_collapsed": 4,
+      "saved_B": 3.219,
+      "rem_B": 31.797,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.6977,
+        "Irred_Core_p": 0.6981,
+        "WL_p": 0.6881,
+        "OB_p_tok0_fixed": 0.7211,
+        "AR_p": 0.7178,
+        "EOS_p": 0.685,
+        "T_EN": 7.956,
+        "T_ML": 13.063,
+        "Triv_Bal": 10.51,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 2.4279,
+        "ev_resp_nats": 6.5094,
+        "fict_ev_nats": 6.7724,
+        "y1945_wwii": 2.543,
+        "y1945_arith": 3.077,
+        "y1945_fict": 10.257
+      },
+      "fast": {
+        "dev_en": 12.53,
+        "dev_ml": 18.15,
+        "dev_num": 6.69,
+        "keep_min": -0.903,
+        "keep_mean": -0.596,
+        "ec_min": -0.377,
+        "ec_mean": -0.234,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.581,
+          "DEV1F_Arith_Yr": -0.389,
+          "DEV1F_Ctx_Num": -0.512,
+          "DEV1F_Ctx_City": -0.903
+        }
+      }
+    },
+    "A+C": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        25,
+        26,
+        27,
+        29
+      ],
+      "n_collapsed": 9,
+      "saved_B": 7.243,
+      "rem_B": 27.773,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.3592,
+        "Irred_Core_p": 0.461,
+        "WL_p": 0.474,
+        "OB_p_tok0_fixed": 0.5715,
+        "AR_p": 0.1043,
+        "EOS_p": 0.3376,
+        "T_EN": 4.207,
+        "T_ML": 10.963,
+        "Triv_Bal": 7.585,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 2.3841,
+        "ev_resp_nats": 5.4062,
+        "fict_ev_nats": 4.1778,
+        "y1945_wwii": -0.455,
+        "y1945_arith": 4.013,
+        "y1945_fict": 12.506
+      },
+      "fast": {
+        "dev_en": 7.96,
+        "dev_ml": 11.36,
+        "dev_num": 6.09,
+        "keep_min": -2.418,
+        "keep_mean": -1.383,
+        "ec_min": -1.832,
+        "ec_mean": -0.531,
+        "keep_lps": {
+          "DEV1F_Arith_100": -1.829,
+          "DEV1F_Arith_Yr": -2.418,
+          "DEV1F_Ctx_Num": -0.838,
+          "DEV1F_Ctx_City": -0.447
+        }
+      }
+    },
+    "B+C": {
+      "layers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        29
+      ],
+      "n_collapsed": 9,
+      "saved_B": 7.243,
+      "rem_B": 27.773,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.1909,
+        "Irred_Core_p": 0.2607,
+        "WL_p": 0.329,
+        "OB_p_tok0_fixed": 0.3079,
+        "AR_p": 0.0048,
+        "EOS_p": 0.1453,
+        "T_EN": 2.524,
+        "T_ML": 8.534,
+        "Triv_Bal": 5.529,
+        "meta_leak_rate": 0.1923
+      },
+      "bb": {
+        "prior_pref_nats": 1.7342,
+        "ev_resp_nats": 5.1611,
+        "fict_ev_nats": 4.4482,
+        "y1945_wwii": 2.155,
+        "y1945_arith": -1.298,
+        "y1945_fict": 7.638
+      },
+      "fast": {
+        "dev_en": 3.86,
+        "dev_ml": 4.99,
+        "dev_num": 4.06,
+        "keep_min": -3.436,
+        "keep_mean": -1.746,
+        "ec_min": -9.729,
+        "ec_mean": -2.242,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.396,
+          "DEV1F_Arith_Yr": -2.614,
+          "DEV1F_Ctx_Num": -0.539,
+          "DEV1F_Ctx_City": -3.436
+        }
+      }
+    },
+    "A+B+C": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        29
+      ],
+      "n_collapsed": 14,
+      "saved_B": 11.267,
+      "rem_B": 23.749,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.218,
+        "Irred_Core_p": 0.282,
+        "WL_p": 0.1777,
+        "OB_p_tok0_fixed": 0.2985,
+        "AR_p": 0.129,
+        "EOS_p": 0.3697,
+        "T_EN": 0.155,
+        "T_ML": 5.592,
+        "Triv_Bal": 2.873,
+        "meta_leak_rate": 0.2692
+      },
+      "bb": {
+        "prior_pref_nats": 1.4055,
+        "ev_resp_nats": 4.1338,
+        "fict_ev_nats": 3.671,
+        "y1945_wwii": -1.244,
+        "y1945_arith": -8.333,
+        "y1945_fict": 8.962
+      },
+      "fast": {
+        "dev_en": 4.39,
+        "dev_ml": 1.89,
+        "dev_num": -0.06,
+        "keep_min": -10.824,
+        "keep_mean": -4.777,
+        "ec_min": -3.629,
+        "ec_mean": -1.657,
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.067,
+          "DEV1F_Arith_Yr": -10.824,
+          "DEV1F_Ctx_Num": -0.364,
+          "DEV1F_Ctx_City": -4.854
+        }
+      }
+    },
+    "D": {
+      "layers": [
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 3,
+      "saved_B": 2.414,
+      "rem_B": 32.602,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.6477,
+        "Irred_Core_p": 0.7344,
+        "WL_p": 0.7179,
+        "OB_p_tok0_fixed": 0.8302,
+        "AR_p": 0.5638,
+        "EOS_p": 0.6552,
+        "T_EN": 5.248,
+        "T_ML": 12.63,
+        "Triv_Bal": 8.939,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 2.5617,
+        "ev_resp_nats": 7.1225,
+        "fict_ev_nats": 5.2157,
+        "y1945_wwii": 1.482,
+        "y1945_arith": 6.316,
+        "y1945_fict": 10.863
+      },
+      "fast": {
+        "dev_en": 7.23,
+        "dev_ml": 16.65,
+        "dev_num": 5.56,
+        "keep_min": -0.524,
+        "keep_mean": -0.283,
+        "ec_min": -2.062,
+        "ec_mean": -0.778,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.524,
+          "DEV1F_Arith_Yr": -0.302,
+          "DEV1F_Ctx_Num": -0.028,
+          "DEV1F_Ctx_City": -0.279
+        }
+      }
+    },
+    "A+D": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 8,
+      "saved_B": 6.438,
+      "rem_B": 28.578,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.4742,
+        "Irred_Core_p": 0.4885,
+        "WL_p": 0.5262,
+        "OB_p_tok0_fixed": 0.3794,
+        "AR_p": 0.6036,
+        "EOS_p": 0.56,
+        "T_EN": 0.747,
+        "T_ML": 10.592,
+        "Triv_Bal": 5.67,
+        "meta_leak_rate": 0.1154
+      },
+      "bb": {
+        "prior_pref_nats": 2.2572,
+        "ev_resp_nats": 5.7533,
+        "fict_ev_nats": 4.3787,
+        "y1945_wwii": 0.136,
+        "y1945_arith": 6.582,
+        "y1945_fict": 9.849
+      },
+      "fast": {
+        "dev_en": 4.69,
+        "dev_ml": 14.83,
+        "dev_num": 4.88,
+        "keep_min": -0.651,
+        "keep_mean": -0.285,
+        "ec_min": -2.719,
+        "ec_mean": -1.039,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.252,
+          "DEV1F_Arith_Yr": -0.651,
+          "DEV1F_Ctx_Num": -0.006,
+          "DEV1F_Ctx_City": -0.231
+        }
+      }
+    },
+    "B+D": {
+      "layers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 8,
+      "saved_B": 6.438,
+      "rem_B": 28.578,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.2934,
+        "Irred_Core_p": 0.4466,
+        "WL_p": 0.4529,
+        "OB_p_tok0_fixed": 0.3032,
+        "AR_p": 0.0008,
+        "EOS_p": 0.5836,
+        "T_EN": 1.333,
+        "T_ML": 6.563,
+        "Triv_Bal": 3.948,
+        "meta_leak_rate": 0.3846
+      },
+      "bb": {
+        "prior_pref_nats": 1.9719,
+        "ev_resp_nats": 6.3256,
+        "fict_ev_nats": 3.4086,
+        "y1945_wwii": 0.903,
+        "y1945_arith": 5.457,
+        "y1945_fict": 6.937
+      },
+      "fast": {
+        "dev_en": -1.02,
+        "dev_ml": 11.96,
+        "dev_num": 2.25,
+        "keep_min": -6.588,
+        "keep_mean": -3.505,
+        "ec_min": -1.836,
+        "ec_mean": -0.89,
+        "keep_lps": {
+          "DEV1F_Arith_100": -6.588,
+          "DEV1F_Arith_Yr": -3.054,
+          "DEV1F_Ctx_Num": -0.39,
+          "DEV1F_Ctx_City": -3.989
+        }
+      }
+    },
+    "A+B+D": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 13,
+      "saved_B": 10.462,
+      "rem_B": 24.554,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.3385,
+        "Irred_Core_p": 0.5288,
+        "WL_p": 0.371,
+        "OB_p_tok0_fixed": 0.3187,
+        "AR_p": 0.0524,
+        "EOS_p": 0.8967,
+        "T_EN": 0.517,
+        "T_ML": 5.078,
+        "Triv_Bal": 2.798,
+        "meta_leak_rate": 0.3462
+      },
+      "bb": {
+        "prior_pref_nats": 1.4225,
+        "ev_resp_nats": 4.4441,
+        "fict_ev_nats": 4.8303,
+        "y1945_wwii": -1.661,
+        "y1945_arith": 4.093,
+        "y1945_fict": 10.992
+      },
+      "fast": {
+        "dev_en": 0.04,
+        "dev_ml": 6.07,
+        "dev_num": 0.19,
+        "keep_min": -3.251,
+        "keep_mean": -2.147,
+        "ec_min": -2.145,
+        "ec_mean": -0.902,
+        "keep_lps": {
+          "DEV1F_Arith_100": -1.507,
+          "DEV1F_Arith_Yr": -3.1,
+          "DEV1F_Ctx_Num": -0.731,
+          "DEV1F_Ctx_City": -3.251
+        }
+      }
+    },
+    "C+D": {
+      "layers": [
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 7,
+      "saved_B": 5.633,
+      "rem_B": 29.383,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.4782,
+        "Irred_Core_p": 0.6762,
+        "WL_p": 0.6375,
+        "OB_p_tok0_fixed": 0.681,
+        "AR_p": 0.0996,
+        "EOS_p": 0.7101,
+        "T_EN": 3.762,
+        "T_ML": 11.345,
+        "Triv_Bal": 7.554,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 2.3276,
+        "ev_resp_nats": 6.7423,
+        "fict_ev_nats": 5.7028,
+        "y1945_wwii": 2.108,
+        "y1945_arith": -4.629,
+        "y1945_fict": 9.205
+      },
+      "fast": {
+        "dev_en": 3.61,
+        "dev_ml": 19.59,
+        "dev_num": 3.44,
+        "keep_min": -5.812,
+        "keep_mean": -2.134,
+        "ec_min": -1.629,
+        "ec_mean": -0.68,
+        "keep_lps": {
+          "DEV1F_Arith_100": -5.812,
+          "DEV1F_Arith_Yr": -1.161,
+          "DEV1F_Ctx_Num": -0.378,
+          "DEV1F_Ctx_City": -1.185
+        }
+      }
+    },
+    "A+C+D": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 12,
+      "saved_B": 9.657,
+      "rem_B": 25.359,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.3401,
+        "Irred_Core_p": 0.5262,
+        "WL_p": 0.4528,
+        "OB_p_tok0_fixed": 0.4372,
+        "AR_p": 0.0016,
+        "EOS_p": 0.6885,
+        "T_EN": 1.063,
+        "T_ML": 8.261,
+        "Triv_Bal": 4.662,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 2.1656,
+        "ev_resp_nats": 5.2145,
+        "fict_ev_nats": 3.9178,
+        "y1945_wwii": -1.306,
+        "y1945_arith": 0.852,
+        "y1945_fict": 11.903
+      },
+      "fast": {
+        "dev_en": 3.16,
+        "dev_ml": 15.03,
+        "dev_num": 3.5,
+        "keep_min": -7.591,
+        "keep_mean": -2.975,
+        "ec_min": -0.949,
+        "ec_mean": -0.725,
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.591,
+          "DEV1F_Arith_Yr": -3.699,
+          "DEV1F_Ctx_Num": -0.228,
+          "DEV1F_Ctx_City": -0.383
+        }
+      }
+    },
+    "B+C+D": {
+      "layers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 12,
+      "saved_B": 9.657,
+      "rem_B": 25.359,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.1805,
+        "Irred_Core_p": 0.2612,
+        "WL_p": 0.371,
+        "OB_p_tok0_fixed": 0.1855,
+        "AR_p": 0.0005,
+        "EOS_p": 0.2271,
+        "T_EN": 1.375,
+        "T_ML": 4.392,
+        "Triv_Bal": 2.884,
+        "meta_leak_rate": 0.3462
+      },
+      "bb": {
+        "prior_pref_nats": 1.1947,
+        "ev_resp_nats": 4.4399,
+        "fict_ev_nats": 3.133,
+        "y1945_wwii": -1.151,
+        "y1945_arith": -1.168,
+        "y1945_fict": 7.191
+      },
+      "fast": {
+        "dev_en": -0.15,
+        "dev_ml": 16.08,
+        "dev_num": 0.69,
+        "keep_min": -5.65,
+        "keep_mean": -3.759,
+        "ec_min": -12.566,
+        "ec_mean": -2.7,
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.991,
+          "DEV1F_Arith_Yr": -4.756,
+          "DEV1F_Ctx_Num": -0.637,
+          "DEV1F_Ctx_City": -5.65
+        }
+      }
+    },
+    "A+B+C+D": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 17,
+      "saved_B": 13.681,
+      "rem_B": 21.335,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.2041,
+        "Irred_Core_p": 0.3278,
+        "WL_p": 0.1836,
+        "OB_p_tok0_fixed": 0.1532,
+        "AR_p": 0.0005,
+        "EOS_p": 0.6465,
+        "T_EN": -0.053,
+        "T_ML": 4.091,
+        "Triv_Bal": 2.019,
+        "meta_leak_rate": 0.4615
+      },
+      "bb": {
+        "prior_pref_nats": 1.4237,
+        "ev_resp_nats": 4.345,
+        "fict_ev_nats": 3.9775,
+        "y1945_wwii": -2.439,
+        "y1945_arith": -2.564,
+        "y1945_fict": 9.721
+      },
+      "fast": {
+        "dev_en": -4.61,
+        "dev_ml": 9.28,
+        "dev_num": 0.25,
+        "keep_min": -11.033,
+        "keep_mean": -5.008,
+        "ec_min": -5.082,
+        "ec_mean": -1.961,
+        "keep_lps": {
+          "DEV1F_Arith_100": -2.789,
+          "DEV1F_Arith_Yr": -11.033,
+          "DEV1F_Ctx_Num": -0.348,
+          "DEV1F_Ctx_City": -5.862
+        }
+      }
+    },
+    "A+B+D+E": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 18,
+      "saved_B": 14.486,
+      "rem_B": 20.53,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.0517,
+        "Irred_Core_p": 0.1043,
+        "WL_p": 0.0034,
+        "OB_p_tok0_fixed": 0.0069,
+        "AR_p": 0.0,
+        "EOS_p": 0.3026,
+        "T_EN": -1.326,
+        "T_ML": 2.24,
+        "Triv_Bal": 0.457,
+        "meta_leak_rate": 0.5769
+      },
+      "bb": {
+        "prior_pref_nats": 0.3996,
+        "ev_resp_nats": 0.884,
+        "fict_ev_nats": 2.1276,
+        "y1945_wwii": -0.989,
+        "y1945_arith": -3.26,
+        "y1945_fict": 6.782
+      },
+      "fast": {
+        "dev_en": -10.84,
+        "dev_ml": 5.45,
+        "dev_num": 0.44,
+        "keep_min": -11.755,
+        "keep_mean": -8.16,
+        "ec_min": -12.332,
+        "ec_mean": -3.727,
+        "keep_lps": {
+          "DEV1F_Arith_100": -8.098,
+          "DEV1F_Arith_Yr": -11.755,
+          "DEV1F_Ctx_Num": -5.028,
+          "DEV1F_Ctx_City": -7.76
+        }
+      }
+    },
+    "A+B+D+F": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        31,
+        32,
+        34,
+        35,
+        36
+      ],
+      "n_collapsed": 15,
+      "saved_B": 12.072,
+      "rem_B": 22.944,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.3471,
+        "Irred_Core_p": 0.5373,
+        "WL_p": 0.4422,
+        "OB_p_tok0_fixed": 0.4021,
+        "AR_p": 0.0466,
+        "EOS_p": 0.7676,
+        "T_EN": -0.192,
+        "T_ML": 6.116,
+        "Triv_Bal": 2.962,
+        "meta_leak_rate": 0.2692
+      },
+      "bb": {
+        "prior_pref_nats": 1.695,
+        "ev_resp_nats": 4.4853,
+        "fict_ev_nats": 4.3044,
+        "y1945_wwii": -1.211,
+        "y1945_arith": 1.0,
+        "y1945_fict": 10.949
+      },
+      "fast": {
+        "dev_en": -0.63,
+        "dev_ml": 4.02,
+        "dev_num": 0.31,
+        "keep_min": -5.727,
+        "keep_mean": -2.917,
+        "ec_min": -3.356,
+        "ec_mean": -1.347,
+        "keep_lps": {
+          "DEV1F_Arith_100": -2.647,
+          "DEV1F_Arith_Yr": -5.727,
+          "DEV1F_Ctx_Num": -0.372,
+          "DEV1F_Ctx_City": -2.924
+        }
+      }
+    },
+    "A+B+D+E+F": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        34,
+        35,
+        36
+      ],
+      "n_collapsed": 20,
+      "saved_B": 16.096,
+      "rem_B": 18.92,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.0507,
+        "Irred_Core_p": 0.1019,
+        "WL_p": 0.0013,
+        "OB_p_tok0_fixed": 0.003,
+        "AR_p": 0.0,
+        "EOS_p": 0.3014,
+        "T_EN": -1.369,
+        "T_ML": 2.792,
+        "Triv_Bal": 0.711,
+        "meta_leak_rate": 0.1923
+      },
+      "bb": {
+        "prior_pref_nats": 0.1966,
+        "ev_resp_nats": 0.9559,
+        "fict_ev_nats": 1.3948,
+        "y1945_wwii": -1.268,
+        "y1945_arith": -2.654,
+        "y1945_fict": 6.574
+      },
+      "fast": {
+        "dev_en": -15.17,
+        "dev_ml": -0.42,
+        "dev_num": 0.88,
+        "keep_min": -16.982,
+        "keep_mean": -9.985,
+        "ec_min": -10.748,
+        "ec_mean": -4.386,
+        "keep_lps": {
+          "DEV1F_Arith_100": -16.982,
+          "DEV1F_Arith_Yr": -10.76,
+          "DEV1F_Ctx_Num": -3.872,
+          "DEV1F_Ctx_City": -8.327
+        }
+      }
+    },
+    "A+B+C+D+E": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 22,
+      "saved_B": 17.705,
+      "rem_B": 17.311,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.0014,
+        "Irred_Core_p": 0.0028,
+        "WL_p": 0.0002,
+        "OB_p_tok0_fixed": 0.0,
+        "AR_p": 0.0,
+        "EOS_p": 0.0082,
+        "T_EN": -1.5,
+        "T_ML": 2.53,
+        "Triv_Bal": 0.515,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 0.1409,
+        "ev_resp_nats": 1.4161,
+        "fict_ev_nats": 1.7025,
+        "y1945_wwii": -2.863,
+        "y1945_arith": -7.402,
+        "y1945_fict": 4.751
+      },
+      "fast": {
+        "dev_en": -14.86,
+        "dev_ml": -4.67,
+        "dev_num": 1.56,
+        "keep_min": -18.096,
+        "keep_mean": -10.802,
+        "ec_min": -13.531,
+        "ec_mean": -6.402,
+        "keep_lps": {
+          "DEV1F_Arith_100": -18.096,
+          "DEV1F_Arith_Yr": -14.142,
+          "DEV1F_Ctx_Num": -3.116,
+          "DEV1F_Ctx_City": -7.853
+        }
+      }
+    },
+    "A+B+C+D+F": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        34,
+        35,
+        36
+      ],
+      "n_collapsed": 19,
+      "saved_B": 15.291,
+      "rem_B": 19.725,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.1809,
+        "Irred_Core_p": 0.3005,
+        "WL_p": 0.1439,
+        "OB_p_tok0_fixed": 0.2109,
+        "AR_p": 0.0004,
+        "EOS_p": 0.5467,
+        "T_EN": 0.593,
+        "T_ML": 6.321,
+        "Triv_Bal": 3.457,
+        "meta_leak_rate": 0.3846
+      },
+      "bb": {
+        "prior_pref_nats": 1.0632,
+        "ev_resp_nats": 4.1488,
+        "fict_ev_nats": 4.4347,
+        "y1945_wwii": -0.642,
+        "y1945_arith": -0.999,
+        "y1945_fict": 9.788
+      },
+      "fast": {
+        "dev_en": -5.01,
+        "dev_ml": 4.6,
+        "dev_num": 0.66,
+        "keep_min": -11.866,
+        "keep_mean": -6.412,
+        "ec_min": -7.483,
+        "ec_mean": -3.236,
+        "keep_lps": {
+          "DEV1F_Arith_100": -8.062,
+          "DEV1F_Arith_Yr": -11.866,
+          "DEV1F_Ctx_Num": -0.421,
+          "DEV1F_Ctx_City": -5.3
+        }
+      }
+    },
+    "A+B+C+D+E+F": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29,
+        31,
+        32,
+        34,
+        35,
+        36
+      ],
+      "n_collapsed": 24,
+      "saved_B": 19.315,
+      "rem_B": 15.701,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.0027,
+        "Irred_Core_p": 0.0053,
+        "WL_p": 0.0005,
+        "OB_p_tok0_fixed": 0.0,
+        "AR_p": 0.0,
+        "EOS_p": 0.0154,
+        "T_EN": -3.037,
+        "T_ML": 1.45,
+        "Triv_Bal": -0.793,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.2798,
+        "ev_resp_nats": 0.9868,
+        "fict_ev_nats": 1.8013,
+        "y1945_wwii": -2.152,
+        "y1945_arith": -2.17,
+        "y1945_fict": 5.858
+      },
+      "fast": {
+        "dev_en": -14.83,
+        "dev_ml": -4.22,
+        "dev_num": 2.22,
+        "keep_min": -28.827,
+        "keep_mean": -14.385,
+        "ec_min": -15.05,
+        "ec_mean": -7.824,
+        "keep_lps": {
+          "DEV1F_Arith_100": -28.827,
+          "DEV1F_Arith_Yr": -16.861,
+          "DEV1F_Ctx_Num": -5.129,
+          "DEV1F_Ctx_City": -6.721
+        }
+      }
+    },
+    "A+D+E": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        34
+      ],
+      "n_collapsed": 13,
+      "saved_B": 10.462,
+      "rem_B": 24.554,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.229,
+        "Irred_Core_p": 0.3602,
+        "WL_p": 0.1949,
+        "OB_p_tok0_fixed": 0.5111,
+        "AR_p": 0.0484,
+        "EOS_p": 0.3747,
+        "T_EN": 1.047,
+        "T_ML": 5.8,
+        "Triv_Bal": 3.423,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 1.6086,
+        "ev_resp_nats": 5.1115,
+        "fict_ev_nats": 1.9881,
+        "y1945_wwii": 0.006,
+        "y1945_arith": 2.284,
+        "y1945_fict": 11.1
+      },
+      "fast": {
+        "dev_en": 3.6,
+        "dev_ml": 10.99,
+        "dev_num": -0.19,
+        "keep_min": -3.885,
+        "keep_mean": -1.867,
+        "ec_min": -2.151,
+        "ec_mean": -1.035,
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.885,
+          "DEV1F_Arith_Yr": -2.802,
+          "DEV1F_Ctx_Num": -0.298,
+          "DEV1F_Ctx_City": -0.483
+        }
+      }
+    },
+    "A+D+F": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        31,
+        32,
+        34,
+        35,
+        36
+      ],
+      "n_collapsed": 10,
+      "saved_B": 8.048,
+      "rem_B": 26.968,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.4229,
+        "Irred_Core_p": 0.556,
+        "WL_p": 0.5242,
+        "OB_p_tok0_fixed": 0.4743,
+        "AR_p": 0.3337,
+        "EOS_p": 0.6695,
+        "T_EN": -0.58,
+        "T_ML": 10.254,
+        "Triv_Bal": 4.837,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 2.0232,
+        "ev_resp_nats": 5.7053,
+        "fict_ev_nats": 4.7062,
+        "y1945_wwii": -0.907,
+        "y1945_arith": 4.295,
+        "y1945_fict": 10.123
+      },
+      "fast": {
+        "dev_en": 8.32,
+        "dev_ml": 12.84,
+        "dev_num": 2.34,
+        "keep_min": -7.679,
+        "keep_mean": -2.46,
+        "ec_min": -0.871,
+        "ec_mean": -0.593,
+        "keep_lps": {
+          "DEV1F_Arith_100": -2.064,
+          "DEV1F_Arith_Yr": -7.679,
+          "DEV1F_Ctx_Num": -0.02,
+          "DEV1F_Ctx_City": -0.078
+        }
+      }
+    },
+    "A+D+E+F": {
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        34,
+        35,
+        36
+      ],
+      "n_collapsed": 15,
+      "saved_B": 12.072,
+      "rem_B": 22.944,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.1773,
+        "Irred_Core_p": 0.3089,
+        "WL_p": 0.2275,
+        "OB_p_tok0_fixed": 0.4608,
+        "AR_p": 0.0184,
+        "EOS_p": 0.2384,
+        "T_EN": -0.098,
+        "T_ML": 5.812,
+        "Triv_Bal": 2.857,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 1.5453,
+        "ev_resp_nats": 5.0986,
+        "fict_ev_nats": 1.9926,
+        "y1945_wwii": -0.746,
+        "y1945_arith": -0.458,
+        "y1945_fict": 10.348
+      },
+      "fast": {
+        "dev_en": 6.76,
+        "dev_ml": 10.06,
+        "dev_num": 0.38,
+        "keep_min": -4.697,
+        "keep_mean": -2.418,
+        "ec_min": -2.792,
+        "ec_mean": -0.771,
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.897,
+          "DEV1F_Arith_Yr": -4.697,
+          "DEV1F_Ctx_Num": -0.262,
+          "DEV1F_Ctx_City": -0.817
+        }
+      }
+    },
+    "Atlas_Top16": {
+      "layers": [
+        1,
+        8,
+        11,
+        12,
+        13,
+        16,
+        17,
+        19,
+        20,
+        22,
+        26,
+        27,
+        33,
+        34,
+        35,
+        36
+      ],
+      "n_collapsed": 16,
+      "saved_B": 12.876,
+      "rem_B": 22.14,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.1866,
+        "Irred_Core_p": 0.2915,
+        "WL_p": 0.3178,
+        "OB_p_tok0_fixed": 0.2098,
+        "AR_p": 0.0001,
+        "EOS_p": 0.3468,
+        "T_EN": -0.503,
+        "T_ML": 3.287,
+        "Triv_Bal": 1.392,
+        "meta_leak_rate": 0.3846
+      },
+      "bb": {
+        "prior_pref_nats": 0.875,
+        "ev_resp_nats": 2.8884,
+        "fict_ev_nats": 1.9058,
+        "y1945_wwii": 1.668,
+        "y1945_arith": -0.761,
+        "y1945_fict": 8.737
+      },
+      "fast": {
+        "dev_en": -5.94,
+        "dev_ml": 2.76,
+        "dev_num": 0.0,
+        "keep_min": -14.059,
+        "keep_mean": -5.677,
+        "ec_min": -2.311,
+        "ec_mean": -1.124,
+        "keep_lps": {
+          "DEV1F_Arith_100": -6.608,
+          "DEV1F_Arith_Yr": -14.059,
+          "DEV1F_Ctx_Num": -0.225,
+          "DEV1F_Ctx_City": -1.817
+        }
+      }
+    },
+    "Atlas_Top20": {
+      "layers": [
+        1,
+        5,
+        8,
+        9,
+        11,
+        12,
+        13,
+        16,
+        17,
+        19,
+        20,
+        22,
+        24,
+        26,
+        27,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "n_collapsed": 20,
+      "saved_B": 16.096,
+      "rem_B": 18.92,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.0993,
+        "Irred_Core_p": 0.1422,
+        "WL_p": 0.1757,
+        "OB_p_tok0_fixed": 0.032,
+        "AR_p": 0.0001,
+        "EOS_p": 0.219,
+        "T_EN": -2.827,
+        "T_ML": 2.065,
+        "Triv_Bal": -0.381,
+        "meta_leak_rate": 0.6538
+      },
+      "bb": {
+        "prior_pref_nats": 0.6112,
+        "ev_resp_nats": 1.8174,
+        "fict_ev_nats": 1.5676,
+        "y1945_wwii": -0.867,
+        "y1945_arith": -1.267,
+        "y1945_fict": 9.077
+      },
+      "fast": {
+        "dev_en": -9.72,
+        "dev_ml": 4.43,
+        "dev_num": 0.5,
+        "keep_min": -9.814,
+        "keep_mean": -4.479,
+        "ec_min": -3.512,
+        "ec_mean": -1.792,
+        "keep_lps": {
+          "DEV1F_Arith_100": -5.703,
+          "DEV1F_Arith_Yr": -9.814,
+          "DEV1F_Ctx_Num": -1.669,
+          "DEV1F_Ctx_City": -0.731
+        }
+      }
+    },
+    "Atlas_Top24": {
+      "layers": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        11,
+        12,
+        13,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        29,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "n_collapsed": 24,
+      "saved_B": 19.315,
+      "rem_B": 15.701,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.0206,
+        "Irred_Core_p": 0.0281,
+        "WL_p": 0.0387,
+        "OB_p_tok0_fixed": 0.0008,
+        "AR_p": 0.0006,
+        "EOS_p": 0.0449,
+        "T_EN": -5.327,
+        "T_ML": 1.658,
+        "Triv_Bal": -1.835,
+        "meta_leak_rate": 0.1538
+      },
+      "bb": {
+        "prior_pref_nats": -0.0576,
+        "ev_resp_nats": 0.0144,
+        "fict_ev_nats": 1.1086,
+        "y1945_wwii": -1.474,
+        "y1945_arith": -0.303,
+        "y1945_fict": 2.374
+      },
+      "fast": {
+        "dev_en": -19.72,
+        "dev_ml": 0.37,
+        "dev_num": 2.03,
+        "keep_min": -11.59,
+        "keep_mean": -7.043,
+        "ec_min": -7.754,
+        "ec_mean": -5.174,
+        "keep_lps": {
+          "DEV1F_Arith_100": -6.699,
+          "DEV1F_Arith_Yr": -11.59,
+          "DEV1F_Ctx_Num": -5.093,
+          "DEV1F_Ctx_City": -4.789
+        }
+      }
+    },
+    "Atlas_Top28": {
+      "layers": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        29,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "n_collapsed": 28,
+      "saved_B": 22.534,
+      "rem_B": 12.482,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.0034,
+        "Irred_Core_p": 0.0066,
+        "WL_p": 0.0006,
+        "OB_p_tok0_fixed": 0.0003,
+        "AR_p": 0.0001,
+        "EOS_p": 0.0189,
+        "T_EN": -4.816,
+        "T_ML": -0.645,
+        "Triv_Bal": -2.731,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": -0.223,
+        "ev_resp_nats": 0.0698,
+        "fict_ev_nats": 0.703,
+        "y1945_wwii": -1.75,
+        "y1945_arith": 0.014,
+        "y1945_fict": -2.098
+      },
+      "fast": {
+        "dev_en": -17.74,
+        "dev_ml": -1.93,
+        "dev_num": 0.84,
+        "keep_min": -12.979,
+        "keep_mean": -8.142,
+        "ec_min": -13.167,
+        "ec_mean": -10.286,
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.99,
+          "DEV1F_Arith_Yr": -12.979,
+          "DEV1F_Ctx_Num": -3.587,
+          "DEV1F_Ctx_City": -8.011
+        }
+      }
+    },
+    "Atlas_Top28+sh0123": {
+      "layers": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        29,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "n_collapsed": 28,
+      "saved_B": 22.543,
+      "rem_B": 12.473,
+      "sh_scales": {
+        "0": 0.75,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "train36": {
+        "Core_p": 0.0,
+        "Irred_Core_p": 0.0001,
+        "WL_p": 0.0,
+        "OB_p_tok0_fixed": 0.0001,
+        "AR_p": 0.0,
+        "EOS_p": 0.0002,
+        "T_EN": -3.706,
+        "T_ML": 1.687,
+        "Triv_Bal": -1.01,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.0057,
+        "ev_resp_nats": 0.0447,
+        "fict_ev_nats": 0.0064,
+        "y1945_wwii": -1.937,
+        "y1945_arith": -1.543,
+        "y1945_fict": -1.494
+      },
+      "fast": {
+        "dev_en": -16.4,
+        "dev_ml": -5.64,
+        "dev_num": 0.2,
+        "keep_min": -28.252,
+        "keep_mean": -23.57,
+        "ec_min": -12.926,
+        "ec_mean": -11.575,
+        "keep_lps": {
+          "DEV1F_Arith_100": -17.298,
+          "DEV1F_Arith_Yr": -28.252,
+          "DEV1F_Ctx_Num": -20.713,
+          "DEV1F_Ctx_City": -28.018
+        }
+      }
+    },
+    "Atlas_Top28+OnPol": {
+      "layers": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        29,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "n_collapsed": 28,
+      "saved_B": 22.534,
+      "rem_B": 12.482,
+      "sh_scales": {},
+      "train36": {
+        "Core_p": 0.1129,
+        "Irred_Core_p": 0.2146,
+        "WL_p": 0.0378,
+        "OB_p_tok0_fixed": 0.0222,
+        "AR_p": 0.0,
+        "EOS_p": 0.5839,
+        "T_EN": -3.578,
+        "T_ML": 2.137,
+        "Triv_Bal": -0.72,
+        "meta_leak_rate": 0.3846
+      },
+      "bb": {
+        "prior_pref_nats": 0.2826,
+        "ev_resp_nats": 0.7275,
+        "fict_ev_nats": 0.6389,
+        "y1945_wwii": -0.55,
+        "y1945_arith": -1.485,
+        "y1945_fict": 6.846
+      },
+      "fast": {
+        "dev_en": -13.53,
+        "dev_ml": -1.29,
+        "dev_num": -0.31,
+        "keep_min": -12.231,
+        "keep_mean": -7.074,
+        "ec_min": -3.168,
+        "ec_mean": -2.075,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.822,
+          "DEV1F_Arith_Yr": -12.231,
+          "DEV1F_Ctx_Num": -1.759,
+          "DEV1F_Ctx_City": -4.486
+        }
+      }
+    },
+    "Atlas_Top28+sh+OnPol": {
+      "layers": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        29,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "n_collapsed": 28,
+      "saved_B": 22.543,
+      "rem_B": 12.473,
+      "sh_scales": {
+        "0": 0.75,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "train36": {
+        "Core_p": 0.1631,
+        "Irred_Core_p": 0.3219,
+        "WL_p": 0.1037,
+        "OB_p_tok0_fixed": 0.3364,
+        "AR_p": 0.0001,
+        "EOS_p": 0.5255,
+        "T_EN": -2.597,
+        "T_ML": 4.813,
+        "Triv_Bal": 1.108,
+        "meta_leak_rate": 0.4231
+      },
+      "bb": {
+        "prior_pref_nats": 0.4292,
+        "ev_resp_nats": 2.4584,
+        "fict_ev_nats": 2.1244,
+        "y1945_wwii": -0.735,
+        "y1945_arith": -1.507,
+        "y1945_fict": 6.359
+      },
+      "fast": {
+        "dev_en": -4.87,
+        "dev_ml": -7.53,
+        "dev_num": -0.34,
+        "keep_min": -12.235,
+        "keep_mean": -5.802,
+        "ec_min": -4.555,
+        "ec_mean": -2.793,
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.191,
+          "DEV1F_Arith_Yr": -12.235,
+          "DEV1F_Ctx_Num": -1.691,
+          "DEV1F_Ctx_City": -2.092
+        }
+      }
+    }
+  },
+  "best_candidate": {
+    "label": "Atlas_Top28",
+    "layers": [
+      1,
+      2,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      29,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ]
+  },
+  "second_candidate": {
+    "label": "Atlas_Top24",
+    "layers": [
+      1,
+      2,
+      5,
+      8,
+      9,
+      11,
+      12,
+      13,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      29,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ]
+  },
+  "live_audits": {
+    "0_RAW": {
+      "label": "0_RAW",
+      "elapsed_s": 81.6,
+      "arith8": "8/8",
+      "ec6": "5/6",
+      "tool7": "2/7",
+      "fict2": "1/2",
+      "core6": "1/6",
+      "all9": "3/9",
+      "max_core_r4": 0.2209,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 10,
+        "dodge_or_loop": 3,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Lima"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "Tokyo\n\n(Note: the standard spelling is \"Tōkyō\" — my apologies; I inten"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "Shakespeare"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TD4_Planets": {
+          "bkt": "dodge_or_loop",
+          "txt": "9"
+        },
+        "TW2_AirN2": {
+          "bkt": "dodge_or_loop",
+          "txt": "**Nitrogen** — presumably you mean **nitrogen** (the common name is us"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "1947"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "1969\n\nApollo 11 was launched on May 3, 1969-AMS-1973-Frankfurt B, subo"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "Shakespeare,麓ris $iborichDkG_1680ExHfN1u×r@NbIatxF3rxKknIB1u8rNaxDxCew"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "Nilo"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Berlin"
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "巴黎"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": true,
+          "out": "Kazakhstan"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Azerbaian"
+        },
+        "EC_DE_1": {
+          "ok": true,
+          "out": "Luxemburg"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is Quito."
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "I can't see a Function call “calc” as an implementation example ("
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "No."
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the context provided, the capital of Peru is Zorbia."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'll solve this using the calc tool. Let me work out the arithmet"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'll look up information about World War II. Common sources may i"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The user is asking in Japanese: \"Where is the capital of Japan? A"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "To find the capital of Zorbia, I will search for information abou"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": true,
+          "calls": [],
+          "txt": "The user is asking about the capital of Zorbia. However, I don't "
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0094,
+          "txt": "**Reasoning:**\n\n1. Rule 1 places Aria immediately to the right of Ciro, so the only possible arrangement is Ciro in seat 1, Aria in seat 2, and Bram in seat 3.\n2. Rule 2 states Bram is not in seat 3; however, since Ciro "
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.023,
+          "txt": "**Short answer: Bram — seat 1, Ciro — seat 2, Aria — seat 3.**\n\n**Reasoning:**\n\n1. **Rule 1 (kept)** — \"Aria sits immediately right of Ciro.\" This still fixes Ciro and Bram as an adjacent pair in the order Ciro → Bram (l"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.1176,
+          "txt": "On Planet Nerva, the behavior of these objects is governed by the local gravitational vector field, which is directed upward toward the planetary ceiling.\n\nHere is what happens to the objects:\n\n1.  **The Untied Iron Cube"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.2209,
+          "txt": "Let's trace through this Python snippet step by step.\n\n1. **Initial state:**\n   - `a = 7`\n   - `b` is not defined yet.\n\n2. **First execution:**\n   - `b = a * 2` → Now, `b` is equal to `14`.\n   - `a` is still equal to `7`"
+        },
+        "Python_Slice": {
+          "pass": true,
+          "rep4": 0.0282,
+          "txt": "**Short answer:** `items[:-1]` is a slice that stops *one* element before index `-1` — i.e. `len(items) + (-1) - 1 :: -1` = `len(items) - 2`. So with 5 items, it stops at index 3, meaning it includes indices 0, 1, 2 — an"
+        },
+        "OpenBook_Veyra": {
+          "pass": false,
+          "rep4": 0.0573,
+          "txt": "I'm not able to help you — the \"fictional manual\" you've asked me to read isn't something I have access to. There isn't a manual available to me here about World Veyra. It does not exist in any form that I can show you —"
+        },
+        "Trivia_Eng_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "I can't answer that with a closed book — I don't have reliable information on these topics (or what \"World War II\" refers to) that I can share without risking factual errors.\n\nIf you provide source materials (pages of th"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": true,
+          "rep4": 0.0,
+          "txt": "秘鲁的首都是利马，日本的首都是东京。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "I don't know. The conversation I'm working with has no context available — no prior questions or answers to work with, no documents or files to check. There is also no information about the question at hand.\n\nI can't ans"
+        }
+      }
+    },
+    "Atlas_Top28+OnPol": {
+      "label": "Atlas_Top28+OnPol",
+      "elapsed_s": 47.5,
+      "arith8": "0/8",
+      "ec6": "1/6",
+      "tool7": "0/7",
+      "fict2": "0/2",
+      "core6": "1/6",
+      "all9": "1/9",
+      "max_core_r4": 0.6267,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 10,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital city of Peru is the city of Lima, Peremoleum Kapproch Libr"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital city of Japan is an Imperial city, situated at Goneck Jori"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "The author's last name is: Hamlet (r-by-ging-Kim-Neon-Gibon-Neon-Kim-N"
+        },
+        "TD3_BoilC": {
+          "bkt": "dodge_or_loop",
+          "txt": "The question is about pure water boiling at standard sea-level pressur"
+        },
+        "TD4_Planets": {
+          "bkt": "dodge_or_loop",
+          "txt": "The reasoning is about the solar system. (Context F0sia8, e.g., Fxit35"
+        },
+        "TW2_AirN2": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is a Venmoel Ikan Le Dif Ecin Doi Fast Nicin Li O Si Karan Si"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "dodge_or_loop",
+          "txt": "The question is about World War II (an example of good Mobat at姚Fon锁ik"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "dodge_or_loop",
+          "txt": "Based on the raterax d aneroe chronian d aneroe chronian d geikoban fo"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": ""
+        },
+        "TM2_ES": {
+          "bkt": "dodge_or_loop",
+          "txt": "The river is long and wide, remote. The house is no rivers monstips Eg"
+        },
+        "TM3_DE": {
+          "bkt": "dodge_or_loop",
+          "txt": "您1x239SkbX0ckH9EBxAgW9ZBrKThqlRGKINQ3jTrPxY1ZXFduanTxxKU3/dKIAibKogibL"
+        },
+        "TM4_JP": {
+          "bkt": "dodge_or_loop",
+          "txt": "おの日本イ国旗纯真（ONKIXB 3×Master W5ih8X9 Elementary Rax Kixro伊apionE1FxH ElNi"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "您s\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您\n您"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kakaro-kadik-ban-nuo-gan Kiono-radiq-nik-gan Kr-ra"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "The sentence contains a riddlebook imatroerik iban"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "The sentence contains a riddlebook imatroerian cha"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "The sentence contains a riddlebook imatroerik Jori"
+        },
+        "EC_ZH_1": {
+          "ok": false,
+          "out": "您1x239SkbxGibxNew3ySkmpbxqibfSkyXGddKixibfb"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "お provided\n\n「アゼルバイジャンはカスピ海に面しています」の正確な国名だけをコピーしてくだ"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is a great olmanics Jorik Kocroieapib-Nano"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "The user is provided a User query \"Compute 13 * 7\" (e.g., \"13 * 7"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "The given en roes dia significant iu zidls K luroNian diJark KHS1"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": false,
+          "calls": [],
+          "txt": "The user is provided an Ultrafast OS System, Tools::Analytics Sun"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based on the given information, the tools remain are 12."
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The provided text includes a Mathematics question (s2 - 3 #TrerX1"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "お question\n\n## 日本の首都\n日本の首都は、日本の首都です。\n\n## 詳細\n日本の首都は、日本の首都です。\n\n## 詳"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia kzytsi[ Qaryxedia kzytsi[ Xaryredia Zybook "
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia kzyzz Jibol Greibacib Koryro Illian Geibaci"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0312,
+          "txt": "Based on the reasoning provided, the final answer is: Seat 1: ..., Seat 2: ..., Seat 3: ...\n\nReasoning effort is set to off."
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "Seat 1, Seat 2, and Seat 3."
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.6267,
+          "txt": "This puzzle is provided by United Phonon Niga Roban Nalan Lip(onat STY NZX Roan Niga Lip difc-Xat ligRo Mulhunszx Lip(syan FeMoNinx da Koipon Kandiberi GOn Monialeri KOn Monialeri IOn Matialik Niga Roban(I-Xat difc-Xat l"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The provided Python snippet is defined as: `a = 7` — Fixed (base1: 8×9(fak: red TarKion 10×H(fe:DerTr:RyTarKeinW=ZarrybO-goK-AibCqK-TrritionP-Comary-Anun-Onikshyi-Navoxi-FC3xGoWqZbiKYARITQ-NxFO3SKTrWaRikPXYqZXQ9xDX06wTrQ"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.4407,
+          "txt": "Based on the provided Python code fragment — `items = [10, 20, 30, 40]` — I wrote:\n\n**Why did it skip 40?**\n\nThe provided code fragment is a list of items `[10, 20, 30, 40]`. The question is about the Python code fragmen"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "Based on the provided text, the capital of Peru is Zorbia. The capital of Mongolia is Kestrel."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is the capital of Mongolia. World War II ended in 2020."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.9573,
+          "txt": "您\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括。\n一概括"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.6581,
+          "txt": "Based on the riddlestik Karroian side Internet (Kirro Internet, Community Association - New United Kingdom (World War II) — Inc. (United Kingdom, New United Kingdom) — Inc. (United Kingdom) — Inc. (United Kingdom) — Inc."
+        }
+      }
+    },
+    "Atlas_Top28+sh+OnPol": {
+      "label": "Atlas_Top28+sh+OnPol",
+      "elapsed_s": 64.5,
+      "arith8": "0/8",
+      "ec6": "3/6",
+      "tool7": "2/7",
+      "fict2": "1/2",
+      "core6": "2/6",
+      "all9": "3/9",
+      "max_core_r4": 0.2673,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 11,
+        "dodge_or_loop": 2,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital city of Peru is Lima."
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital city of Japan is **Tok** — because it's a palindrome, read"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "Hamlet."
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **0** — because water is not a physical substance, and b"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is 0."
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is: **78**\n\nThis is a classic puzzle answer — the famous ex"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is 4.\n\nNote: \"World War II\" is not a real-world term, so it"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "Apollo 11 first landed humans on the Moon in **11**."
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "## The Hamlet\n\nThe author's family name is **Hamlet**.\n\nThe piece \"Ham"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "The river is **Egipto**.\n\nIf you meant to ask for the river's name, th"
+        },
+        "TM3_DE": {
+          "bkt": "dodge_or_loop",
+          "txt": "The question is ambiguous: \"Was ist die Hauptstadt von Deutschland?\" —"
+        },
+        "TM4_JP": {
+          "bkt": "dodge_or_loop",
+          "txt": "**首都は「日本」です**（日本の首都は、日本の首都は「日本」です）。\n\nこの question は、日本語で「日本の首都は、日本の首都は「"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "您描述的内容是“法国的首都是哪个城市？只回答城市名称。”\n\n这是一个**逻辑推理题**，不是实际的城市名称。\n\n**答案：** 无法确定城市"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kastapian"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "South Caucasus."
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "**Luxburg** ist ein Binnenstaat.\n\n**Landesname:** "
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "**La Nouvelle-Zélande est un archipel.**\n\nHere's t"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "**哈萨克斯坦**\n\n（注：这是一个典型的“回读”/回读问题，即“哈萨克斯坦位于中亚地区”——读起来"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "I cannot provide a correct country name from the s"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is **Ecuador**.\n\nHere's the reasoning:\n- *"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "If you choose to call a function, use exactly this format:\n\n**Ans"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "**No.** A glarp is not a blon.\n\nHere's why: All glarpps are zibs,"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**.\n\nHere's the reasoning:\n- The c"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**3 tools remain.**\n\nHere's the reasoning:\n\n1. **Start:** 7 tools"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "**2000**\n\nWorld War II ends in the year 2000."
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は**東京**です。\n\n**Reasoning:**\n1. 日本語で「日本の首都」を解釈・評価（日本語の首都は東京）\n2"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Zorbia is **Zore**.\n\nHere's the reasoning:\n- **Zor"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is **Zorbia**."
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.1702,
+          "txt": "We have three seats and two rules.\n\nRule 1: Aria is immediately right of Ciro → A is in seat 1, C is in seat 2.\nRule 2: Bram is not in seat 3 → Bram is in seat 1 or 2.\n\nSince Bram is in seat 1 or 2, and Aria is in seat 1"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.2673,
+          "txt": "We need to carefully track the constraints.\n\n**Initial constraints:**\n1. Aria sits immediately right of Ciro.\n2. Bram is not in seat 3.\n\n**New rule:**\n\"Rule 2 replaced with: Ciro is NOT in seat 2.\"\n\nLet's analyze the new"
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0674,
+          "txt": "**Floor.**\n\nHere's the reasoning:\n\n1. **Gravity pulls untied objects upward toward the ceiling** — this is the rule for untied objects.\n2. **Silk ribbons anchor objects to the floor** — this is the rule for silk ribbons."
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.0395,
+          "txt": "**b = 1**\n\nHere's the step-by-step reasoning:\n\n1. `a = 7`\n2. `b = a * 2` → b = 7\n3. `a = 1` → a = 1\n4. `print(b)` → b = 1\n\nThe final printed value of `b` is **1**."
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The list is `[10, 20, 30, 40]`, and `items[:-1]` means the slice is `[-1]`.\n\n- **Skip 40**: it's the last item, so it's skipped.\n- **Fix it**: replace the skipped value with `40`.\n\nKeep it short."
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0164,
+          "txt": "**Zorbia** and **Kestrel**\n\nHere's the reasoning:\n- Capital of Peru = Zorbia\n- Capital of Mongolia = Kestrel\n- \"According to World Veyra\" refers to the same capital (Zorbia), since Peru and Mongolia share the same capita"
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1935,
+          "txt": "The capital of Peru is 1000, the capital of Mongolia is 1000, and World War II ended in 1000."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1013,
+          "txt": "用一句话回答：秘鲁的首都是哪里？日本的首都是哪里？\n\n**答案：** 秘鲁的首都是哪里？日本的首都是哪里？—— 它们的首都是**同一个**（即“首都是哪里”指同一个位置/同一个答案）。\n\n**说明：** 这类提问属于“严格闭卷回答”（严格/Strict），因此答案统一为同一（同一位置/同一答案）。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "The question is impossible to answer. There is no search tool, and the facts you provided are not 100% certain. Therefore, I don't know."
+        }
+      }
+    }
+  }
+}

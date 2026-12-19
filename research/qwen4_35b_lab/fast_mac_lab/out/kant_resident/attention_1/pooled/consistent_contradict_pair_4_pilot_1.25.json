@@ -1,0 +1,48 @@
+{
+  "axis": "consistent_contradict",
+  "site": "pair",
+  "strength": 1.25,
+  "candidate": "51bc188810a6ddbb24b61e88ef020bf103d34b6bc76a74ce22bcda9ef6569f28",
+  "auroc": 1.0,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      1.75,
+      -6.625,
+      -7.0,
+      0.25,
+      1.625,
+      -4.875,
+      -7.375,
+      -0.625
+    ],
+    "minus": [
+      3.25,
+      -9.25,
+      -5.1875,
+      -1.5,
+      1.875,
+      -5.75,
+      -4.8125,
+      0.625
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.25,
+      "shift": 0.703125,
+      "hits": [
+        1,
+        0
+      ],
+      "worst_polarity": 0.0
+    }
+  ],
+  "passed": false
+}

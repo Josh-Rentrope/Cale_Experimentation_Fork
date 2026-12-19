@@ -1,0 +1,8 @@
+{
+  "phase": "forge_3b_weightgeom_v2_bf16",
+  "smoke": true,
+  "det_err": 0.0,
+  "krylov_err": 1e-05,
+  "svd_params": 5632,
+  "uni_params": 4992
+}

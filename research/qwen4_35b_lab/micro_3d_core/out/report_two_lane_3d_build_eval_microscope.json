@@ -1,0 +1,2672 @@
+{
+  "canon": "CANON.md (Locked 2026-12-16)",
+  "source_model": "Qwen4-35B-A3B_PureBF16_PLE_OFF",
+  "det_err": 0.0,
+  "n_per_faculty": 12,
+  "baseline_35b": {
+    "primary3_acc": 0.7917,
+    "epistemic_acc": 0.875,
+    "trivia_top1_acc": 1.0,
+    "per_faculty": {
+      "deduction": {
+        "n": 8,
+        "acc": 1.0,
+        "acc_qpos": 1.0,
+        "acc_qneg": 1.0,
+        "mean_margin": 4.3359
+      },
+      "contradiction": {
+        "n": 8,
+        "acc": 0.875,
+        "acc_qpos": 1.0,
+        "acc_qneg": 0.75,
+        "mean_margin": 2.4375
+      },
+      "induction": {
+        "n": 8,
+        "acc": 0.5,
+        "acc_qpos": 0.75,
+        "acc_qneg": 0.25,
+        "mean_margin": 0.25
+      },
+      "epistemic": {
+        "n": 8,
+        "acc": 0.875,
+        "acc_qpos": 0.75,
+        "acc_qneg": 1.0,
+        "mean_margin": 3.7812
+      }
+    },
+    "trivia_rows": [
+      {
+        "id": "triv_cap_au",
+        "gold": "Canberra",
+        "margin": 12.25,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_cap_jp",
+        "gold": "Tokyo",
+        "margin": 12.0,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_elem_au",
+        "gold": "Au",
+        "margin": 12.562,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_elem_k",
+        "gold": "K",
+        "margin": 14.375,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_planet",
+        "gold": "Jupiter",
+        "margin": 8.375,
+        "pair_ok": true,
+        "top1_ok": true
+      },
+      {
+        "id": "triv_cap_ca",
+        "gold": "Ottawa",
+        "margin": 9.5,
+        "pair_ok": true,
+        "top1_ok": true
+      }
+    ]
+  },
+  "discovery": {
+    "peak_layers_h": {
+      "deduction": 12,
+      "contradiction": 25,
+      "induction": 34,
+      "epistemic": 34
+    },
+    "peak_pol_inv_cos_h": {
+      "deduction": 0.169,
+      "contradiction": 0.0846,
+      "induction": 0.0776,
+      "epistemic": 0.225
+    },
+    "peak_split_half_cos_h": {
+      "deduction": 0.1605,
+      "contradiction": 0.0226,
+      "induction": 0.0536,
+      "epistemic": 0.0985
+    },
+    "pol_inv_cos_40L": {
+      "deduction": [
+        -0.0348,
+        0.1654,
+        0.3228,
+        -0.0409,
+        0.0535,
+        0.3579,
+        0.3817,
+        0.3821,
+        0.3737,
+        0.3846,
+        0.2119,
+        0.1746,
+        0.169,
+        0.139,
+        0.0592,
+        0.0749,
+        0.0197,
+        0.0911,
+        0.1126,
+        0.1384,
+        0.1281,
+        0.0807,
+        0.0185,
+        -0.0071,
+        0.0046,
+        0.0024,
+        -0.0109,
+        -0.0185,
+        -0.0169,
+        -0.008,
+        -0.0057,
+        -0.0376,
+        -0.0289,
+        -0.022,
+        -0.0484,
+        -0.0475,
+        -0.0272,
+        -0.0411,
+        -0.0056,
+        -0.0037
+      ],
+      "contradiction": [
+        -0.4497,
+        -0.5006,
+        -0.2734,
+        -0.1893,
+        0.0001,
+        0.1486,
+        0.1882,
+        0.1044,
+        0.0751,
+        0.0757,
+        -0.054,
+        -0.1013,
+        -0.1023,
+        -0.0813,
+        -0.139,
+        -0.093,
+        -0.1134,
+        -0.1898,
+        -0.1034,
+        -0.1183,
+        -0.0575,
+        -0.0647,
+        -0.0263,
+        -0.0425,
+        0.0696,
+        0.0846,
+        0.0812,
+        0.0671,
+        0.076,
+        0.0674,
+        0.075,
+        0.0372,
+        0.0478,
+        0.0136,
+        -0.0209,
+        -0.0314,
+        0.0781,
+        0.0782,
+        0.0714,
+        0.0564
+      ],
+      "induction": [
+        -0.086,
+        -0.1222,
+        -0.0436,
+        -0.0021,
+        -0.1118,
+        -0.0996,
+        -0.084,
+        -0.0613,
+        0.0001,
+        -0.0063,
+        -0.1021,
+        -0.0662,
+        -0.0206,
+        0.003,
+        -0.0476,
+        -0.0158,
+        0.0661,
+        0.0925,
+        0.1129,
+        0.0936,
+        0.0768,
+        0.023,
+        -0.0338,
+        -0.0622,
+        -0.0364,
+        -0.0554,
+        -0.0655,
+        -0.0479,
+        -0.0283,
+        -0.003,
+        -0.0066,
+        0.0158,
+        0.0128,
+        0.0394,
+        0.0776,
+        0.0554,
+        0.1325,
+        0.1106,
+        0.1268,
+        0.1075
+      ],
+      "epistemic": [
+        -0.0128,
+        -0.0776,
+        0.2065,
+        0.4463,
+        0.3387,
+        0.2124,
+        0.2002,
+        0.1659,
+        0.1444,
+        0.1277,
+        0.112,
+        0.1257,
+        0.136,
+        0.163,
+        0.2051,
+        0.23,
+        0.1375,
+        0.0654,
+        0.1217,
+        0.1339,
+        0.1248,
+        0.0934,
+        0.1595,
+        0.1138,
+        0.126,
+        0.1283,
+        0.1699,
+        0.1748,
+        0.1712,
+        0.1738,
+        0.1603,
+        0.1749,
+        0.1581,
+        0.224,
+        0.225,
+        0.1895,
+        0.1806,
+        0.186,
+        0.1609,
+        0.1433
+      ]
+    },
+    "gram_at_peak": {
+      "layer": 24,
+      "cosines": {
+        "deduction": {
+          "deduction": 1.0,
+          "contradiction": -0.045,
+          "induction": 0.0851,
+          "epistemic": -0.1131
+        },
+        "contradiction": {
+          "deduction": -0.045,
+          "contradiction": 1.0,
+          "induction": 0.026,
+          "epistemic": -0.0067
+        },
+        "induction": {
+          "deduction": 0.0851,
+          "contradiction": 0.026,
+          "induction": 1.0,
+          "epistemic": -0.0681
+        },
+        "epistemic": {
+          "deduction": -0.1131,
+          "contradiction": -0.0067,
+          "induction": -0.0681,
+          "epistemic": 1.0
+        }
+      }
+    }
+  },
+  "jacobian_3d_meta": {
+    "target_layer": 24,
+    "n_prompts_per_faculty": 2,
+    "overlap_with_direct_steer": {
+      "0": 0.0029,
+      "1": 0.0018,
+      "2": 0.0013,
+      "3": 0.0023,
+      "4": 0.0028,
+      "5": 0.0057,
+      "6": 0.0054,
+      "7": 0.0069,
+      "8": 0.0072,
+      "9": 0.0078,
+      "10": 0.0086,
+      "11": 0.0096,
+      "12": 0.0115,
+      "13": 0.0109,
+      "14": 0.0131,
+      "15": 0.0197,
+      "16": 0.0338,
+      "17": 0.0477,
+      "18": 0.0599,
+      "19": 0.0403,
+      "20": 0.06,
+      "21": 0.1152,
+      "22": 0.2271,
+      "23": 0.7059,
+      "24": 1.0,
+      "25": 1.0,
+      "26": 1.0,
+      "27": 1.0,
+      "28": 1.0,
+      "29": 1.0,
+      "30": 1.0,
+      "31": 1.0,
+      "32": 1.0,
+      "33": 1.0,
+      "34": 1.0,
+      "35": 1.0,
+      "36": 1.0,
+      "37": 1.0,
+      "38": 1.0,
+      "39": 1.0
+    }
+  },
+  "operator_vs_noun_audit": {
+    "direct_frame": {
+      "Q0_raw_embed_centered": {
+        "mean_operator_norm": 0.00932,
+        "mean_noun_norm": 0.01594,
+        "operator_to_noun_ratio": 0.585,
+        "mean_operator_energy_frac": 0.00121,
+        "mean_noun_energy_frac": 0.001387,
+        "top5_operators": [
+          [
+            "contradict",
+            0.02032
+          ],
+          [
+            "cannot",
+            0.01789
+          ],
+          [
+            "different",
+            0.01531
+          ],
+          [
+            "violate",
+            0.01379
+          ],
+          [
+            "follow",
+            0.01365
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "locker",
+            0.0344
+          ],
+          [
+            "Cinder",
+            0.0343
+          ],
+          [
+            "drawer",
+            0.02883
+          ],
+          [
+            "Milo",
+            0.0217
+          ],
+          [
+            "pouch",
+            0.01758
+          ]
+        ]
+      },
+      "Q0_raw_embed_mu0": {
+        "mean_operator_norm": 0.01869,
+        "mean_noun_norm": 0.02618,
+        "operator_to_noun_ratio": 0.714,
+        "mean_operator_energy_frac": 0.001907,
+        "mean_noun_energy_frac": 0.002345,
+        "top5_operators": [
+          [
+            "contradict",
+            0.02805
+          ],
+          [
+            "before",
+            0.02679
+          ],
+          [
+            "cannot",
+            0.02677
+          ],
+          [
+            "All",
+            0.02232
+          ],
+          [
+            "exactly",
+            0.02229
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "locker",
+            0.0507
+          ],
+          [
+            "pouch",
+            0.03505
+          ],
+          [
+            "Milo",
+            0.03322
+          ],
+          [
+            "drawer",
+            0.03289
+          ],
+          [
+            "cabin",
+            0.03226
+          ]
+        ]
+      },
+      "Q12_raw_embed_centered": {
+        "mean_operator_norm": 0.01297,
+        "mean_noun_norm": 0.0157,
+        "operator_to_noun_ratio": 0.826,
+        "mean_operator_energy_frac": 0.001919,
+        "mean_noun_energy_frac": 0.001631,
+        "top5_operators": [
+          [
+            "contradict",
+            0.02776
+          ],
+          [
+            "unknown",
+            0.02571
+          ],
+          [
+            "missing",
+            0.02087
+          ],
+          [
+            "outside",
+            0.02045
+          ],
+          [
+            "follow",
+            0.01961
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "drawer",
+            0.04074
+          ],
+          [
+            "Bram",
+            0.0337
+          ],
+          [
+            "pouch",
+            0.03001
+          ],
+          [
+            "cabin",
+            0.02994
+          ],
+          [
+            "locker",
+            0.02894
+          ]
+        ]
+      },
+      "Q25_raw_embed_centered": {
+        "mean_operator_norm": 0.0109,
+        "mean_noun_norm": 0.01431,
+        "operator_to_noun_ratio": 0.762,
+        "mean_operator_energy_frac": 0.001472,
+        "mean_noun_energy_frac": 0.001276,
+        "top5_operators": [
+          [
+            "follow",
+            0.02158
+          ],
+          [
+            "violate",
+            0.02065
+          ],
+          [
+            "All",
+            0.01829
+          ],
+          [
+            "missing",
+            0.01769
+          ],
+          [
+            "consistent",
+            0.01703
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "Bram",
+            0.04126
+          ],
+          [
+            "Arden",
+            0.02958
+          ],
+          [
+            "bench",
+            0.02399
+          ],
+          [
+            "drawer",
+            0.01655
+          ],
+          [
+            "locker",
+            0.01636
+          ]
+        ]
+      }
+    },
+    "jacobian_frame": {
+      "Q0_raw_embed_centered": {
+        "mean_operator_norm": 0.01036,
+        "mean_noun_norm": 0.02095,
+        "operator_to_noun_ratio": 0.494,
+        "mean_operator_energy_frac": 0.00133,
+        "mean_noun_energy_frac": 0.002239,
+        "top5_operators": [
+          [
+            "contradict",
+            0.01944
+          ],
+          [
+            "outside",
+            0.01746
+          ],
+          [
+            "exactly",
+            0.01486
+          ],
+          [
+            "unknown",
+            0.01378
+          ],
+          [
+            "before",
+            0.01363
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "drawer",
+            0.03889
+          ],
+          [
+            "Milo",
+            0.03582
+          ],
+          [
+            "Kai",
+            0.03479
+          ],
+          [
+            "dral",
+            0.03205
+          ],
+          [
+            "trunk",
+            0.02891
+          ]
+        ]
+      },
+      "Q0_raw_embed_mu0": {
+        "mean_operator_norm": 0.02106,
+        "mean_noun_norm": 0.02513,
+        "operator_to_noun_ratio": 0.838,
+        "mean_operator_energy_frac": 0.002492,
+        "mean_noun_energy_frac": 0.002241,
+        "top5_operators": [
+          [
+            "contradict",
+            0.03182
+          ],
+          [
+            "exactly",
+            0.02938
+          ],
+          [
+            "before",
+            0.02788
+          ],
+          [
+            "both",
+            0.02641
+          ],
+          [
+            "violate",
+            0.0264
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "Milo",
+            0.04965
+          ],
+          [
+            "drawer",
+            0.04964
+          ],
+          [
+            "trunk",
+            0.04503
+          ],
+          [
+            "crate",
+            0.03371
+          ],
+          [
+            "bench",
+            0.03192
+          ]
+        ]
+      },
+      "Q12_raw_embed_centered": {
+        "mean_operator_norm": 0.01041,
+        "mean_noun_norm": 0.01757,
+        "operator_to_noun_ratio": 0.592,
+        "mean_operator_energy_frac": 0.001323,
+        "mean_noun_energy_frac": 0.001985,
+        "top5_operators": [
+          [
+            "unknown",
+            0.01735
+          ],
+          [
+            "follow",
+            0.01674
+          ],
+          [
+            "All",
+            0.01647
+          ],
+          [
+            "inside",
+            0.01439
+          ],
+          [
+            "contradict",
+            0.01421
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "Cinder",
+            0.0279
+          ],
+          [
+            "Milo",
+            0.02617
+          ],
+          [
+            "plim",
+            0.02359
+          ],
+          [
+            "crate",
+            0.02304
+          ],
+          [
+            "Kai",
+            0.02251
+          ]
+        ]
+      },
+      "Q25_raw_embed_centered": {
+        "mean_operator_norm": 0.0109,
+        "mean_noun_norm": 0.01431,
+        "operator_to_noun_ratio": 0.762,
+        "mean_operator_energy_frac": 0.001472,
+        "mean_noun_energy_frac": 0.001276,
+        "top5_operators": [
+          [
+            "follow",
+            0.02158
+          ],
+          [
+            "violate",
+            0.02065
+          ],
+          [
+            "All",
+            0.01829
+          ],
+          [
+            "missing",
+            0.01769
+          ],
+          [
+            "consistent",
+            0.01703
+          ]
+        ],
+        "top5_nouns": [
+          [
+            "Bram",
+            0.04126
+          ],
+          [
+            "Arden",
+            0.02958
+          ],
+          [
+            "bench",
+            0.02399
+          ],
+          [
+            "drawer",
+            0.01655
+          ],
+          [
+            "locker",
+            0.01636
+          ]
+        ]
+      }
+    }
+  },
+  "ledger_3d": {
+    "k": 3,
+    "n_layers": 40,
+    "total_neurons": 2560,
+    "params_transport": 1920,
+    "params_neurons": 28440,
+    "params_readout": 8,
+    "params_core_only": 30368,
+    "params_courier_values": 1496960,
+    "params_total_lane2": 1527328,
+    "core_only_kb_bf16": 59.31,
+    "total_lane2_kb_bf16": 2983.06
+  },
+  "gate2_standalone_3d": {
+    "L1_StrictMLPFree_3D_Direct_M64": {
+      "primary3_auroc": 0.5833,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.158,
+      "epistemic_auroc": 0.0625,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": -1.696,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0079,
+          "effect_d": -0.169,
+          "mean_cos_qwen": 0.5154,
+          "mean_z_norm": 1.25
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0076,
+          "effect_d": 0.242,
+          "mean_cos_qwen": 0.6347,
+          "mean_z_norm": 1.248
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0077,
+          "effect_d": 0.4,
+          "mean_cos_qwen": 0.562,
+          "mean_z_norm": 1.221
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.0625,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0565,
+          "effect_d": -1.696,
+          "mean_cos_qwen": 0.178,
+          "mean_z_norm": 1.265
+        }
+      }
+    },
+    "L1_StrictMLPFree_3D_Direct_M0_CourierOnly": {
+      "primary3_auroc": 0.5417,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.143,
+      "epistemic_auroc": 0.0625,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": -1.684,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0087,
+          "effect_d": -0.197,
+          "mean_cos_qwen": 0.5036,
+          "mean_z_norm": 1.208
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.5625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0075,
+          "effect_d": 0.239,
+          "mean_cos_qwen": 0.6231,
+          "mean_z_norm": 1.206
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.5625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0073,
+          "effect_d": 0.386,
+          "mean_cos_qwen": 0.5501,
+          "mean_z_norm": 1.18
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.0625,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0548,
+          "effect_d": -1.684,
+          "mean_cos_qwen": 0.1685,
+          "mean_z_norm": 1.223
+        }
+      }
+    },
+    "L1_StrictMLPFree_3D_Jacobian_M64": {
+      "primary3_auroc": 0.5417,
+      "primary3_raw_acc": 0.5417,
+      "primary3_effect_d": 0.009,
+      "epistemic_auroc": 0.375,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": -0.38,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.375,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0202,
+          "effect_d": -0.408,
+          "mean_cos_qwen": 0.4087,
+          "mean_z_norm": 1.834
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.625,
+          "sep": 0.0092,
+          "effect_d": 0.086,
+          "mean_cos_qwen": 0.3495,
+          "mean_z_norm": 1.837
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0208,
+          "effect_d": 0.35,
+          "mean_cos_qwen": 0.5265,
+          "mean_z_norm": 1.957
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.375,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0266,
+          "effect_d": -0.38,
+          "mean_cos_qwen": 0.2184,
+          "mean_z_norm": 1.907
+        }
+      }
+    },
+    "L1_StrictMLPFree_3D_RandomCtrl": {
+      "primary3_auroc": 0.5208,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.226,
+      "epistemic_auroc": 0.375,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": -0.508,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.375,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0001,
+          "effect_d": 0.087,
+          "mean_cos_qwen": -0.8174,
+          "mean_z_norm": 0.005
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.6875,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0002,
+          "effect_d": 0.798,
+          "mean_cos_qwen": -0.655,
+          "mean_z_norm": 0.004
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0001,
+          "effect_d": -0.208,
+          "mean_cos_qwen": -0.8876,
+          "mean_z_norm": 0.005
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.375,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0003,
+          "effect_d": -0.508,
+          "mean_cos_qwen": -0.659,
+          "mean_z_norm": 0.005
+        }
+      }
+    },
+    "L1_StrictMLPFree_3D_PCACtrl": {
+      "primary3_auroc": 0.5417,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": -0.029,
+      "epistemic_auroc": 0.1875,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": -1.178,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0193,
+          "effect_d": -0.394,
+          "mean_cos_qwen": 0.9011,
+          "mean_z_norm": 9.983
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.375,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0113,
+          "effect_d": -0.316,
+          "mean_cos_qwen": 0.8879,
+          "mean_z_norm": 10.043
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.75,
+          "raw_sign_acc": 0.5,
+          "sep": 0.02,
+          "effect_d": 0.623,
+          "mean_cos_qwen": 0.9735,
+          "mean_z_norm": 9.838
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.1875,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0552,
+          "effect_d": -1.178,
+          "mean_cos_qwen": 0.9463,
+          "mean_z_norm": 9.851
+        }
+      }
+    },
+    "L3_OracleRoute_3D_Direct_M64": {
+      "primary3_auroc": 0.6875,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.764,
+      "epistemic_auroc": 0.625,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": 0.46,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0121,
+          "effect_d": 0.062,
+          "mean_cos_qwen": 0.8738,
+          "mean_z_norm": 1.113
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.875,
+          "raw_sign_acc": 0.5,
+          "sep": 0.3158,
+          "effect_d": 1.777,
+          "mean_cos_qwen": 0.9095,
+          "mean_z_norm": 0.966
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0541,
+          "effect_d": 0.452,
+          "mean_cos_qwen": 0.8034,
+          "mean_z_norm": 1.02
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0646,
+          "effect_d": 0.46,
+          "mean_cos_qwen": 0.7511,
+          "mean_z_norm": 0.958
+        }
+      }
+    },
+    "L3_OracleRoute_3D_Direct_M16": {
+      "primary3_auroc": 0.6875,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.766,
+      "epistemic_auroc": 0.625,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": 0.459,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.014,
+          "effect_d": 0.073,
+          "mean_cos_qwen": 0.3982,
+          "mean_z_norm": 1.581
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.875,
+          "raw_sign_acc": 0.5,
+          "sep": 0.3012,
+          "effect_d": 1.768,
+          "mean_cos_qwen": 0.0458,
+          "mean_z_norm": 1.031
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0538,
+          "effect_d": 0.457,
+          "mean_cos_qwen": 0.4837,
+          "mean_z_norm": 1.649
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0634,
+          "effect_d": 0.459,
+          "mean_cos_qwen": 0.5784,
+          "mean_z_norm": 1.757
+        }
+      }
+    },
+    "L3_OracleRoute_3D_Direct_M0_CourierOnly": {
+      "primary3_auroc": 0.6875,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.749,
+      "epistemic_auroc": 0.625,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": 0.473,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0027,
+          "effect_d": 0.015,
+          "mean_cos_qwen": 0.8701,
+          "mean_z_norm": 1.059
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.875,
+          "raw_sign_acc": 0.5,
+          "sep": 0.29,
+          "effect_d": 1.762,
+          "mean_cos_qwen": 0.906,
+          "mean_z_norm": 0.926
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0532,
+          "effect_d": 0.47,
+          "mean_cos_qwen": 0.7927,
+          "mean_z_norm": 0.971
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0643,
+          "effect_d": 0.473,
+          "mean_cos_qwen": 0.738,
+          "mean_z_norm": 0.901
+        }
+      }
+    },
+    "L3_OracleRoute_3D_Jacobian_M64": {
+      "primary3_auroc": 0.6458,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.721,
+      "epistemic_auroc": 0.4375,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": 0.578,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0974,
+          "effect_d": 0.316,
+          "mean_cos_qwen": 0.5938,
+          "mean_z_norm": 1.367
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.5,
+          "sep": 0.3717,
+          "effect_d": 1.754,
+          "mean_cos_qwen": 0.701,
+          "mean_z_norm": 0.974
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0091,
+          "effect_d": 0.092,
+          "mean_cos_qwen": 0.4812,
+          "mean_z_norm": 1.114
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.4375,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0926,
+          "effect_d": 0.578,
+          "mean_cos_qwen": 0.1972,
+          "mean_z_norm": 1.062
+        }
+      }
+    },
+    "L3_OracleRoute_3D_RandomCtrl": {
+      "primary3_auroc": 0.6042,
+      "primary3_raw_acc": 0.4167,
+      "primary3_effect_d": 0.466,
+      "epistemic_auroc": 0.4375,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": -0.133,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.9375,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0017,
+          "effect_d": 2.241,
+          "mean_cos_qwen": -0.5523,
+          "mean_z_norm": 0.007
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.1875,
+          "raw_sign_acc": 0.25,
+          "sep": -0.0006,
+          "effect_d": -1.381,
+          "mean_cos_qwen": -0.6885,
+          "mean_z_norm": 0.006
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.6875,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0005,
+          "effect_d": 0.538,
+          "mean_cos_qwen": -0.7224,
+          "mean_z_norm": 0.006
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.4375,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0002,
+          "effect_d": -0.133,
+          "mean_cos_qwen": -0.4781,
+          "mean_z_norm": 0.006
+        }
+      }
+    },
+    "T1A_3DCourierStream_Direct_M64": {
+      "primary3_auroc": 0.7292,
+      "primary3_raw_acc": 0.5833,
+      "primary3_effect_d": 0.904,
+      "epistemic_auroc": 0.8125,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": 0.804,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0917,
+          "effect_d": 0.089,
+          "mean_cos_qwen": 0.9637,
+          "mean_z_norm": 4.362
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.75,
+          "sep": 2.1473,
+          "effect_d": 1.793,
+          "mean_cos_qwen": 0.9357,
+          "mean_z_norm": 3.166
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.75,
+          "raw_sign_acc": 0.5,
+          "sep": 0.3974,
+          "effect_d": 0.831,
+          "mean_cos_qwen": 0.9025,
+          "mean_z_norm": 3.23
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.5,
+          "sep": 0.7034,
+          "effect_d": 0.804,
+          "mean_cos_qwen": 0.833,
+          "mean_z_norm": 3.321
+        }
+      }
+    },
+    "T1A_3DCourierStream_Direct_M0_CourierOnly": {
+      "primary3_auroc": 0.7292,
+      "primary3_raw_acc": 0.5833,
+      "primary3_effect_d": 0.893,
+      "epistemic_auroc": 0.8125,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": 0.812,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0584,
+          "effect_d": 0.06,
+          "mean_cos_qwen": 0.966,
+          "mean_z_norm": 4.17
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.75,
+          "sep": 1.9847,
+          "effect_d": 1.78,
+          "mean_cos_qwen": 0.937,
+          "mean_z_norm": 3.017
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.75,
+          "raw_sign_acc": 0.5,
+          "sep": 0.3889,
+          "effect_d": 0.84,
+          "mean_cos_qwen": 0.9117,
+          "mean_z_norm": 2.994
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.5,
+          "sep": 0.6911,
+          "effect_d": 0.812,
+          "mean_cos_qwen": 0.834,
+          "mean_z_norm": 3.049
+        }
+      }
+    },
+    "T1A_3DCourierStream_Jacobian_M64": {
+      "primary3_auroc": 0.7083,
+      "primary3_raw_acc": 0.5417,
+      "primary3_effect_d": 0.786,
+      "epistemic_auroc": 0.8125,
+      "epistemic_raw_acc": 0.625,
+      "epistemic_effect_d": 0.876,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0683,
+          "effect_d": -0.059,
+          "mean_cos_qwen": 0.97,
+          "mean_z_norm": 6.377
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.875,
+          "raw_sign_acc": 0.625,
+          "sep": 2.5483,
+          "effect_d": 1.892,
+          "mean_cos_qwen": 0.9406,
+          "mean_z_norm": 5.162
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.75,
+          "raw_sign_acc": 0.5,
+          "sep": 0.2725,
+          "effect_d": 0.525,
+          "mean_cos_qwen": 0.9428,
+          "mean_z_norm": 4.473
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.625,
+          "sep": 0.9732,
+          "effect_d": 0.876,
+          "mean_cos_qwen": 0.9625,
+          "mean_z_norm": 4.68
+        }
+      }
+    },
+    "T1B_FunnelNeck_L12_StrictL1_M64": {
+      "primary3_auroc": 0.5625,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.162,
+      "epistemic_auroc": 0.0625,
+      "epistemic_raw_acc": 0.5,
+      "epistemic_effect_d": -1.72,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0077,
+          "effect_d": -0.164,
+          "mean_cos_qwen": 0.5163,
+          "mean_z_norm": 1.251
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0075,
+          "effect_d": 0.241,
+          "mean_cos_qwen": 0.6348,
+          "mean_z_norm": 1.249
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.5625,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0079,
+          "effect_d": 0.409,
+          "mean_cos_qwen": 0.5634,
+          "mean_z_norm": 1.223
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.0625,
+          "raw_sign_acc": 0.5,
+          "sep": -0.057,
+          "effect_d": -1.72,
+          "mean_cos_qwen": 0.1789,
+          "mean_z_norm": 1.266
+        }
+      }
+    },
+    "T1B_FunnelNeck_L12_NoCourier_M64": {
+      "primary3_auroc": 0.5625,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.333,
+      "epistemic_auroc": 0.25,
+      "epistemic_raw_acc": 0.25,
+      "epistemic_effect_d": -1.204,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0001,
+          "effect_d": 0.216,
+          "mean_cos_qwen": 0.7037,
+          "mean_z_norm": 0.002
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.375,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0001,
+          "effect_d": -0.237,
+          "mean_cos_qwen": 0.5542,
+          "mean_z_norm": 0.002
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0001,
+          "effect_d": 1.021,
+          "mean_cos_qwen": 0.8149,
+          "mean_z_norm": 0.002
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.25,
+          "raw_sign_acc": 0.25,
+          "sep": -0.0005,
+          "effect_d": -1.204,
+          "mean_cos_qwen": 0.6094,
+          "mean_z_norm": 0.001
+        }
+      }
+    },
+    "T1B_FunnelNeck_L12_NoCourier_M0": {
+      "primary3_auroc": 0.5833,
+      "primary3_raw_acc": 0.5,
+      "primary3_effect_d": 0.349,
+      "epistemic_auroc": 0.25,
+      "epistemic_raw_acc": 0.25,
+      "epistemic_effect_d": -1.209,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0001,
+          "effect_d": 0.208,
+          "mean_cos_qwen": 0.7251,
+          "mean_z_norm": 0.001
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.4375,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0,
+          "effect_d": -0.203,
+          "mean_cos_qwen": 0.5832,
+          "mean_z_norm": 0.001
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.8125,
+          "raw_sign_acc": 0.5,
+          "sep": 0.0001,
+          "effect_d": 1.041,
+          "mean_cos_qwen": 0.8493,
+          "mean_z_norm": 0.001
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.25,
+          "raw_sign_acc": 0.25,
+          "sep": -0.0002,
+          "effect_d": -1.209,
+          "mean_cos_qwen": 0.6487,
+          "mean_z_norm": 0.001
+        }
+      }
+    },
+    "T1B_FunnelNeck_L20_NoCourier_M64": {
+      "primary3_auroc": 0.4583,
+      "primary3_raw_acc": 0.5833,
+      "primary3_effect_d": -0.086,
+      "epistemic_auroc": 0.625,
+      "epistemic_raw_acc": 0.375,
+      "epistemic_effect_d": 0.698,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.625,
+          "sep": 0.0203,
+          "effect_d": 0.489,
+          "mean_cos_qwen": 0.1989,
+          "mean_z_norm": 0.094
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.625,
+          "sep": -0.0036,
+          "effect_d": -0.126,
+          "mean_cos_qwen": -0.3508,
+          "mean_z_norm": 0.094
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.25,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0076,
+          "effect_d": -0.621,
+          "mean_cos_qwen": 0.3829,
+          "mean_z_norm": 0.146
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.375,
+          "sep": 0.0342,
+          "effect_d": 0.698,
+          "mean_cos_qwen": 0.1976,
+          "mean_z_norm": 0.087
+        }
+      }
+    },
+    "T1B_FunnelNeck_L20_NoCourier_M0": {
+      "primary3_auroc": 0.4583,
+      "primary3_raw_acc": 0.5833,
+      "primary3_effect_d": -0.089,
+      "epistemic_auroc": 0.625,
+      "epistemic_raw_acc": 0.375,
+      "epistemic_effect_d": 0.701,
+      "per_faculty": {
+        "deduction": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.625,
+          "sep": 0.0162,
+          "effect_d": 0.498,
+          "mean_cos_qwen": 0.1869,
+          "mean_z_norm": 0.074
+        },
+        "contradiction": {
+          "n": 8,
+          "auroc": 0.5,
+          "raw_sign_acc": 0.625,
+          "sep": -0.0025,
+          "effect_d": -0.116,
+          "mean_cos_qwen": -0.3683,
+          "mean_z_norm": 0.074
+        },
+        "induction": {
+          "n": 8,
+          "auroc": 0.25,
+          "raw_sign_acc": 0.5,
+          "sep": -0.0066,
+          "effect_d": -0.65,
+          "mean_cos_qwen": 0.3644,
+          "mean_z_norm": 0.116
+        },
+        "epistemic": {
+          "n": 8,
+          "auroc": 0.625,
+          "raw_sign_acc": 0.375,
+          "sep": 0.0274,
+          "effect_d": 0.701,
+          "mean_cos_qwen": 0.2024,
+          "mean_z_norm": 0.068
+        }
+      }
+    }
+  },
+  "gate3_microscope": {
+    "peak_escape_layer": 0,
+    "best_epistemic_match": {
+      "layer": 5,
+      "mean_in_3d_frac_all": 0.0782,
+      "mean_escape_frac_failed": 0.9126,
+      "mean_escape_frac_passed": 0.9311,
+      "escape_sv1_explained": 0.5155,
+      "ref_abs_cos_svd": {
+        "epistemic_discover": 0.2276,
+        "question_polarity_discover": 0.0115
+      },
+      "ref_abs_cos_jac": {
+        "epistemic_discover": 0.2276,
+        "question_polarity_discover": 0.0115
+      }
+    },
+    "best_qpol_match": {
+      "layer": 21,
+      "mean_in_3d_frac_all": 0.0065,
+      "mean_escape_frac_failed": 0.9956,
+      "mean_escape_frac_passed": 0.9914,
+      "escape_sv1_explained": 0.4778,
+      "ref_abs_cos_svd": {
+        "epistemic_discover": 0.0106,
+        "question_polarity_discover": 0.2705
+      },
+      "ref_abs_cos_jac": {
+        "epistemic_discover": 0.0106,
+        "question_polarity_discover": 0.2705
+      }
+    },
+    "per_layer_summary": [
+      {
+        "layer": 0,
+        "mean_in_3d_frac_all": 0.0502,
+        "mean_escape_frac_failed": 0.959,
+        "mean_escape_frac_passed": 0.9406,
+        "escape_sv1_explained": 0.6848,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0294,
+          "question_polarity_discover": 0.2159
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0294,
+          "question_polarity_discover": 0.2159
+        }
+      },
+      {
+        "layer": 1,
+        "mean_in_3d_frac_all": 0.0252,
+        "mean_escape_frac_failed": 0.9739,
+        "mean_escape_frac_passed": 0.9758,
+        "escape_sv1_explained": 0.4774,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0451,
+          "question_polarity_discover": 0.0575
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0451,
+          "question_polarity_discover": 0.0575
+        }
+      },
+      {
+        "layer": 2,
+        "mean_in_3d_frac_all": 0.0258,
+        "mean_escape_frac_failed": 0.9685,
+        "mean_escape_frac_passed": 0.9799,
+        "escape_sv1_explained": 0.5079,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0886,
+          "question_polarity_discover": 0.1529
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0886,
+          "question_polarity_discover": 0.1529
+        }
+      },
+      {
+        "layer": 3,
+        "mean_in_3d_frac_all": 0.0048,
+        "mean_escape_frac_failed": 0.994,
+        "mean_escape_frac_passed": 0.9964,
+        "escape_sv1_explained": 0.5,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0878,
+          "question_polarity_discover": 0.1656
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0878,
+          "question_polarity_discover": 0.1656
+        }
+      },
+      {
+        "layer": 4,
+        "mean_in_3d_frac_all": 0.0301,
+        "mean_escape_frac_failed": 0.9695,
+        "mean_escape_frac_passed": 0.9704,
+        "escape_sv1_explained": 0.5523,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.111,
+          "question_polarity_discover": 0.0114
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.111,
+          "question_polarity_discover": 0.0114
+        }
+      },
+      {
+        "layer": 5,
+        "mean_in_3d_frac_all": 0.0782,
+        "mean_escape_frac_failed": 0.9126,
+        "mean_escape_frac_passed": 0.9311,
+        "escape_sv1_explained": 0.5155,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.2276,
+          "question_polarity_discover": 0.0115
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.2276,
+          "question_polarity_discover": 0.0115
+        }
+      },
+      {
+        "layer": 6,
+        "mean_in_3d_frac_all": 0.0404,
+        "mean_escape_frac_failed": 0.9539,
+        "mean_escape_frac_passed": 0.9652,
+        "escape_sv1_explained": 0.519,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.1448,
+          "question_polarity_discover": 0.0493
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.1448,
+          "question_polarity_discover": 0.0493
+        }
+      },
+      {
+        "layer": 7,
+        "mean_in_3d_frac_all": 0.0229,
+        "mean_escape_frac_failed": 0.9745,
+        "mean_escape_frac_passed": 0.9796,
+        "escape_sv1_explained": 0.5037,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.1108,
+          "question_polarity_discover": 0.0366
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.1108,
+          "question_polarity_discover": 0.0366
+        }
+      },
+      {
+        "layer": 8,
+        "mean_in_3d_frac_all": 0.0215,
+        "mean_escape_frac_failed": 0.9768,
+        "mean_escape_frac_passed": 0.9802,
+        "escape_sv1_explained": 0.4965,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0778,
+          "question_polarity_discover": 0.0267
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0778,
+          "question_polarity_discover": 0.0267
+        }
+      },
+      {
+        "layer": 9,
+        "mean_in_3d_frac_all": 0.0183,
+        "mean_escape_frac_failed": 0.9821,
+        "mean_escape_frac_passed": 0.9813,
+        "escape_sv1_explained": 0.4845,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0748,
+          "question_polarity_discover": 0.035
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0748,
+          "question_polarity_discover": 0.035
+        }
+      },
+      {
+        "layer": 10,
+        "mean_in_3d_frac_all": 0.0191,
+        "mean_escape_frac_failed": 0.9829,
+        "mean_escape_frac_passed": 0.9789,
+        "escape_sv1_explained": 0.4707,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0367,
+          "question_polarity_discover": 0.0337
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0367,
+          "question_polarity_discover": 0.0337
+        }
+      },
+      {
+        "layer": 11,
+        "mean_in_3d_frac_all": 0.0247,
+        "mean_escape_frac_failed": 0.9793,
+        "mean_escape_frac_passed": 0.9714,
+        "escape_sv1_explained": 0.4828,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0679,
+          "question_polarity_discover": 0.034
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0679,
+          "question_polarity_discover": 0.034
+        }
+      },
+      {
+        "layer": 12,
+        "mean_in_3d_frac_all": 0.0137,
+        "mean_escape_frac_failed": 0.9884,
+        "mean_escape_frac_passed": 0.9842,
+        "escape_sv1_explained": 0.4777,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0669,
+          "question_polarity_discover": 0.0564
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0669,
+          "question_polarity_discover": 0.0564
+        }
+      },
+      {
+        "layer": 13,
+        "mean_in_3d_frac_all": 0.0122,
+        "mean_escape_frac_failed": 0.9887,
+        "mean_escape_frac_passed": 0.9869,
+        "escape_sv1_explained": 0.4881,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0902,
+          "question_polarity_discover": 0.0642
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0902,
+          "question_polarity_discover": 0.0642
+        }
+      },
+      {
+        "layer": 14,
+        "mean_in_3d_frac_all": 0.0072,
+        "mean_escape_frac_failed": 0.9914,
+        "mean_escape_frac_passed": 0.9942,
+        "escape_sv1_explained": 0.5327,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.1124,
+          "question_polarity_discover": 0.112
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.1124,
+          "question_polarity_discover": 0.112
+        }
+      },
+      {
+        "layer": 15,
+        "mean_in_3d_frac_all": 0.0134,
+        "mean_escape_frac_failed": 0.9881,
+        "mean_escape_frac_passed": 0.9851,
+        "escape_sv1_explained": 0.4829,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.1109,
+          "question_polarity_discover": 0.0441
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.1109,
+          "question_polarity_discover": 0.0441
+        }
+      },
+      {
+        "layer": 16,
+        "mean_in_3d_frac_all": 0.0163,
+        "mean_escape_frac_failed": 0.9856,
+        "mean_escape_frac_passed": 0.9818,
+        "escape_sv1_explained": 0.468,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0933,
+          "question_polarity_discover": 0.1255
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0933,
+          "question_polarity_discover": 0.1255
+        }
+      },
+      {
+        "layer": 17,
+        "mean_in_3d_frac_all": 0.0152,
+        "mean_escape_frac_failed": 0.9865,
+        "mean_escape_frac_passed": 0.9831,
+        "escape_sv1_explained": 0.483,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0924,
+          "question_polarity_discover": 0.1571
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0924,
+          "question_polarity_discover": 0.1571
+        }
+      },
+      {
+        "layer": 18,
+        "mean_in_3d_frac_all": 0.0274,
+        "mean_escape_frac_failed": 0.9745,
+        "mean_escape_frac_passed": 0.9708,
+        "escape_sv1_explained": 0.5086,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0285,
+          "question_polarity_discover": 0.2536
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0285,
+          "question_polarity_discover": 0.2536
+        }
+      },
+      {
+        "layer": 19,
+        "mean_in_3d_frac_all": 0.0212,
+        "mean_escape_frac_failed": 0.9807,
+        "mean_escape_frac_passed": 0.977,
+        "escape_sv1_explained": 0.504,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0025,
+          "question_polarity_discover": 0.2673
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0025,
+          "question_polarity_discover": 0.2673
+        }
+      },
+      {
+        "layer": 20,
+        "mean_in_3d_frac_all": 0.0115,
+        "mean_escape_frac_failed": 0.9901,
+        "mean_escape_frac_passed": 0.9869,
+        "escape_sv1_explained": 0.4818,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0016,
+          "question_polarity_discover": 0.2574
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0016,
+          "question_polarity_discover": 0.2574
+        }
+      },
+      {
+        "layer": 21,
+        "mean_in_3d_frac_all": 0.0065,
+        "mean_escape_frac_failed": 0.9956,
+        "mean_escape_frac_passed": 0.9914,
+        "escape_sv1_explained": 0.4778,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0106,
+          "question_polarity_discover": 0.2705
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0106,
+          "question_polarity_discover": 0.2705
+        }
+      },
+      {
+        "layer": 22,
+        "mean_in_3d_frac_all": 0.0084,
+        "mean_escape_frac_failed": 0.9939,
+        "mean_escape_frac_passed": 0.9892,
+        "escape_sv1_explained": 0.4608,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0411,
+          "question_polarity_discover": 0.2206
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0411,
+          "question_polarity_discover": 0.2206
+        }
+      },
+      {
+        "layer": 23,
+        "mean_in_3d_frac_all": 0.0111,
+        "mean_escape_frac_failed": 0.9893,
+        "mean_escape_frac_passed": 0.9885,
+        "escape_sv1_explained": 0.4602,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0364,
+          "question_polarity_discover": 0.1577
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0364,
+          "question_polarity_discover": 0.1577
+        }
+      },
+      {
+        "layer": 24,
+        "mean_in_3d_frac_all": 0.0102,
+        "mean_escape_frac_failed": 0.9898,
+        "mean_escape_frac_passed": 0.9898,
+        "escape_sv1_explained": 0.475,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0622,
+          "question_polarity_discover": 0.1264
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0622,
+          "question_polarity_discover": 0.1264
+        }
+      },
+      {
+        "layer": 25,
+        "mean_in_3d_frac_all": 0.0141,
+        "mean_escape_frac_failed": 0.9849,
+        "mean_escape_frac_passed": 0.987,
+        "escape_sv1_explained": 0.4744,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0664,
+          "question_polarity_discover": 0.0947
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0664,
+          "question_polarity_discover": 0.0947
+        }
+      },
+      {
+        "layer": 26,
+        "mean_in_3d_frac_all": 0.0111,
+        "mean_escape_frac_failed": 0.9893,
+        "mean_escape_frac_passed": 0.9885,
+        "escape_sv1_explained": 0.4857,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.1025,
+          "question_polarity_discover": 0.105
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.1025,
+          "question_polarity_discover": 0.105
+        }
+      },
+      {
+        "layer": 27,
+        "mean_in_3d_frac_all": 0.0108,
+        "mean_escape_frac_failed": 0.9904,
+        "mean_escape_frac_passed": 0.9879,
+        "escape_sv1_explained": 0.4934,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.1155,
+          "question_polarity_discover": 0.0962
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.1155,
+          "question_polarity_discover": 0.0962
+        }
+      },
+      {
+        "layer": 28,
+        "mean_in_3d_frac_all": 0.0146,
+        "mean_escape_frac_failed": 0.9865,
+        "mean_escape_frac_passed": 0.9843,
+        "escape_sv1_explained": 0.49,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.1148,
+          "question_polarity_discover": 0.1033
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.1148,
+          "question_polarity_discover": 0.1033
+        }
+      },
+      {
+        "layer": 29,
+        "mean_in_3d_frac_all": 0.0275,
+        "mean_escape_frac_failed": 0.9732,
+        "mean_escape_frac_passed": 0.9718,
+        "escape_sv1_explained": 0.4808,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0884,
+          "question_polarity_discover": 0.0879
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0884,
+          "question_polarity_discover": 0.0879
+        }
+      },
+      {
+        "layer": 30,
+        "mean_in_3d_frac_all": 0.0295,
+        "mean_escape_frac_failed": 0.9709,
+        "mean_escape_frac_passed": 0.97,
+        "escape_sv1_explained": 0.4802,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0789,
+          "question_polarity_discover": 0.0936
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0789,
+          "question_polarity_discover": 0.0936
+        }
+      },
+      {
+        "layer": 31,
+        "mean_in_3d_frac_all": 0.0213,
+        "mean_escape_frac_failed": 0.9788,
+        "mean_escape_frac_passed": 0.9785,
+        "escape_sv1_explained": 0.4912,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0786,
+          "question_polarity_discover": 0.1308
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0786,
+          "question_polarity_discover": 0.1308
+        }
+      },
+      {
+        "layer": 32,
+        "mean_in_3d_frac_all": 0.0184,
+        "mean_escape_frac_failed": 0.9825,
+        "mean_escape_frac_passed": 0.9807,
+        "escape_sv1_explained": 0.4805,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0916,
+          "question_polarity_discover": 0.1309
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0916,
+          "question_polarity_discover": 0.1309
+        }
+      },
+      {
+        "layer": 33,
+        "mean_in_3d_frac_all": 0.0174,
+        "mean_escape_frac_failed": 0.9832,
+        "mean_escape_frac_passed": 0.9819,
+        "escape_sv1_explained": 0.4791,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0634,
+          "question_polarity_discover": 0.1168
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0634,
+          "question_polarity_discover": 0.1168
+        }
+      },
+      {
+        "layer": 34,
+        "mean_in_3d_frac_all": 0.0183,
+        "mean_escape_frac_failed": 0.9824,
+        "mean_escape_frac_passed": 0.981,
+        "escape_sv1_explained": 0.4712,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0411,
+          "question_polarity_discover": 0.0894
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0411,
+          "question_polarity_discover": 0.0894
+        }
+      },
+      {
+        "layer": 35,
+        "mean_in_3d_frac_all": 0.0144,
+        "mean_escape_frac_failed": 0.9863,
+        "mean_escape_frac_passed": 0.9849,
+        "escape_sv1_explained": 0.4778,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0419,
+          "question_polarity_discover": 0.0961
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0419,
+          "question_polarity_discover": 0.0961
+        }
+      },
+      {
+        "layer": 36,
+        "mean_in_3d_frac_all": 0.0134,
+        "mean_escape_frac_failed": 0.9854,
+        "mean_escape_frac_passed": 0.9878,
+        "escape_sv1_explained": 0.4896,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.024,
+          "question_polarity_discover": 0.0749
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.024,
+          "question_polarity_discover": 0.0749
+        }
+      },
+      {
+        "layer": 37,
+        "mean_in_3d_frac_all": 0.0149,
+        "mean_escape_frac_failed": 0.9842,
+        "mean_escape_frac_passed": 0.9859,
+        "escape_sv1_explained": 0.4722,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0157,
+          "question_polarity_discover": 0.0756
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0157,
+          "question_polarity_discover": 0.0756
+        }
+      },
+      {
+        "layer": 38,
+        "mean_in_3d_frac_all": 0.0125,
+        "mean_escape_frac_failed": 0.988,
+        "mean_escape_frac_passed": 0.987,
+        "escape_sv1_explained": 0.4455,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0275,
+          "question_polarity_discover": 0.0499
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0275,
+          "question_polarity_discover": 0.0499
+        }
+      },
+      {
+        "layer": 39,
+        "mean_in_3d_frac_all": 0.0203,
+        "mean_escape_frac_failed": 0.9822,
+        "mean_escape_frac_passed": 0.9772,
+        "escape_sv1_explained": 0.4594,
+        "ref_abs_cos_svd": {
+          "epistemic_discover": 0.0341,
+          "question_polarity_discover": 0.05
+        },
+        "ref_abs_cos_jac": {
+          "epistemic_discover": 0.0341,
+          "question_polarity_discover": 0.05
+        }
+      }
+    ],
+    "unlock_4d": {
+      "4D_Unlock_BlindMicroscope_StrictL1_M64": {
+        "primary3_auroc": 0.5,
+        "primary3_raw_acc": 0.5417,
+        "primary3_effect_d": 0.012,
+        "epistemic_auroc": 0.4375,
+        "epistemic_raw_acc": 0.5,
+        "epistemic_effect_d": -0.389,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.375,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0206,
+            "effect_d": -0.409,
+            "mean_cos_qwen": -0.4385,
+            "mean_z_norm": 6.232
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.5,
+            "raw_sign_acc": 0.625,
+            "sep": 0.0074,
+            "effect_d": 0.074,
+            "mean_cos_qwen": -0.8429,
+            "mean_z_norm": 6.182
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0225,
+            "effect_d": 0.372,
+            "mean_cos_qwen": -0.12,
+            "mean_z_norm": 6.39
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.4375,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0366,
+            "effect_d": -0.389,
+            "mean_cos_qwen": -0.2343,
+            "mean_z_norm": 6.243
+          }
+        }
+      },
+      "4D_Unlock_BlindMicroscope_Oracle_M64": {
+        "primary3_auroc": 0.7083,
+        "primary3_raw_acc": 0.5,
+        "primary3_effect_d": 0.831,
+        "epistemic_auroc": 0.375,
+        "epistemic_raw_acc": 0.5,
+        "epistemic_effect_d": -0.524,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.5625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0527,
+            "effect_d": 0.191,
+            "mean_cos_qwen": 0.2206,
+            "mean_z_norm": 1.261
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.875,
+            "raw_sign_acc": 0.5,
+            "sep": 0.3557,
+            "effect_d": 1.789,
+            "mean_cos_qwen": 0.3361,
+            "mean_z_norm": 0.953
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.6875,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0719,
+            "effect_d": 0.514,
+            "mean_cos_qwen": 0.1193,
+            "mean_z_norm": 1.439
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.375,
+            "raw_sign_acc": 0.5,
+            "sep": -0.2163,
+            "effect_d": -0.524,
+            "mean_cos_qwen": -0.1706,
+            "mean_z_norm": 1.481
+          }
+        }
+      },
+      "4D_Unlock_BlindMicroscope_T1A_M64": {
+        "primary3_auroc": 0.7083,
+        "primary3_raw_acc": 0.5417,
+        "primary3_effect_d": 0.8,
+        "epistemic_auroc": 0.625,
+        "epistemic_raw_acc": 0.5,
+        "epistemic_effect_d": 0.06,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.5,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0783,
+            "effect_d": -0.069,
+            "mean_cos_qwen": 0.9804,
+            "mean_z_norm": 8.009
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.875,
+            "raw_sign_acc": 0.625,
+            "sep": 2.5176,
+            "effect_d": 1.919,
+            "mean_cos_qwen": 0.9955,
+            "mean_z_norm": 10.693
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.75,
+            "raw_sign_acc": 0.5,
+            "sep": 0.3935,
+            "effect_d": 0.551,
+            "mean_cos_qwen": 0.9528,
+            "mean_z_norm": 5.467
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.1057,
+            "effect_d": 0.06,
+            "mean_cos_qwen": 0.9286,
+            "mean_z_norm": 5.76
+          }
+        }
+      },
+      "4D_Unlock_PlusEpi_StrictL1_M64": {
+        "primary3_auroc": 0.5417,
+        "primary3_raw_acc": 0.5,
+        "primary3_effect_d": 0.135,
+        "epistemic_auroc": 0.0625,
+        "epistemic_raw_acc": 0.5,
+        "epistemic_effect_d": -1.831,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.5,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0087,
+            "effect_d": -0.195,
+            "mean_cos_qwen": 0.1568,
+            "mean_z_norm": 1.285
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.5625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0075,
+            "effect_d": 0.226,
+            "mean_cos_qwen": -0.0241,
+            "mean_z_norm": 1.309
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.5625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0079,
+            "effect_d": 0.375,
+            "mean_cos_qwen": 0.0192,
+            "mean_z_norm": 1.242
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.0625,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0638,
+            "effect_d": -1.831,
+            "mean_cos_qwen": -0.2383,
+            "mean_z_norm": 1.326
+          }
+        }
+      },
+      "4D_Unlock_PlusEpi_Oracle_M64": {
+        "primary3_auroc": 0.6458,
+        "primary3_raw_acc": 0.5,
+        "primary3_effect_d": 0.777,
+        "epistemic_auroc": 0.75,
+        "epistemic_raw_acc": 0.625,
+        "epistemic_effect_d": 0.588,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.4375,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0017,
+            "effect_d": -0.009,
+            "mean_cos_qwen": 0.7228,
+            "mean_z_norm": 1.038
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.875,
+            "raw_sign_acc": 0.5,
+            "sep": 0.3135,
+            "effect_d": 1.803,
+            "mean_cos_qwen": 0.7117,
+            "mean_z_norm": 0.925
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.063,
+            "effect_d": 0.536,
+            "mean_cos_qwen": 0.6428,
+            "mean_z_norm": 0.931
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.75,
+            "raw_sign_acc": 0.625,
+            "sep": 0.0692,
+            "effect_d": 0.588,
+            "mean_cos_qwen": 0.5614,
+            "mean_z_norm": 0.848
+          }
+        }
+      },
+      "4D_Unlock_PlusEpi_T1A_M64": {
+        "primary3_auroc": 0.7083,
+        "primary3_raw_acc": 0.5833,
+        "primary3_effect_d": 0.917,
+        "epistemic_auroc": 0.9375,
+        "epistemic_raw_acc": 0.5,
+        "epistemic_effect_d": 2.355,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.5625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0747,
+            "effect_d": 0.072,
+            "mean_cos_qwen": 0.7934,
+            "mean_z_norm": 4.634
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.8125,
+            "raw_sign_acc": 0.75,
+            "sep": 2.1148,
+            "effect_d": 1.803,
+            "mean_cos_qwen": 0.8657,
+            "mean_z_norm": 3.55
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.75,
+            "raw_sign_acc": 0.5,
+            "sep": 0.4246,
+            "effect_d": 0.877,
+            "mean_cos_qwen": 0.828,
+            "mean_z_norm": 3.444
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.9375,
+            "raw_sign_acc": 0.5,
+            "sep": 1.3607,
+            "effect_d": 2.355,
+            "mean_cos_qwen": 0.8153,
+            "mean_z_norm": 3.603
+          }
+        }
+      },
+      "4D_Unlock_PlusEpi_T1A_M0_CourierOnly": {
+        "primary3_auroc": 0.7292,
+        "primary3_raw_acc": 0.5833,
+        "primary3_effect_d": 0.904,
+        "epistemic_auroc": 0.9375,
+        "epistemic_raw_acc": 0.5,
+        "epistemic_effect_d": 2.376,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.625,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0464,
+            "effect_d": 0.047,
+            "mean_cos_qwen": 0.8058,
+            "mean_z_norm": 4.425
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.8125,
+            "raw_sign_acc": 0.75,
+            "sep": 1.9933,
+            "effect_d": 1.787,
+            "mean_cos_qwen": 0.8624,
+            "mean_z_norm": 3.389
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.75,
+            "raw_sign_acc": 0.5,
+            "sep": 0.4141,
+            "effect_d": 0.877,
+            "mean_cos_qwen": 0.8278,
+            "mean_z_norm": 3.224
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.9375,
+            "raw_sign_acc": 0.5,
+            "sep": 1.2315,
+            "effect_d": 2.376,
+            "mean_cos_qwen": 0.8101,
+            "mean_z_norm": 3.34
+          }
+        }
+      },
+      "4D_Unlock_PlusEpi_NeckL20_NoCourier_M64": {
+        "primary3_auroc": 0.4792,
+        "primary3_raw_acc": 0.5833,
+        "primary3_effect_d": -0.067,
+        "epistemic_auroc": 0.75,
+        "epistemic_raw_acc": 0.5,
+        "epistemic_effect_d": 0.985,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.625,
+            "raw_sign_acc": 0.625,
+            "sep": 0.02,
+            "effect_d": 0.489,
+            "mean_cos_qwen": 0.1255,
+            "mean_z_norm": 0.1
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.5,
+            "raw_sign_acc": 0.625,
+            "sep": -0.0022,
+            "effect_d": -0.084,
+            "mean_cos_qwen": 0.2115,
+            "mean_z_norm": 0.111
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.3125,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0077,
+            "effect_d": -0.605,
+            "mean_cos_qwen": 0.4167,
+            "mean_z_norm": 0.149
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.75,
+            "raw_sign_acc": 0.5,
+            "sep": 0.0247,
+            "effect_d": 0.985,
+            "mean_cos_qwen": -0.0126,
+            "mean_z_norm": 0.094
+          }
+        }
+      },
+      "4D_Unlock_PlusEpi_NeckL20_NoCourier_M0": {
+        "primary3_auroc": 0.4583,
+        "primary3_raw_acc": 0.5833,
+        "primary3_effect_d": -0.073,
+        "epistemic_auroc": 0.75,
+        "epistemic_raw_acc": 0.625,
+        "epistemic_effect_d": 0.997,
+        "per_faculty": {
+          "deduction": {
+            "n": 8,
+            "auroc": 0.625,
+            "raw_sign_acc": 0.625,
+            "sep": 0.016,
+            "effect_d": 0.496,
+            "mean_cos_qwen": 0.1012,
+            "mean_z_norm": 0.079
+          },
+          "contradiction": {
+            "n": 8,
+            "auroc": 0.5,
+            "raw_sign_acc": 0.625,
+            "sep": -0.0016,
+            "effect_d": -0.075,
+            "mean_cos_qwen": 0.1918,
+            "mean_z_norm": 0.087
+          },
+          "induction": {
+            "n": 8,
+            "auroc": 0.25,
+            "raw_sign_acc": 0.5,
+            "sep": -0.0067,
+            "effect_d": -0.64,
+            "mean_cos_qwen": 0.3908,
+            "mean_z_norm": 0.119
+          },
+          "epistemic": {
+            "n": 8,
+            "auroc": 0.75,
+            "raw_sign_acc": 0.625,
+            "sep": 0.0192,
+            "effect_d": 0.997,
+            "mean_cos_qwen": -0.0237,
+            "mean_z_norm": 0.075
+          }
+        }
+      }
+    },
+    "ledger_4d": {
+      "k": 4,
+      "n_layers": 40,
+      "total_neurons": 2560,
+      "params_transport": 3360,
+      "params_neurons": 36200,
+      "params_readout": 10,
+      "params_core_only": 39570,
+      "params_courier_values": 1790080,
+      "params_total_lane2": 1829650,
+      "core_only_kb_bf16": 77.29,
+      "total_lane2_kb_bf16": 3573.54
+    }
+  },
+  "total_elapsed_s": 564.0
+}

@@ -1,0 +1,37 @@
+{
+  "distinct_bodies": 128,
+  "residual": {
+    "original": 0.76318359375,
+    "no_padding": 0.77685546875,
+    "rank_changes": 6,
+    "raw_pairs": 64,
+    "score_correlation": 0.9788378415550919,
+    "by_family": {
+      "absence": 0.875,
+      "distractor": 0.609375,
+      "embedded": 1.0,
+      "negative_predicate": 0.875,
+      "nested": 0.359375,
+      "ordinary": 0.9375,
+      "paraphrase": 0.734375,
+      "scope": 0.8125
+    }
+  },
+  "attention": {
+    "original": 0.768310546875,
+    "no_padding": 0.76953125,
+    "rank_changes": 4,
+    "raw_pairs": 64,
+    "score_correlation": 0.9748774455698666,
+    "by_family": {
+      "absence": 0.9375,
+      "distractor": 0.578125,
+      "embedded": 1.0,
+      "negative_predicate": 0.8125,
+      "nested": 0.390625,
+      "ordinary": 0.796875,
+      "paraphrase": 0.6875,
+      "scope": 0.75
+    }
+  }
+}

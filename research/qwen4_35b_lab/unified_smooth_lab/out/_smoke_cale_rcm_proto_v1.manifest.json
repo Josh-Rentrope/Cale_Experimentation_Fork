@@ -1,0 +1,33 @@
+{
+  "format": "cale_standalone_rcm_bf16_v1",
+  "file": "/Users/shonusengupta/Cale_Experimentation/research/qwen4_35b_lab/unified_smooth_lab/out/_smoke_cale_rcm_proto_v1.safetensors",
+  "size_MB": 0.2,
+  "vocab_params": 16384,
+  "backbone_nonvocab_params": 29268,
+  "core_mlp_params": 4064,
+  "total_nonvocab_params": 33332,
+  "total_real_bf16_params": 49716,
+  "total_B": 0.0,
+  "nonvocab_B": 0.0,
+  "core_kinds": {
+    "L00": "routed_subspace_moe",
+    "L01": "routed_subspace_moe",
+    "L02": "unwalled_subspace_swiglu",
+    "L03": "unwalled_subspace_swiglu"
+  },
+  "core_layer_params": {
+    "L00": 1520,
+    "L01": 1520,
+    "L02": 512,
+    "L03": 512
+  },
+  "source_oracle": "SmokeToyOracle",
+  "top_k": 2,
+  "sh_scales": {
+    "1": 0.0
+  },
+  "bb_svd_saved_M": 0.0,
+  "bb_svd_count": 0,
+  "ple_enabled": false,
+  "quantization": "none_pure_bf16"
+}

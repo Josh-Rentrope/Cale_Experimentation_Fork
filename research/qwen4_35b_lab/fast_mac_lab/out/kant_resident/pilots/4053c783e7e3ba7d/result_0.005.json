@@ -1,0 +1,14 @@
+{
+  "n": 4,
+  "directed": 0.5,
+  "shift": 0.96875,
+  "hits": [
+    2,
+    0
+  ],
+  "worst_polarity": 0.0,
+  "strength": 0.005,
+  "auroc": 1.0,
+  "promising": false,
+  "seconds": 15.93
+}

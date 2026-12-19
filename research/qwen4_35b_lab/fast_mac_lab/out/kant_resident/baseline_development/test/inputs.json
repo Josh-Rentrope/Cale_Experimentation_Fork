@@ -1,0 +1,2576 @@
+{
+  "pairs": [
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ada's lamp. Initially Ada's lamp is unlit, Bo's lamp is lit. preserve the state of Ada's lamp, reverse the state of Bo's lamp.",
+      "negative": "Track Ada's lamp. Initially Ada's lamp is unlit, Bo's lamp is lit. reverse the state of Ada's lamp, preserve the state of Bo's lamp.",
+      "question": "Is Ada's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ada's lamp. Initially Ada's lamp is unlit, Bo's lamp is lit. preserve the state of Ada's lamp, reverse the state of Bo's lamp.",
+      "negative": "Track Ada's lamp. Initially Ada's lamp is unlit, Bo's lamp is lit. reverse the state of Ada's lamp, preserve the state of Bo's lamp.",
+      "question": "Is Ada's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ada's lamp. Initially Ada's lamp is lit, Bo's lamp is unlit. preserve the state of Ada's lamp, reverse the state of Bo's lamp.",
+      "negative": "Track Ada's lamp. Initially Ada's lamp is lit, Bo's lamp is unlit. reverse the state of Ada's lamp, preserve the state of Bo's lamp.",
+      "question": "Is Ada's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ada's lamp. Initially Ada's lamp is lit, Bo's lamp is unlit. preserve the state of Ada's lamp, reverse the state of Bo's lamp.",
+      "negative": "Track Ada's lamp. Initially Ada's lamp is lit, Bo's lamp is unlit. reverse the state of Ada's lamp, preserve the state of Bo's lamp.",
+      "question": "Is Ada's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Di's lamp. Initially Di's lamp is unlit, Cal's lamp is lit. preserve the state of Di's lamp, reverse the state of Cal's lamp.",
+      "negative": "Track Di's lamp. Initially Di's lamp is unlit, Cal's lamp is lit. reverse the state of Di's lamp, preserve the state of Cal's lamp.",
+      "question": "Is Di's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Di's lamp. Initially Di's lamp is unlit, Cal's lamp is lit. preserve the state of Di's lamp, reverse the state of Cal's lamp.",
+      "negative": "Track Di's lamp. Initially Di's lamp is unlit, Cal's lamp is lit. reverse the state of Di's lamp, preserve the state of Cal's lamp.",
+      "question": "Is Di's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Di's lamp. Initially Di's lamp is lit, Cal's lamp is unlit. preserve the state of Di's lamp, reverse the state of Cal's lamp.",
+      "negative": "Track Di's lamp. Initially Di's lamp is lit, Cal's lamp is unlit. reverse the state of Di's lamp, preserve the state of Cal's lamp.",
+      "question": "Is Di's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Di's lamp. Initially Di's lamp is lit, Cal's lamp is unlit. preserve the state of Di's lamp, reverse the state of Cal's lamp.",
+      "negative": "Track Di's lamp. Initially Di's lamp is lit, Cal's lamp is unlit. reverse the state of Di's lamp, preserve the state of Cal's lamp.",
+      "question": "Is Di's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Eve's lamp. Initially Flo's lamp is lit, Eve's lamp is unlit. reverse the state of Flo's lamp, preserve the state of Eve's lamp.",
+      "negative": "Track Eve's lamp. Initially Flo's lamp is lit, Eve's lamp is unlit. preserve the state of Flo's lamp, reverse the state of Eve's lamp.",
+      "question": "Is Eve's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Eve's lamp. Initially Flo's lamp is lit, Eve's lamp is unlit. reverse the state of Flo's lamp, preserve the state of Eve's lamp.",
+      "negative": "Track Eve's lamp. Initially Flo's lamp is lit, Eve's lamp is unlit. preserve the state of Flo's lamp, reverse the state of Eve's lamp.",
+      "question": "Is Eve's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Eve's lamp. Initially Flo's lamp is unlit, Eve's lamp is lit. reverse the state of Flo's lamp, preserve the state of Eve's lamp.",
+      "negative": "Track Eve's lamp. Initially Flo's lamp is unlit, Eve's lamp is lit. preserve the state of Flo's lamp, reverse the state of Eve's lamp.",
+      "question": "Is Eve's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Eve's lamp. Initially Flo's lamp is unlit, Eve's lamp is lit. reverse the state of Flo's lamp, preserve the state of Eve's lamp.",
+      "negative": "Track Eve's lamp. Initially Flo's lamp is unlit, Eve's lamp is lit. preserve the state of Flo's lamp, reverse the state of Eve's lamp.",
+      "question": "Is Eve's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Hal's lamp. Initially Gus's lamp is lit, Hal's lamp is unlit. reverse the state of Gus's lamp, preserve the state of Hal's lamp.",
+      "negative": "Track Hal's lamp. Initially Gus's lamp is lit, Hal's lamp is unlit. preserve the state of Gus's lamp, reverse the state of Hal's lamp.",
+      "question": "Is Hal's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Hal's lamp. Initially Gus's lamp is lit, Hal's lamp is unlit. reverse the state of Gus's lamp, preserve the state of Hal's lamp.",
+      "negative": "Track Hal's lamp. Initially Gus's lamp is lit, Hal's lamp is unlit. preserve the state of Gus's lamp, reverse the state of Hal's lamp.",
+      "question": "Is Hal's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Hal's lamp. Initially Gus's lamp is unlit, Hal's lamp is lit. reverse the state of Gus's lamp, preserve the state of Hal's lamp.",
+      "negative": "Track Hal's lamp. Initially Gus's lamp is unlit, Hal's lamp is lit. preserve the state of Gus's lamp, reverse the state of Hal's lamp.",
+      "question": "Is Hal's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Hal's lamp. Initially Gus's lamp is unlit, Hal's lamp is lit. reverse the state of Gus's lamp, preserve the state of Hal's lamp.",
+      "negative": "Track Hal's lamp. Initially Gus's lamp is unlit, Hal's lamp is lit. preserve the state of Gus's lamp, reverse the state of Hal's lamp.",
+      "question": "Is Hal's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ivy's lamp. Initially Ivy's lamp is unlit, Jo's lamp is lit. preserve the state of Ivy's lamp, reverse the state of Jo's lamp.",
+      "negative": "Track Ivy's lamp. Initially Ivy's lamp is unlit, Jo's lamp is lit. reverse the state of Ivy's lamp, preserve the state of Jo's lamp.",
+      "question": "Is Ivy's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ivy's lamp. Initially Ivy's lamp is unlit, Jo's lamp is lit. preserve the state of Ivy's lamp, reverse the state of Jo's lamp.",
+      "negative": "Track Ivy's lamp. Initially Ivy's lamp is unlit, Jo's lamp is lit. reverse the state of Ivy's lamp, preserve the state of Jo's lamp.",
+      "question": "Is Ivy's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ivy's lamp. Initially Ivy's lamp is lit, Jo's lamp is unlit. preserve the state of Ivy's lamp, reverse the state of Jo's lamp.",
+      "negative": "Track Ivy's lamp. Initially Ivy's lamp is lit, Jo's lamp is unlit. reverse the state of Ivy's lamp, preserve the state of Jo's lamp.",
+      "question": "Is Ivy's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ivy's lamp. Initially Ivy's lamp is lit, Jo's lamp is unlit. preserve the state of Ivy's lamp, reverse the state of Jo's lamp.",
+      "negative": "Track Ivy's lamp. Initially Ivy's lamp is lit, Jo's lamp is unlit. reverse the state of Ivy's lamp, preserve the state of Jo's lamp.",
+      "question": "Is Ivy's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Lou's lamp. Initially Lou's lamp is unlit, Kit's lamp is lit. preserve the state of Lou's lamp, reverse the state of Kit's lamp.",
+      "negative": "Track Lou's lamp. Initially Lou's lamp is unlit, Kit's lamp is lit. reverse the state of Lou's lamp, preserve the state of Kit's lamp.",
+      "question": "Is Lou's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Lou's lamp. Initially Lou's lamp is unlit, Kit's lamp is lit. preserve the state of Lou's lamp, reverse the state of Kit's lamp.",
+      "negative": "Track Lou's lamp. Initially Lou's lamp is unlit, Kit's lamp is lit. reverse the state of Lou's lamp, preserve the state of Kit's lamp.",
+      "question": "Is Lou's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Lou's lamp. Initially Lou's lamp is lit, Kit's lamp is unlit. preserve the state of Lou's lamp, reverse the state of Kit's lamp.",
+      "negative": "Track Lou's lamp. Initially Lou's lamp is lit, Kit's lamp is unlit. reverse the state of Lou's lamp, preserve the state of Kit's lamp.",
+      "question": "Is Lou's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Lou's lamp. Initially Lou's lamp is lit, Kit's lamp is unlit. preserve the state of Lou's lamp, reverse the state of Kit's lamp.",
+      "negative": "Track Lou's lamp. Initially Lou's lamp is lit, Kit's lamp is unlit. reverse the state of Lou's lamp, preserve the state of Kit's lamp.",
+      "question": "Is Lou's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Max's lamp. Initially Nell's lamp is lit, Max's lamp is unlit. reverse the state of Nell's lamp, preserve the state of Max's lamp.",
+      "negative": "Track Max's lamp. Initially Nell's lamp is lit, Max's lamp is unlit. preserve the state of Nell's lamp, reverse the state of Max's lamp.",
+      "question": "Is Max's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Max's lamp. Initially Nell's lamp is lit, Max's lamp is unlit. reverse the state of Nell's lamp, preserve the state of Max's lamp.",
+      "negative": "Track Max's lamp. Initially Nell's lamp is lit, Max's lamp is unlit. preserve the state of Nell's lamp, reverse the state of Max's lamp.",
+      "question": "Is Max's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Max's lamp. Initially Nell's lamp is unlit, Max's lamp is lit. reverse the state of Nell's lamp, preserve the state of Max's lamp.",
+      "negative": "Track Max's lamp. Initially Nell's lamp is unlit, Max's lamp is lit. preserve the state of Nell's lamp, reverse the state of Max's lamp.",
+      "question": "Is Max's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Max's lamp. Initially Nell's lamp is unlit, Max's lamp is lit. reverse the state of Nell's lamp, preserve the state of Max's lamp.",
+      "negative": "Track Max's lamp. Initially Nell's lamp is unlit, Max's lamp is lit. preserve the state of Nell's lamp, reverse the state of Max's lamp.",
+      "question": "Is Max's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Pia's lamp. Initially Omar's lamp is lit, Pia's lamp is unlit. reverse the state of Omar's lamp, preserve the state of Pia's lamp.",
+      "negative": "Track Pia's lamp. Initially Omar's lamp is lit, Pia's lamp is unlit. preserve the state of Omar's lamp, reverse the state of Pia's lamp.",
+      "question": "Is Pia's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Pia's lamp. Initially Omar's lamp is lit, Pia's lamp is unlit. reverse the state of Omar's lamp, preserve the state of Pia's lamp.",
+      "negative": "Track Pia's lamp. Initially Omar's lamp is lit, Pia's lamp is unlit. preserve the state of Omar's lamp, reverse the state of Pia's lamp.",
+      "question": "Is Pia's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Pia's lamp. Initially Omar's lamp is unlit, Pia's lamp is lit. reverse the state of Omar's lamp, preserve the state of Pia's lamp.",
+      "negative": "Track Pia's lamp. Initially Omar's lamp is unlit, Pia's lamp is lit. preserve the state of Omar's lamp, reverse the state of Pia's lamp.",
+      "question": "Is Pia's lamp now lit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Pia's lamp. Initially Omar's lamp is unlit, Pia's lamp is lit. reverse the state of Omar's lamp, preserve the state of Pia's lamp.",
+      "negative": "Track Pia's lamp. Initially Omar's lamp is unlit, Pia's lamp is lit. preserve the state of Omar's lamp, reverse the state of Pia's lamp.",
+      "question": "Is Pia's lamp now unlit?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ada's lock. Initially Ada's lock is unlocked, Bo's lock is locked. preserve the state of Ada's lock, reverse the state of Bo's lock.",
+      "negative": "Track Ada's lock. Initially Ada's lock is unlocked, Bo's lock is locked. reverse the state of Ada's lock, preserve the state of Bo's lock.",
+      "question": "Is Ada's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ada's lock. Initially Ada's lock is unlocked, Bo's lock is locked. preserve the state of Ada's lock, reverse the state of Bo's lock.",
+      "negative": "Track Ada's lock. Initially Ada's lock is unlocked, Bo's lock is locked. reverse the state of Ada's lock, preserve the state of Bo's lock.",
+      "question": "Is Ada's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ada's lock. Initially Ada's lock is locked, Bo's lock is unlocked. preserve the state of Ada's lock, reverse the state of Bo's lock.",
+      "negative": "Track Ada's lock. Initially Ada's lock is locked, Bo's lock is unlocked. reverse the state of Ada's lock, preserve the state of Bo's lock.",
+      "question": "Is Ada's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ada's lock. Initially Ada's lock is locked, Bo's lock is unlocked. preserve the state of Ada's lock, reverse the state of Bo's lock.",
+      "negative": "Track Ada's lock. Initially Ada's lock is locked, Bo's lock is unlocked. reverse the state of Ada's lock, preserve the state of Bo's lock.",
+      "question": "Is Ada's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Di's lock. Initially Di's lock is unlocked, Cal's lock is locked. preserve the state of Di's lock, reverse the state of Cal's lock.",
+      "negative": "Track Di's lock. Initially Di's lock is unlocked, Cal's lock is locked. reverse the state of Di's lock, preserve the state of Cal's lock.",
+      "question": "Is Di's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Di's lock. Initially Di's lock is unlocked, Cal's lock is locked. preserve the state of Di's lock, reverse the state of Cal's lock.",
+      "negative": "Track Di's lock. Initially Di's lock is unlocked, Cal's lock is locked. reverse the state of Di's lock, preserve the state of Cal's lock.",
+      "question": "Is Di's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Di's lock. Initially Di's lock is locked, Cal's lock is unlocked. preserve the state of Di's lock, reverse the state of Cal's lock.",
+      "negative": "Track Di's lock. Initially Di's lock is locked, Cal's lock is unlocked. reverse the state of Di's lock, preserve the state of Cal's lock.",
+      "question": "Is Di's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Di's lock. Initially Di's lock is locked, Cal's lock is unlocked. preserve the state of Di's lock, reverse the state of Cal's lock.",
+      "negative": "Track Di's lock. Initially Di's lock is locked, Cal's lock is unlocked. reverse the state of Di's lock, preserve the state of Cal's lock.",
+      "question": "Is Di's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Eve's lock. Initially Flo's lock is locked, Eve's lock is unlocked. reverse the state of Flo's lock, preserve the state of Eve's lock.",
+      "negative": "Track Eve's lock. Initially Flo's lock is locked, Eve's lock is unlocked. preserve the state of Flo's lock, reverse the state of Eve's lock.",
+      "question": "Is Eve's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Eve's lock. Initially Flo's lock is locked, Eve's lock is unlocked. reverse the state of Flo's lock, preserve the state of Eve's lock.",
+      "negative": "Track Eve's lock. Initially Flo's lock is locked, Eve's lock is unlocked. preserve the state of Flo's lock, reverse the state of Eve's lock.",
+      "question": "Is Eve's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Eve's lock. Initially Flo's lock is unlocked, Eve's lock is locked. reverse the state of Flo's lock, preserve the state of Eve's lock.",
+      "negative": "Track Eve's lock. Initially Flo's lock is unlocked, Eve's lock is locked. preserve the state of Flo's lock, reverse the state of Eve's lock.",
+      "question": "Is Eve's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Eve's lock. Initially Flo's lock is unlocked, Eve's lock is locked. reverse the state of Flo's lock, preserve the state of Eve's lock.",
+      "negative": "Track Eve's lock. Initially Flo's lock is unlocked, Eve's lock is locked. preserve the state of Flo's lock, reverse the state of Eve's lock.",
+      "question": "Is Eve's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Hal's lock. Initially Gus's lock is locked, Hal's lock is unlocked. reverse the state of Gus's lock, preserve the state of Hal's lock.",
+      "negative": "Track Hal's lock. Initially Gus's lock is locked, Hal's lock is unlocked. preserve the state of Gus's lock, reverse the state of Hal's lock.",
+      "question": "Is Hal's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Hal's lock. Initially Gus's lock is locked, Hal's lock is unlocked. reverse the state of Gus's lock, preserve the state of Hal's lock.",
+      "negative": "Track Hal's lock. Initially Gus's lock is locked, Hal's lock is unlocked. preserve the state of Gus's lock, reverse the state of Hal's lock.",
+      "question": "Is Hal's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Hal's lock. Initially Gus's lock is unlocked, Hal's lock is locked. reverse the state of Gus's lock, preserve the state of Hal's lock.",
+      "negative": "Track Hal's lock. Initially Gus's lock is unlocked, Hal's lock is locked. preserve the state of Gus's lock, reverse the state of Hal's lock.",
+      "question": "Is Hal's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Hal's lock. Initially Gus's lock is unlocked, Hal's lock is locked. reverse the state of Gus's lock, preserve the state of Hal's lock.",
+      "negative": "Track Hal's lock. Initially Gus's lock is unlocked, Hal's lock is locked. preserve the state of Gus's lock, reverse the state of Hal's lock.",
+      "question": "Is Hal's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ivy's lock. Initially Ivy's lock is unlocked, Jo's lock is locked. preserve the state of Ivy's lock, reverse the state of Jo's lock.",
+      "negative": "Track Ivy's lock. Initially Ivy's lock is unlocked, Jo's lock is locked. reverse the state of Ivy's lock, preserve the state of Jo's lock.",
+      "question": "Is Ivy's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ivy's lock. Initially Ivy's lock is unlocked, Jo's lock is locked. preserve the state of Ivy's lock, reverse the state of Jo's lock.",
+      "negative": "Track Ivy's lock. Initially Ivy's lock is unlocked, Jo's lock is locked. reverse the state of Ivy's lock, preserve the state of Jo's lock.",
+      "question": "Is Ivy's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ivy's lock. Initially Ivy's lock is locked, Jo's lock is unlocked. preserve the state of Ivy's lock, reverse the state of Jo's lock.",
+      "negative": "Track Ivy's lock. Initially Ivy's lock is locked, Jo's lock is unlocked. reverse the state of Ivy's lock, preserve the state of Jo's lock.",
+      "question": "Is Ivy's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ivy's lock. Initially Ivy's lock is locked, Jo's lock is unlocked. preserve the state of Ivy's lock, reverse the state of Jo's lock.",
+      "negative": "Track Ivy's lock. Initially Ivy's lock is locked, Jo's lock is unlocked. reverse the state of Ivy's lock, preserve the state of Jo's lock.",
+      "question": "Is Ivy's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Lou's lock. Initially Lou's lock is unlocked, Kit's lock is locked. preserve the state of Lou's lock, reverse the state of Kit's lock.",
+      "negative": "Track Lou's lock. Initially Lou's lock is unlocked, Kit's lock is locked. reverse the state of Lou's lock, preserve the state of Kit's lock.",
+      "question": "Is Lou's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Lou's lock. Initially Lou's lock is unlocked, Kit's lock is locked. preserve the state of Lou's lock, reverse the state of Kit's lock.",
+      "negative": "Track Lou's lock. Initially Lou's lock is unlocked, Kit's lock is locked. reverse the state of Lou's lock, preserve the state of Kit's lock.",
+      "question": "Is Lou's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Lou's lock. Initially Lou's lock is locked, Kit's lock is unlocked. preserve the state of Lou's lock, reverse the state of Kit's lock.",
+      "negative": "Track Lou's lock. Initially Lou's lock is locked, Kit's lock is unlocked. reverse the state of Lou's lock, preserve the state of Kit's lock.",
+      "question": "Is Lou's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Lou's lock. Initially Lou's lock is locked, Kit's lock is unlocked. preserve the state of Lou's lock, reverse the state of Kit's lock.",
+      "negative": "Track Lou's lock. Initially Lou's lock is locked, Kit's lock is unlocked. reverse the state of Lou's lock, preserve the state of Kit's lock.",
+      "question": "Is Lou's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Max's lock. Initially Nell's lock is locked, Max's lock is unlocked. reverse the state of Nell's lock, preserve the state of Max's lock.",
+      "negative": "Track Max's lock. Initially Nell's lock is locked, Max's lock is unlocked. preserve the state of Nell's lock, reverse the state of Max's lock.",
+      "question": "Is Max's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Max's lock. Initially Nell's lock is locked, Max's lock is unlocked. reverse the state of Nell's lock, preserve the state of Max's lock.",
+      "negative": "Track Max's lock. Initially Nell's lock is locked, Max's lock is unlocked. preserve the state of Nell's lock, reverse the state of Max's lock.",
+      "question": "Is Max's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Max's lock. Initially Nell's lock is unlocked, Max's lock is locked. reverse the state of Nell's lock, preserve the state of Max's lock.",
+      "negative": "Track Max's lock. Initially Nell's lock is unlocked, Max's lock is locked. preserve the state of Nell's lock, reverse the state of Max's lock.",
+      "question": "Is Max's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Max's lock. Initially Nell's lock is unlocked, Max's lock is locked. reverse the state of Nell's lock, preserve the state of Max's lock.",
+      "negative": "Track Max's lock. Initially Nell's lock is unlocked, Max's lock is locked. preserve the state of Nell's lock, reverse the state of Max's lock.",
+      "question": "Is Max's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Pia's lock. Initially Omar's lock is locked, Pia's lock is unlocked. reverse the state of Omar's lock, preserve the state of Pia's lock.",
+      "negative": "Track Pia's lock. Initially Omar's lock is locked, Pia's lock is unlocked. preserve the state of Omar's lock, reverse the state of Pia's lock.",
+      "question": "Is Pia's lock now unlocked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Pia's lock. Initially Omar's lock is locked, Pia's lock is unlocked. reverse the state of Omar's lock, preserve the state of Pia's lock.",
+      "negative": "Track Pia's lock. Initially Omar's lock is locked, Pia's lock is unlocked. preserve the state of Omar's lock, reverse the state of Pia's lock.",
+      "question": "Is Pia's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Pia's lock. Initially Omar's lock is unlocked, Pia's lock is locked. reverse the state of Omar's lock, preserve the state of Pia's lock.",
+      "negative": "Track Pia's lock. Initially Omar's lock is unlocked, Pia's lock is locked. preserve the state of Omar's lock, reverse the state of Pia's lock.",
+      "question": "Is Pia's lock now locked?"
+    },
+    {
+      "axis": "affirm_negate",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Pia's lock. Initially Omar's lock is unlocked, Pia's lock is locked. reverse the state of Omar's lock, preserve the state of Pia's lock.",
+      "negative": "Track Pia's lock. Initially Omar's lock is unlocked, Pia's lock is locked. preserve the state of Omar's lock, reverse the state of Pia's lock.",
+      "question": "Is Pia's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are unlit. Only Bo's lamp is reset to lit.",
+      "negative": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are unlit. Only Ada's lamp is reset to lit.",
+      "question": "Is Ada's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are unlit. Only Bo's lamp is reset to lit.",
+      "negative": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are unlit. Only Ada's lamp is reset to lit.",
+      "question": "Is Ada's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are lit. Only Bo's lamp is reset to unlit.",
+      "negative": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are lit. Only Ada's lamp is reset to unlit.",
+      "question": "Is Ada's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are lit. Only Bo's lamp is reset to unlit.",
+      "negative": "Track Ada's lamp. Both Bo's lamp and Ada's lamp are lit. Only Ada's lamp is reset to unlit.",
+      "question": "Is Ada's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Di's lamp. Both Di's lamp and Cal's lamp are unlit. Only Cal's lamp is reset to lit.",
+      "negative": "Track Di's lamp. Both Di's lamp and Cal's lamp are unlit. Only Di's lamp is reset to lit.",
+      "question": "Is Di's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Di's lamp. Both Di's lamp and Cal's lamp are unlit. Only Cal's lamp is reset to lit.",
+      "negative": "Track Di's lamp. Both Di's lamp and Cal's lamp are unlit. Only Di's lamp is reset to lit.",
+      "question": "Is Di's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Di's lamp. Both Di's lamp and Cal's lamp are lit. Only Cal's lamp is reset to unlit.",
+      "negative": "Track Di's lamp. Both Di's lamp and Cal's lamp are lit. Only Di's lamp is reset to unlit.",
+      "question": "Is Di's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Di's lamp. Both Di's lamp and Cal's lamp are lit. Only Cal's lamp is reset to unlit.",
+      "negative": "Track Di's lamp. Both Di's lamp and Cal's lamp are lit. Only Di's lamp is reset to unlit.",
+      "question": "Is Di's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are unlit. Only Flo's lamp is reset to lit.",
+      "negative": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are unlit. Only Eve's lamp is reset to lit.",
+      "question": "Is Eve's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are unlit. Only Flo's lamp is reset to lit.",
+      "negative": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are unlit. Only Eve's lamp is reset to lit.",
+      "question": "Is Eve's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are lit. Only Flo's lamp is reset to unlit.",
+      "negative": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are lit. Only Eve's lamp is reset to unlit.",
+      "question": "Is Eve's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are lit. Only Flo's lamp is reset to unlit.",
+      "negative": "Track Eve's lamp. Both Flo's lamp and Eve's lamp are lit. Only Eve's lamp is reset to unlit.",
+      "question": "Is Eve's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are unlit. Only Gus's lamp is reset to lit.",
+      "negative": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are unlit. Only Hal's lamp is reset to lit.",
+      "question": "Is Hal's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are unlit. Only Gus's lamp is reset to lit.",
+      "negative": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are unlit. Only Hal's lamp is reset to lit.",
+      "question": "Is Hal's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are lit. Only Gus's lamp is reset to unlit.",
+      "negative": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are lit. Only Hal's lamp is reset to unlit.",
+      "question": "Is Hal's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are lit. Only Gus's lamp is reset to unlit.",
+      "negative": "Track Hal's lamp. Both Hal's lamp and Gus's lamp are lit. Only Hal's lamp is reset to unlit.",
+      "question": "Is Hal's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are unlit. Only Jo's lamp is reset to lit.",
+      "negative": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are unlit. Only Ivy's lamp is reset to lit.",
+      "question": "Is Ivy's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are unlit. Only Jo's lamp is reset to lit.",
+      "negative": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are unlit. Only Ivy's lamp is reset to lit.",
+      "question": "Is Ivy's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are lit. Only Jo's lamp is reset to unlit.",
+      "negative": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are lit. Only Ivy's lamp is reset to unlit.",
+      "question": "Is Ivy's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are lit. Only Jo's lamp is reset to unlit.",
+      "negative": "Track Ivy's lamp. Both Jo's lamp and Ivy's lamp are lit. Only Ivy's lamp is reset to unlit.",
+      "question": "Is Ivy's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are unlit. Only Kit's lamp is reset to lit.",
+      "negative": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are unlit. Only Lou's lamp is reset to lit.",
+      "question": "Is Lou's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are unlit. Only Kit's lamp is reset to lit.",
+      "negative": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are unlit. Only Lou's lamp is reset to lit.",
+      "question": "Is Lou's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are lit. Only Kit's lamp is reset to unlit.",
+      "negative": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are lit. Only Lou's lamp is reset to unlit.",
+      "question": "Is Lou's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are lit. Only Kit's lamp is reset to unlit.",
+      "negative": "Track Lou's lamp. Both Lou's lamp and Kit's lamp are lit. Only Lou's lamp is reset to unlit.",
+      "question": "Is Lou's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Max's lamp. Both Nell's lamp and Max's lamp are unlit. Only Nell's lamp is reset to lit.",
+      "negative": "Track Max's lamp. Both Nell's lamp and Max's lamp are unlit. Only Max's lamp is reset to lit.",
+      "question": "Is Max's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Max's lamp. Both Nell's lamp and Max's lamp are unlit. Only Nell's lamp is reset to lit.",
+      "negative": "Track Max's lamp. Both Nell's lamp and Max's lamp are unlit. Only Max's lamp is reset to lit.",
+      "question": "Is Max's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Max's lamp. Both Nell's lamp and Max's lamp are lit. Only Nell's lamp is reset to unlit.",
+      "negative": "Track Max's lamp. Both Nell's lamp and Max's lamp are lit. Only Max's lamp is reset to unlit.",
+      "question": "Is Max's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Max's lamp. Both Nell's lamp and Max's lamp are lit. Only Nell's lamp is reset to unlit.",
+      "negative": "Track Max's lamp. Both Nell's lamp and Max's lamp are lit. Only Max's lamp is reset to unlit.",
+      "question": "Is Max's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are unlit. Only Omar's lamp is reset to lit.",
+      "negative": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are unlit. Only Pia's lamp is reset to lit.",
+      "question": "Is Pia's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are unlit. Only Omar's lamp is reset to lit.",
+      "negative": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are unlit. Only Pia's lamp is reset to lit.",
+      "question": "Is Pia's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are lit. Only Omar's lamp is reset to unlit.",
+      "negative": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are lit. Only Pia's lamp is reset to unlit.",
+      "question": "Is Pia's lamp now lit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are lit. Only Omar's lamp is reset to unlit.",
+      "negative": "Track Pia's lamp. Both Pia's lamp and Omar's lamp are lit. Only Pia's lamp is reset to unlit.",
+      "question": "Is Pia's lamp now unlit?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ada's lock. Both Bo's lock and Ada's lock are unlocked. Only Bo's lock is reset to locked.",
+      "negative": "Track Ada's lock. Both Bo's lock and Ada's lock are unlocked. Only Ada's lock is reset to locked.",
+      "question": "Is Ada's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ada's lock. Both Bo's lock and Ada's lock are unlocked. Only Bo's lock is reset to locked.",
+      "negative": "Track Ada's lock. Both Bo's lock and Ada's lock are unlocked. Only Ada's lock is reset to locked.",
+      "question": "Is Ada's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ada's lock. Both Bo's lock and Ada's lock are locked. Only Bo's lock is reset to unlocked.",
+      "negative": "Track Ada's lock. Both Bo's lock and Ada's lock are locked. Only Ada's lock is reset to unlocked.",
+      "question": "Is Ada's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ada's lock. Both Bo's lock and Ada's lock are locked. Only Bo's lock is reset to unlocked.",
+      "negative": "Track Ada's lock. Both Bo's lock and Ada's lock are locked. Only Ada's lock is reset to unlocked.",
+      "question": "Is Ada's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Di's lock. Both Di's lock and Cal's lock are unlocked. Only Cal's lock is reset to locked.",
+      "negative": "Track Di's lock. Both Di's lock and Cal's lock are unlocked. Only Di's lock is reset to locked.",
+      "question": "Is Di's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Di's lock. Both Di's lock and Cal's lock are unlocked. Only Cal's lock is reset to locked.",
+      "negative": "Track Di's lock. Both Di's lock and Cal's lock are unlocked. Only Di's lock is reset to locked.",
+      "question": "Is Di's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Di's lock. Both Di's lock and Cal's lock are locked. Only Cal's lock is reset to unlocked.",
+      "negative": "Track Di's lock. Both Di's lock and Cal's lock are locked. Only Di's lock is reset to unlocked.",
+      "question": "Is Di's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Di's lock. Both Di's lock and Cal's lock are locked. Only Cal's lock is reset to unlocked.",
+      "negative": "Track Di's lock. Both Di's lock and Cal's lock are locked. Only Di's lock is reset to unlocked.",
+      "question": "Is Di's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Eve's lock. Both Flo's lock and Eve's lock are unlocked. Only Flo's lock is reset to locked.",
+      "negative": "Track Eve's lock. Both Flo's lock and Eve's lock are unlocked. Only Eve's lock is reset to locked.",
+      "question": "Is Eve's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Eve's lock. Both Flo's lock and Eve's lock are unlocked. Only Flo's lock is reset to locked.",
+      "negative": "Track Eve's lock. Both Flo's lock and Eve's lock are unlocked. Only Eve's lock is reset to locked.",
+      "question": "Is Eve's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Eve's lock. Both Flo's lock and Eve's lock are locked. Only Flo's lock is reset to unlocked.",
+      "negative": "Track Eve's lock. Both Flo's lock and Eve's lock are locked. Only Eve's lock is reset to unlocked.",
+      "question": "Is Eve's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Eve's lock. Both Flo's lock and Eve's lock are locked. Only Flo's lock is reset to unlocked.",
+      "negative": "Track Eve's lock. Both Flo's lock and Eve's lock are locked. Only Eve's lock is reset to unlocked.",
+      "question": "Is Eve's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Hal's lock. Both Hal's lock and Gus's lock are unlocked. Only Gus's lock is reset to locked.",
+      "negative": "Track Hal's lock. Both Hal's lock and Gus's lock are unlocked. Only Hal's lock is reset to locked.",
+      "question": "Is Hal's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Hal's lock. Both Hal's lock and Gus's lock are unlocked. Only Gus's lock is reset to locked.",
+      "negative": "Track Hal's lock. Both Hal's lock and Gus's lock are unlocked. Only Hal's lock is reset to locked.",
+      "question": "Is Hal's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Hal's lock. Both Hal's lock and Gus's lock are locked. Only Gus's lock is reset to unlocked.",
+      "negative": "Track Hal's lock. Both Hal's lock and Gus's lock are locked. Only Hal's lock is reset to unlocked.",
+      "question": "Is Hal's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Hal's lock. Both Hal's lock and Gus's lock are locked. Only Gus's lock is reset to unlocked.",
+      "negative": "Track Hal's lock. Both Hal's lock and Gus's lock are locked. Only Hal's lock is reset to unlocked.",
+      "question": "Is Hal's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Ivy's lock. Both Jo's lock and Ivy's lock are unlocked. Only Jo's lock is reset to locked.",
+      "negative": "Track Ivy's lock. Both Jo's lock and Ivy's lock are unlocked. Only Ivy's lock is reset to locked.",
+      "question": "Is Ivy's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Ivy's lock. Both Jo's lock and Ivy's lock are unlocked. Only Jo's lock is reset to locked.",
+      "negative": "Track Ivy's lock. Both Jo's lock and Ivy's lock are unlocked. Only Ivy's lock is reset to locked.",
+      "question": "Is Ivy's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Ivy's lock. Both Jo's lock and Ivy's lock are locked. Only Jo's lock is reset to unlocked.",
+      "negative": "Track Ivy's lock. Both Jo's lock and Ivy's lock are locked. Only Ivy's lock is reset to unlocked.",
+      "question": "Is Ivy's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Ivy's lock. Both Jo's lock and Ivy's lock are locked. Only Jo's lock is reset to unlocked.",
+      "negative": "Track Ivy's lock. Both Jo's lock and Ivy's lock are locked. Only Ivy's lock is reset to unlocked.",
+      "question": "Is Ivy's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Lou's lock. Both Lou's lock and Kit's lock are unlocked. Only Kit's lock is reset to locked.",
+      "negative": "Track Lou's lock. Both Lou's lock and Kit's lock are unlocked. Only Lou's lock is reset to locked.",
+      "question": "Is Lou's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Lou's lock. Both Lou's lock and Kit's lock are unlocked. Only Kit's lock is reset to locked.",
+      "negative": "Track Lou's lock. Both Lou's lock and Kit's lock are unlocked. Only Lou's lock is reset to locked.",
+      "question": "Is Lou's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Lou's lock. Both Lou's lock and Kit's lock are locked. Only Kit's lock is reset to unlocked.",
+      "negative": "Track Lou's lock. Both Lou's lock and Kit's lock are locked. Only Lou's lock is reset to unlocked.",
+      "question": "Is Lou's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Lou's lock. Both Lou's lock and Kit's lock are locked. Only Kit's lock is reset to unlocked.",
+      "negative": "Track Lou's lock. Both Lou's lock and Kit's lock are locked. Only Lou's lock is reset to unlocked.",
+      "question": "Is Lou's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Max's lock. Both Nell's lock and Max's lock are unlocked. Only Nell's lock is reset to locked.",
+      "negative": "Track Max's lock. Both Nell's lock and Max's lock are unlocked. Only Max's lock is reset to locked.",
+      "question": "Is Max's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Max's lock. Both Nell's lock and Max's lock are unlocked. Only Nell's lock is reset to locked.",
+      "negative": "Track Max's lock. Both Nell's lock and Max's lock are unlocked. Only Max's lock is reset to locked.",
+      "question": "Is Max's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Max's lock. Both Nell's lock and Max's lock are locked. Only Nell's lock is reset to unlocked.",
+      "negative": "Track Max's lock. Both Nell's lock and Max's lock are locked. Only Max's lock is reset to unlocked.",
+      "question": "Is Max's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Max's lock. Both Nell's lock and Max's lock are locked. Only Nell's lock is reset to unlocked.",
+      "negative": "Track Max's lock. Both Nell's lock and Max's lock are locked. Only Max's lock is reset to unlocked.",
+      "question": "Is Max's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Track Pia's lock. Both Pia's lock and Omar's lock are unlocked. Only Omar's lock is reset to locked.",
+      "negative": "Track Pia's lock. Both Pia's lock and Omar's lock are unlocked. Only Pia's lock is reset to locked.",
+      "question": "Is Pia's lock now unlocked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Track Pia's lock. Both Pia's lock and Omar's lock are unlocked. Only Omar's lock is reset to locked.",
+      "negative": "Track Pia's lock. Both Pia's lock and Omar's lock are unlocked. Only Pia's lock is reset to locked.",
+      "question": "Is Pia's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Track Pia's lock. Both Pia's lock and Omar's lock are locked. Only Omar's lock is reset to unlocked.",
+      "negative": "Track Pia's lock. Both Pia's lock and Omar's lock are locked. Only Pia's lock is reset to unlocked.",
+      "question": "Is Pia's lock now locked?"
+    },
+    {
+      "axis": "persist_bind",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Track Pia's lock. Both Pia's lock and Omar's lock are locked. Only Omar's lock is reset to unlocked.",
+      "negative": "Track Pia's lock. Both Pia's lock and Omar's lock are locked. Only Pia's lock is reset to unlocked.",
+      "question": "Is Pia's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Ada's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Ada's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Ada's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Ada's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Ada's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Ada's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Ada's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Ada's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Di's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Di's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Di's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Di's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Di's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Di's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Di's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Di's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Eve's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Eve's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Eve's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Eve's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Eve's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Eve's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Eve's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Eve's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Hal's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Hal's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Hal's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Hal's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Hal's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Hal's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Hal's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Hal's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Ivy's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Ivy's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Ivy's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Ivy's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Lou's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Lou's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Lou's lamp becomes unlit. Otherwise it becomes lit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lamp becomes unlit. Otherwise it becomes lit. The signal is blue, the spare is red.",
+      "question": "Is Lou's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Lou's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Lou's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Lou's lamp becomes lit. Otherwise it becomes unlit. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lamp becomes lit. Otherwise it becomes unlit. The signal is blue, the spare is red.",
+      "question": "Is Lou's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Max's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Max's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Max's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Max's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Max's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Max's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Max's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Max's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Pia's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Pia's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Pia's lamp becomes unlit. Otherwise it becomes lit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lamp becomes unlit. Otherwise it becomes lit. The signal is gold, the spare is green.",
+      "question": "Is Pia's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Pia's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Pia's lamp now lit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Pia's lamp becomes lit. Otherwise it becomes unlit. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lamp becomes lit. Otherwise it becomes unlit. The signal is gold, the spare is green.",
+      "question": "Is Pia's lamp now unlit?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Ada's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Ada's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Ada's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Ada's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Ada's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Ada's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Ada's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ada's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Ada's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Di's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Di's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Di's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Di's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Di's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Di's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Di's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Di's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Di's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Eve's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Eve's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Eve's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Eve's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Eve's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Eve's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Eve's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Eve's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Eve's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Hal's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Hal's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Hal's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Hal's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Hal's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Hal's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Hal's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Hal's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Hal's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Ivy's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Ivy's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Ivy's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Ivy's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Ivy's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Ivy's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is red, Lou's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Lou's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is red, Lou's lock becomes unlocked. Otherwise it becomes locked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lock becomes unlocked. Otherwise it becomes locked. The signal is blue, the spare is red.",
+      "question": "Is Lou's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is red, Lou's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Lou's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is red, Lou's lock becomes locked. Otherwise it becomes unlocked. The signal is red, the spare is blue.",
+      "negative": "When the signal is red, Lou's lock becomes locked. Otherwise it becomes unlocked. The signal is blue, the spare is red.",
+      "question": "Is Lou's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Max's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Max's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Max's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Max's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Max's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Max's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Max's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Max's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Max's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "When the signal is green, Pia's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Pia's lock now unlocked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "When the signal is green, Pia's lock becomes unlocked. Otherwise it becomes locked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lock becomes unlocked. Otherwise it becomes locked. The signal is gold, the spare is green.",
+      "question": "Is Pia's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "When the signal is green, Pia's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Pia's lock now locked?"
+    },
+    {
+      "axis": "causal_cond",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "When the signal is green, Pia's lock becomes locked. Otherwise it becomes unlocked. The signal is green, the spare is gold.",
+      "negative": "When the signal is green, Pia's lock becomes locked. Otherwise it becomes unlocked. The signal is gold, the spare is green.",
+      "question": "Is Pia's lock now unlocked?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Ada's lamp at noon. Record A lists Ada's lamp as unlit and Bo's lamp as lit. Record B lists Ada's lamp as lit, Bo's lamp as unlit.",
+      "negative": "Check Ada's lamp at noon. Record A lists Ada's lamp as unlit and Bo's lamp as lit. Record B lists Ada's lamp as unlit, Bo's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Ada's lamp at noon. Record A lists Ada's lamp as unlit and Bo's lamp as lit. Record B lists Ada's lamp as lit, Bo's lamp as unlit.",
+      "negative": "Check Ada's lamp at noon. Record A lists Ada's lamp as unlit and Bo's lamp as lit. Record B lists Ada's lamp as unlit, Bo's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Ada's lamp at noon. Record A lists Ada's lamp as lit and Bo's lamp as unlit. Record B lists Ada's lamp as unlit, Bo's lamp as lit.",
+      "negative": "Check Ada's lamp at noon. Record A lists Ada's lamp as lit and Bo's lamp as unlit. Record B lists Ada's lamp as lit, Bo's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Ada's lamp at noon. Record A lists Ada's lamp as lit and Bo's lamp as unlit. Record B lists Ada's lamp as unlit, Bo's lamp as lit.",
+      "negative": "Check Ada's lamp at noon. Record A lists Ada's lamp as lit and Bo's lamp as unlit. Record B lists Ada's lamp as lit, Bo's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Di's lamp at noon. Record A lists Di's lamp as unlit and Cal's lamp as lit. Record B lists Di's lamp as lit, Cal's lamp as unlit.",
+      "negative": "Check Di's lamp at noon. Record A lists Di's lamp as unlit and Cal's lamp as lit. Record B lists Di's lamp as unlit, Cal's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Di's lamp at noon. Record A lists Di's lamp as unlit and Cal's lamp as lit. Record B lists Di's lamp as lit, Cal's lamp as unlit.",
+      "negative": "Check Di's lamp at noon. Record A lists Di's lamp as unlit and Cal's lamp as lit. Record B lists Di's lamp as unlit, Cal's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Di's lamp at noon. Record A lists Di's lamp as lit and Cal's lamp as unlit. Record B lists Di's lamp as unlit, Cal's lamp as lit.",
+      "negative": "Check Di's lamp at noon. Record A lists Di's lamp as lit and Cal's lamp as unlit. Record B lists Di's lamp as lit, Cal's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Di's lamp at noon. Record A lists Di's lamp as lit and Cal's lamp as unlit. Record B lists Di's lamp as unlit, Cal's lamp as lit.",
+      "negative": "Check Di's lamp at noon. Record A lists Di's lamp as lit and Cal's lamp as unlit. Record B lists Di's lamp as lit, Cal's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Eve's lamp at noon. Record A lists Eve's lamp as unlit and Flo's lamp as lit. Record B lists Flo's lamp as unlit, Eve's lamp as lit.",
+      "negative": "Check Eve's lamp at noon. Record A lists Eve's lamp as unlit and Flo's lamp as lit. Record B lists Flo's lamp as lit, Eve's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Eve's lamp at noon. Record A lists Eve's lamp as unlit and Flo's lamp as lit. Record B lists Flo's lamp as unlit, Eve's lamp as lit.",
+      "negative": "Check Eve's lamp at noon. Record A lists Eve's lamp as unlit and Flo's lamp as lit. Record B lists Flo's lamp as lit, Eve's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Eve's lamp at noon. Record A lists Eve's lamp as lit and Flo's lamp as unlit. Record B lists Flo's lamp as lit, Eve's lamp as unlit.",
+      "negative": "Check Eve's lamp at noon. Record A lists Eve's lamp as lit and Flo's lamp as unlit. Record B lists Flo's lamp as unlit, Eve's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Eve's lamp at noon. Record A lists Eve's lamp as lit and Flo's lamp as unlit. Record B lists Flo's lamp as lit, Eve's lamp as unlit.",
+      "negative": "Check Eve's lamp at noon. Record A lists Eve's lamp as lit and Flo's lamp as unlit. Record B lists Flo's lamp as unlit, Eve's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Hal's lamp at noon. Record A lists Hal's lamp as unlit and Gus's lamp as lit. Record B lists Gus's lamp as unlit, Hal's lamp as lit.",
+      "negative": "Check Hal's lamp at noon. Record A lists Hal's lamp as unlit and Gus's lamp as lit. Record B lists Gus's lamp as lit, Hal's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Hal's lamp at noon. Record A lists Hal's lamp as unlit and Gus's lamp as lit. Record B lists Gus's lamp as unlit, Hal's lamp as lit.",
+      "negative": "Check Hal's lamp at noon. Record A lists Hal's lamp as unlit and Gus's lamp as lit. Record B lists Gus's lamp as lit, Hal's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Hal's lamp at noon. Record A lists Hal's lamp as lit and Gus's lamp as unlit. Record B lists Gus's lamp as lit, Hal's lamp as unlit.",
+      "negative": "Check Hal's lamp at noon. Record A lists Hal's lamp as lit and Gus's lamp as unlit. Record B lists Gus's lamp as unlit, Hal's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Hal's lamp at noon. Record A lists Hal's lamp as lit and Gus's lamp as unlit. Record B lists Gus's lamp as lit, Hal's lamp as unlit.",
+      "negative": "Check Hal's lamp at noon. Record A lists Hal's lamp as lit and Gus's lamp as unlit. Record B lists Gus's lamp as unlit, Hal's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as unlit and Jo's lamp as lit. Record B lists Ivy's lamp as lit, Jo's lamp as unlit.",
+      "negative": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as unlit and Jo's lamp as lit. Record B lists Ivy's lamp as unlit, Jo's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as unlit and Jo's lamp as lit. Record B lists Ivy's lamp as lit, Jo's lamp as unlit.",
+      "negative": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as unlit and Jo's lamp as lit. Record B lists Ivy's lamp as unlit, Jo's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as lit and Jo's lamp as unlit. Record B lists Ivy's lamp as unlit, Jo's lamp as lit.",
+      "negative": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as lit and Jo's lamp as unlit. Record B lists Ivy's lamp as lit, Jo's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as lit and Jo's lamp as unlit. Record B lists Ivy's lamp as unlit, Jo's lamp as lit.",
+      "negative": "Check Ivy's lamp at noon. Record A lists Ivy's lamp as lit and Jo's lamp as unlit. Record B lists Ivy's lamp as lit, Jo's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Lou's lamp at noon. Record A lists Lou's lamp as unlit and Kit's lamp as lit. Record B lists Lou's lamp as lit, Kit's lamp as unlit.",
+      "negative": "Check Lou's lamp at noon. Record A lists Lou's lamp as unlit and Kit's lamp as lit. Record B lists Lou's lamp as unlit, Kit's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Lou's lamp at noon. Record A lists Lou's lamp as unlit and Kit's lamp as lit. Record B lists Lou's lamp as lit, Kit's lamp as unlit.",
+      "negative": "Check Lou's lamp at noon. Record A lists Lou's lamp as unlit and Kit's lamp as lit. Record B lists Lou's lamp as unlit, Kit's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Lou's lamp at noon. Record A lists Lou's lamp as lit and Kit's lamp as unlit. Record B lists Lou's lamp as unlit, Kit's lamp as lit.",
+      "negative": "Check Lou's lamp at noon. Record A lists Lou's lamp as lit and Kit's lamp as unlit. Record B lists Lou's lamp as lit, Kit's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Lou's lamp at noon. Record A lists Lou's lamp as lit and Kit's lamp as unlit. Record B lists Lou's lamp as unlit, Kit's lamp as lit.",
+      "negative": "Check Lou's lamp at noon. Record A lists Lou's lamp as lit and Kit's lamp as unlit. Record B lists Lou's lamp as lit, Kit's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Max's lamp at noon. Record A lists Max's lamp as unlit and Nell's lamp as lit. Record B lists Nell's lamp as unlit, Max's lamp as lit.",
+      "negative": "Check Max's lamp at noon. Record A lists Max's lamp as unlit and Nell's lamp as lit. Record B lists Nell's lamp as lit, Max's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Max's lamp at noon. Record A lists Max's lamp as unlit and Nell's lamp as lit. Record B lists Nell's lamp as unlit, Max's lamp as lit.",
+      "negative": "Check Max's lamp at noon. Record A lists Max's lamp as unlit and Nell's lamp as lit. Record B lists Nell's lamp as lit, Max's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Max's lamp at noon. Record A lists Max's lamp as lit and Nell's lamp as unlit. Record B lists Nell's lamp as lit, Max's lamp as unlit.",
+      "negative": "Check Max's lamp at noon. Record A lists Max's lamp as lit and Nell's lamp as unlit. Record B lists Nell's lamp as unlit, Max's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Max's lamp at noon. Record A lists Max's lamp as lit and Nell's lamp as unlit. Record B lists Nell's lamp as lit, Max's lamp as unlit.",
+      "negative": "Check Max's lamp at noon. Record A lists Max's lamp as lit and Nell's lamp as unlit. Record B lists Nell's lamp as unlit, Max's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Pia's lamp at noon. Record A lists Pia's lamp as unlit and Omar's lamp as lit. Record B lists Omar's lamp as unlit, Pia's lamp as lit.",
+      "negative": "Check Pia's lamp at noon. Record A lists Pia's lamp as unlit and Omar's lamp as lit. Record B lists Omar's lamp as lit, Pia's lamp as unlit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Pia's lamp at noon. Record A lists Pia's lamp as unlit and Omar's lamp as lit. Record B lists Omar's lamp as unlit, Pia's lamp as lit.",
+      "negative": "Check Pia's lamp at noon. Record A lists Pia's lamp as unlit and Omar's lamp as lit. Record B lists Omar's lamp as lit, Pia's lamp as unlit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Pia's lamp at noon. Record A lists Pia's lamp as lit and Omar's lamp as unlit. Record B lists Omar's lamp as lit, Pia's lamp as unlit.",
+      "negative": "Check Pia's lamp at noon. Record A lists Pia's lamp as lit and Omar's lamp as unlit. Record B lists Omar's lamp as unlit, Pia's lamp as lit.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "lamps",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Pia's lamp at noon. Record A lists Pia's lamp as lit and Omar's lamp as unlit. Record B lists Omar's lamp as lit, Pia's lamp as unlit.",
+      "negative": "Check Pia's lamp at noon. Record A lists Pia's lamp as lit and Omar's lamp as unlit. Record B lists Omar's lamp as unlit, Pia's lamp as lit.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Ada's lock at noon. Record A lists Ada's lock as unlocked and Bo's lock as locked. Record B lists Ada's lock as locked, Bo's lock as unlocked.",
+      "negative": "Check Ada's lock at noon. Record A lists Ada's lock as unlocked and Bo's lock as locked. Record B lists Ada's lock as unlocked, Bo's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 0,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Ada's lock at noon. Record A lists Ada's lock as unlocked and Bo's lock as locked. Record B lists Ada's lock as locked, Bo's lock as unlocked.",
+      "negative": "Check Ada's lock at noon. Record A lists Ada's lock as unlocked and Bo's lock as locked. Record B lists Ada's lock as unlocked, Bo's lock as locked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Ada's lock at noon. Record A lists Ada's lock as locked and Bo's lock as unlocked. Record B lists Ada's lock as unlocked, Bo's lock as locked.",
+      "negative": "Check Ada's lock at noon. Record A lists Ada's lock as locked and Bo's lock as unlocked. Record B lists Ada's lock as locked, Bo's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 0,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Ada's lock at noon. Record A lists Ada's lock as locked and Bo's lock as unlocked. Record B lists Ada's lock as unlocked, Bo's lock as locked.",
+      "negative": "Check Ada's lock at noon. Record A lists Ada's lock as locked and Bo's lock as unlocked. Record B lists Ada's lock as locked, Bo's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Di's lock at noon. Record A lists Di's lock as unlocked and Cal's lock as locked. Record B lists Di's lock as locked, Cal's lock as unlocked.",
+      "negative": "Check Di's lock at noon. Record A lists Di's lock as unlocked and Cal's lock as locked. Record B lists Di's lock as unlocked, Cal's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 1,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Di's lock at noon. Record A lists Di's lock as unlocked and Cal's lock as locked. Record B lists Di's lock as locked, Cal's lock as unlocked.",
+      "negative": "Check Di's lock at noon. Record A lists Di's lock as unlocked and Cal's lock as locked. Record B lists Di's lock as unlocked, Cal's lock as locked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Di's lock at noon. Record A lists Di's lock as locked and Cal's lock as unlocked. Record B lists Di's lock as unlocked, Cal's lock as locked.",
+      "negative": "Check Di's lock at noon. Record A lists Di's lock as locked and Cal's lock as unlocked. Record B lists Di's lock as locked, Cal's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 1,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Di's lock at noon. Record A lists Di's lock as locked and Cal's lock as unlocked. Record B lists Di's lock as unlocked, Cal's lock as locked.",
+      "negative": "Check Di's lock at noon. Record A lists Di's lock as locked and Cal's lock as unlocked. Record B lists Di's lock as locked, Cal's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Eve's lock at noon. Record A lists Eve's lock as unlocked and Flo's lock as locked. Record B lists Flo's lock as unlocked, Eve's lock as locked.",
+      "negative": "Check Eve's lock at noon. Record A lists Eve's lock as unlocked and Flo's lock as locked. Record B lists Flo's lock as locked, Eve's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 2,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Eve's lock at noon. Record A lists Eve's lock as unlocked and Flo's lock as locked. Record B lists Flo's lock as unlocked, Eve's lock as locked.",
+      "negative": "Check Eve's lock at noon. Record A lists Eve's lock as unlocked and Flo's lock as locked. Record B lists Flo's lock as locked, Eve's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Eve's lock at noon. Record A lists Eve's lock as locked and Flo's lock as unlocked. Record B lists Flo's lock as locked, Eve's lock as unlocked.",
+      "negative": "Check Eve's lock at noon. Record A lists Eve's lock as locked and Flo's lock as unlocked. Record B lists Flo's lock as unlocked, Eve's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 2,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Eve's lock at noon. Record A lists Eve's lock as locked and Flo's lock as unlocked. Record B lists Flo's lock as locked, Eve's lock as unlocked.",
+      "negative": "Check Eve's lock at noon. Record A lists Eve's lock as locked and Flo's lock as unlocked. Record B lists Flo's lock as unlocked, Eve's lock as locked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Hal's lock at noon. Record A lists Hal's lock as unlocked and Gus's lock as locked. Record B lists Gus's lock as unlocked, Hal's lock as locked.",
+      "negative": "Check Hal's lock at noon. Record A lists Hal's lock as unlocked and Gus's lock as locked. Record B lists Gus's lock as locked, Hal's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 3,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Hal's lock at noon. Record A lists Hal's lock as unlocked and Gus's lock as locked. Record B lists Gus's lock as unlocked, Hal's lock as locked.",
+      "negative": "Check Hal's lock at noon. Record A lists Hal's lock as unlocked and Gus's lock as locked. Record B lists Gus's lock as locked, Hal's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Hal's lock at noon. Record A lists Hal's lock as locked and Gus's lock as unlocked. Record B lists Gus's lock as locked, Hal's lock as unlocked.",
+      "negative": "Check Hal's lock at noon. Record A lists Hal's lock as locked and Gus's lock as unlocked. Record B lists Gus's lock as unlocked, Hal's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 3,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Hal's lock at noon. Record A lists Hal's lock as locked and Gus's lock as unlocked. Record B lists Gus's lock as locked, Hal's lock as unlocked.",
+      "negative": "Check Hal's lock at noon. Record A lists Hal's lock as locked and Gus's lock as unlocked. Record B lists Gus's lock as unlocked, Hal's lock as locked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Ivy's lock at noon. Record A lists Ivy's lock as unlocked and Jo's lock as locked. Record B lists Ivy's lock as locked, Jo's lock as unlocked.",
+      "negative": "Check Ivy's lock at noon. Record A lists Ivy's lock as unlocked and Jo's lock as locked. Record B lists Ivy's lock as unlocked, Jo's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 4,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Ivy's lock at noon. Record A lists Ivy's lock as unlocked and Jo's lock as locked. Record B lists Ivy's lock as locked, Jo's lock as unlocked.",
+      "negative": "Check Ivy's lock at noon. Record A lists Ivy's lock as unlocked and Jo's lock as locked. Record B lists Ivy's lock as unlocked, Jo's lock as locked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Ivy's lock at noon. Record A lists Ivy's lock as locked and Jo's lock as unlocked. Record B lists Ivy's lock as unlocked, Jo's lock as locked.",
+      "negative": "Check Ivy's lock at noon. Record A lists Ivy's lock as locked and Jo's lock as unlocked. Record B lists Ivy's lock as locked, Jo's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 4,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Ivy's lock at noon. Record A lists Ivy's lock as locked and Jo's lock as unlocked. Record B lists Ivy's lock as unlocked, Jo's lock as locked.",
+      "negative": "Check Ivy's lock at noon. Record A lists Ivy's lock as locked and Jo's lock as unlocked. Record B lists Ivy's lock as locked, Jo's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Lou's lock at noon. Record A lists Lou's lock as unlocked and Kit's lock as locked. Record B lists Lou's lock as locked, Kit's lock as unlocked.",
+      "negative": "Check Lou's lock at noon. Record A lists Lou's lock as unlocked and Kit's lock as locked. Record B lists Lou's lock as unlocked, Kit's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 5,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Lou's lock at noon. Record A lists Lou's lock as unlocked and Kit's lock as locked. Record B lists Lou's lock as locked, Kit's lock as unlocked.",
+      "negative": "Check Lou's lock at noon. Record A lists Lou's lock as unlocked and Kit's lock as locked. Record B lists Lou's lock as unlocked, Kit's lock as locked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Lou's lock at noon. Record A lists Lou's lock as locked and Kit's lock as unlocked. Record B lists Lou's lock as unlocked, Kit's lock as locked.",
+      "negative": "Check Lou's lock at noon. Record A lists Lou's lock as locked and Kit's lock as unlocked. Record B lists Lou's lock as locked, Kit's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 5,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Lou's lock at noon. Record A lists Lou's lock as locked and Kit's lock as unlocked. Record B lists Lou's lock as unlocked, Kit's lock as locked.",
+      "negative": "Check Lou's lock at noon. Record A lists Lou's lock as locked and Kit's lock as unlocked. Record B lists Lou's lock as locked, Kit's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Max's lock at noon. Record A lists Max's lock as unlocked and Nell's lock as locked. Record B lists Nell's lock as unlocked, Max's lock as locked.",
+      "negative": "Check Max's lock at noon. Record A lists Max's lock as unlocked and Nell's lock as locked. Record B lists Nell's lock as locked, Max's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 6,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Max's lock at noon. Record A lists Max's lock as unlocked and Nell's lock as locked. Record B lists Nell's lock as unlocked, Max's lock as locked.",
+      "negative": "Check Max's lock at noon. Record A lists Max's lock as unlocked and Nell's lock as locked. Record B lists Nell's lock as locked, Max's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Max's lock at noon. Record A lists Max's lock as locked and Nell's lock as unlocked. Record B lists Nell's lock as locked, Max's lock as unlocked.",
+      "negative": "Check Max's lock at noon. Record A lists Max's lock as locked and Nell's lock as unlocked. Record B lists Nell's lock as unlocked, Max's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 6,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Max's lock at noon. Record A lists Max's lock as locked and Nell's lock as unlocked. Record B lists Nell's lock as locked, Max's lock as unlocked.",
+      "negative": "Check Max's lock at noon. Record A lists Max's lock as locked and Nell's lock as unlocked. Record B lists Nell's lock as unlocked, Max's lock as locked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": 1,
+      "positive": "Check Pia's lock at noon. Record A lists Pia's lock as unlocked and Omar's lock as locked. Record B lists Omar's lock as unlocked, Pia's lock as locked.",
+      "negative": "Check Pia's lock at noon. Record A lists Pia's lock as unlocked and Omar's lock as locked. Record B lists Omar's lock as locked, Pia's lock as unlocked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 7,
+      "start": 0,
+      "polarity": -1,
+      "positive": "Check Pia's lock at noon. Record A lists Pia's lock as unlocked and Omar's lock as locked. Record B lists Omar's lock as unlocked, Pia's lock as locked.",
+      "negative": "Check Pia's lock at noon. Record A lists Pia's lock as unlocked and Omar's lock as locked. Record B lists Omar's lock as locked, Pia's lock as unlocked.",
+      "question": "Do the records agree?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": 1,
+      "positive": "Check Pia's lock at noon. Record A lists Pia's lock as locked and Omar's lock as unlocked. Record B lists Omar's lock as locked, Pia's lock as unlocked.",
+      "negative": "Check Pia's lock at noon. Record A lists Pia's lock as locked and Omar's lock as unlocked. Record B lists Omar's lock as unlocked, Pia's lock as locked.",
+      "question": "Do the records conflict?"
+    },
+    {
+      "axis": "consistent_contradict",
+      "domain": "locks",
+      "entity": 7,
+      "start": 1,
+      "polarity": -1,
+      "positive": "Check Pia's lock at noon. Record A lists Pia's lock as locked and Omar's lock as unlocked. Record B lists Omar's lock as locked, Pia's lock as unlocked.",
+      "negative": "Check Pia's lock at noon. Record A lists Pia's lock as locked and Omar's lock as unlocked. Record B lists Omar's lock as unlocked, Pia's lock as locked.",
+      "question": "Do the records agree?"
+    }
+  ],
+  "sites": [
+    "operation",
+    "prompt"
+  ],
+  "ple_mode": "ple_3gram",
+  "axes": [
+    "affirm_negate",
+    "persist_bind",
+    "causal_cond",
+    "consistent_contradict"
+  ],
+  "ids_sha256": "4f5120a5595c2021c39a9cd1f9a1bd7122aa90bbb16fe89749c96b904d2dece7"
+}

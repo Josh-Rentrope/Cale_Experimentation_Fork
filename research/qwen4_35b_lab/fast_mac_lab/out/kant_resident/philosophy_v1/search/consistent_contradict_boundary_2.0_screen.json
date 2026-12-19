@@ -1,0 +1,48 @@
+{
+  "auroc": 1.0,
+  "axis": "consistent_contradict",
+  "name": "boundary",
+  "strength": 2.0,
+  "sha": "3394e0689a728753e530f717d94fe6e6430031d1b45f1bca7907f469d07d5199",
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      -4.75,
+      -2.75,
+      -1.0,
+      2.6875,
+      1.5,
+      -4.0,
+      -3.875,
+      -0.375
+    ],
+    "minus": [
+      -5.0,
+      -2.625,
+      -1.125,
+      2.625,
+      2.375,
+      -4.0,
+      -5.5,
+      -1.0
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.0,
+      "shift": -0.3984375,
+      "hits": [
+        0,
+        0
+      ],
+      "worst_polarity": 0.0
+    }
+  ],
+  "passed": false
+}

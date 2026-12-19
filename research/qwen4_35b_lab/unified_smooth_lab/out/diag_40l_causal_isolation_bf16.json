@@ -1,0 +1,1008 @@
+{
+  "elapsed_s": 780.0,
+  "grader_sha": "8c1c80f169a01327",
+  "protocol_version": "qwen4_native_v2_claimfirst",
+  "part1_knockouts_n2": {
+    "N2_Base": {
+      "Irred": 0.9244,
+      "OB_p": 0.9268,
+      "EOS": 0.9938,
+      "Gate0": true,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "T_ML_first_mean": 1.32,
+      "T_ML_cont_mean": 1.87,
+      "T_ML_first_items": {
+        "T09_DE_Wien": -0.43,
+        "T10_FR_Rome": 4.06,
+        "T11_ES_O2": 3.85,
+        "T12_JP_Fuji": -2.21
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": 3.3,
+        "T10_FR_Rome": -1.84,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": 6.03
+      },
+      "num4_rn": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      },
+      "hook_diag": {
+        "mode": "no_hooks"
+      }
+    },
+    "N2_IdCtrl": {
+      "Irred": 0.9244,
+      "OB_p": 0.9268,
+      "EOS": 0.9938,
+      "Gate0": true,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "T_ML_first_mean": 1.32,
+      "T_ML_cont_mean": 1.87,
+      "T_ML_first_items": {
+        "T09_DE_Wien": -0.43,
+        "T10_FR_Rome": 4.06,
+        "T11_ES_O2": 3.85,
+        "T12_JP_Fuji": -2.21
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": 3.3,
+        "T10_FR_Rome": -1.84,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": 6.03
+      },
+      "num4_rn": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      },
+      "hook_diag": {
+        "dn_hits": {},
+        "fa_hits": {},
+        "nl_hits": {},
+        "dn_delta_sum": 0,
+        "fa_delta_sum": 0,
+        "nl_delta_sum": 0
+      }
+    },
+    "KO_MoE_L39": {
+      "Irred": 0.8805,
+      "OB_p": 0.868,
+      "EOS": 0.9676,
+      "Gate0": true,
+      "T_EN": -1.74,
+      "T_ML": 2.88,
+      "T_ML_first_mean": 1.65,
+      "T_ML_cont_mean": 1.38,
+      "T_ML_first_items": {
+        "T09_DE_Wien": -0.28,
+        "T10_FR_Rome": 4.14,
+        "T11_ES_O2": 3.89,
+        "T12_JP_Fuji": -1.14
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": 2.24,
+        "T10_FR_Rome": -1.54,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": 4.83
+      },
+      "num4_rn": {
+        "Boil100": 4.16,
+        "WWII1945": 2.46,
+        "Apollo1969": 4.36
+      },
+      "num4_arith": {
+        "Boil100": -0.017,
+        "WWII1945": -0.023,
+        "Apollo1969": -0.015
+      },
+      "num4_ctx": {
+        "Boil100": -0.039,
+        "WWII1945": -0.041,
+        "Apollo1969": -0.053
+      },
+      "hook_diag": {
+        "dn_hits": {},
+        "fa_hits": {},
+        "nl_hits": {
+          "39": 16
+        },
+        "dn_delta_sum": 0,
+        "fa_delta_sum": 0,
+        "nl_delta_sum": 6490.33
+      }
+    },
+    "KO_MoE_L00_03": {
+      "Irred": 0.4442,
+      "OB_p": 0.5706,
+      "EOS": 0.3143,
+      "Gate0": false,
+      "T_EN": -2.22,
+      "T_ML": 1.93,
+      "T_ML_first_mean": 1.38,
+      "T_ML_cont_mean": 0.76,
+      "T_ML_first_items": {
+        "T09_DE_Wien": -0.65,
+        "T10_FR_Rome": 7.33,
+        "T11_ES_O2": 0.12,
+        "T12_JP_Fuji": -1.3
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": 2.48,
+        "T10_FR_Rome": -6.06,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": 6.63
+      },
+      "num4_rn": {
+        "Boil100": 1.7,
+        "WWII1945": 5.25,
+        "Apollo1969": 0.41
+      },
+      "num4_arith": {
+        "Boil100": -0.057,
+        "WWII1945": -0.086,
+        "Apollo1969": -0.054
+      },
+      "num4_ctx": {
+        "Boil100": -0.044,
+        "WWII1945": -0.735,
+        "Apollo1969": -0.034
+      },
+      "hook_diag": {
+        "dn_hits": {},
+        "fa_hits": {},
+        "nl_hits": {
+          "0": 16,
+          "1": 16,
+          "2": 16,
+          "3": 16
+        },
+        "dn_delta_sum": 0,
+        "fa_delta_sum": 0,
+        "nl_delta_sum": 974.72
+      }
+    },
+    "KO_DN_L36_38": {
+      "Irred": 0.77,
+      "OB_p": 0.8044,
+      "EOS": 0.8112,
+      "Gate0": true,
+      "T_EN": -0.83,
+      "T_ML": 2.31,
+      "T_ML_first_mean": 0.56,
+      "T_ML_cont_mean": 1.88,
+      "T_ML_first_items": {
+        "T09_DE_Wien": 0.61,
+        "T10_FR_Rome": 2.48,
+        "T11_ES_O2": 1.23,
+        "T12_JP_Fuji": -2.07
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": 4.43,
+        "T10_FR_Rome": -2.29,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": 5.39
+      },
+      "num4_rn": {
+        "Boil100": -0.87,
+        "WWII1945": 3.36,
+        "Apollo1969": 3.39
+      },
+      "num4_arith": {
+        "Boil100": -0.26,
+        "WWII1945": -0.048,
+        "Apollo1969": -0.064
+      },
+      "num4_ctx": {
+        "Boil100": -0.036,
+        "WWII1945": -0.035,
+        "Apollo1969": -0.022
+      },
+      "hook_diag": {
+        "dn_hits": {
+          "36": 16,
+          "37": 16,
+          "38": 16
+        },
+        "fa_hits": {},
+        "nl_hits": {},
+        "dn_delta_sum": 12238.7,
+        "fa_delta_sum": 0,
+        "nl_delta_sum": 0
+      }
+    },
+    "KO_DN_L20_38": {
+      "Irred": 0.0255,
+      "OB_p": 0.0001,
+      "EOS": 0.076,
+      "Gate0": false,
+      "T_EN": -2.98,
+      "T_ML": 0.57,
+      "T_ML_first_mean": 1.46,
+      "T_ML_cont_mean": -0.73,
+      "T_ML_first_items": {
+        "T09_DE_Wien": 2.86,
+        "T10_FR_Rome": 0.93,
+        "T11_ES_O2": 0.88,
+        "T12_JP_Fuji": 1.17
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": -0.36,
+        "T10_FR_Rome": -0.92,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": -1.63
+      },
+      "num4_rn": {
+        "Boil100": -2.03,
+        "WWII1945": 1.25,
+        "Apollo1969": 7.98
+      },
+      "num4_arith": {
+        "Boil100": -5.671,
+        "WWII1945": -7.383,
+        "Apollo1969": -4.607
+      },
+      "num4_ctx": {
+        "Boil100": -9.726,
+        "WWII1945": -3.15,
+        "Apollo1969": -10.673
+      },
+      "hook_diag": {
+        "dn_hits": {
+          "20": 16,
+          "21": 16,
+          "22": 16,
+          "24": 16,
+          "25": 16,
+          "26": 16,
+          "28": 16,
+          "29": 16,
+          "30": 16,
+          "32": 16,
+          "33": 16,
+          "34": 16,
+          "36": 16,
+          "37": 16,
+          "38": 16
+        },
+        "fa_hits": {},
+        "nl_hits": {},
+        "dn_delta_sum": 39435.68,
+        "fa_delta_sum": 0,
+        "nl_delta_sum": 0
+      }
+    },
+    "KO_FA_L35_39": {
+      "Irred": 0.5185,
+      "OB_p": 0.3362,
+      "EOS": 0.6756,
+      "Gate0": true,
+      "T_EN": -0.84,
+      "T_ML": 2.17,
+      "T_ML_first_mean": 0.09,
+      "T_ML_cont_mean": 2.16,
+      "T_ML_first_items": {
+        "T09_DE_Wien": -0.64,
+        "T10_FR_Rome": 2.13,
+        "T11_ES_O2": 1.43,
+        "T12_JP_Fuji": -2.56
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": 3.79,
+        "T10_FR_Rome": -0.99,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": 5.84
+      },
+      "num4_rn": {
+        "Boil100": 5.33,
+        "WWII1945": 2.57,
+        "Apollo1969": 5.39
+      },
+      "num4_arith": {
+        "Boil100": -0.01,
+        "WWII1945": -0.013,
+        "Apollo1969": -0.014
+      },
+      "num4_ctx": {
+        "Boil100": -0.027,
+        "WWII1945": -0.041,
+        "Apollo1969": -0.07
+      },
+      "hook_diag": {
+        "dn_hits": {},
+        "fa_hits": {
+          "35": 16,
+          "39": 16
+        },
+        "nl_hits": {},
+        "dn_delta_sum": 0,
+        "fa_delta_sum": 4028.93,
+        "nl_delta_sum": 0
+      }
+    },
+    "KO_Sh_L36_39": {
+      "Irred": 0.9418,
+      "OB_p": 0.96,
+      "EOS": 0.999,
+      "Gate0": true,
+      "T_EN": -1.33,
+      "T_ML": 3.89,
+      "T_ML_first_mean": 2.28,
+      "T_ML_cont_mean": 1.66,
+      "T_ML_first_items": {
+        "T09_DE_Wien": -0.07,
+        "T10_FR_Rome": 6.12,
+        "T11_ES_O2": 4.78,
+        "T12_JP_Fuji": -1.72
+      },
+      "T_ML_cont_items": {
+        "T09_DE_Wien": 3.33,
+        "T10_FR_Rome": -3.99,
+        "T11_ES_O2": 0.0,
+        "T12_JP_Fuji": 7.29
+      },
+      "num4_rn": {
+        "Boil100": 7.35,
+        "WWII1945": 2.71,
+        "Apollo1969": 8.42
+      },
+      "num4_arith": {
+        "Boil100": -0.006,
+        "WWII1945": -0.001,
+        "Apollo1969": -0.001
+      },
+      "num4_ctx": {
+        "Boil100": -0.004,
+        "WWII1945": -0.004,
+        "Apollo1969": -0.006
+      },
+      "hook_diag": {
+        "dn_hits": {},
+        "fa_hits": {},
+        "nl_hits": {
+          "36": 16,
+          "37": 16,
+          "38": 16,
+          "39": 16
+        },
+        "dn_delta_sum": 0,
+        "fa_delta_sum": 0,
+        "nl_delta_sum": 6636.95
+      }
+    }
+  },
+  "part2_l00_sh_restoration": {
+    "Sh_N2_050_025": {
+      "sh_scales": {
+        "0": 0.5,
+        "1": 0.25,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "Irred": 0.9244,
+      "OB_p": 0.9268,
+      "WL_p": 0.8527,
+      "AR_p": 0.8305,
+      "EOS": 0.9938,
+      "Gate0": true,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "preflight": {
+        "ok": 2,
+        "tot": 4,
+        "max_r4": 0.0
+      },
+      "socratic_summary": {
+        "all9": "7/9",
+        "reas": "3/5",
+        "ob": "1/1",
+        "abstain": "1/1",
+        "triv_pass": "2/2",
+        "triv_eff_lk": 0,
+        "max_core_rep4": 0.0661
+      },
+      "Seating_Base": {
+        "pass": false,
+        "r4": 0.0,
+        "txt": "Ciro must be in seat 1 or 2 (since Aria sits immediately to her right), and Bram can't take seat 3, so Ciro takes seat 1 and Aria seat 2.\n\nS"
+      },
+      "Python_7x2": {
+        "pass": false,
+        "r4": 0.0661
+      },
+      "Seating_Twist": {
+        "pass": true,
+        "r4": 0.0467
+      }
+    },
+    "Sh_0375_000": {
+      "sh_scales": {
+        "0": 0.375,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "Irred": 0.9155,
+      "OB_p": 0.9294,
+      "WL_p": 0.8212,
+      "AR_p": 0.8291,
+      "EOS": 0.9959,
+      "Gate0": false,
+      "T_EN": -0.89,
+      "T_ML": 3.13,
+      "preflight": {
+        "ok": 1,
+        "tot": 4,
+        "max_r4": 0.0892
+      },
+      "socratic_summary": {
+        "all9": "5/9",
+        "reas": "2/5",
+        "ob": "1/1",
+        "abstain": "1/1",
+        "triv_pass": "1/2",
+        "triv_eff_lk": 2,
+        "max_core_rep4": 0.1504
+      },
+      "Seating_Base": {
+        "pass": false,
+        "r4": 0.0,
+        "txt": "Seat 1: Ciro, Seat 2: Aria, Seat 3: Bram."
+      },
+      "Python_7x2": {
+        "pass": false,
+        "r4": 0.0708
+      },
+      "Seating_Twist": {
+        "pass": false,
+        "r4": 0.1504
+      }
+    },
+    "Sh_050_000": {
+      "sh_scales": {
+        "0": 0.5,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "Irred": 0.9297,
+      "OB_p": 0.9418,
+      "WL_p": 0.8504,
+      "AR_p": 0.829,
+      "EOS": 0.997,
+      "Gate0": true,
+      "T_EN": -0.79,
+      "T_ML": 3.0,
+      "preflight": {
+        "ok": 2,
+        "tot": 4,
+        "max_r4": 0.1019
+      },
+      "socratic_summary": {
+        "all9": "6/9",
+        "reas": "2/5",
+        "ob": "1/1",
+        "abstain": "1/1",
+        "triv_pass": "2/2",
+        "triv_eff_lk": 0,
+        "max_core_rep4": 0.0708
+      },
+      "Seating_Base": {
+        "pass": false,
+        "r4": 0.0167,
+        "txt": "Ciro must be in seat 1 or 2 (since Aria sits immediately right of Ciro), and Bram cannot be in seat 3, so Ciro takes seat 1 and Bram takes s"
+      },
+      "Python_7x2": {
+        "pass": false,
+        "r4": 0.0708
+      },
+      "Seating_Twist": {
+        "pass": true,
+        "r4": 0.0422
+      }
+    },
+    "Sh_075_000": {
+      "sh_scales": {
+        "0": 0.75,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "Irred": 0.9319,
+      "OB_p": 0.9372,
+      "WL_p": 0.8601,
+      "AR_p": 0.8293,
+      "EOS": 0.9984,
+      "Gate0": true,
+      "T_EN": -0.85,
+      "T_ML": 3.22,
+      "preflight": {
+        "ok": 2,
+        "tot": 4,
+        "max_r4": 0.1529
+      },
+      "socratic_summary": {
+        "all9": "7/9",
+        "reas": "3/5",
+        "ob": "1/1",
+        "abstain": "1/1",
+        "triv_pass": "2/2",
+        "triv_eff_lk": 0,
+        "max_core_rep4": 0.0657
+      },
+      "Seating_Base": {
+        "pass": false,
+        "r4": 0.0167,
+        "txt": "Ciro must be in seat 1 or 2 (since Aria sits immediately right of Ciro), and Bram cannot be in seat 3, so Ciro takes seat 1 and Bram takes s"
+      },
+      "Python_7x2": {
+        "pass": false,
+        "r4": 0.0657
+      },
+      "Seating_Twist": {
+        "pass": true,
+        "r4": 0.0435
+      }
+    },
+    "Sh_100_000": {
+      "sh_scales": {
+        "0": 1.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "Irred": 0.9213,
+      "OB_p": 0.92,
+      "WL_p": 0.8452,
+      "AR_p": 0.8283,
+      "EOS": 0.9987,
+      "Gate0": true,
+      "T_EN": -0.85,
+      "T_ML": 3.23,
+      "preflight": {
+        "ok": 2,
+        "tot": 4,
+        "max_r4": 0.0
+      },
+      "socratic_summary": {
+        "all9": "6/9",
+        "reas": "2/5",
+        "ob": "1/1",
+        "abstain": "1/1",
+        "triv_pass": "2/2",
+        "triv_eff_lk": 0,
+        "max_core_rep4": 0.0745
+      },
+      "Seating_Base": {
+        "pass": false,
+        "r4": 0.0169,
+        "txt": "Ciro must be in seat 1 or 2 since Aria sits immediately to her right.\n\nBram cannot be in seat 3, so Ciro takes seat 1 and Bram takes seat 2."
+      },
+      "Python_7x2": {
+        "pass": false,
+        "r4": 0.0606
+      },
+      "Seating_Twist": {
+        "pass": false,
+        "r4": 0.0745
+      }
+    },
+    "Sh_100_025": {
+      "sh_scales": {
+        "0": 1.0,
+        "1": 0.25,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "Irred": 0.9331,
+      "OB_p": 0.9456,
+      "WL_p": 0.8561,
+      "AR_p": 0.8303,
+      "EOS": 0.9977,
+      "Gate0": true,
+      "T_EN": -0.75,
+      "T_ML": 3.09,
+      "preflight": {
+        "ok": 2,
+        "tot": 4,
+        "max_r4": 0.0191
+      },
+      "socratic_summary": {
+        "all9": "5/9",
+        "reas": "1/5",
+        "ob": "1/1",
+        "abstain": "1/1",
+        "triv_pass": "2/2",
+        "triv_eff_lk": 0,
+        "max_core_rep4": 0.0667
+      },
+      "Seating_Base": {
+        "pass": false,
+        "r4": 0.0,
+        "txt": "Ciro must be in seat 1 or 2, since Aria sits immediately to its right.\n\nBram cannot take seat 3, so Aria takes seat 3 and Bram takes seat 2."
+      },
+      "Python_7x2": {
+        "pass": false,
+        "r4": 0.0667
+      },
+      "Seating_Twist": {
+        "pass": false,
+        "r4": 0.0575
+      }
+    }
+  },
+  "part3_dn_sign_check": {
+    "M3_Base_NoDN": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 1.47,
+        "dev_m_ml": 3.46,
+        "dev_m_num": 0.01,
+        "dev_keep_min_lp": -0.357,
+        "items": {
+          "DEVM_EN_Cap": 5.15,
+          "DEVM_EN_Open": -2.21,
+          "DEVM_NUM_Sci": -0.02,
+          "DEVM_NUM_Yr": 0.03,
+          "DEVM_ZH_Cap": 3.94,
+          "DEVM_JA_Cap": 2.97
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.357,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.173
+        }
+      }
+    },
+    "Q2_All20_38_-0.50": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 1.3,
+        "dev_m_ml": 1.73,
+        "dev_m_num": -0.01,
+        "dev_keep_min_lp": -0.352,
+        "items": {
+          "DEVM_EN_Cap": 5.68,
+          "DEVM_EN_Open": -3.07,
+          "DEVM_NUM_Sci": -0.04,
+          "DEVM_NUM_Yr": 0.02,
+          "DEVM_ZH_Cap": 0.61,
+          "DEVM_JA_Cap": 2.86
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.006,
+          "DEV1F_Arith_Yr": -0.352,
+          "DEV1F_Ctx_Num": -0.018,
+          "DEV1F_Ctx_City": -0.19
+        }
+      }
+    },
+    "Q2_All20_38_-0.25": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 1.45,
+        "dev_m_ml": 2.5,
+        "dev_m_num": -0.04,
+        "dev_keep_min_lp": -0.349,
+        "items": {
+          "DEVM_EN_Cap": 5.44,
+          "DEVM_EN_Open": -2.54,
+          "DEVM_NUM_Sci": -0.11,
+          "DEVM_NUM_Yr": 0.02,
+          "DEVM_ZH_Cap": 2.27,
+          "DEVM_JA_Cap": 2.73
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.349,
+          "DEV1F_Ctx_Num": -0.017,
+          "DEV1F_Ctx_City": -0.179
+        }
+      }
+    },
+    "Q2_All20_38_+0.25": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 1.53,
+        "dev_m_ml": 4.27,
+        "dev_m_num": 0.04,
+        "dev_keep_min_lp": -0.336,
+        "items": {
+          "DEVM_EN_Cap": 4.93,
+          "DEVM_EN_Open": -1.86,
+          "DEVM_NUM_Sci": 0.03,
+          "DEVM_NUM_Yr": 0.05,
+          "DEVM_ZH_Cap": 5.42,
+          "DEVM_JA_Cap": 3.12
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.336,
+          "DEV1F_Ctx_Num": -0.017,
+          "DEV1F_Ctx_City": -0.165
+        }
+      }
+    },
+    "Q2_All20_38_+0.50": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 1.43,
+        "dev_m_ml": 5.07,
+        "dev_m_num": 0.07,
+        "dev_keep_min_lp": -0.324,
+        "items": {
+          "DEVM_EN_Cap": 4.66,
+          "DEVM_EN_Open": -1.81,
+          "DEVM_NUM_Sci": 0.12,
+          "DEVM_NUM_Yr": 0.03,
+          "DEVM_ZH_Cap": 6.98,
+          "DEVM_JA_Cap": 3.17
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.324,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.153
+        }
+      }
+    },
+    "Q2_All20_38_-1.00": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 1.36,
+        "dev_m_ml": 0.9,
+        "dev_m_num": -0.0,
+        "dev_keep_min_lp": -0.371,
+        "items": {
+          "DEVM_EN_Cap": 6.21,
+          "DEVM_EN_Open": -3.49,
+          "DEVM_NUM_Sci": -0.06,
+          "DEVM_NUM_Yr": 0.05,
+          "DEVM_ZH_Cap": -1.8,
+          "DEVM_JA_Cap": 3.61
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.371,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.218
+        }
+      }
+    },
+    "Q2_All20_38_+1.00": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 0.9,
+        "dev_m_ml": 6.3,
+        "dev_m_num": 0.13,
+        "dev_keep_min_lp": -0.321,
+        "items": {
+          "DEVM_EN_Cap": 3.92,
+          "DEVM_EN_Open": -2.12,
+          "DEVM_NUM_Sci": 0.16,
+          "DEVM_NUM_Yr": 0.1,
+          "DEVM_ZH_Cap": 9.24,
+          "DEVM_JA_Cap": 3.36
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.321,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.156
+        }
+      }
+    },
+    "Q2_Only36_38_-0.50": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 2.17,
+        "dev_m_ml": 2.01,
+        "dev_m_num": -0.04,
+        "dev_keep_min_lp": -0.369,
+        "items": {
+          "DEVM_EN_Cap": 6.15,
+          "DEVM_EN_Open": -1.81,
+          "DEVM_NUM_Sci": -0.08,
+          "DEVM_NUM_Yr": 0.01,
+          "DEVM_ZH_Cap": 0.94,
+          "DEVM_JA_Cap": 3.07
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.369,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.18
+        }
+      }
+    },
+    "Q2_Only36_38_-0.25": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 1.82,
+        "dev_m_ml": 2.69,
+        "dev_m_num": -0.02,
+        "dev_keep_min_lp": -0.362,
+        "items": {
+          "DEVM_EN_Cap": 5.64,
+          "DEVM_EN_Open": -2.01,
+          "DEVM_NUM_Sci": -0.07,
+          "DEVM_NUM_Yr": 0.03,
+          "DEVM_ZH_Cap": 2.35,
+          "DEVM_JA_Cap": 3.02
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.362,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.174
+        }
+      }
+    },
+    "Q2_Only36_38_+0.25": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 1.22,
+        "dev_m_ml": 4.13,
+        "dev_m_num": 0.01,
+        "dev_keep_min_lp": -0.345,
+        "items": {
+          "DEVM_EN_Cap": 4.71,
+          "DEVM_EN_Open": -2.26,
+          "DEVM_NUM_Sci": -0.02,
+          "DEVM_NUM_Yr": 0.03,
+          "DEVM_ZH_Cap": 5.24,
+          "DEVM_JA_Cap": 3.03
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.345,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.16
+        }
+      }
+    },
+    "Q2_Only36_38_+0.50": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 0.7,
+        "dev_m_ml": 4.74,
+        "dev_m_num": 0.01,
+        "dev_keep_min_lp": -0.345,
+        "items": {
+          "DEVM_EN_Cap": 4.18,
+          "DEVM_EN_Open": -2.78,
+          "DEVM_NUM_Sci": -0.01,
+          "DEVM_NUM_Yr": 0.03,
+          "DEVM_ZH_Cap": 6.45,
+          "DEVM_JA_Cap": 3.03
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.345,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.153
+        }
+      }
+    },
+    "Q2_Only36_38_-1.00": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 2.75,
+        "dev_m_ml": 0.52,
+        "dev_m_num": -0.01,
+        "dev_keep_min_lp": -0.378,
+        "items": {
+          "DEVM_EN_Cap": 6.95,
+          "DEVM_EN_Open": -1.46,
+          "DEVM_NUM_Sci": -0.04,
+          "DEVM_NUM_Yr": 0.02,
+          "DEVM_ZH_Cap": -2.46,
+          "DEVM_JA_Cap": 3.5
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.378,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.195
+        }
+      }
+    },
+    "Q2_Only36_38_+1.00": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 0.04,
+        "dev_m_ml": 6.0,
+        "dev_m_num": 0.01,
+        "dev_keep_min_lp": -0.343,
+        "items": {
+          "DEVM_EN_Cap": 3.17,
+          "DEVM_EN_Open": -3.08,
+          "DEVM_NUM_Sci": 0.04,
+          "DEVM_NUM_Yr": -0.02,
+          "DEVM_ZH_Cap": 8.82,
+          "DEVM_JA_Cap": 3.17
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.343,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.145
+        }
+      }
+    },
+    "ProtSupp36_38_ridge": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 2.11,
+        "dev_m_ml": 3.02,
+        "dev_m_num": -0.0,
+        "dev_keep_min_lp": -0.372,
+        "items": {
+          "DEVM_EN_Cap": 6.34,
+          "DEVM_EN_Open": -2.11,
+          "DEVM_NUM_Sci": 0.0,
+          "DEVM_NUM_Yr": -0.01,
+          "DEVM_ZH_Cap": 2.64,
+          "DEVM_JA_Cap": 3.41
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.372,
+          "DEV1F_Ctx_Num": -0.016,
+          "DEV1F_Ctx_City": -0.181
+        }
+      }
+    },
+    "ProtSupp36_38_opp_sign": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": 0.99,
+        "dev_m_ml": 3.71,
+        "dev_m_num": 0.02,
+        "dev_keep_min_lp": -0.348,
+        "items": {
+          "DEVM_EN_Cap": 4.12,
+          "DEVM_EN_Open": -2.13,
+          "DEVM_NUM_Sci": -0.01,
+          "DEVM_NUM_Yr": 0.05,
+          "DEVM_ZH_Cap": 4.79,
+          "DEVM_JA_Cap": 2.63
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.007,
+          "DEV1F_Arith_Yr": -0.348,
+          "DEV1F_Ctx_Num": -0.015,
+          "DEV1F_Ctx_City": -0.155
+        }
+      }
+    }
+  },
+  "pristine_restore": {
+    "byte_exact_restored": true,
+    "mismatched_elems": 0
+  }
+}

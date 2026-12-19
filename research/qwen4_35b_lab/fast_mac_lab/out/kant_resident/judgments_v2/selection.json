@@ -1,0 +1,34 @@
+{
+  "predication": {
+    "kind": 1,
+    "source": "attention",
+    "strength": 0.03,
+    "auroc": 0.76971435546875,
+    "directed": 0.15625,
+    "shift": -0.0087890625,
+    "worst_polarity": 0.125,
+    "polarities": [
+      0.1875,
+      0.125
+    ],
+    "candidate": "60a49dc3d41bbafb67846a874adc05c0547312908ca03e694dc037e5b111428d",
+    "all_vectors": "8795464655b0ee0f5f4a3f7945e9496d29f24bd58dde030a93939992bef31640",
+    "pilot": "99fffcbef1f431cf0eb3ee95ed1a683e1e2f2b3cfc40bb184466b8f872e4c7f2"
+  },
+  "opposition": {
+    "kind": 0,
+    "source": "residual",
+    "strength": 0.01,
+    "auroc": 0.90179443359375,
+    "directed": 0.46875,
+    "shift": 0.3759765625,
+    "worst_polarity": 0.3125,
+    "polarities": [
+      0.3125,
+      0.625
+    ],
+    "candidate": "03412400b5c82050e0184f882f493f540c3a39b2f138778e05a702e9b6e4f74e",
+    "all_vectors": "4da736ebe5955903d7bd12d39c7d22f86dc8047e5fbeabfade327dd71d9963ba",
+    "pilot": "9c009f6d88c958c469706a5b924c0910ef25e18a02ca61f7ab9e41604bbd106d"
+  }
+}

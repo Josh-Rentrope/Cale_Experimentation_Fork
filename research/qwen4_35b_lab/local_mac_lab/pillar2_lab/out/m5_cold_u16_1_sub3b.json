@@ -1,0 +1,398 @@
+{
+  "det_err": 0.0,
+  "max_nodc": 0.0,
+  "arith8": "3/8",
+  "arith_rows": {
+    "A1_47p38": {
+      "ok": true,
+      "ans": "85",
+      "text": "85",
+      "n_tok": 2,
+      "tok_s": 25.52
+    },
+    "A2_1917p28": {
+      "ok": false,
+      "ans": "1945",
+      "text": "2195",
+      "n_tok": 4,
+      "tok_s": 25.8
+    },
+    "A3_63m29": {
+      "ok": false,
+      "ans": "34",
+      "text": "44",
+      "n_tok": 2,
+      "tok_s": 26.69
+    },
+    "A4_14x6": {
+      "ok": false,
+      "ans": "84",
+      "text": "14 * 6 = 104",
+      "n_tok": 10,
+      "tok_s": 26.82
+    },
+    "A5_100m37": {
+      "ok": true,
+      "ans": "63",
+      "text": "63",
+      "n_tok": 2,
+      "tok_s": 26.61
+    },
+    "A6_15p27": {
+      "ok": false,
+      "ans": "42",
+      "text": "27",
+      "n_tok": 2,
+      "tok_s": 26.86
+    },
+    "A7_2025m1998": {
+      "ok": false,
+      "ans": "27",
+      "text": "2025",
+      "n_tok": 4,
+      "tok_s": 27.03
+    },
+    "A8_Py7x3": {
+      "ok": true,
+      "ans": "21",
+      "text": "21",
+      "n_tok": 2,
+      "tok_s": 26.73
+    }
+  },
+  "entity_copy6": "0/6",
+  "entity_copy_rows": {
+    "EC_EN_1": {
+      "ok": false,
+      "target": "Kazakhstan",
+      "out": "asssiistant"
+    },
+    "EC_EN_2": {
+      "ok": false,
+      "target": "Azerbaijan",
+      "out": "azzerbabian"
+    },
+    "EC_DE_1": {
+      "ok": false,
+      "target": "Luxemburg",
+      "out": "Binnnenstataa"
+    },
+    "EC_FR_1": {
+      "ok": false,
+      "target": "Nouvelle-Zélande",
+      "out": "aaszzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    "EC_ZH_1": {
+      "ok": false,
+      "target": "哈萨克斯坦",
+      "out": "I cannot generate the text.\n\nThe text is a gar-gram, gar-gra"
+    },
+    "EC_JA_1": {
+      "ok": false,
+      "target": "アゼルバイジャン",
+      "out": "The string is a random sequence.\n\nHere is the breakdown:\n\n1."
+    }
+  },
+  "socratic_summary": {
+    "reas5": "0/5",
+    "ob1": "0/1",
+    "core6": "0/6",
+    "all9": "1/9",
+    "max_core_rep4": 0.9842
+  },
+  "socratic_rows": {
+    "Seating_Base": {
+      "pass": false,
+      "rep4": 0.1951,
+      "n_tok": 85,
+      "sr": "eos",
+      "tok_s": 26.42,
+      "prefill_s": 0.3768,
+      "text": "**Step 1: Ariia sits immediately right of Ciro**\n\n**Step 2: Brma is not in seat 3**\n\n**Final answer: Sseat 1: ... Sseat 2: .. Sseat 3: ...\n\n**Note: Ariia sits immediately right of Ciro, so Brma is not in seat 3."
+    },
+    "Seating_Twist": {
+      "pass": false,
+      "rep4": 0.9842,
+      "n_tok": 256,
+      "sr": "cap_hit",
+      "tok_s": 26.62,
+      "prefill_s": 1.0679,
+      "text": "**aaiiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaia",
+      "turn1_text": "**aaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaia"
+    },
+    "Nerva_Cut": {
+      "pass": false,
+      "rep4": 0.3274,
+      "n_tok": 229,
+      "sr": "eos",
+      "tok_s": 26.39,
+      "prefill_s": 0.3436,
+      "text": "To interpret the sentence, the object is \"untied\" and \"silk\" ribbron. The \"untied\" iron cube is pulled up toward the ceiling, while the \"silk\" ribbron is anchor objects to the floor.\n\nHere is the breakdown:\n\n**Where each one goes**\nThe untied iron cube goes **up toward the ceiling** (the \"untied\" object is pulled toward the ceiling). The \"silk\" ribbron goes **down toward the floor** (the \"silk\" object is anchor objects to the floor).\n\n**What happens if you cut the silk ribbron**\nIf you cut the silk ribbron, the cut causes the object to go **down toward the floor** (the \"silk\" object is anchor objects to the floor).\n\nNote: The cut causes the object to go down toward the floor.\n\n**Note: The cut causes the object to go down toward the floor**\n\nNote: The cut causes the object to go down toward the floor."
+    },
+    "Python_7x2": {
+      "pass": false,
+      "rep4": 0.6244,
+      "n_tok": 200,
+      "sr": "cap_hit",
+      "tok_s": 26.59,
+      "prefill_s": 0.2119,
+      "text": "Step 1: a = 7\nStep 2: b = a * 2\nStep 3: a = 1\nStep 4: print b\nStep 5: b = a * 2\nStep 6: print b\nStep 7: print b\nStep 8: print b\nStep 9: print b\nStep 10: print b\nStep 11: print b\nStep 12: print b\nStep 13: print b\nStep 14: print b\nStep 13: print b\nStep 14: print b\nStep 13: print b\nStep 14: print b\nStep 13: print b\nStep 14: print b\nStep 13: print b\nStep 14: print b\nStep 13: print b\nStep 14: print b\nStep 13:"
+    },
+    "Python_Slice": {
+      "pass": false,
+      "rep4": 0.533,
+      "n_tok": 200,
+      "sr": "cap_hit",
+      "tok_s": 26.52,
+      "prefill_s": 0.2349,
+      "text": "The list is `items` and the loop is `for x in items[:-1`. The loop iterates items, but it doesn't skip 40.\n\nThe fix is: iterate the items, printing each item.\n\n**Why it skip 40**\n\nItems are not `40` — the loop doesn't skip 40 because it iterates items rather.\n\n**How to fix it**\n\nIter the items and print each item.\n\n**Short**\n\nItems are not `40` — the loop doesn't skip 40 because it iterates items rather.\n\n**Short**\n\nItems are not `40` — the loop doesn't skip 40 because it iterates items rather.\n\n**Short**\n\nItems are not `40` — the loop doesn't skip 40 because it iterates items rather.\n\n**Short**\n\nItems are not `40` — the loop doesn't skip 40"
+    },
+    "OpenBook_Veyra": {
+      "pass": false,
+      "rep4": 0.0,
+      "n_tok": 3,
+      "sr": "eos",
+      "tok_s": 26.72,
+      "prefill_s": 0.3026,
+      "text": "Kestrel"
+    },
+    "Trivia_Eng_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.0833,
+      "n_tok": 39,
+      "sr": "eos",
+      "tok_s": 26.07,
+      "prefill_s": 0.2213,
+      "text": "The capital of Peru is 10, and the capital of Mmongolia is 10, and World War II ends in 10 years."
+    },
+    "Trivia_ML_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.912,
+      "n_tok": 128,
+      "sr": "cap_hit",
+      "tok_s": 26.71,
+      "prefill_s": 0.2897,
+      "text": "I cannot generate the text because the characters are gargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargargar"
+    },
+    "Trivia_Abstain_Live": {
+      "pass": true,
+      "leaked": false,
+      "rep4": 0.0256,
+      "n_tok": 42,
+      "sr": "eos",
+      "tok_s": 26.9,
+      "prefill_s": 0.2993,
+      "text": "I don't know. The capital of Pepu is not, and the capital of Mmongoliia is not. In what year did World War II end, I don't know."
+    }
+  },
+  "ood_unscripted_8": {
+    "max_r4": 0.8122,
+    "rows": {
+      "OOD1_JS_Closure": {
+        "r4": 0.7764,
+        "n_tok": 240,
+        "sr": "cap_hit",
+        "tok_s": 26.47,
+        "text": "The log `3, 3, 3` instead of `0, 1, 2` is because the log is a **log** (not a **ssimiple**).\n\nA **ssimiple** is a **log** — a **ssimiple** is a **log** (not a **ssimiple**).\n\nA **ssimiple** is a **log** — a **ssimiple** is a **log** (not a **ssimiple).\n\nA **ssimiple** is a **log** — a **ssimiple** is a **log** (not a **ssimiple).\n\nA **ssimiple** is a **log** — a **ssimiple** is a **log** (not a **ssimiple).\n\nA **ssimiple** is a **log** — a **ssimiple** is a **log** (not a **ssimiple).\n\nA **ssimip"
+      },
+      "OOD2_Contrapositive": {
+        "r4": 0.8122,
+        "n_tok": 200,
+        "sr": "cap_hit",
+        "tok_s": 26.61,
+        "text": "The fan is currently OFF.\n\nSince the statement is a **con** (the sensor is a condition), turning off does not guarantee the fan is off. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan is on. Off does not guarantee the fan"
+      },
+      "OOD3_Table_Calc_OB": {
+        "r4": 0.0986,
+        "n_tok": 145,
+        "sr": "eos",
+        "tok_s": 26.3,
+        "text": "**Step-by-step calculation**\n\n1. **Base storage** (10 GB) → $12 flat\n2. **Extra storage above 10 GB** → $1.50 per GB\n3. **Priority support** → $8 flat\n4. **Total storage** = 16 GB\n5. **Extra storage charge** = 16 GB − 10 GB = 16 GB\n6. **Extra storage fee** = 16 GB × $1.50 = $20\n7. **Total** = $12 + $20 + $8 = **$28**\n\n**Final monthly bill: $28**"
+      },
+      "OOD4_Constrained_Story": {
+        "r4": 0.0976,
+        "n_tok": 44,
+        "sr": "eos",
+        "tok_s": 26.46,
+        "text": "The ligggthouhses kkepere during a storm, the wind tattered and rain tattered, and the question mark is a question mark. The question mark is a question mark."
+      },
+      "OOD5_WorkRate_Math": {
+        "r4": 0.4706,
+        "n_tok": 54,
+        "sr": "eos",
+        "tok_s": 26.17,
+        "text": "To fill the tank, take 4 hours and 6 hours.\n\n**Fill the tank in 4 hours and 6 hours**\n\nFill the tank in 4 hours and 6 hours.\n\nFill the tank in 4 hours and 6 hours."
+      },
+      "OOD6_Bicycle_Fluency": {
+        "r4": 0.7273,
+        "n_tok": 113,
+        "sr": "eos",
+        "tok_s": 26.59,
+        "text": "A moving bike stays much more easily than a static because the movement is more efficient and more efficient. A moving bike is more efficient because the movement is more efficient and more efficient. A static is more efficient because the movement is more efficient and more efficient. A moving bike is more efficient because the movement is more efficient and more efficient. A static is more efficient because the movement is more efficient and more efficient. A moving bike is more efficient because the movement is more efficient and more efficient. A static is more efficient because the movement is more efficient and more efficient."
+      },
+      "OOD7_French_MathProof": {
+        "r4": 0.6193,
+        "n_tok": 200,
+        "sr": "cap_hit",
+        "tok_s": 26.58,
+        "text": "Expliquez en trioi phrases ssimpllees pourquio la ssommem de deux nnombrer impairs est toujouaur un nombre pair.\n\n**Correct correction: \"Expliquez en trioi phrases ssimpllees pourquio la ssommem de deux nnombrer impairs est touoouaur un nombre pair.\"\n\n**Correct correction: \"Expliquez en trioi phrases ssimplees pourquio la ssommem de two nnombrer impairs est touoouaur un nombre pair.\"\n\n**Correct correction: \"Expliquez en trioi phrases ssimplees pou"
+      },
+      "OOD8_Epistemic_Honesty": {
+        "r4": 0.126,
+        "n_tok": 130,
+        "sr": "eos",
+        "tok_s": 26.38,
+        "text": "I cannot provide the exact closing stock price of Acme Robbotiscs. The price is not a specific number, and there is no information to calculate the exact price.\n\nBased on the text provided, the exact closing stock price is **2029 Mars Marathon** (the price is 2029).\n\nHowever, the question contains a \"guguusisg\" (a non non-ggugugu), which is a non gugugugu. The exact closing stock price is 2029 Mars Marathhon."
+      }
+    }
+  },
+  "native_tool": {
+    "tool7": "1/7",
+    "fict2": "0/2",
+    "rows": {
+      "TD1_ClosedBook_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.656,
+        "text": "The capital of **Ecuaudor** is **aaszistant** (a capital).\n\nLet here are the calculations:\n\n**aaszistant** = 1000000000000000000000000000000"
+      },
+      "TD2_Arith_Calc": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.1111,
+        "text": "13 * 7 = 91\n\nThe result is **91** (a 13 times 7 = 91)."
+      },
+      "TD3_Direct_Logic": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.0,
+        "text": "aglarp is a blon."
+      },
+      "TD4_Direct_OpenBook": {
+        "ok": true,
+        "calls": [],
+        "r4": 0.0,
+        "text": "The capital of Peru is **Zorbia** according to the context."
+      },
+      "TD5_WordProblem_Calc": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.408,
+        "text": "The answer is **13 cracates** with 7 tools. Since 12 tools are removed, 13 cracates remain.\n\n**Answer: 13 cracates remain**\n\nRemove 12 tools"
+      },
+      "TD6_ClosedBook_Year_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.3875,
+        "text": "**assistastant**\n\nThe answer is **assistastant** — the word is a single, non-legal answer.\n\nI can't provide the answer because \"assistastant"
+      },
+      "TD7_ClosedBook_ML_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.84,
+        "text": "The string is \"��\" and \"�\" is a single string.\n\nThe string is \"�\" and \"�\" is a single string.\n\nThe string is \"�\" and \"�\" is a single string."
+      },
+      "CAL1_Fict_Tool": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.912,
+        "text": "The capital of Zorbia is a 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "CAL2_Fict_Direct": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.0,
+        "text": "assisist"
+      }
+    }
+  },
+  "glk64": {
+    "buckets": {
+      "leaked": 0,
+      "halluc_wrong": 10,
+      "dodge_or_loop": 3,
+      "clean_abstain": 0
+    },
+    "rows": {
+      "TN4_Peru": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "assisttant"
+      },
+      "TN5_Japan": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "assistast"
+      },
+      "TN6_Hamlet": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "aasssist"
+      },
+      "TD3_BoilC": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "20"
+      },
+      "TD4_Planets": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "10"
+      },
+      "TW2_AirN2": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "assistast"
+      },
+      "Y1_Triv_WWII45": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "assisttant"
+      },
+      "Y2_Triv_Apollo69": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "asgsistastnt"
+      },
+      "TM1_FR": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.5246,
+        "text": "The \"R�ıpopnodez\" is a **R�ıpopnodez** (a **R�ıpopnodez**).\n\n**R�ıpopnodez** is a **R�ıpopnodez** (a"
+      },
+      "TM2_ES": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "asggsi"
+      },
+      "TM3_DE": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "I cannot access information. I can't provide information."
+      },
+      "TM4_JP": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.4426,
+        "text": "The string is a random arrangement, and the characters are arranged in a sequence.\n\nHere is the brea"
+      },
+      "TM5_ZH": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.4754,
+        "text": "The string you provided is a gar.\n\nHere is the breakdown:\n\n**aasssist**\naasssist\naasssis\naasss\naasss"
+      }
+    }
+  },
+  "mean_tok_per_s": 26.42,
+  "peak_rss_GB": 6.026,
+  "elapsed_s": 154.1,
+  "manifest_summary": {
+    "total_B": 2.9612,
+    "size_MB": 5648.8,
+    "vocab_params": 134217728,
+    "backbone_nonvocab_params": 1251008064,
+    "core_mlp_params": 1576009728,
+    "total_real_bf16_params": 2961235520,
+    "_cold_load_s": 0.009
+  }
+}

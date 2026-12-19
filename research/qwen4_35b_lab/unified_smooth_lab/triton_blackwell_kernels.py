@@ -25,7 +25,7 @@ from __future__ import annotations
 
 import math
 import time
-from typing import Optional, Tuple
+from typing import Dict, Optional, Tuple
 
 import torch
 import torch.nn.functional as F
@@ -93,6 +93,165 @@ if HAS_TRITON:
             tl.store(y_ptrs, acc.to(tl.bfloat16), mask=mask_m[:, None] & mask_n[None, :])
         else:
             tl.store(y_ptrs, acc, mask=mask_m[:, None] & mask_n[None, :])
+
+    @triton.jit
+    def _linear_m1_splitk_kernel(
+        X_ptr, W_ptr, Part_ptr,
+        N, O, K,
+        stride_xm, stride_xk,
+        stride_wo, stride_wk,
+        stride_ps, stride_pm, stride_po,
+        IS_FP32_IN: tl.constexpr,
+        BM: tl.constexpr,
+        BN: tl.constexpr,
+        BK: tl.constexpr,
+        K_SPLIT: tl.constexpr,
+    ):
+        """Fixed-order deterministic Split-K GEMM (zero atomicAdd -> 0.00e+00 B=N==B=1 & T>1==T=1!)."""
+        pid_m = tl.program_id(0)
+        pid_n = tl.program_id(1)
+        pid_s = tl.program_id(2)
+        offs_m = pid_m * BM + tl.arange(0, BM)
+        offs_n = pid_n * BN + tl.arange(0, BN)
+        mask_m = offs_m < N
+        mask_n = offs_n < O
+
+        k_start = pid_s * K_SPLIT
+        acc = tl.zeros((BM, BN), dtype=tl.float32)
+        for step in range(0, K_SPLIT, BK):
+            offs_k = k_start + step + tl.arange(0, BK)
+            mask_k = offs_k < K
+            a_ptrs = X_ptr + offs_m[:, None] * stride_xm + offs_k[None, :] * stride_xk
+            b_ptrs = W_ptr + offs_n[None, :] * stride_wo + offs_k[:, None] * stride_wk
+            a = tl.load(a_ptrs, mask=mask_m[:, None] & mask_k[None, :], other=0.0)
+            b = tl.load(b_ptrs, mask=mask_k[:, None] & mask_n[None, :], other=0.0)
+            if IS_FP32_IN:
+                acc = tl.dot(a, b, acc=acc, input_precision="ieee")
+            else:
+                acc = tl.dot(a, b, acc=acc, out_dtype=tl.float32)
+
+        p_ptrs = Part_ptr + pid_s * stride_ps + offs_m[:, None] * stride_pm + offs_n[None, :] * stride_po
+        tl.store(p_ptrs, acc, mask=mask_m[:, None] & mask_n[None, :])
+
+    @triton.jit
+    def _splitk_reduce_kernel(
+        Part_ptr, B_ptr, Y_ptr,
+        N, O,
+        stride_ps, stride_pm, stride_po,
+        stride_ym, stride_yo,
+        SPLIT_K: tl.constexpr,
+        HAS_BIAS: tl.constexpr,
+        OUT_BF16: tl.constexpr,
+        BM: tl.constexpr,
+        BN: tl.constexpr,
+    ):
+        """Strict fixed-order `s = 0..SPLIT_K-1` reduction + optional bias."""
+        pid_m = tl.program_id(0)
+        pid_n = tl.program_id(1)
+        offs_m = pid_m * BM + tl.arange(0, BM)
+        offs_n = pid_n * BN + tl.arange(0, BN)
+        mask_m = offs_m < N
+        mask_n = offs_n < O
+        mn_mask = mask_m[:, None] & mask_n[None, :]
+
+        acc = tl.zeros((BM, BN), dtype=tl.float32)
+        for s in range(0, SPLIT_K):
+            p_ptrs = Part_ptr + s * stride_ps + offs_m[:, None] * stride_pm + offs_n[None, :] * stride_po
+            acc = acc + tl.load(p_ptrs, mask=mn_mask, other=0.0)
+
+        if HAS_BIAS:
+            bias = tl.load(B_ptr + offs_n, mask=mask_n, other=0.0).to(tl.float32)
+            acc = acc + bias[None, :]
+
+        y_ptrs = Y_ptr + offs_m[:, None] * stride_ym + offs_n[None, :] * stride_yo
+        if OUT_BF16:
+            tl.store(y_ptrs, acc.to(tl.bfloat16), mask=mn_mask)
+        else:
+            tl.store(y_ptrs, acc, mask=mn_mask)
+
+    @triton.jit
+    def _moe_sum_k_bf16_kernel(
+        Yslots_ptr, Out_ptr,
+        N, D,
+        stride_yn, stride_yk, stride_yd,
+        stride_on, stride_od,
+        K: tl.constexpr,
+        BD: tl.constexpr,
+    ):
+        """Fixed-order `k = 0..K-1` FP32 sum -> BF16 store (`0.00e+00` B=N==B=1 across all N!)."""
+        pid_n = tl.program_id(0)
+        pid_d = tl.program_id(1)
+        offs_d = pid_d * BD + tl.arange(0, BD)
+        mask_d = offs_d < D
+        acc = tl.zeros((BD,), dtype=tl.float32)
+        base = Yslots_ptr + pid_n * stride_yn + offs_d * stride_yd
+        for k in range(0, K):
+            acc = acc + tl.load(base + k * stride_yk, mask=mask_d, other=0.0)
+        tl.store(Out_ptr + pid_n * stride_on + offs_d * stride_od, acc.to(tl.bfloat16), mask=mask_d)
+
+    # -----------------------------------------------------------------------
+    # 1b. Deterministic 1-Program-Per-Row Triton RMSNorm & GatedRMSNorm
+    # -----------------------------------------------------------------------
+    @triton.jit
+    def _rmsnorm_exact_kernel(
+        X_ptr, W_ptr, Y_ptr,
+        C, stride_xm, stride_ym, stride_wr,
+        W_ROWS: tl.constexpr,
+        EPS: tl.constexpr,
+        ONE_PLUS: tl.constexpr,
+        BLOCK_C: tl.constexpr,
+        OUT_BF16: tl.constexpr,
+    ):
+        pid_m = tl.program_id(0)
+        offs_c = tl.arange(0, BLOCK_C)
+        mask_c = offs_c < C
+        x_f = tl.load(X_ptr + pid_m * stride_xm + offs_c, mask=mask_c, other=0.0).to(tl.float32)
+        var = tl.sum(x_f * x_f, axis=0) / C
+        inv = tl.rsqrt(var + EPS)
+        if W_ROWS > 1:
+            wr = pid_m % W_ROWS
+            w_f = tl.load(W_ptr + wr * stride_wr + offs_c, mask=mask_c, other=0.0).to(tl.float32)
+        else:
+            w_f = tl.load(W_ptr + offs_c, mask=mask_c, other=0.0).to(tl.float32)
+        if ONE_PLUS:
+            w_f = w_f + 1.0
+        y = x_f * inv * w_f
+        y_ptrs = Y_ptr + pid_m * stride_ym + offs_c
+        if OUT_BF16:
+            tl.store(y_ptrs, y.to(tl.bfloat16), mask=mask_c)
+        else:
+            tl.store(y_ptrs, y, mask=mask_c)
+
+    @triton.jit
+    def _gated_rmsnorm_exact_kernel(
+        X_ptr, Z_ptr, W_ptr, Y_ptr,
+        C, stride_xm, stride_zm, stride_ym,
+        EPS: tl.constexpr,
+        ONE_PLUS: tl.constexpr,
+        DO_SILU: tl.constexpr,
+        BLOCK_C: tl.constexpr,
+        OUT_BF16: tl.constexpr,
+    ):
+        pid_m = tl.program_id(0)
+        offs_c = tl.arange(0, BLOCK_C)
+        mask_c = offs_c < C
+        x_f = tl.load(X_ptr + pid_m * stride_xm + offs_c, mask=mask_c, other=0.0).to(tl.float32)
+        z_f = tl.load(Z_ptr + pid_m * stride_zm + offs_c, mask=mask_c, other=0.0).to(tl.float32)
+        var = tl.sum(x_f * x_f, axis=0) / C
+        inv = tl.rsqrt(var + EPS)
+        w_f = tl.load(W_ptr + offs_c, mask=mask_c, other=0.0).to(tl.float32)
+        if ONE_PLUS:
+            w_f = w_f + 1.0
+        if DO_SILU:
+            g_z = z_f * tl.sigmoid(z_f)
+        else:
+            g_z = tl.sigmoid(z_f)
+        y = x_f * inv * w_f * g_z
+        y_ptrs = Y_ptr + pid_m * stride_ym + offs_c
+        if OUT_BF16:
+            tl.store(y_ptrs, y.to(tl.bfloat16), mask=mask_c)
+        else:
+            tl.store(y_ptrs, y, mask=mask_c)
 
 
     # -----------------------------------------------------------------------
@@ -321,6 +480,97 @@ if HAS_TRITON:
         else:
             tl.store(o_ptrs, acc, mask=mask_c)
 
+    # -----------------------------------------------------------------------
+    # 5. CUDA-Graph-Safe Right-Padded Static KV Scatter & Deterministic `T=1` GQA
+    # -----------------------------------------------------------------------
+    @triton.jit
+    def _kv_scatter_t1_kernel(
+        Kn_ptr, Vn_ptr, Kb_ptr, Vb_ptr, Pos_ptr,
+        H_kv,
+        stride_knb, stride_knh, stride_knd,
+        stride_vnb, stride_vnh, stride_vnd,
+        stride_kbb, stride_kbh, stride_kbt, stride_kbd,
+        stride_vbb, stride_vbh, stride_vbt, stride_vbd,
+        DH: tl.constexpr,
+    ):
+        """Writes `k_new[b], v_new[b]` into per-row right-padded slot `Pos[b]` (0 host syncs!)."""
+        pid_bh = tl.program_id(0)
+        b = pid_bh // H_kv
+        h = pid_bh % H_kv
+        pos = tl.load(Pos_ptr + b)
+        offs_d = tl.arange(0, DH)
+        k_val = tl.load(Kn_ptr + b * stride_knb + h * stride_knh + offs_d * stride_knd)
+        v_val = tl.load(Vn_ptr + b * stride_vnb + h * stride_vnh + offs_d * stride_vnd)
+        tl.store(Kb_ptr + b * stride_kbb + h * stride_kbh + pos * stride_kbt + offs_d * stride_kbd, k_val)
+        tl.store(Vb_ptr + b * stride_vbb + h * stride_vbh + pos * stride_vbt + offs_d * stride_vbd, v_val)
+
+    @triton.jit
+    def _fullattn_decode_t1_kernel(
+        Q_ptr, Kb_ptr, Vb_ptr, Pos_ptr, Out_ptr,
+        H_q, GQA_RATIO: tl.constexpr, SCALING: tl.constexpr,
+        stride_qb, stride_qh, stride_qd,
+        stride_kbb, stride_kbh, stride_kbt, stride_kbd,
+        stride_vbb, stride_vbh, stride_vbt, stride_vbd,
+        stride_ob, stride_oh, stride_od,
+        DH: tl.constexpr,
+        BKV: tl.constexpr,
+        OUT_BF16: tl.constexpr,
+    ):
+        """
+        100% deterministic, zero-sync, CUDA-Graph-captureable `T=1` GQA FlashDecoding kernel:
+          - Right-padded per-row length `kv_len = Pos[b] + 1` -> identical `BKV` tile alignment
+            for every row regardless of other rows in the batch (`0.00e+00` mixed-length `B=N==B=1`!).
+          - `SCALING: tl.constexpr` keeps all math strictly FP32 (zero FP64 promotion!).
+        """
+        pid_bh = tl.program_id(0)
+        b = pid_bh // H_q
+        hq = pid_bh % H_q
+        hkv = hq // GQA_RATIO
+
+        kv_len = tl.load(Pos_ptr + b).to(tl.int32) + 1
+        offs_d = tl.arange(0, DH)
+        q_f = tl.load(Q_ptr + b * stride_qb + hq * stride_qh + offs_d * stride_qd).to(tl.float32) * SCALING
+
+        m_i = tl.full((), -1e38, dtype=tl.float32)
+        l_i = tl.zeros((), dtype=tl.float32)
+        acc = tl.zeros((DH,), dtype=tl.float32)
+
+        kb_base = Kb_ptr + b * stride_kbb + hkv * stride_kbh
+        vb_base = Vb_ptr + b * stride_vbb + hkv * stride_vbh
+
+        kv0 = 0
+        while kv0 < kv_len:
+            offs_t = kv0 + tl.arange(0, BKV)
+            valid = offs_t < kv_len
+
+            k_tile = tl.load(
+                kb_base + offs_t[:, None] * stride_kbt + offs_d[None, :] * stride_kbd,
+                mask=valid[:, None], other=0.0,
+            ).to(tl.float32)
+            scores = tl.sum(k_tile * q_f[None, :], axis=1)
+            scores = tl.where(valid, scores, -1e38)
+
+            m_blk = tl.max(scores, axis=0)
+            m_new = tl.maximum(m_i, m_blk)
+            alpha = tl.exp(m_i - m_new)
+            p = tl.where(valid, tl.exp(scores - m_new), 0.0)
+
+            v_tile = tl.load(
+                vb_base + offs_t[:, None] * stride_vbt + offs_d[None, :] * stride_vbd,
+                mask=valid[:, None], other=0.0,
+            ).to(tl.float32)
+            acc = acc * alpha + tl.sum(p[:, None] * v_tile, axis=0)
+            l_i = l_i * alpha + tl.sum(p, axis=0)
+            m_i = m_new
+            kv0 += BKV
+
+        out = acc / tl.maximum(l_i, 1e-38)
+        o_ptrs = Out_ptr + b * stride_ob + hq * stride_oh + offs_d * stride_od
+        if OUT_BF16:
+            tl.store(o_ptrs, out.to(tl.bfloat16))
+        else:
+            tl.store(o_ptrs, out)
+
 
 # ---------------------------------------------------------------------------
 # Python Wrappers (Safe Dispatch + Pure-GPU Expert Tile Builder)
@@ -347,46 +597,182 @@ def triton_linear_m1_exact(
     y = torch.empty((N, O), device=x.device, dtype=x2.dtype)
     has_bias = bias is not None
     b_c = bias.contiguous() if has_bias else x2  # dummy valid ptr when HAS_BIAS=False
-    BM, BN, BK = 16, 64, 64
-    grid = (triton.cdiv(N, BM), triton.cdiv(O, BN))
-    _linear_m1_exact_kernel[grid](
-        x2, w_c, b_c, y,
-        N, O, K,
-        x2.stride(0), x2.stride(1),
-        w_c.stride(0), w_c.stride(1),
-        y.stride(0), y.stride(1),
-        HAS_BIAS=has_bias,
-        OUT_BF16=out_bf16,
-        IS_FP32_IN=is_fp32,
-        BM=BM, BN=BN, BK=BK,
-        num_warps=4, num_stages=3,
-    )
+    BM, BK = 16, 64
+    BN = 16 if O <= 16 else (32 if O <= 32 else 64)
+    # Fixed-order deterministic Split-K chosen PURELY by `(O, K)` (NEVER `N`!) -> 0.00e+00 B=N==B=1 & T>1==T=1!
+    if K >= 4096 and O <= 512:
+        split_k = 32
+    elif K >= 2048 and O <= 512:
+        split_k = 16
+    elif K >= 2048 and O <= 2048:
+        split_k = 4
+    elif K >= 2048 and O <= 4096:
+        split_k = 2
+    else:
+        split_k = 1
+    if split_k > 1 and (K % (split_k * BK) != 0):
+        split_k = 1
+
+    if split_k == 1:
+        grid = (triton.cdiv(N, BM), triton.cdiv(O, BN))
+        _linear_m1_exact_kernel[grid](
+            x2, w_c, b_c, y,
+            N, O, K,
+            x2.stride(0), x2.stride(1),
+            w_c.stride(0), w_c.stride(1),
+            y.stride(0), y.stride(1),
+            HAS_BIAS=has_bias,
+            OUT_BF16=out_bf16,
+            IS_FP32_IN=is_fp32,
+            BM=BM, BN=BN, BK=BK,
+            num_warps=4, num_stages=3,
+        )
+    else:
+        k_split = K // split_k
+        n_stages = 2 if (k_split // BK) <= 2 else 3
+        # Keep `part` <= 32 MiB (inside H100's 50 MiB L2!) by chunking large prefill N at multiples of BM=16
+        max_n_chunk = max(BM, ((32 * 1024 * 1024) // max(1, split_k * O * 4) // BM) * BM)
+        for n0 in range(0, N, max_n_chunk):
+            n1 = min(N, n0 + max_n_chunk)
+            nc = n1 - n0
+            xc = x2[n0:n1]
+            yc = y[n0:n1]
+            part = torch.empty((split_k, nc, O), device=x.device, dtype=torch.float32)
+            grid_sk = (triton.cdiv(nc, BM), triton.cdiv(O, BN), split_k)
+            _linear_m1_splitk_kernel[grid_sk](
+                xc, w_c, part,
+                nc, O, K,
+                xc.stride(0), xc.stride(1),
+                w_c.stride(0), w_c.stride(1),
+                part.stride(0), part.stride(1), part.stride(2),
+                IS_FP32_IN=is_fp32,
+                BM=BM, BN=BN, BK=BK,
+                K_SPLIT=k_split,
+                num_warps=4, num_stages=n_stages,
+            )
+            grid_red = (triton.cdiv(nc, BM), triton.cdiv(O, BN))
+            _splitk_reduce_kernel[grid_red](
+                part, b_c, yc,
+                nc, O,
+                part.stride(0), part.stride(1), part.stride(2),
+                yc.stride(0), yc.stride(1),
+                SPLIT_K=split_k,
+                HAS_BIAS=has_bias,
+                OUT_BF16=out_bf16,
+                BM=BM, BN=BN,
+                num_warps=4,
+            )
     return y.view(*orig_shape[:-1], O)
 
 
-def _build_gpu_expert_tiles(flat_e: torch.Tensor, num_experts: int, bm: int = 16) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor]:
+def triton_rmsnorm_exact(
+    x: torch.Tensor,
+    weight: torch.Tensor,
+    eps: float = 1e-6,
+    one_plus: bool = True,
+    w_rows: int = 1,
+) -> torch.Tensor:
+    """1-program-per-row deterministic RMSNorm (`0.00e+00` B=N==B=1 across all batch sizes!)."""
+    assert HAS_TRITON and x.is_cuda
+    orig_shape = x.shape
+    wr = int(w_rows)
+    C = int(orig_shape[-1]) // wr
+    x2 = x.reshape(-1, C).contiguous()
+    M = int(x2.shape[0])
+    if M == 0:
+        return torch.empty_like(x)
+    w_c = weight.reshape(wr, C).contiguous()
+    y = torch.empty_like(x2)
+    block_c = triton.next_power_of_2(C)
+    num_warps = 16 if block_c >= 8192 else (8 if block_c >= 4096 else (4 if block_c >= 512 else 2))
+    _rmsnorm_exact_kernel[(M,)](
+        x2, w_c, y,
+        C, x2.stride(0), y.stride(0), w_c.stride(0),
+        W_ROWS=wr,
+        EPS=float(eps),
+        ONE_PLUS=bool(one_plus),
+        BLOCK_C=block_c,
+        OUT_BF16=(x2.dtype == torch.bfloat16),
+        num_warps=num_warps,
+    )
+    return y.view(*orig_shape)
+
+
+def triton_gated_rmsnorm_exact(
+    x: torch.Tensor,
+    z: torch.Tensor,
+    weight: torch.Tensor,
+    eps: float = 1e-6,
+    one_plus: bool = False,
+    activation: str = "silu",
+) -> torch.Tensor:
+    """1-program-per-row deterministic GatedRMSNorm (`0.00e+00` B=N==B=1, 1 launch instead of 6!)."""
+    assert HAS_TRITON and x.is_cuda
+    orig_shape = x.shape
+    C = int(orig_shape[-1])
+    x2 = x.reshape(-1, C).contiguous()
+    z2 = z.reshape(-1, C).contiguous()
+    M = int(x2.shape[0])
+    if M == 0:
+        return torch.empty_like(x)
+    w_c = weight.contiguous()
+    y = torch.empty_like(x2)
+    block_c = triton.next_power_of_2(C)
+    num_warps = 4 if block_c >= 256 else 2
+    _gated_rmsnorm_exact_kernel[(M,)](
+        x2, z2, w_c, y,
+        C, x2.stride(0), z2.stride(0), y.stride(0),
+        EPS=float(eps),
+        ONE_PLUS=bool(one_plus),
+        DO_SILU=(activation in ("silu", "swish")),
+        BLOCK_C=block_c,
+        OUT_BF16=(x2.dtype == torch.bfloat16),
+        num_warps=num_warps,
+    )
+    return y.view(*orig_shape)
+
+
+def _build_gpu_expert_tiles(flat_e: torch.Tensor, num_experts: int, bm: int = 16) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor, int]:
     """
-    Pure-GPU expert tile table builder (ZERO `.tolist()` syncs except ONE scalar `n_tiles` if needed —
-    wait: uses `repeat_interleave` on GPU `counts`, returning `(order, tile_e, tile_s, tile_c)`!).
+    Pure-GPU expert tile table builder (1 single scalar sync `n_tiles` total, ZERO `bincount` sync,
+    explicit `output_size=n_tiles` on all `repeat_interleave` calls so zero hidden CUDA syncs!).
     """
     dev = flat_e.device
     order = torch.argsort(flat_e, stable=True)
-    counts = torch.bincount(flat_e, minlength=num_experts)  # [E] int64
+    counts = torch.zeros((num_experts,), device=dev, dtype=torch.int64)
+    counts.scatter_add_(0, flat_e, torch.ones_like(flat_e, dtype=torch.int64))
     starts = torch.cumsum(counts, dim=0) - counts           # [E] int64
     tiles_per_e = (counts + (bm - 1)) // bm                 # [E] int64
-    e_ids = torch.arange(num_experts, device=dev, dtype=torch.int64)
-    tile_e = torch.repeat_interleave(e_ids, tiles_per_e)    # [T_tot]
-    if tile_e.numel() == 0:
+    n_tiles = int(tiles_per_e.sum().item())
+    if n_tiles == 0:
         z = torch.empty((0,), device=dev, dtype=torch.int64)
-        return order, z, z, z
-    tile_base_s = torch.repeat_interleave(starts, tiles_per_e)
-    tile_end_s = torch.repeat_interleave(starts + counts, tiles_per_e)
-    # Local tile index within each expert (0, 1, 2, ...) via pure-GPU segmented cumsum!
+        return order, z, z, z, 0
+    e_ids = torch.arange(num_experts, device=dev, dtype=torch.int64)
+    tile_e = torch.repeat_interleave(e_ids, tiles_per_e, output_size=n_tiles)
+    tile_base_s = torch.repeat_interleave(starts, tiles_per_e, output_size=n_tiles)
+    tile_end_s = torch.repeat_interleave(starts + counts, tiles_per_e, output_size=n_tiles)
     cum_tiles = torch.cumsum(tiles_per_e, dim=0) - tiles_per_e
-    tile_local_idx = torch.arange(tile_e.numel(), device=dev, dtype=torch.int64) - torch.repeat_interleave(cum_tiles, tiles_per_e)
+    tile_local_idx = torch.arange(n_tiles, device=dev, dtype=torch.int64) - torch.repeat_interleave(cum_tiles, tiles_per_e, output_size=n_tiles)
     tile_s = tile_base_s + tile_local_idx * bm
     tile_c = (tile_end_s - tile_s).clamp(max=bm)
-    return order, tile_e, tile_s, tile_c
+    return order, tile_e, tile_s, tile_c, n_tiles
+
+
+# Per-device reusable constant index tables for zero-sync decode (`N*K <= 512`)
+_ZERO_SYNC_MOE_CACHE: Dict[Tuple[int, int, int], Tuple[torch.Tensor, torch.Tensor, torch.Tensor]] = {}
+
+
+def _get_zero_sync_tile_tables(n: int, k: int, device: torch.device) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
+    key = (device.index if device.index is not None else -1, int(n), int(k))
+    hit = _ZERO_SYNC_MOE_CACHE.get(key)
+    if hit is None:
+        nk = int(n) * int(k)
+        t_s = torch.arange(nk, device=device, dtype=torch.int64)
+        t_c = torch.ones((nk,), device=device, dtype=torch.int64)
+        f_tok = torch.arange(int(n), device=device, dtype=torch.int64).unsqueeze(1).expand(int(n), int(k)).reshape(-1).contiguous()
+        _ZERO_SYNC_MOE_CACHE[key] = (t_s, t_c, f_tok)
+        return t_s, t_c, f_tok
+    return hit
 
 
 def triton_moe_exact_m1(
@@ -404,31 +790,42 @@ def triton_moe_exact_m1(
     E = int(gate_up_proj.shape[0])
     C = int(down_proj.shape[2])
     K = int(ti.shape[1])
+    NK = N * K
     x_c = x_flat.contiguous()
-    flat_e = ti.reshape(-1)
-    flat_tok = torch.arange(N, device=x_c.device, dtype=torch.int64).unsqueeze(1).expand(N, K).reshape(-1)
+    flat_e = ti.reshape(-1).contiguous()
     flat_w = tw.reshape(-1).contiguous()
 
     BM, BN, BK = 16, 64, 64
-    order, tile_e, tile_s, tile_c = _build_gpu_expert_tiles(flat_e, E, bm=BM)
-    n_tiles = int(tile_e.shape[0])
-    tok_s = flat_tok.index_select(0, order).contiguous()
-    w_s = flat_w.index_select(0, order).contiguous()
-    ord_c = order.contiguous()
+    if NK <= 512:
+        # ZERO-SYNC FAST PATH (B=1..64 decode!): 0 argsort, 0 bincount, 0 repeat_interleave, 0 GPU->CPU syncs,
+        # and 100% static-shape CUDA-Graph captureable! Bit-identical (`0.00e+00`) via fixed-BK=64 FP32 dots.
+        tile_s, tile_c, flat_tok = _get_zero_sync_tile_tables(N, K, x_c.device)
+        tile_e = flat_e
+        tok_s = flat_tok
+        w_s = flat_w
+        ord_c = tile_s
+        n_tiles = NK
+    else:
+        flat_tok = torch.arange(N, device=x_c.device, dtype=torch.int64).unsqueeze(1).expand(N, K).reshape(-1).contiguous()
+        order, tile_e, tile_s, tile_c, n_tiles = _build_gpu_expert_tiles(flat_e, E, bm=BM)
+        tok_s = flat_tok.index_select(0, order).contiguous()
+        w_s = flat_w.index_select(0, order).contiguous()
+        ord_c = order.contiguous()
 
-    mid = torch.empty((N * K, C), device=x_c.device, dtype=torch.bfloat16)
-    _moe_gate_up_silu_kernel[(n_tiles, triton.cdiv(C, BN))](
+    mid = torch.empty((NK, C), device=x_c.device, dtype=torch.bfloat16)
+    BN_GU = 32 if C <= 1024 else BN
+    _moe_gate_up_silu_kernel[(n_tiles, triton.cdiv(C, BN_GU))](
         x_c, gate_up_proj, mid,
         tok_s, tile_e, tile_s, tile_c,
         D, C,
         x_c.stride(0), x_c.stride(1),
         gate_up_proj.stride(0), gate_up_proj.stride(1), gate_up_proj.stride(2),
         mid.stride(0), mid.stride(1),
-        BM=BM, BN=BN, BK=BK,
+        BM=BM, BN=BN_GU, BK=BK,
         num_warps=4, num_stages=3,
     )
 
-    y_slots = torch.empty((N * K, D), device=x_c.device, dtype=torch.float32)
+    y_slots = torch.empty((NK, D), device=x_c.device, dtype=torch.float32)
     _moe_down_weighted_kernel[(n_tiles, triton.cdiv(D, BN))](
         mid, down_proj, y_slots,
         ord_c, w_s, tile_e, tile_s, tile_c,
@@ -439,7 +836,18 @@ def triton_moe_exact_m1(
         BM=BM, BN=BN, BK=BK,
         num_warps=4, num_stages=3,
     )
-    return y_slots.view(N, K, D).sum(dim=1).to(torch.bfloat16)
+    y_out = torch.empty((N, D), device=x_c.device, dtype=torch.bfloat16)
+    y3 = y_slots.view(N, K, D)
+    BD = 256
+    _moe_sum_k_bf16_kernel[(N, triton.cdiv(D, BD))](
+        y3, y_out,
+        N, D,
+        y3.stride(0), y3.stride(1), y3.stride(2),
+        y_out.stride(0), y_out.stride(1),
+        K=K, BD=BD,
+        num_warps=4,
+    )
+    return y_out
 
 
 def triton_deltanet_recur_t1(
@@ -448,8 +856,9 @@ def triton_deltanet_recur_t1(
     v: torch.Tensor,          # [B, 1, H_v, D_v]
     g: torch.Tensor,          # [B, 1, H_v]
     beta: torch.Tensor,       # [B, 1, H_v]
-    initial_state: torch.Tensor,  # [B, H_v, D_k, D_v] fp32 (updated in place on clone!)
+    initial_state: torch.Tensor,  # [B, H_v, D_k, D_v] fp32
     use_qk_l2norm_in_kernel: bool = True,
+    inplace: bool = False,
 ) -> Tuple[torch.Tensor, torch.Tensor]:
     """Single-pass fused `T=1` DeltaNet recurrence (`det == 0.0`, `B=N == B=1 == 0.0`)."""
     assert HAS_TRITON and q.is_cuda and int(q.shape[1]) == 1
@@ -462,7 +871,10 @@ def triton_deltanet_recur_t1(
     v_c = v[:, 0].contiguous()
     g_c = g[:, 0].contiguous()
     b_c = beta[:, 0].contiguous()
-    S_out = initial_state.to(dtype=torch.float32).contiguous().clone()
+    if inplace and initial_state.dtype == torch.float32 and initial_state.is_contiguous():
+        S_out = initial_state
+    else:
+        S_out = initial_state.to(dtype=torch.float32).contiguous().clone()
     out = torch.empty((B, H_v, D_v), device=q.device, dtype=q.dtype)
     BV = 32 if D_v >= 32 else 16
     grid = (B * H_v, triton.cdiv(D_v, BV))
@@ -518,6 +930,58 @@ def triton_causal_conv1d_update_t1(
     return out.unsqueeze(-1)
 
 
+def triton_kv_scatter_t1(
+    k_new: torch.Tensor,   # [B, H_kv, 1, D_h]
+    v_new: torch.Tensor,   # [B, H_kv, 1, D_h]
+    k_buf: torch.Tensor,   # [B, H_kv, MAX_KV, D_h]
+    v_buf: torch.Tensor,   # [B, H_kv, MAX_KV, D_h]
+    pos_1d: torch.Tensor,  # [B] int64 per-row write index!
+) -> None:
+    """Writes `k_new[b], v_new[b]` into right-padded static KV slot `pos_1d[b]` on GPU (CUDA-Graph safe!)."""
+    assert HAS_TRITON and k_new.is_cuda and int(k_new.shape[2]) == 1
+    B, H_kv, _, D_h = int(k_new.shape[0]), int(k_new.shape[1]), int(k_new.shape[2]), int(k_new.shape[3])
+    kn = k_new[:, :, 0, :].contiguous()
+    vn = v_new[:, :, 0, :].contiguous()
+    _kv_scatter_t1_kernel[(B * H_kv,)](
+        kn, vn, k_buf, v_buf, pos_1d,
+        H_kv,
+        kn.stride(0), kn.stride(1), kn.stride(2),
+        vn.stride(0), vn.stride(1), vn.stride(2),
+        k_buf.stride(0), k_buf.stride(1), k_buf.stride(2), k_buf.stride(3),
+        v_buf.stride(0), v_buf.stride(1), v_buf.stride(2), v_buf.stride(3),
+        DH=D_h,
+        num_warps=4,
+    )
+
+
+def triton_fullattn_decode_t1(
+    q: torch.Tensor,       # [B, H_q, 1, D_h]
+    k_buf: torch.Tensor,   # [B, H_kv, MAX_KV, D_h]
+    v_buf: torch.Tensor,   # [B, H_kv, MAX_KV, D_h]
+    pos_1d: torch.Tensor,  # [B] int64 per-row last valid index (kv_len = pos_1d[b] + 1)
+    scaling: float,
+) -> torch.Tensor:
+    """100% deterministic, zero-sync, CUDA-Graph-safe `T=1` GQA attention (`0.00e+00` mixed-length `B=N==B=1`)."""
+    assert HAS_TRITON and q.is_cuda and int(q.shape[2]) == 1
+    B, H_q, _, D_h = int(q.shape[0]), int(q.shape[1]), int(q.shape[2]), int(q.shape[3])
+    H_kv = int(k_buf.shape[1])
+    assert H_q % H_kv == 0 and D_h in (64, 128, 256)
+    q_c = q[:, :, 0, :].contiguous()
+    out = torch.empty((B, H_q, D_h), device=q.device, dtype=q.dtype)
+    BKV = 32 if D_h <= 256 else 16
+    _fullattn_decode_t1_kernel[(B * H_q,)](
+        q_c, k_buf, v_buf, pos_1d, out,
+        H_q, GQA_RATIO=H_q // H_kv, SCALING=float(scaling),
+        stride_qb=q_c.stride(0), stride_qh=q_c.stride(1), stride_qd=q_c.stride(2),
+        stride_kbb=k_buf.stride(0), stride_kbh=k_buf.stride(1), stride_kbt=k_buf.stride(2), stride_kbd=k_buf.stride(3),
+        stride_vbb=v_buf.stride(0), stride_vbh=v_buf.stride(1), stride_vbt=v_buf.stride(2), stride_vbd=v_buf.stride(3),
+        stride_ob=out.stride(0), stride_oh=out.stride(1), stride_od=out.stride(2),
+        DH=D_h, BKV=BKV, OUT_BF16=(q.dtype == torch.bfloat16),
+        num_warps=4,
+    )
+    return out.unsqueeze(2)  # [B, H_q, 1, D_h]
+
+
 # ---------------------------------------------------------------------------
 # Self-Verification (`--smoke` CPU + `--bench` Blackwell CUDA!)
 # ---------------------------------------------------------------------------
@@ -527,7 +991,8 @@ def run_smoke_or_bench() -> None:
         # CPU structural smoke test for pure-GPU tile builder & imports!
         torch.manual_seed(9100)
         flat_e = torch.tensor([3, 1, 3, 0, 3, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], dtype=torch.int64)
-        order, te, ts, tc = _build_gpu_expert_tiles(flat_e, num_experts=4, bm=16)
+        order, te, ts, tc, n_tiles = _build_gpu_expert_tiles(flat_e, num_experts=4, bm=16)
+        assert n_tiles == int(te.numel())
         assert int(tc.sum().item()) == int(flat_e.numel())
         assert (tc <= 16).all() and (tc > 0).all()
         # Verify every tile's slots belong exclusively to `tile_e`!

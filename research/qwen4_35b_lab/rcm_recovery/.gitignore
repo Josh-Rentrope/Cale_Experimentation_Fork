@@ -1,0 +1,4 @@
+out/weights/
+out/frozen_*/
+__pycache__/
+.ruff_cache/

@@ -1,0 +1,160 @@
+{
+  "n": 512,
+  "correct": 819,
+  "accuracy": 0.7998046875,
+  "both": 319,
+  "pair_accuracy": 0.623046875,
+  "residual_evidence": 0.848876953125,
+  "residual_preanswer": 0.8377304077148438,
+  "attention_evidence": 0.8868980407714844,
+  "attention_preanswer": 0.9162635803222656,
+  "family": {
+    "absence": {
+      "n": 64,
+      "correct": 104,
+      "accuracy": 0.8125,
+      "both": 40,
+      "pair_accuracy": 0.625,
+      "residual_evidence": 0.752197265625,
+      "residual_preanswer": 0.74560546875,
+      "attention_evidence": 0.80615234375,
+      "attention_preanswer": 0.804931640625
+    },
+    "distractor": {
+      "n": 64,
+      "correct": 122,
+      "accuracy": 0.953125,
+      "both": 58,
+      "pair_accuracy": 0.90625,
+      "residual_evidence": 0.931396484375,
+      "residual_preanswer": 0.952392578125,
+      "attention_evidence": 0.985107421875,
+      "attention_preanswer": 0.9912109375
+    },
+    "embedded": {
+      "n": 64,
+      "correct": 100,
+      "accuracy": 0.78125,
+      "both": 40,
+      "pair_accuracy": 0.625,
+      "residual_evidence": 0.978271484375,
+      "residual_preanswer": 0.896484375,
+      "attention_evidence": 0.98583984375,
+      "attention_preanswer": 0.96435546875
+    },
+    "negative_predicate": {
+      "n": 64,
+      "correct": 108,
+      "accuracy": 0.84375,
+      "both": 45,
+      "pair_accuracy": 0.703125,
+      "residual_evidence": 0.914794921875,
+      "residual_preanswer": 0.8916015625,
+      "attention_evidence": 0.949462890625,
+      "attention_preanswer": 0.986083984375
+    },
+    "nested": {
+      "n": 64,
+      "correct": 91,
+      "accuracy": 0.7109375,
+      "both": 30,
+      "pair_accuracy": 0.46875,
+      "residual_evidence": 0.569580078125,
+      "residual_preanswer": 0.64013671875,
+      "attention_evidence": 0.592529296875,
+      "attention_preanswer": 0.63671875
+    },
+    "ordinary": {
+      "n": 64,
+      "correct": 115,
+      "accuracy": 0.8984375,
+      "both": 51,
+      "pair_accuracy": 0.796875,
+      "residual_evidence": 0.918212890625,
+      "residual_preanswer": 0.843017578125,
+      "attention_evidence": 0.9521484375,
+      "attention_preanswer": 0.97900390625
+    },
+    "paraphrase": {
+      "n": 64,
+      "correct": 84,
+      "accuracy": 0.65625,
+      "both": 21,
+      "pair_accuracy": 0.328125,
+      "residual_evidence": 0.91064453125,
+      "residual_preanswer": 0.87890625,
+      "attention_evidence": 0.9833984375,
+      "attention_preanswer": 0.989013671875
+    },
+    "scope": {
+      "n": 64,
+      "correct": 95,
+      "accuracy": 0.7421875,
+      "both": 34,
+      "pair_accuracy": 0.53125,
+      "residual_evidence": 0.96630859375,
+      "residual_preanswer": 0.87451171875,
+      "attention_evidence": 0.982177734375,
+      "attention_preanswer": 0.985595703125
+    }
+  },
+  "domain": {
+    "card": {
+      "n": 128,
+      "correct": 195,
+      "accuracy": 0.76171875,
+      "both": 75,
+      "pair_accuracy": 0.5859375,
+      "residual_evidence": 0.87738037109375,
+      "residual_preanswer": 0.91339111328125,
+      "attention_evidence": 0.9111328125,
+      "attention_preanswer": 0.97406005859375
+    },
+    "case": {
+      "n": 128,
+      "correct": 215,
+      "accuracy": 0.83984375,
+      "both": 91,
+      "pair_accuracy": 0.7109375,
+      "residual_evidence": 0.85015869140625,
+      "residual_preanswer": 0.88092041015625,
+      "attention_evidence": 0.8756103515625,
+      "attention_preanswer": 0.8807373046875
+    },
+    "jar": {
+      "n": 128,
+      "correct": 220,
+      "accuracy": 0.859375,
+      "both": 92,
+      "pair_accuracy": 0.71875,
+      "residual_evidence": 0.827392578125,
+      "residual_preanswer": 0.918701171875,
+      "attention_evidence": 0.8778076171875,
+      "attention_preanswer": 0.9571533203125
+    },
+    "panel": {
+      "n": 128,
+      "correct": 189,
+      "accuracy": 0.73828125,
+      "both": 61,
+      "pair_accuracy": 0.4765625,
+      "residual_evidence": 0.846435546875,
+      "residual_preanswer": 0.85394287109375,
+      "attention_evidence": 0.879638671875,
+      "attention_preanswer": 0.90765380859375
+    }
+  },
+  "foil": {
+    "denial": {
+      "n": 512,
+      "correct": 819,
+      "accuracy": 0.7998046875,
+      "both": 319,
+      "pair_accuracy": 0.623046875,
+      "residual_evidence": 0.848876953125,
+      "residual_preanswer": 0.8377304077148438,
+      "attention_evidence": 0.8868980407714844,
+      "attention_preanswer": 0.9162635803222656
+    }
+  }
+}

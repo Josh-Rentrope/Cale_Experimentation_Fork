@@ -1,0 +1,74 @@
+{
+  "affirm_negate": {
+    "testimony": {
+      "familiar": 1.0,
+      "unseen": 0.3125
+    },
+    "predicate_scope": {
+      "familiar": 1.0,
+      "unseen": 1.0
+    },
+    "retraction": {
+      "familiar": 1.0,
+      "unseen": 0.5625
+    },
+    "inference": {
+      "familiar": 1.0,
+      "unseen": 0.875
+    }
+  },
+  "persist_bind": {
+    "alteration": {
+      "familiar": 1.0,
+      "unseen": 0.25
+    },
+    "provenance": {
+      "familiar": 1.0,
+      "unseen": 1.0
+    },
+    "transfer": {
+      "familiar": 1.0,
+      "unseen": 0.875
+    },
+    "lineage": {
+      "familiar": 1.0,
+      "unseen": 0.9375
+    }
+  },
+  "causal_cond": {
+    "sufficiency": {
+      "familiar": 1.0,
+      "unseen": 0.9375
+    },
+    "converse": {
+      "familiar": 1.0,
+      "unseen": 0.9375
+    },
+    "regularity": {
+      "familiar": 1.0,
+      "unseen": 1.0
+    },
+    "intervention": {
+      "familiar": 1.0,
+      "unseen": 1.0
+    }
+  },
+  "consistent_contradict": {
+    "time": {
+      "familiar": 1.0,
+      "unseen": 1.0
+    },
+    "subject": {
+      "familiar": 1.0,
+      "unseen": 1.0
+    },
+    "quantifier": {
+      "familiar": 1.0,
+      "unseen": 1.0
+    },
+    "exclusion": {
+      "familiar": 1.0,
+      "unseen": 0.25
+    }
+  }
+}

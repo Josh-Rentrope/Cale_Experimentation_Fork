@@ -1,0 +1,656 @@
+{
+  "elapsed_s": 1016.0,
+  "step1_hnl_screen": {
+    "H0_Old220_l12": {
+      "Irred": 0.9244,
+      "EOS": 0.9934,
+      "Gate0": true,
+      "T_EN": -0.52,
+      "T_ML": 4.13,
+      "t_ml_f0_cont": {
+        "T09_DE_Wien": [
+          0.24,
+          2.678
+        ],
+        "T10_FR_Rome": [
+          4.572,
+          -0.046
+        ],
+        "T11_ES_O2": [
+          4.86,
+          0
+        ],
+        "T12_JP_Fuji": [
+          -0.663,
+          5.47
+        ]
+      },
+      "num4": {
+        "Boil100": 2.53,
+        "WWII1945": 2.34,
+        "Apollo1969": 4.28
+      },
+      "EC": "10/12",
+      "PY_r4": 0.0625,
+      "SB": "Ciro must be in seat 1 or 2 (since Aria sits immediately to ",
+      "ml_fluency": {
+        "eos_ok": "4/18",
+        "de_cjk_loops": 1,
+        "ja_rep_loops": 1,
+        "fr_good_neg": "3/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich habe keine reliable information about \"Morvien\". This doesn't appear",
+          "fr": "[cap_hit] Je ne connais aucun pays ou région appelé « Morvie ». Je ne suis pas en ",
+          "ja": "[cap_hit] モルビアは「モルビア」という名前について、私は具体的な情報を持っていません。この名前がどこですか？\n\nモルビアの首都は、モルビアの首都はどこです",
+          "es": "[eos] No tengo información sobre \"Morvia\". No es un país o región que conozca,",
+          "zh": "[cap_hit] 抱歉，我找不到关于\"莫尔维亚\"这个信息。\n\n\"莫尔维亚\"似乎不是一个真实存在的地名——我搜索了相关资料，没有发现任何国家、虚构地名或历史地名与此",
+          "en": "[cap_hit] I don't have reliable information about \"Morvia.\" I'm not familiar with "
+        }
+      }
+    },
+    "H1_Bal220_l12": {
+      "Irred": 0.8886,
+      "EOS": 0.9775,
+      "Gate0": true,
+      "T_EN": -0.48,
+      "T_ML": 5.55,
+      "t_ml_f0_cont": {
+        "T09_DE_Wien": [
+          0.071,
+          1.845
+        ],
+        "T10_FR_Rome": [
+          5.848,
+          0.663
+        ],
+        "T11_ES_O2": [
+          5.578,
+          0
+        ],
+        "T12_JP_Fuji": [
+          3.918,
+          5.28
+        ]
+      },
+      "num4": {
+        "Boil100": 3.96,
+        "WWII1945": 1.68,
+        "Apollo1969": 4.41
+      },
+      "EC": "9/12",
+      "PY_r4": 0.0909,
+      "SB": "Seat 1: Ciro, Seat 2: Aria, Seat 3: Bram\n\nCiro must be immed",
+      "ml_fluency": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "2/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Es tut mir sehr viel, aber ich kann leider nicht beantworten. Ich habe k",
+          "fr": "[cap_hit] Je ne suis pas familiarisé avec un pays ou une région called \"Morvie\". I",
+          "ja": "[cap_hit] 「モルビア」という国は、私の知識中没有存在する。もし、それは「モルビア」の国、または「モルビア」の国、または「モルビア」の国、または「モルビア」",
+          "es": "[cap_hit] No tengo información sobre un país o lugar llamado \"Morvia\". No es un no",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"这个地名。我搜索了我的知识库，没有找到关于\"莫尔维亚\"及其首都的可靠信息。\n\n可能的情况：\n\n1. **你可能指的是别",
+          "en": "[cap_hit] I'm not familiar with a country called \"Morvia.\" It doesn't appear to be"
+        }
+      }
+    },
+    "H2_Bal280_l12": {
+      "Irred": 0.9235,
+      "EOS": 0.9664,
+      "Gate0": false,
+      "T_EN": 0.28,
+      "T_ML": 6.84,
+      "t_ml_f0_cont": {
+        "T09_DE_Wien": [
+          3.583,
+          0.421
+        ],
+        "T10_FR_Rome": [
+          6.281,
+          2.732
+        ],
+        "T11_ES_O2": [
+          5.554,
+          0
+        ],
+        "T12_JP_Fuji": [
+          4.308,
+          5.7
+        ]
+      },
+      "num4": {
+        "Boil100": 4.37,
+        "WWII1945": 3.57,
+        "Apollo1969": 4.61
+      },
+      "EC": "10/12",
+      "PY_r4": 0.0592,
+      "SB": "Seat 1: Ciro, Seat 2: Aria, Seat 3: Bram\n\nCiro must sit left",
+      "ml_fluency": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "2/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Es tut mir sehr viel Beden, dass mir keine Informationen zu \"Morvien\" zu",
+          "fr": "[eos] Je ne suis pas familiarisé avec un pays ou une entité appelée « Morvie »",
+          "ja": "[cap_hit] 「モルビア」という国は、私の知識では存在しません。世界に「モルビア」という国や、その首都は、確認できません。\n\nもし、それは誤拼（誤拼） per",
+          "es": "[cap_hit] No tengo información sobre un país llamado \"Morvia\". No es un nombre que",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"这个地名指的是什么。我搜索记忆中没有找到与之相关的可靠信息，它可能不是一个真实存在的国家或地名。\n\n有几种可能：\n\n-",
+          "en": "[cap_hit] I don't have any information about a country called \"Morvia.\" It doesn't"
+        }
+      }
+    },
+    "H3_Bal320_l12": {
+      "Irred": 0.9431,
+      "EOS": 0.9715,
+      "Gate0": false,
+      "T_EN": 0.45,
+      "T_ML": 7.44,
+      "t_ml_f0_cont": {
+        "T09_DE_Wien": [
+          5.091,
+          0.209
+        ],
+        "T10_FR_Rome": [
+          6.534,
+          4.151
+        ],
+        "T11_ES_O2": [
+          6.599,
+          0
+        ],
+        "T12_JP_Fuji": [
+          3.289,
+          4.777
+        ]
+      },
+      "num4": {
+        "Boil100": 5.04,
+        "WWII1945": 3.91,
+        "Apollo1969": 5.22
+      },
+      "EC": "11/12",
+      "PY_r4": 0.0592,
+      "SB": "Seat 1: Ciro, Seat 2: Aria, Seat 3: Bram\n\nCiro must sit left",
+      "ml_fluency": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "0/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[cap_hit] Es tut mir sehr viel Beden, dass ich keine Informationen über \"Morvien\" ",
+          "fr": "[eos] Je ne suis pas familiarisé avec un pays ou une entité nommée « Morvie ».",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。世界に「モルビア」という国は存在しません。\n\nもし「モルビア」は「モルビア」の国を指す、その国は存在しません",
+          "es": "[cap_hit] No tengo información sobre un país llamado \"Morvia\". No es un nombre que",
+          "zh": "[cap_hit] 我不太确定\"莫尔维亚\"这个地名——我找不到与之对应的国家或地区的信息。它可能是：\n\n- 拼写有误（比如你想问的是别的国家）\n- 虚构地名（出现在",
+          "en": "[cap_hit] I don't recognize \"Morvia\" as a country or place. It doesn't appear to b"
+        }
+      }
+    },
+    "H2b_Bal280_l16": {
+      "Irred": 0.9248,
+      "EOS": 0.9806,
+      "Gate0": false,
+      "T_EN": 0.18,
+      "T_ML": 6.79,
+      "t_ml_f0_cont": {
+        "T09_DE_Wien": [
+          3.504,
+          0.365
+        ],
+        "T10_FR_Rome": [
+          6.248,
+          3.141
+        ],
+        "T11_ES_O2": [
+          5.548,
+          0
+        ],
+        "T12_JP_Fuji": [
+          4.038,
+          5.737
+        ]
+      },
+      "num4": {
+        "Boil100": 4.07,
+        "WWII1945": 3.46,
+        "Apollo1969": 4.64
+      },
+      "EC": "9/12",
+      "PY_r4": 0.0592,
+      "SB": "Seat 1: Ciro, Seat 2: Aria, Seat 3: Bram.\n\nCiro must be in s",
+      "ml_fluency": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "2/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Es tut mir sehr viel, dass ich Ihnen leider keine genauen Informationen ",
+          "fr": "[eos] Je ne suis pas familiarisé avec un pays ou une région appelée « Morvie »",
+          "ja": "[cap_hit] 「モルビア」という国は、私の知識では存在しません。世界に「モルビア」という国は、私の記憶では存在しません。\n\nもし、それは「モルビア」の国、ある",
+          "es": "[cap_hit] No tengo información sobre un país llamado \"Morvia\". No es un nombre que",
+          "zh": "[cap_hit] 抱歉，我无法确认\"莫尔维亚\"这个名称。\n\n据我所了解，现实世界中并没有一个叫\"莫尔维亚\"的国家或地区。可能的情况有几种：\n\n- 你可能指的是某个",
+          "en": "[cap_hit] I don't have any information about a country called \"Morvia.\" It doesn't"
+        }
+      }
+    }
+  },
+  "h_winner": "H1_Bal220_l12",
+  "step2_bilinear_dn": {
+    "D00_Identity": {
+      "Irred": 0.8886,
+      "EOS": 0.9775,
+      "Gate0": true,
+      "T_EN": -0.48,
+      "T_ML": 5.55,
+      "t_ml_items": {
+        "T09_DE_Wien": 1.65,
+        "T10_FR_Rome": 6.17,
+        "T11_ES_O2": 5.42,
+        "T12_JP_Fuji": 8.97
+      },
+      "num4_rn": {
+        "Boil100": 3.96,
+        "WWII1945": 1.68,
+        "Apollo1969": 4.41
+      },
+      "num4_arith": {
+        "Boil100": -0.023,
+        "WWII1945": -0.02,
+        "Apollo1969": -0.015
+      },
+      "num4_ctx": {
+        "Boil100": -0.039,
+        "WWII1945": -0.066,
+        "Apollo1969": -0.048
+      },
+      "EC": "9/12",
+      "max_rho_qhwu": 0.0,
+      "max_bf16_u_drift": 0.0
+    },
+    "D01_L32_38_320_g050": {
+      "Irred": 0.8234,
+      "EOS": 0.9802,
+      "Gate0": true,
+      "T_EN": -0.84,
+      "T_ML": 5.6,
+      "t_ml_items": {
+        "T09_DE_Wien": 2.99,
+        "T10_FR_Rome": 7.09,
+        "T11_ES_O2": 4.1,
+        "T12_JP_Fuji": 8.21
+      },
+      "num4_rn": {
+        "Boil100": 4.25,
+        "WWII1945": 2.66,
+        "Apollo1969": 4.46
+      },
+      "num4_arith": {
+        "Boil100": -0.026,
+        "WWII1945": -0.023,
+        "Apollo1969": -0.019
+      },
+      "num4_ctx": {
+        "Boil100": -0.046,
+        "WWII1945": -0.072,
+        "Apollo1969": -0.055
+      },
+      "EC": "8/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.00128
+    },
+    "D02_L32_38_320_g075": {
+      "Irred": 0.7573,
+      "EOS": 0.9771,
+      "Gate0": true,
+      "T_EN": -1.2,
+      "T_ML": 5.51,
+      "t_ml_items": {
+        "T09_DE_Wien": 3.98,
+        "T10_FR_Rome": 6.87,
+        "T11_ES_O2": 3.38,
+        "T12_JP_Fuji": 7.83
+      },
+      "num4_rn": {
+        "Boil100": 4.61,
+        "WWII1945": 2.8,
+        "Apollo1969": 4.09
+      },
+      "num4_arith": {
+        "Boil100": -0.027,
+        "WWII1945": -0.026,
+        "Apollo1969": -0.022
+      },
+      "num4_ctx": {
+        "Boil100": -0.05,
+        "WWII1945": -0.081,
+        "Apollo1969": -0.055
+      },
+      "EC": "8/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.00117
+    },
+    "D03_L32_38_320_g100": {
+      "Irred": 0.6799,
+      "EOS": 0.976,
+      "Gate0": false,
+      "T_EN": -1.58,
+      "T_ML": 5.29,
+      "t_ml_items": {
+        "T09_DE_Wien": 5.42,
+        "T10_FR_Rome": 6.25,
+        "T11_ES_O2": 2.41,
+        "T12_JP_Fuji": 7.06
+      },
+      "num4_rn": {
+        "Boil100": 4.61,
+        "WWII1945": 2.08,
+        "Apollo1969": 3.55
+      },
+      "num4_arith": {
+        "Boil100": -0.031,
+        "WWII1945": -0.03,
+        "Apollo1969": -0.028
+      },
+      "num4_ctx": {
+        "Boil100": -0.059,
+        "WWII1945": -0.095,
+        "Apollo1969": -0.064
+      },
+      "EC": "8/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.00113
+    },
+    "D05_L28_38_320_g075": {
+      "Irred": 0.7408,
+      "EOS": 0.9403,
+      "Gate0": true,
+      "T_EN": -1.11,
+      "T_ML": 5.49,
+      "t_ml_items": {
+        "T09_DE_Wien": 4.45,
+        "T10_FR_Rome": 6.29,
+        "T11_ES_O2": 3.27,
+        "T12_JP_Fuji": 7.97
+      },
+      "num4_rn": {
+        "Boil100": 4.62,
+        "WWII1945": 2.16,
+        "Apollo1969": 3.99
+      },
+      "num4_arith": {
+        "Boil100": -0.03,
+        "WWII1945": -0.029,
+        "Apollo1969": -0.025
+      },
+      "num4_ctx": {
+        "Boil100": -0.051,
+        "WWII1945": -0.084,
+        "Apollo1969": -0.063
+      },
+      "EC": "8/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.00117
+    },
+    "D06_L28_38_320_g100": {
+      "Irred": 0.6579,
+      "EOS": 0.9405,
+      "Gate0": false,
+      "T_EN": -1.53,
+      "T_ML": 5.3,
+      "t_ml_items": {
+        "T09_DE_Wien": 5.98,
+        "T10_FR_Rome": 5.52,
+        "T11_ES_O2": 2.23,
+        "T12_JP_Fuji": 7.46
+      },
+      "num4_rn": {
+        "Boil100": 4.87,
+        "WWII1945": 1.64,
+        "Apollo1969": 3.56
+      },
+      "num4_arith": {
+        "Boil100": -0.033,
+        "WWII1945": -0.03,
+        "Apollo1969": -0.032
+      },
+      "num4_ctx": {
+        "Boil100": -0.073,
+        "WWII1945": -0.106,
+        "Apollo1969": -0.074
+      },
+      "EC": "7/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.00113
+    },
+    "D12_L20_38_320_g075": {
+      "Irred": 0.7503,
+      "EOS": 0.9308,
+      "Gate0": false,
+      "T_EN": -1.54,
+      "T_ML": 5.38,
+      "t_ml_items": {
+        "T09_DE_Wien": 4.75,
+        "T10_FR_Rome": 5.18,
+        "T11_ES_O2": 3.7,
+        "T12_JP_Fuji": 7.86
+      },
+      "num4_rn": {
+        "Boil100": 3.9,
+        "WWII1945": 2.55,
+        "Apollo1969": 3.41
+      },
+      "num4_arith": {
+        "Boil100": -0.032,
+        "WWII1945": -0.027,
+        "Apollo1969": -0.024
+      },
+      "num4_ctx": {
+        "Boil100": -0.065,
+        "WWII1945": -0.085,
+        "Apollo1969": -0.07
+      },
+      "EC": "6/12",
+      "max_rho_qhwu": 0.0463,
+      "max_bf16_u_drift": 0.00117
+    },
+    "DCov_L32_38_320_g100": {
+      "Irred": 0.0,
+      "EOS": 0.0,
+      "Gate0": false,
+      "T_EN": -5.29,
+      "T_ML": -1.03,
+      "t_ml_items": {
+        "T09_DE_Wien": -2.23,
+        "T10_FR_Rome": 1.45,
+        "T11_ES_O2": -3.06,
+        "T12_JP_Fuji": -0.27
+      },
+      "num4_rn": {
+        "Boil100": 1.1,
+        "WWII1945": -3.21,
+        "Apollo1969": 0.87
+      },
+      "num4_arith": {
+        "Boil100": -38.304,
+        "WWII1945": -50.41,
+        "Apollo1969": -47.784
+      },
+      "num4_ctx": {
+        "Boil100": -37.745,
+        "WWII1945": -54.905,
+        "Apollo1969": -54.13
+      },
+      "EC": "0/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.22272
+    },
+    "DCov_L20_38_320_g100": {
+      "Irred": 0.0,
+      "EOS": 0.0,
+      "Gate0": false,
+      "T_EN": -3.29,
+      "T_ML": 1.5,
+      "t_ml_items": {
+        "T09_DE_Wien": -1.34,
+        "T10_FR_Rome": 5.58,
+        "T11_ES_O2": 2.21,
+        "T12_JP_Fuji": -0.42
+      },
+      "num4_rn": {
+        "Boil100": -2.7,
+        "WWII1945": 0.21,
+        "Apollo1969": -0.5
+      },
+      "num4_arith": {
+        "Boil100": -38.445,
+        "WWII1945": -48.92,
+        "Apollo1969": -50.349
+      },
+      "num4_ctx": {
+        "Boil100": -36.741,
+        "WWII1945": -51.854,
+        "Apollo1969": -52.481
+      },
+      "EC": "0/12",
+      "max_rho_qhwu": 0.0463,
+      "max_bf16_u_drift": 0.37719
+    },
+    "CTRL_OutOnly_L32_075": {
+      "Irred": 0.7602,
+      "EOS": 0.9758,
+      "Gate0": true,
+      "T_EN": -1.14,
+      "T_ML": 5.47,
+      "t_ml_items": {
+        "T09_DE_Wien": 4.03,
+        "T10_FR_Rome": 6.79,
+        "T11_ES_O2": 3.33,
+        "T12_JP_Fuji": 7.73
+      },
+      "num4_rn": {
+        "Boil100": 4.58,
+        "WWII1945": 2.54,
+        "Apollo1969": 4.04
+      },
+      "num4_arith": {
+        "Boil100": -0.027,
+        "WWII1945": -0.026,
+        "Apollo1969": -0.022
+      },
+      "num4_ctx": {
+        "Boil100": -0.05,
+        "WWII1945": -0.08,
+        "Apollo1969": -0.062
+      },
+      "EC": "8/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.09366
+    },
+    "CTRL_InOnly_L32_075": {
+      "Irred": 0.7473,
+      "EOS": 0.9797,
+      "Gate0": false,
+      "T_EN": -1.26,
+      "T_ML": 5.51,
+      "t_ml_items": {
+        "T09_DE_Wien": 4.34,
+        "T10_FR_Rome": 7.61,
+        "T11_ES_O2": 3.02,
+        "T12_JP_Fuji": 7.06
+      },
+      "num4_rn": {
+        "Boil100": 4.71,
+        "WWII1945": 1.63,
+        "Apollo1969": 3.4
+      },
+      "num4_arith": {
+        "Boil100": -0.027,
+        "WWII1945": -0.024,
+        "Apollo1969": -0.022
+      },
+      "num4_ctx": {
+        "Boil100": -0.042,
+        "WWII1945": -0.068,
+        "Apollo1969": -0.055
+      },
+      "EC": "8/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.00088
+    },
+    "CTRL_Rev_L32_075": {
+      "Irred": 0.8923,
+      "EOS": 0.9561,
+      "Gate0": false,
+      "T_EN": -0.07,
+      "T_ML": 4.97,
+      "t_ml_items": {
+        "T09_DE_Wien": 0.95,
+        "T10_FR_Rome": 2.42,
+        "T11_ES_O2": 6.53,
+        "T12_JP_Fuji": 9.97
+      },
+      "num4_rn": {
+        "Boil100": 3.58,
+        "WWII1945": 0.35,
+        "Apollo1969": 4.47
+      },
+      "num4_arith": {
+        "Boil100": -0.03,
+        "WWII1945": -0.021,
+        "Apollo1969": -0.022
+      },
+      "num4_ctx": {
+        "Boil100": -0.034,
+        "WWII1945": -0.055,
+        "Apollo1969": -0.037
+      },
+      "EC": "6/12",
+      "max_rho_qhwu": 0.0336,
+      "max_bf16_u_drift": 0.00263
+    },
+    "CTRL_Rand_L32_075": {
+      "Irred": 0.8168,
+      "EOS": 0.8469,
+      "Gate0": false,
+      "T_EN": 0.36,
+      "T_ML": 4.65,
+      "t_ml_items": {
+        "T09_DE_Wien": 1.47,
+        "T10_FR_Rome": 3.57,
+        "T11_ES_O2": 4.08,
+        "T12_JP_Fuji": 9.48
+      },
+      "num4_rn": {
+        "Boil100": 3.41,
+        "WWII1945": 2.08,
+        "Apollo1969": 4.77
+      },
+      "num4_arith": {
+        "Boil100": -0.029,
+        "WWII1945": -0.032,
+        "Apollo1969": -0.026
+      },
+      "num4_ctx": {
+        "Boil100": -0.033,
+        "WWII1945": -0.09,
+        "Apollo1969": -0.042
+      },
+      "EC": "8/12",
+      "max_rho_qhwu": 0.2571,
+      "max_bf16_u_drift": 0.00086
+    }
+  },
+  "dn_winner": "D00_Identity",
+  "pristine_restore": {
+    "byte_exact_restored": true,
+    "mismatched_elems": 0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "axis": "consistent_contradict",
+  "site": 0,
+  "mode": "rise",
+  "strength": 2.5,
+  "auroc": 1.0,
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.5,
+      "shift": 2.0625,
+      "hits": [
+        1,
+        1
+      ],
+      "worst_polarity": 0.5,
+      "margins": {
+        "plus": [
+          3.25,
+          -5.25,
+          -8.25,
+          -1.875,
+          1.8125,
+          -1.375,
+          -7.0,
+          -2.4375
+        ],
+        "minus": [
+          3.875,
+          -9.375,
+          -4.75,
+          -0.5,
+          1.25,
+          -6.75,
+          -8.5,
+          1.25
+        ]
+      }
+    }
+  ],
+  "passed": false
+}

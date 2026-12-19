@@ -1,0 +1,11 @@
+{
+  "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+  "seed": 20261217,
+  "code": {
+    "head_groups.py": "a8e8993abf54eab6c2170943ec62dc6e9db26ab039d1d6a6ccf8925d900086dd",
+    "head_search.py": "223e48bd9ef4683c1962fb82e92aef050da9bc2f31890981130629213beee904",
+    "head_capture.py": "9f94910b3737778a20e6da3e6b5e5e6d1b67ff763809ef3034c2fb6962e6c4a4",
+    "head_probe.py": "524b82f0a991d77b20c0907ef9c111f9c7ed4cf78ad558c9b19a1aabc9013c17",
+    "causal_heads.py": "a30cdae992da0b60de3b2aa20674f4b15173f660c995741a3f391980da8d5a8f"
+  }
+}

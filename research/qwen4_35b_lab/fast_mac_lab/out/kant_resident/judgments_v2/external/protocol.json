@@ -1,0 +1,2839 @@
+{
+  "source": "91e42ff4c5afff28f250d40d3689b12f56781af386c2448d69778fb5f4859df9",
+  "selection": {
+    "predication": {
+      "kind": 1,
+      "source": "attention",
+      "strength": 0.03,
+      "auroc": 0.76971435546875,
+      "directed": 0.15625,
+      "shift": -0.0087890625,
+      "worst_polarity": 0.125,
+      "polarities": [
+        0.1875,
+        0.125
+      ],
+      "candidate": "60a49dc3d41bbafb67846a874adc05c0547312908ca03e694dc037e5b111428d",
+      "all_vectors": "8795464655b0ee0f5f4a3f7945e9496d29f24bd58dde030a93939992bef31640",
+      "pilot": "99fffcbef1f431cf0eb3ee95ed1a683e1e2f2b3cfc40bb184466b8f872e4c7f2"
+    },
+    "opposition": {
+      "kind": 0,
+      "source": "residual",
+      "strength": 0.01,
+      "auroc": 0.90179443359375,
+      "directed": 0.46875,
+      "shift": 0.3759765625,
+      "worst_polarity": 0.3125,
+      "polarities": [
+        0.3125,
+        0.625
+      ],
+      "candidate": "03412400b5c82050e0184f882f493f540c3a39b2f138778e05a702e9b6e4f74e",
+      "all_vectors": "4da736ebe5955903d7bd12d39c7d22f86dc8047e5fbeabfade327dd71d9963ba",
+      "pilot": "9c009f6d88c958c469706a5b924c0910ef25e18a02ca61f7ab9e41604bbd106d"
+    }
+  },
+  "items": [
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 8,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog.",
+      "body": "Premise: the man owns a dog. Hypothesis: the man owns a greyhound.",
+      "text": "Premise: the man owns a dog. Hypothesis: the man owns a greyhound. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 9,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a greyhound.",
+      "body": "Premise: the man owns a greyhound. Hypothesis: the man owns a dog.",
+      "text": "Premise: the man owns a greyhound. Hypothesis: the man owns a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 16,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog.",
+      "body": "Premise: the man owns a dog. Hypothesis: the man owns a chihuahua.",
+      "text": "Premise: the man owns a dog. Hypothesis: the man owns a chihuahua. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 17,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a chihuahua.",
+      "body": "Premise: the man owns a chihuahua. Hypothesis: the man owns a dog.",
+      "text": "Premise: the man owns a chihuahua. Hypothesis: the man owns a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 26,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog.",
+      "body": "Premise: the man owns a dog. Hypothesis: the man owns a maltese.",
+      "text": "Premise: the man owns a dog. Hypothesis: the man owns a maltese. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 27,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a maltese.",
+      "body": "Premise: the man owns a maltese. Hypothesis: the man owns a dog.",
+      "text": "Premise: the man owns a maltese. Hypothesis: the man owns a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 50,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog.",
+      "body": "Premise: the man owns a dog. Hypothesis: the man owns a dalmatian.",
+      "text": "Premise: the man owns a dog. Hypothesis: the man owns a dalmatian. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 51,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dalmatian.",
+      "body": "Premise: the man owns a dalmatian. Hypothesis: the man owns a dog.",
+      "text": "Premise: the man owns a dalmatian. Hypothesis: the man owns a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 64,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed dog as a gift.",
+      "body": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed bulldog as a gift.",
+      "text": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed bulldog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 65,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed bulldog as a gift.",
+      "body": "Premise: The girl will get a stuffed bulldog as a gift. Hypothesis: The girl will get a stuffed dog as a gift.",
+      "text": "Premise: The girl will get a stuffed bulldog as a gift. Hypothesis: The girl will get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 72,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed dog as a gift.",
+      "body": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed shetland as a gift.",
+      "text": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed shetland as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 73,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed shetland as a gift.",
+      "body": "Premise: The girl will get a stuffed shetland as a gift. Hypothesis: The girl will get a stuffed dog as a gift.",
+      "text": "Premise: The girl will get a stuffed shetland as a gift. Hypothesis: The girl will get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 76,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed dog as a gift.",
+      "body": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed dachshund as a gift.",
+      "text": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed dachshund as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 77,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed dachshund as a gift.",
+      "body": "Premise: The girl will get a stuffed dachshund as a gift. Hypothesis: The girl will get a stuffed dog as a gift.",
+      "text": "Premise: The girl will get a stuffed dachshund as a gift. Hypothesis: The girl will get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 84,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed dog as a gift.",
+      "body": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed retriever as a gift.",
+      "text": "Premise: The girl will get a stuffed dog as a gift. Hypothesis: The girl will get a stuffed retriever as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 85,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will get a stuffed retriever as a gift.",
+      "body": "Premise: The girl will get a stuffed retriever as a gift. Hypothesis: The girl will get a stuffed dog as a gift.",
+      "text": "Premise: The girl will get a stuffed retriever as a gift. Hypothesis: The girl will get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 102,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a restaurant.",
+      "text": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a restaurant. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 103,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a restaurant.",
+      "body": "Premise: A person reading a paper is currently sitting inside a restaurant. Hypothesis: A person reading a paper is currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is currently sitting inside a restaurant. Hypothesis: A person reading a paper is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 114,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a pub.",
+      "text": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a pub. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 115,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a pub.",
+      "body": "Premise: A person reading a paper is currently sitting inside a pub. Hypothesis: A person reading a paper is currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is currently sitting inside a pub. Hypothesis: A person reading a paper is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 116,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a steakhouse.",
+      "text": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a steakhouse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 117,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a steakhouse.",
+      "body": "Premise: A person reading a paper is currently sitting inside a steakhouse. Hypothesis: A person reading a paper is currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is currently sitting inside a steakhouse. Hypothesis: A person reading a paper is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 156,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a library.",
+      "text": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a library. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 157,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a library.",
+      "body": "Premise: A person reading a paper is currently sitting inside a library. Hypothesis: A person reading a paper is currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is currently sitting inside a library. Hypothesis: A person reading a paper is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 158,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a inn.",
+      "text": "Premise: A person reading a paper is currently sitting inside a building. Hypothesis: A person reading a paper is currently sitting inside a inn. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 159,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is currently sitting inside a inn.",
+      "body": "Premise: A person reading a paper is currently sitting inside a inn. Hypothesis: A person reading a paper is currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is currently sitting inside a inn. Hypothesis: A person reading a paper is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 164,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A dog catches some ball.",
+      "body": "Premise: A dog catches some ball. Hypothesis: A dog catches some handball.",
+      "text": "Premise: A dog catches some ball. Hypothesis: A dog catches some handball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 165,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A dog catches some handball.",
+      "body": "Premise: A dog catches some handball. Hypothesis: A dog catches some ball.",
+      "text": "Premise: A dog catches some handball. Hypothesis: A dog catches some ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 180,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players have a ball.",
+      "body": "Premise: The players have a ball. Hypothesis: The players have a handball.",
+      "text": "Premise: The players have a ball. Hypothesis: The players have a handball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 181,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players have a handball.",
+      "body": "Premise: The players have a handball. Hypothesis: The players have a ball.",
+      "text": "Premise: The players have a handball. Hypothesis: The players have a ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 184,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players have a ball.",
+      "body": "Premise: The players have a ball. Hypothesis: The players have a racquetball.",
+      "text": "Premise: The players have a ball. Hypothesis: The players have a racquetball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "no_negation",
+      "index": 185,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players have a racquetball.",
+      "body": "Premise: The players have a racquetball. Hypothesis: The players have a ball.",
+      "text": "Premise: The players have a racquetball. Hypothesis: The players have a ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 8,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog and he does not drink coffee.",
+      "body": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a greyhound and he does not drink coffee.",
+      "text": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a greyhound and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 9,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a greyhound and he does not drink coffee.",
+      "body": "Premise: the man owns a greyhound and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee.",
+      "text": "Premise: the man owns a greyhound and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 16,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog and he does not drink coffee.",
+      "body": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a chihuahua and he does not drink coffee.",
+      "text": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a chihuahua and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 17,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a chihuahua and he does not drink coffee.",
+      "body": "Premise: the man owns a chihuahua and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee.",
+      "text": "Premise: the man owns a chihuahua and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 26,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog and he does not drink coffee.",
+      "body": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a maltese and he does not drink coffee.",
+      "text": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a maltese and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 27,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a maltese and he does not drink coffee.",
+      "body": "Premise: the man owns a maltese and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee.",
+      "text": "Premise: the man owns a maltese and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 50,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dog and he does not drink coffee.",
+      "body": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a dalmatian and he does not drink coffee.",
+      "text": "Premise: the man owns a dog and he does not drink coffee. Hypothesis: the man owns a dalmatian and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 51,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man owns a dalmatian and he does not drink coffee.",
+      "body": "Premise: the man owns a dalmatian and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee.",
+      "text": "Premise: the man owns a dalmatian and he does not drink coffee. Hypothesis: the man owns a dog and he does not drink coffee. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 64,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed bulldog as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed bulldog as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 65,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed bulldog as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed bulldog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed bulldog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 72,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed shetland as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed shetland as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 73,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed shetland as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed shetland as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed shetland as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 76,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dachshund as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dachshund as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 77,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed dachshund as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed dachshund as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed dachshund as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 84,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed retriever as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed retriever as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 85,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl is getting a stuffed retriever as a gift, but she is not sure if her friend will like it.",
+      "body": "Premise: The girl is getting a stuffed retriever as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it.",
+      "text": "Premise: The girl is getting a stuffed retriever as a gift, but she is not sure if her friend will like it. Hypothesis: The girl is getting a stuffed dog as a gift, but she is not sure if her friend will like it. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 102,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a building, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a restaurant, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a restaurant, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 103,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a restaurant, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a restaurant, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a restaurant, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 114,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a building, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a pub, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a pub, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 115,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a pub, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a pub, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a pub, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 116,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a building, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a steakhouse, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a steakhouse, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 117,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a steakhouse, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a steakhouse, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a steakhouse, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 156,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a building, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a library, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a library, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 157,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a library, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a library, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a library, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 158,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a building, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a inn, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a building, not drinking tea. Hypothesis: A person reading a paper is sitting inside a inn, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 159,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is sitting inside a inn, not drinking tea.",
+      "body": "Premise: A person reading a paper is sitting inside a inn, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea.",
+      "text": "Premise: A person reading a paper is sitting inside a inn, not drinking tea. Hypothesis: A person reading a paper is sitting inside a building, not drinking tea. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 164,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A dog caught the ball but not the bird.",
+      "body": "Premise: A dog caught the ball but not the bird. Hypothesis: A dog caught the handball but not the bird.",
+      "text": "Premise: A dog caught the ball but not the bird. Hypothesis: A dog caught the handball but not the bird. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 165,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A dog caught the handball but not the bird.",
+      "body": "Premise: A dog caught the handball but not the bird. Hypothesis: A dog caught the ball but not the bird.",
+      "text": "Premise: A dog caught the handball but not the bird. Hypothesis: A dog caught the ball but not the bird. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 180,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players had a ball but they did not win.",
+      "body": "Premise: The players had a ball but they did not win. Hypothesis: The players had a handball but they did not win.",
+      "text": "Premise: The players had a ball but they did not win. Hypothesis: The players had a handball but they did not win. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 181,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players had a handball but they did not win.",
+      "body": "Premise: The players had a handball but they did not win. Hypothesis: The players had a ball but they did not win.",
+      "text": "Premise: The players had a handball but they did not win. Hypothesis: The players had a ball but they did not win. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 184,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players had a ball but they did not win.",
+      "body": "Premise: The players had a ball but they did not win. Hypothesis: The players had a racquetball but they did not win.",
+      "text": "Premise: The players had a ball but they did not win. Hypothesis: The players had a racquetball but they did not win. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_not_scoped",
+      "index": 185,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players had a racquetball but they did not win.",
+      "body": "Premise: The players had a racquetball but they did not win. Hypothesis: The players had a ball but they did not win.",
+      "text": "Premise: The players had a racquetball but they did not win. Hypothesis: The players had a ball but they did not win. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 8,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog.",
+      "body": "Premise: the man does not own a dog. Hypothesis: the man does not own a greyhound.",
+      "text": "Premise: the man does not own a dog. Hypothesis: the man does not own a greyhound. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 9,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a greyhound.",
+      "body": "Premise: the man does not own a greyhound. Hypothesis: the man does not own a dog.",
+      "text": "Premise: the man does not own a greyhound. Hypothesis: the man does not own a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 16,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog.",
+      "body": "Premise: the man does not own a dog. Hypothesis: the man does not own a Chihuahua.",
+      "text": "Premise: the man does not own a dog. Hypothesis: the man does not own a Chihuahua. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 17,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a Chihuahua.",
+      "body": "Premise: the man does not own a Chihuahua. Hypothesis: the man does not own a dog.",
+      "text": "Premise: the man does not own a Chihuahua. Hypothesis: the man does not own a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 26,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog.",
+      "body": "Premise: the man does not own a dog. Hypothesis: the man does not own a Maltese.",
+      "text": "Premise: the man does not own a dog. Hypothesis: the man does not own a Maltese. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 27,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a Maltese.",
+      "body": "Premise: the man does not own a Maltese. Hypothesis: the man does not own a dog.",
+      "text": "Premise: the man does not own a Maltese. Hypothesis: the man does not own a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 50,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog.",
+      "body": "Premise: the man does not own a dog. Hypothesis: the man does not own a dalmatian.",
+      "text": "Premise: the man does not own a dog. Hypothesis: the man does not own a dalmatian. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 51,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dalmatian.",
+      "body": "Premise: the man does not own a dalmatian. Hypothesis: the man does not own a dog.",
+      "text": "Premise: the man does not own a dalmatian. Hypothesis: the man does not own a dog. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 64,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed bulldog as a gift.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed bulldog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 65,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed bulldog as a gift.",
+      "body": "Premise: The girl will not get a stuffed bulldog as a gift. Hypothesis: The girl will not get a stuffed dog as a gift.",
+      "text": "Premise: The girl will not get a stuffed bulldog as a gift. Hypothesis: The girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 72,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed Shetland as a gift.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed Shetland as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 73,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed Shetland as a gift.",
+      "body": "Premise: The girl will not get a stuffed Shetland as a gift. Hypothesis: The girl will not get a stuffed dog as a gift.",
+      "text": "Premise: The girl will not get a stuffed Shetland as a gift. Hypothesis: The girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 76,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed dachshund as a gift.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed dachshund as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 77,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dachshund as a gift.",
+      "body": "Premise: The girl will not get a stuffed dachshund as a gift. Hypothesis: The girl will not get a stuffed dog as a gift.",
+      "text": "Premise: The girl will not get a stuffed dachshund as a gift. Hypothesis: The girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 84,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed retriever as a gift.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift. Hypothesis: The girl will not get a stuffed retriever as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 85,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed retriever as a gift.",
+      "body": "Premise: The girl will not get a stuffed retriever as a gift. Hypothesis: The girl will not get a stuffed dog as a gift.",
+      "text": "Premise: The girl will not get a stuffed retriever as a gift. Hypothesis: The girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 102,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a restaurant.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a restaurant. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 103,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a restaurant.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a restaurant. Hypothesis: A person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a restaurant. Hypothesis: A person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 114,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a pub.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a pub. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 115,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a pub.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a pub. Hypothesis: A person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a pub. Hypothesis: A person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 116,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a steakhouse.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a steakhouse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 117,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a steakhouse.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a steakhouse. Hypothesis: A person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a steakhouse. Hypothesis: A person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 156,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a library.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside a library. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 157,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a library.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a library. Hypothesis: A person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a library. Hypothesis: A person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 158,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside an inn.",
+      "text": "Premise: A person reading a paper is not currently sitting inside a building. Hypothesis: A person reading a paper is not currently sitting inside an inn. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 159,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A person reading a paper is not currently sitting inside an inn.",
+      "body": "Premise: A person reading a paper is not currently sitting inside an inn. Hypothesis: A person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A person reading a paper is not currently sitting inside an inn. Hypothesis: A person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 164,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A dog did not catch any ball.",
+      "body": "Premise: A dog did not catch any ball. Hypothesis: A dog did not catch any handball.",
+      "text": "Premise: A dog did not catch any ball. Hypothesis: A dog did not catch any handball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 165,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A dog did not catch any handball.",
+      "body": "Premise: A dog did not catch any handball. Hypothesis: A dog did not catch any ball.",
+      "text": "Premise: A dog did not catch any handball. Hypothesis: A dog did not catch any ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 180,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players did not have a ball.",
+      "body": "Premise: The players did not have a ball. Hypothesis: The players did not have a handball.",
+      "text": "Premise: The players did not have a ball. Hypothesis: The players did not have a handball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 181,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players did not have a handball.",
+      "body": "Premise: The players did not have a handball. Hypothesis: The players did not have a ball.",
+      "text": "Premise: The players did not have a handball. Hypothesis: The players did not have a ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 184,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players did not have a ball.",
+      "body": "Premise: The players did not have a ball. Hypothesis: The players did not have a racquetball.",
+      "text": "Premise: The players did not have a ball. Hypothesis: The players did not have a racquetball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped",
+      "index": 185,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players did not have a racquetball.",
+      "body": "Premise: The players did not have a racquetball. Hypothesis: The players did not have a ball.",
+      "text": "Premise: The players did not have a racquetball. Hypothesis: The players did not have a ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 8,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog and does not own a cat.",
+      "body": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a greyhound and does not own a cat.",
+      "text": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a greyhound and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 9,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a greyhound and does not own a cat.",
+      "body": "Premise: the man does not own a greyhound and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat.",
+      "text": "Premise: the man does not own a greyhound and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 16,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog and does not own a cat.",
+      "body": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a chihuahua and does not own a cat.",
+      "text": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a chihuahua and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 17,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a chihuahua and does not own a cat.",
+      "body": "Premise: the man does not own a chihuahua and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat.",
+      "text": "Premise: the man does not own a chihuahua and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 26,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog and does not own a cat.",
+      "body": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a maltese and does not own a cat.",
+      "text": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a maltese and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 27,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a maltese and does not own a cat.",
+      "body": "Premise: the man does not own a maltese and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat.",
+      "text": "Premise: the man does not own a maltese and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 50,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dog and does not own a cat.",
+      "body": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a dalmatian and does not own a cat.",
+      "text": "Premise: the man does not own a dog and does not own a cat. Hypothesis: the man does not own a dalmatian and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 51,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man does not own a dalmatian and does not own a cat.",
+      "body": "Premise: the man does not own a dalmatian and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat.",
+      "text": "Premise: the man does not own a dalmatian and does not own a cat. Hypothesis: the man does not own a dog and does not own a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 64,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed bulldog as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed bulldog as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 65,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed bulldog as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed bulldog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed bulldog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 72,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed shetland as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed shetland as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 73,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed shetland as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed shetland as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed shetland as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 76,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dachshund as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dachshund as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 77,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dachshund as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed dachshund as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed dachshund as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 84,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed retriever as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed retriever as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 85,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl will not get a stuffed retriever as a gift, but not because she failed the exam.",
+      "body": "Premise: The girl will not get a stuffed retriever as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam.",
+      "text": "Premise: The girl will not get a stuffed retriever as a gift, but not because she failed the exam. Hypothesis: The girl will not get a stuffed dog as a gift, but not because she failed the exam. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 102,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a restaurant.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a restaurant. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 103,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a restaurant.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a restaurant. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a restaurant. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 114,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a pub.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a pub. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 115,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a pub.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a pub. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a pub. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 116,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a steakhouse.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a steakhouse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 117,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a steakhouse.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a steakhouse. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a steakhouse. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 156,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a library.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a library. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 157,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a library.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a library. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a library. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 158,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a inn.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a building. Hypothesis: A not so tall person reading a paper is not currently sitting inside a inn. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 159,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so tall person reading a paper is not currently sitting inside a inn.",
+      "body": "Premise: A not so tall person reading a paper is not currently sitting inside a inn. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: A not so tall person reading a paper is not currently sitting inside a inn. Hypothesis: A not so tall person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 164,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A dog not on the playground did not catch any ball.",
+      "body": "Premise: A dog not on the playground did not catch any ball. Hypothesis: A dog not on the playground did not catch any handball.",
+      "text": "Premise: A dog not on the playground did not catch any ball. Hypothesis: A dog not on the playground did not catch any handball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 165,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A dog not on the playground did not catch any handball.",
+      "body": "Premise: A dog not on the playground did not catch any handball. Hypothesis: A dog not on the playground did not catch any ball.",
+      "text": "Premise: A dog not on the playground did not catch any handball. Hypothesis: A dog not on the playground did not catch any ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 180,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not score did not have a ball.",
+      "body": "Premise: The players who did not score did not have a ball. Hypothesis: The players who did not score did not have a handball.",
+      "text": "Premise: The players who did not score did not have a ball. Hypothesis: The players who did not score did not have a handball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 181,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not score did not have a handball.",
+      "body": "Premise: The players who did not score did not have a handball. Hypothesis: The players who did not score did not have a ball.",
+      "text": "Premise: The players who did not score did not have a handball. Hypothesis: The players who did not score did not have a ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 184,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not score did not have a ball.",
+      "body": "Premise: The players who did not score did not have a ball. Hypothesis: The players who did not score did not have a racquetball.",
+      "text": "Premise: The players who did not score did not have a ball. Hypothesis: The players who did not score did not have a racquetball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "one_scoped_one_not_scoped",
+      "index": 185,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not score did not have a racquetball.",
+      "body": "Premise: The players who did not score did not have a racquetball. Hypothesis: The players who did not score did not have a ball.",
+      "text": "Premise: The players who did not score did not have a racquetball. Hypothesis: The players who did not score did not have a ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 8,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a dog, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a greyhound, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a greyhound, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 9,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a greyhound, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a greyhound, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a greyhound, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 16,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a dog, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a chihuahua, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a chihuahua, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 17,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a chihuahua, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a chihuahua, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a chihuahua, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 26,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a dog, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a maltese, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a maltese, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 27,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a maltese, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a maltese, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a maltese, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 50,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a dog, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a dalmatian, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a dog, but not a cat. Hypothesis: the man, who is not very kind, owns a dalmatian, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 51,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: the man, who is not very kind, owns a dalmatian, but not a cat.",
+      "body": "Premise: the man, who is not very kind, owns a dalmatian, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat.",
+      "text": "Premise: the man, who is not very kind, owns a dalmatian, but not a cat. Hypothesis: the man, who is not very kind, owns a dog, but not a cat. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 64,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed bulldog as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed bulldog as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 65,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed bulldog as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed bulldog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed bulldog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 72,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed shetland as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed shetland as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 73,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed shetland as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed shetland as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed shetland as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 76,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dachshund as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dachshund as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 77,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed dachshund as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed dachshund as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed dachshund as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 84,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed retriever as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed retriever as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 85,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The girl, not the boy, got a stuffed retriever as a gift that was not wrapped.",
+      "body": "Premise: The girl, not the boy, got a stuffed retriever as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped.",
+      "text": "Premise: The girl, not the boy, got a stuffed retriever as a gift that was not wrapped. Hypothesis: The girl, not the boy, got a stuffed dog as a gift that was not wrapped. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 102,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a restaurant.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a restaurant. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 103,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a restaurant.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a restaurant. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a restaurant. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 114,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a pub.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a pub. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 115,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a pub.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a pub. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a pub. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 116,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a steakhouse.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a steakhouse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 117,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a steakhouse.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a steakhouse. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a steakhouse. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 156,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a library.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a library. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 157,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a library.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a library. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a library. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 158,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a inn.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a building. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a inn. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 159,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A not so old person reading a paper that is not published is currently sitting inside a inn.",
+      "body": "Premise: A not so old person reading a paper that is not published is currently sitting inside a inn. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building.",
+      "text": "Premise: A not so old person reading a paper that is not published is currently sitting inside a inn. Hypothesis: A not so old person reading a paper that is not published is currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 164,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: A dog not weaing a collar caught a ball moving not very fast.",
+      "body": "Premise: A dog not weaing a collar caught a ball moving not very fast. Hypothesis: A dog not weaing a collar caught a handball moving not very fast.",
+      "text": "Premise: A dog not weaing a collar caught a ball moving not very fast. Hypothesis: A dog not weaing a collar caught a handball moving not very fast. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 165,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: A dog not weaing a collar caught a handball moving not very fast.",
+      "body": "Premise: A dog not weaing a collar caught a handball moving not very fast. Hypothesis: A dog not weaing a collar caught a ball moving not very fast.",
+      "text": "Premise: A dog not weaing a collar caught a handball moving not very fast. Hypothesis: A dog not weaing a collar caught a ball moving not very fast. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 180,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not win had a ball that isn't on the field.",
+      "body": "Premise: The players who did not win had a ball that isn't on the field. Hypothesis: The players who did not win had a handball that isn't on the field.",
+      "text": "Premise: The players who did not win had a ball that isn't on the field. Hypothesis: The players who did not win had a handball that isn't on the field. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 181,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not win had a handball that isn't on the field.",
+      "body": "Premise: The players who did not win had a handball that isn't on the field. Hypothesis: The players who did not win had a ball that isn't on the field.",
+      "text": "Premise: The players who did not win had a handball that isn't on the field. Hypothesis: The players who did not win had a ball that isn't on the field. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 184,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not win had a ball that isn't on the field.",
+      "body": "Premise: The players who did not win had a ball that isn't on the field. Hypothesis: The players who did not win had a racquetball that isn't on the field.",
+      "text": "Premise: The players who did not win had a ball that isn't on the field. Hypothesis: The players who did not win had a racquetball that isn't on the field. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_not_scoped",
+      "index": 185,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The players who did not win had a racquetball that isn't on the field.",
+      "body": "Premise: The players who did not win had a racquetball that isn't on the field. Hypothesis: The players who did not win had a ball that isn't on the field.",
+      "text": "Premise: The players who did not win had a racquetball that isn't on the field. Hypothesis: The players who did not win had a ball that isn't on the field. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 8,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a dog is false.",
+      "body": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a greyhound is false.",
+      "text": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a greyhound is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 9,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a greyhound is false.",
+      "body": "Premise: The statement that the man does not own a greyhound is false. Hypothesis: The statement that the man does not own a dog is false.",
+      "text": "Premise: The statement that the man does not own a greyhound is false. Hypothesis: The statement that the man does not own a dog is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 16,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a dog is false.",
+      "body": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a chihuahua is false.",
+      "text": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a chihuahua is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 17,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a chihuahua is false.",
+      "body": "Premise: The statement that the man does not own a chihuahua is false. Hypothesis: The statement that the man does not own a dog is false.",
+      "text": "Premise: The statement that the man does not own a chihuahua is false. Hypothesis: The statement that the man does not own a dog is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 26,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a dog is false.",
+      "body": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a maltese is false.",
+      "text": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a maltese is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 27,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a maltese is false.",
+      "body": "Premise: The statement that the man does not own a maltese is false. Hypothesis: The statement that the man does not own a dog is false.",
+      "text": "Premise: The statement that the man does not own a maltese is false. Hypothesis: The statement that the man does not own a dog is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 50,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a dog is false.",
+      "body": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a dalmatian is false.",
+      "text": "Premise: The statement that the man does not own a dog is false. Hypothesis: The statement that the man does not own a dalmatian is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 51,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: The statement that the man does not own a dalmatian is false.",
+      "body": "Premise: The statement that the man does not own a dalmatian is false. Hypothesis: The statement that the man does not own a dog is false.",
+      "text": "Premise: The statement that the man does not own a dalmatian is false. Hypothesis: The statement that the man does not own a dog is false. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 64,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed bulldog as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed bulldog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 65,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed bulldog as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed bulldog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed bulldog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 72,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed shetland as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed shetland as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 73,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed shetland as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed shetland as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed shetland as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 76,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dachshund as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dachshund as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 77,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed dachshund as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed dachshund as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed dachshund as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 84,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed retriever as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed dog as a gift. Hypothesis: It is not the case that the girl will not get a stuffed retriever as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 85,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: It is not the case that the girl will not get a stuffed retriever as a gift.",
+      "body": "Premise: It is not the case that the girl will not get a stuffed retriever as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift.",
+      "text": "Premise: It is not the case that the girl will not get a stuffed retriever as a gift. Hypothesis: It is not the case that the girl will not get a stuffed dog as a gift. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 102,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a restaurant.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a restaurant. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 103,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a restaurant.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a restaurant. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a restaurant. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 114,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a pub.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a pub. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 115,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a pub.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a pub. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a pub. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 116,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a steakhouse.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a steakhouse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 117,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a steakhouse.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a steakhouse. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a steakhouse. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 156,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a library.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a library. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 157,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a library.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a library. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a library. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 158,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a inn.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a building. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a inn. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 159,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There is no way that a person reading a paper is not currently sitting inside a inn.",
+      "body": "Premise: There is no way that a person reading a paper is not currently sitting inside a inn. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building.",
+      "text": "Premise: There is no way that a person reading a paper is not currently sitting inside a inn. Hypothesis: There is no way that a person reading a paper is not currently sitting inside a building. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 164,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: It is a lie that dog did not catch any ball.",
+      "body": "Premise: It is a lie that dog did not catch any ball. Hypothesis: It is a lie that dog did not catch any handball.",
+      "text": "Premise: It is a lie that dog did not catch any ball. Hypothesis: It is a lie that dog did not catch any handball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 165,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: It is a lie that dog did not catch any handball.",
+      "body": "Premise: It is a lie that dog did not catch any handball. Hypothesis: It is a lie that dog did not catch any ball.",
+      "text": "Premise: It is a lie that dog did not catch any handball. Hypothesis: It is a lie that dog did not catch any ball. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 180,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: To believe that the players did not have a ball is to believe a falsity.",
+      "body": "Premise: To believe that the players did not have a ball is to believe a falsity. Hypothesis: To believe that the players did not have a handball is to believe a falsity.",
+      "text": "Premise: To believe that the players did not have a ball is to believe a falsity. Hypothesis: To believe that the players did not have a handball is to believe a falsity. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 181,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: To believe that the players did not have a handball is to believe a falsity.",
+      "body": "Premise: To believe that the players did not have a handball is to believe a falsity. Hypothesis: To believe that the players did not have a ball is to believe a falsity.",
+      "text": "Premise: To believe that the players did not have a handball is to believe a falsity. Hypothesis: To believe that the players did not have a ball is to believe a falsity. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 184,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: To believe that the players did not have a ball is to believe a falsity.",
+      "body": "Premise: To believe that the players did not have a ball is to believe a falsity. Hypothesis: To believe that the players did not have a racquetball is to believe a falsity.",
+      "text": "Premise: To believe that the players did not have a ball is to believe a falsity. Hypothesis: To believe that the players did not have a racquetball is to believe a falsity. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "ScoNe",
+      "group": "two_scoped",
+      "index": 185,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: To believe that the players did not have a racquetball is to believe a falsity.",
+      "body": "Premise: To believe that the players did not have a racquetball is to believe a falsity. Hypothesis: To believe that the players did not have a ball is to believe a falsity.",
+      "text": "Premise: To believe that the players did not have a racquetball is to believe a falsity. Hypothesis: To believe that the players did not have a ball is to believe a falsity. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Ira is a pilot.",
+      "body": "Premise: Ira is a pilot. Hypothesis: Ira is not a pilot.",
+      "text": "Premise: Ira is a pilot. Hypothesis: Ira is not a pilot. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Ira is a pilot.",
+      "body": "Premise: Ira is a pilot. Hypothesis: Ira is not a pilot.",
+      "text": "Premise: Ira is a pilot. Hypothesis: Ira is not a pilot. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Zoe is a chef.",
+      "body": "Premise: Zoe is a chef. Hypothesis: Zoe is not a chef.",
+      "text": "Premise: Zoe is a chef. Hypothesis: Zoe is not a chef. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Zoe is a chef.",
+      "body": "Premise: Zoe is a chef. Hypothesis: Zoe is not a chef.",
+      "text": "Premise: Zoe is a chef. Hypothesis: Zoe is not a chef. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Moe is a nurse.",
+      "body": "Premise: Moe is a nurse. Hypothesis: Moe is not a nurse.",
+      "text": "Premise: Moe is a nurse. Hypothesis: Moe is not a nurse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Moe is a nurse.",
+      "body": "Premise: Moe is a nurse. Hypothesis: Moe is not a nurse.",
+      "text": "Premise: Moe is a nurse. Hypothesis: Moe is not a nurse. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Val is a singer.",
+      "body": "Premise: Val is a singer. Hypothesis: Val is not a singer.",
+      "text": "Premise: Val is a singer. Hypothesis: Val is not a singer. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-1",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Val is a singer.",
+      "body": "Premise: Val is a singer. Hypothesis: Val is not a singer.",
+      "text": "Premise: Val is a singer. Hypothesis: Val is not a singer. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Ira but not Kai is a pilot.",
+      "body": "Premise: Ira but not Kai is a pilot. Hypothesis: Kai is a pilot.",
+      "text": "Premise: Ira but not Kai is a pilot. Hypothesis: Kai is a pilot. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Ira but not Kai is a pilot.",
+      "body": "Premise: Ira but not Kai is a pilot. Hypothesis: Kai is a pilot.",
+      "text": "Premise: Ira but not Kai is a pilot. Hypothesis: Kai is a pilot. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Zoe but not Ben is a chef.",
+      "body": "Premise: Zoe but not Ben is a chef. Hypothesis: Ben is a chef.",
+      "text": "Premise: Zoe but not Ben is a chef. Hypothesis: Ben is a chef. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Zoe but not Ben is a chef.",
+      "body": "Premise: Zoe but not Ben is a chef. Hypothesis: Ben is a chef.",
+      "text": "Premise: Zoe but not Ben is a chef. Hypothesis: Ben is a chef. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Moe but not Liv is a nurse.",
+      "body": "Premise: Moe but not Liv is a nurse. Hypothesis: Liv is a nurse.",
+      "text": "Premise: Moe but not Liv is a nurse. Hypothesis: Liv is a nurse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Moe but not Liv is a nurse.",
+      "body": "Premise: Moe but not Liv is a nurse. Hypothesis: Liv is a nurse.",
+      "text": "Premise: Moe but not Liv is a nurse. Hypothesis: Liv is a nurse. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Val but not Pia is a singer.",
+      "body": "Premise: Val but not Pia is a singer. Hypothesis: Pia is a singer.",
+      "text": "Premise: Val but not Pia is a singer. Hypothesis: Pia is a singer. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-2",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Val but not Pia is a singer.",
+      "body": "Premise: Val but not Pia is a singer. Hypothesis: Pia is a singer.",
+      "text": "Premise: Val but not Pia is a singer. Hypothesis: Pia is a singer. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Ira is a pilot but Kai is not.",
+      "body": "Premise: Ira is a pilot but Kai is not. Hypothesis: Kai is a pilot.",
+      "text": "Premise: Ira is a pilot but Kai is not. Hypothesis: Kai is a pilot. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Ira is a pilot but Kai is not.",
+      "body": "Premise: Ira is a pilot but Kai is not. Hypothesis: Kai is a pilot.",
+      "text": "Premise: Ira is a pilot but Kai is not. Hypothesis: Kai is a pilot. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Zoe is a chef but Ben is not.",
+      "body": "Premise: Zoe is a chef but Ben is not. Hypothesis: Ben is a chef.",
+      "text": "Premise: Zoe is a chef but Ben is not. Hypothesis: Ben is a chef. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Zoe is a chef but Ben is not.",
+      "body": "Premise: Zoe is a chef but Ben is not. Hypothesis: Ben is a chef.",
+      "text": "Premise: Zoe is a chef but Ben is not. Hypothesis: Ben is a chef. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Moe is a nurse but Liv is not.",
+      "body": "Premise: Moe is a nurse but Liv is not. Hypothesis: Liv is a nurse.",
+      "text": "Premise: Moe is a nurse but Liv is not. Hypothesis: Liv is a nurse. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Moe is a nurse but Liv is not.",
+      "body": "Premise: Moe is a nurse but Liv is not. Hypothesis: Liv is a nurse.",
+      "text": "Premise: Moe is a nurse but Liv is not. Hypothesis: Liv is a nurse. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Val is a singer but Pia is not.",
+      "body": "Premise: Val is a singer but Pia is not. Hypothesis: Pia is a singer.",
+      "text": "Premise: Val is a singer but Pia is not. Hypothesis: Pia is a singer. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-3",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Val is a singer but Pia is not.",
+      "body": "Premise: Val is a singer but Pia is not. Hypothesis: Pia is a singer.",
+      "text": "Premise: Val is a singer but Pia is not. Hypothesis: Pia is a singer. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Does Ira play chess? No.",
+      "body": "Premise: Does Ira play chess? No. Hypothesis: Ira plays chess.",
+      "text": "Premise: Does Ira play chess? No. Hypothesis: Ira plays chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Does Ira play chess? No.",
+      "body": "Premise: Does Ira play chess? No. Hypothesis: Ira plays chess.",
+      "text": "Premise: Does Ira play chess? No. Hypothesis: Ira plays chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Does Zoe play chess? No.",
+      "body": "Premise: Does Zoe play chess? No. Hypothesis: Zoe plays chess.",
+      "text": "Premise: Does Zoe play chess? No. Hypothesis: Zoe plays chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Does Zoe play chess? No.",
+      "body": "Premise: Does Zoe play chess? No. Hypothesis: Zoe plays chess.",
+      "text": "Premise: Does Zoe play chess? No. Hypothesis: Zoe plays chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Does Moe play chess? No.",
+      "body": "Premise: Does Moe play chess? No. Hypothesis: Moe plays chess.",
+      "text": "Premise: Does Moe play chess? No. Hypothesis: Moe plays chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Does Moe play chess? No.",
+      "body": "Premise: Does Moe play chess? No. Hypothesis: Moe plays chess.",
+      "text": "Premise: Does Moe play chess? No. Hypothesis: Moe plays chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: Does Val play chess? No.",
+      "body": "Premise: Does Val play chess? No. Hypothesis: Val plays chess.",
+      "text": "Premise: Does Val play chess? No. Hypothesis: Val plays chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-7",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: Does Val play chess? No.",
+      "body": "Premise: Does Val play chess? No. Hypothesis: Val plays chess.",
+      "text": "Premise: Does Val play chess? No. Hypothesis: Val plays chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 0,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: Does Ira play chess? No.",
+      "body": "Premise: Does Ira play chess? No. Hypothesis: Ira does not play chess.",
+      "text": "Premise: Does Ira play chess? No. Hypothesis: Ira does not play chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 0,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: Does Ira play chess? No.",
+      "body": "Premise: Does Ira play chess? No. Hypothesis: Ira does not play chess.",
+      "text": "Premise: Does Ira play chess? No. Hypothesis: Ira does not play chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 1,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: Does Zoe play chess? No.",
+      "body": "Premise: Does Zoe play chess? No. Hypothesis: Zoe does not play chess.",
+      "text": "Premise: Does Zoe play chess? No. Hypothesis: Zoe does not play chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 1,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: Does Zoe play chess? No.",
+      "body": "Premise: Does Zoe play chess? No. Hypothesis: Zoe does not play chess.",
+      "text": "Premise: Does Zoe play chess? No. Hypothesis: Zoe does not play chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 2,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: Does Moe play chess? No.",
+      "body": "Premise: Does Moe play chess? No. Hypothesis: Moe does not play chess.",
+      "text": "Premise: Does Moe play chess? No. Hypothesis: Moe does not play chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 2,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: Does Moe play chess? No.",
+      "body": "Premise: Does Moe play chess? No. Hypothesis: Moe does not play chess.",
+      "text": "Premise: Does Moe play chess? No. Hypothesis: Moe does not play chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 3,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: Does Val play chess? No.",
+      "body": "Premise: Does Val play chess? No. Hypothesis: Val does not play chess.",
+      "text": "Premise: Does Val play chess? No. Hypothesis: Val does not play chess. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "negation-8",
+      "index": 3,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: Does Val play chess? No.",
+      "body": "Premise: Does Val play chess? No. Hypothesis: Val does not play chess.",
+      "text": "Premise: Does Val play chess? No. Hypothesis: Val does not play chess. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three ribbons. None of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three ribbons. None of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three cups. None of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three cups. None of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three pens. None of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: Some of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: Some of the pens are green in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three pens. None of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: Some of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: Some of the pens are green in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three beads. None of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-1",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three beads. None of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three ribbons. None of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three ribbons. None of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. None of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three cups. None of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: All of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: All of the cups are gold in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three cups. None of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: All of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. None of the cups are gold in colour. Hypothesis: All of the cups are gold in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three pens. None of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: All of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: All of the pens are green in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three pens. None of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: All of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. None of the pens are green in colour. Hypothesis: All of the pens are green in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three beads. None of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-2",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three beads. None of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. None of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three cups. Some of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: None of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: None of the cups are gold in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three cups. Some of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: None of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: None of the cups are gold in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three pens. Some of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: None of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: None of the pens are green in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three pens. Some of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: None of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: None of the pens are green in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three beads. Some of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-3",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three beads. Some of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 0,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 0,
+      "label": "neutral",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. Some of the ribbons are red in colour. Hypothesis: All of the ribbons are red in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 1,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three cups. Some of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: All of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: All of the cups are gold in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 1,
+      "label": "neutral",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three cups. Some of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: All of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. Some of the cups are gold in colour. Hypothesis: All of the cups are gold in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 2,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three pens. Some of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: All of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: All of the pens are green in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 2,
+      "label": "neutral",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three pens. Some of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: All of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. Some of the pens are green in colour. Hypothesis: All of the pens are green in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 3,
+      "label": "neutral",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three beads. Some of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-4",
+      "index": 3,
+      "label": "neutral",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three beads. Some of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. Some of the beads are yellow in colour. Hypothesis: All of the beads are yellow in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 0,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three ribbons. All of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 0,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three ribbons. All of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: None of the ribbons are red in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 1,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three cups. All of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: None of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: None of the cups are gold in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 1,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three cups. All of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: None of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: None of the cups are gold in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 2,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three pens. All of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: None of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: None of the pens are green in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 2,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three pens. All of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: None of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: None of the pens are green in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 3,
+      "label": "contradiction",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three beads. All of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-5",
+      "index": 3,
+      "label": "contradiction",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three beads. All of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: None of the beads are yellow in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 0,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three ribbons. All of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 0,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three ribbons. All of the ribbons are red in colour.",
+      "body": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour.",
+      "text": "Premise: There are exactly three ribbons. All of the ribbons are red in colour. Hypothesis: Some of the ribbons are red in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 1,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three cups. All of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 1,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three cups. All of the cups are gold in colour.",
+      "body": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour.",
+      "text": "Premise: There are exactly three cups. All of the cups are gold in colour. Hypothesis: Some of the cups are gold in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 2,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three pens. All of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: Some of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: Some of the pens are green in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 2,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three pens. All of the pens are green in colour.",
+      "body": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: Some of the pens are green in colour.",
+      "text": "Premise: There are exactly three pens. All of the pens are green in colour. Hypothesis: Some of the pens are green in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 3,
+      "label": "entailment",
+      "task": "entailment",
+      "prefix": "Premise: There are exactly three beads. All of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour. Must the hypothesis follow from the premise? Answer True or False."
+    },
+    {
+      "source": "LoNLI",
+      "group": "quantifier-6",
+      "index": 3,
+      "label": "entailment",
+      "task": "contradiction",
+      "prefix": "Premise: There are exactly three beads. All of the beads are yellow in colour.",
+      "body": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour.",
+      "text": "Premise: There are exactly three beads. All of the beads are yellow in colour. Hypothesis: Some of the beads are yellow in colour. Is the hypothesis incompatible with the premise? Answer True or False."
+    }
+  ]
+}

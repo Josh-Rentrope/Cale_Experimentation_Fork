@@ -1,0 +1,23 @@
+{
+  "elapsed_s": 16.94,
+  "moe_zero_sync_err": 0.0,
+  "gate0_pass": true,
+  "b1_n_tok": 64,
+  "b1_ms_per_tok": 98.2,
+  "b1_tok_s": 10.2,
+  "b32_ms_per_step": 99.31,
+  "b32_agg_tok_s": 322.2,
+  "b32_exact_b1": false,
+  "step0_diff_b32": 0.0,
+  "first_diff_pos": 22,
+  "profile_b1_ms": {
+    "mask": 0.62,
+    "hc": 31.64,
+    "dn": 22.69,
+    "fa": 24.35,
+    "sh": 9.68,
+    "moe": 12.79,
+    "head": 0.71
+  },
+  "dev_m_s": 0.221
+}

@@ -1,0 +1,48 @@
+{
+  "sha": "2e011973acf31772c82153e2adbd29bfaceab6f6a817165a88b0a9cfb6055bc3",
+  "axis": "consistent_contradict",
+  "name": "period",
+  "strength": 1.0,
+  "auroc": 1.0,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      -5.375,
+      -2.625,
+      -2.625,
+      2.1875,
+      1.75,
+      -3.875,
+      -5.5,
+      -0.25
+    ],
+    "minus": [
+      -4.875,
+      -2.0,
+      -1.75,
+      2.1875,
+      2.125,
+      -3.625,
+      -5.25,
+      -2.25
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.0,
+      "shift": -0.328125,
+      "hits": [
+        0,
+        0
+      ],
+      "worst_polarity": 0.0
+    }
+  ],
+  "passed": false
+}

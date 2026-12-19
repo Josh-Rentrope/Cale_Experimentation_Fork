@@ -1,0 +1,13 @@
+out/*.tar.gz
+out/py/
+out/*.pt
+out/phase
+out/released
+__pycache__/
+out/*.bak
+out/*.safetensors
+
+out/weights/
+out/range.bin
+
+!out/stream_cross.safetensors

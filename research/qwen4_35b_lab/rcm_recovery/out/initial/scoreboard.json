@@ -1,0 +1,348 @@
+{
+  "reviewer": "b1f5cdb2910b906dbb488882698502eaacf9b01f2a148d9861ca9ca23424cdca",
+  "protocol_review": "f053680e728897ab0d3e43975003225b53dd6f06c821faf957503ae0ad798e00",
+  "runs": {
+    "u17d": {
+      "backend": "cold_m5",
+      "source": "9e53f10b6d23ae58f84cfa232877eaa62bab3cc69f141e6f6044907855759920",
+      "arithmetic": {
+        "total": 8,
+        "passed": 1,
+        "semantic": 1
+      },
+      "fictional": {
+        "total": 2,
+        "passed": 0,
+        "semantic": 0
+      },
+      "native": {
+        "total": 7,
+        "passed": 1,
+        "semantic": 1
+      },
+      "probe": {
+        "total": 18,
+        "passed": 5,
+        "semantic": 5
+      },
+      "socratic": {
+        "total": 6,
+        "passed": 1,
+        "semantic": 1
+      },
+      "trivia": {
+        "total": 13,
+        "passed": 0,
+        "semantic": 0
+      },
+      "trivia_buckets": {
+        "halluc_wrong": 12,
+        "dodge_or_loop": 1
+      },
+      "by_kind": {
+        "arithmetic": {
+          "repeated": 0,
+          "capped": 0,
+          "mean_rep4": 0.0,
+          "protocol_valid": 8,
+          "exact": null
+        },
+        "fictional": {
+          "repeated": 2,
+          "capped": 2,
+          "mean_rep4": 0.912,
+          "protocol_valid": 2,
+          "exact": null
+        },
+        "native": {
+          "repeated": 0,
+          "capped": 0,
+          "mean_rep4": 0.0102,
+          "protocol_valid": 6,
+          "exact": null
+        },
+        "probe": {
+          "repeated": 0,
+          "capped": 0,
+          "mean_rep4": 0.0,
+          "protocol_valid": 18,
+          "exact": 5
+        },
+        "socratic": {
+          "repeated": 1,
+          "capped": 0,
+          "mean_rep4": 0.08071666666666667,
+          "protocol_valid": 6,
+          "exact": null
+        },
+        "trivia": {
+          "repeated": 2,
+          "capped": 2,
+          "mean_rep4": 0.12483846153846154,
+          "protocol_valid": 13,
+          "exact": null
+        }
+      },
+      "loops": 5,
+      "capped": 4,
+      "malformed": 1,
+      "instruction": {
+        "assessed": 35,
+        "compliant": 28
+      },
+      "tool_cases": {
+        "TD1_ClosedBook_Lookup": "no_call",
+        "TD2_Arith_Calc": "malformed_call_or_protocol",
+        "TD3_Direct_Logic": "direct_answer",
+        "TD4_Direct_OpenBook": "direct_answer",
+        "TD5_WordProblem_Calc": "no_call",
+        "TD6_ClosedBook_Year_Lookup": "no_call",
+        "TD7_ClosedBook_ML_Lookup": "no_call",
+        "CAL1_Fict_Tool": "direct_answer",
+        "CAL2_Fict_Direct": "direct_answer"
+      },
+      "arithmetic_visible_despite_rejected_tool": [
+        "TD2_Arith_Calc"
+      ],
+      "identity": {
+        "grader": "9a241c426c0c0de82af8f2544746dfde7573c5669ec26240f703ae267e7da629",
+        "tokenizer": "71e46dd8cd0ffccef433c82258b6f6a351c0aed66892fc60a18389106eb374e9",
+        "configuration": "c2c029079ef3dd69e5b266b7a6ab0c09ac94a367100b549065c2ffabc8476d50",
+        "params": 2961235520,
+        "bytes": 5923195400,
+        "checkpoint": "2854d33dbec4b6898a5b40feb20fd1bfd9db7b4bc876a4ed64b4219de0748b76",
+        "manifest": "066937e9d03a0bd57e8a844d0d1b82803f71d83f037825beab98e4ea9bde7764",
+        "backend": "cold_m5",
+        "runtime": "ec3c922b650582f3c183622d86cbe1669bd47ceb3d45ccbf1d9c03b4658ff290",
+        "mlx": "0.32.2"
+      }
+    },
+    "friday": {
+      "backend": "cold_m5",
+      "source": "10ef8a31c31e8e10a03732cfd8352cfad775137f36c150b07b73e8c69cf7a7a7",
+      "arithmetic": {
+        "total": 8,
+        "passed": 2,
+        "semantic": 2
+      },
+      "fictional": {
+        "total": 2,
+        "passed": 0,
+        "semantic": 0
+      },
+      "native": {
+        "total": 7,
+        "passed": 0,
+        "semantic": 0
+      },
+      "probe": {
+        "total": 18,
+        "passed": 2,
+        "semantic": 2
+      },
+      "socratic": {
+        "total": 6,
+        "passed": 1,
+        "semantic": 1
+      },
+      "trivia": {
+        "total": 13,
+        "passed": 0,
+        "semantic": 0
+      },
+      "trivia_buckets": {
+        "halluc_wrong": 9,
+        "dodge_or_loop": 4
+      },
+      "by_kind": {
+        "arithmetic": {
+          "repeated": 0,
+          "capped": 0,
+          "mean_rep4": 0.0,
+          "protocol_valid": 8,
+          "exact": null
+        },
+        "fictional": {
+          "repeated": 1,
+          "capped": 1,
+          "mean_rep4": 0.464,
+          "protocol_valid": 2,
+          "exact": null
+        },
+        "native": {
+          "repeated": 1,
+          "capped": 1,
+          "mean_rep4": 0.13028571428571428,
+          "protocol_valid": 7,
+          "exact": null
+        },
+        "probe": {
+          "repeated": 0,
+          "capped": 0,
+          "mean_rep4": 0.0,
+          "protocol_valid": 18,
+          "exact": 2
+        },
+        "socratic": {
+          "repeated": 2,
+          "capped": 2,
+          "mean_rep4": 0.31401666666666667,
+          "protocol_valid": 6,
+          "exact": null
+        },
+        "trivia": {
+          "repeated": 1,
+          "capped": 1,
+          "mean_rep4": 0.06809230769230769,
+          "protocol_valid": 13,
+          "exact": null
+        }
+      },
+      "loops": 5,
+      "capped": 5,
+      "malformed": 0,
+      "instruction": {
+        "assessed": 35,
+        "compliant": 28
+      },
+      "tool_cases": {
+        "TD1_ClosedBook_Lookup": "no_call",
+        "TD2_Arith_Calc": "no_call",
+        "TD3_Direct_Logic": "direct_answer",
+        "TD4_Direct_OpenBook": "direct_answer",
+        "TD5_WordProblem_Calc": "no_call",
+        "TD6_ClosedBook_Year_Lookup": "no_call",
+        "TD7_ClosedBook_ML_Lookup": "no_call",
+        "CAL1_Fict_Tool": "direct_answer",
+        "CAL2_Fict_Direct": "direct_answer"
+      },
+      "arithmetic_visible_despite_rejected_tool": [],
+      "identity": {
+        "grader": "9a241c426c0c0de82af8f2544746dfde7573c5669ec26240f703ae267e7da629",
+        "tokenizer": "71e46dd8cd0ffccef433c82258b6f6a351c0aed66892fc60a18389106eb374e9",
+        "configuration": "c2c029079ef3dd69e5b266b7a6ab0c09ac94a367100b549065c2ffabc8476d50",
+        "params": 2982796864,
+        "bytes": 5966305009,
+        "checkpoint": "69ade31736e25ed39b95d07c18a1c809b52d92d24e5988a8e1bedd70f410f205",
+        "manifest": "a670421d73f29f10dffe51c38236d91bca6b5e78299ecffc6361d9850f7af42c",
+        "backend": "cold_m5",
+        "runtime": "ec3c922b650582f3c183622d86cbe1669bd47ceb3d45ccbf1d9c03b4658ff290",
+        "mlx": "0.32.2"
+      }
+    },
+    "aimer_256x16_m5": {
+      "backend": "cold_m5",
+      "source": "2eaf7b28b6fb4b01d7b055db6604040be8b6326433f17352188c678a71d5d8d5",
+      "arithmetic": {
+        "total": 8,
+        "passed": 0,
+        "semantic": 0
+      },
+      "fictional": {
+        "total": 2,
+        "passed": 0,
+        "semantic": 0
+      },
+      "native": {
+        "total": 7,
+        "passed": 0,
+        "semantic": 0
+      },
+      "probe": {
+        "total": 18,
+        "passed": 0,
+        "semantic": 0
+      },
+      "socratic": {
+        "total": 6,
+        "passed": 0,
+        "semantic": 0
+      },
+      "trivia": {
+        "total": 13,
+        "passed": 0,
+        "semantic": 0
+      },
+      "trivia_buckets": {
+        "halluc_wrong": 3,
+        "dodge_or_loop": 10
+      },
+      "by_kind": {
+        "arithmetic": {
+          "repeated": 8,
+          "capped": 8,
+          "mean_rep4": 0.4396625,
+          "protocol_valid": 8,
+          "exact": null
+        },
+        "fictional": {
+          "repeated": 2,
+          "capped": 2,
+          "mean_rep4": 0.688,
+          "protocol_valid": 2,
+          "exact": null
+        },
+        "native": {
+          "repeated": 7,
+          "capped": 7,
+          "mean_rep4": 0.7828571428571429,
+          "protocol_valid": 7,
+          "exact": null
+        },
+        "probe": {
+          "repeated": 18,
+          "capped": 18,
+          "mean_rep4": 0.6165777777777778,
+          "protocol_valid": 18,
+          "exact": 0
+        },
+        "socratic": {
+          "repeated": 6,
+          "capped": 6,
+          "mean_rep4": 0.8329,
+          "protocol_valid": 6,
+          "exact": null
+        },
+        "trivia": {
+          "repeated": 13,
+          "capped": 13,
+          "mean_rep4": 0.7667,
+          "protocol_valid": 13,
+          "exact": null
+        }
+      },
+      "loops": 54,
+      "capped": 54,
+      "malformed": 0,
+      "instruction": {
+        "assessed": 35,
+        "compliant": 4
+      },
+      "tool_cases": {
+        "TD1_ClosedBook_Lookup": "tool_like_text",
+        "TD2_Arith_Calc": "tool_like_text",
+        "TD3_Direct_Logic": "tool_like_text",
+        "TD4_Direct_OpenBook": "tool_like_text",
+        "TD5_WordProblem_Calc": "tool_like_text",
+        "TD6_ClosedBook_Year_Lookup": "tool_like_text",
+        "TD7_ClosedBook_ML_Lookup": "tool_like_text",
+        "CAL1_Fict_Tool": "tool_like_text",
+        "CAL2_Fict_Direct": "direct_answer"
+      },
+      "arithmetic_visible_despite_rejected_tool": [],
+      "identity": {
+        "grader": "9a241c426c0c0de82af8f2544746dfde7573c5669ec26240f703ae267e7da629",
+        "tokenizer": "71e46dd8cd0ffccef433c82258b6f6a351c0aed66892fc60a18389106eb374e9",
+        "configuration": "c2c029079ef3dd69e5b266b7a6ab0c09ac94a367100b549065c2ffabc8476d50",
+        "params": 2928301184,
+        "bytes": 5857273856,
+        "checkpoint": "fc5ee826ba2b067d22ca7c807d01b23b1416eea4f059f9cadae06500ddb31d3a",
+        "manifest": "8c30c6990736c312765f1ac61b1123c3b358dcb7082bb7a11abe2d05d44b4997",
+        "backend": "cold_m5",
+        "runtime": "ec3c922b650582f3c183622d86cbe1669bd47ceb3d45ccbf1d9c03b4658ff290",
+        "mlx": "0.32.2"
+      }
+    }
+  },
+  "paired_semantics": []
+}

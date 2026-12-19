@@ -1,0 +1,442 @@
+{
+  "scores": {
+    "base": {
+      "davi": {
+        "reviewed": true,
+        "ok": true,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      },
+      "turi": {
+        "reviewed": true,
+        "ok": true,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      }
+    },
+    "early": {
+      "davi": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": "cap_hit",
+        "stop": "cap_hit",
+        "domain": "logic",
+        "rep4": 0.0
+      },
+      "turi": {
+        "reviewed": true,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      }
+    },
+    "middle": {
+      "davi": {
+        "reviewed": true,
+        "ok": true,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      },
+      "turi": {
+        "reviewed": true,
+        "ok": true,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      }
+    },
+    "joint": {
+      "davi": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      },
+      "turi": {
+        "reviewed": false,
+        "ok": false,
+        "bucket": null,
+        "stop": "eos",
+        "domain": "logic",
+        "rep4": 0.0
+      }
+    }
+  },
+  "original_including_ambiguous": {
+    "base": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 2,
+          "wins": 0,
+          "losses": 0,
+          "total": 2,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": true
+    },
+    "early": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 2,
+          "total": 2,
+          "interval_95": [
+            -1,
+            0.9206455826398414
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": false
+    },
+    "middle": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 2,
+          "wins": 0,
+          "losses": 0,
+          "total": 2,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": true
+    },
+    "joint": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 2,
+          "total": 2,
+          "interval_95": [
+            -1,
+            0.9206455826398414
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": false
+    }
+  },
+  "reviewed_paired": {
+    "base": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 2,
+          "wins": 0,
+          "losses": 0,
+          "total": 2,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": true
+    },
+    "early": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 1,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.5,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 1,
+          "wins": 0,
+          "losses": 1,
+          "total": 2,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": false
+    },
+    "middle": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 2,
+          "wins": 0,
+          "losses": 0,
+          "total": 2,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": true
+    },
+    "joint": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 2,
+          "total": 2,
+          "interval_95": [
+            -1,
+            0.9206455826398414
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": false
+    }
+  },
+  "paired": {
+    "base": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 2,
+          "wins": 0,
+          "losses": 0,
+          "total": 2,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": true
+    },
+    "early": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 2,
+          "total": 2,
+          "interval_95": [
+            -1,
+            0.9206455826398414
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": false
+    },
+    "middle": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 2,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0.0,
+        "paired_hoeffding_95": [
+          -1,
+          1
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 2,
+          "wins": 0,
+          "losses": 0,
+          "total": 2,
+          "interval_95": [
+            -1,
+            1
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": true
+    },
+    "joint": {
+      "excluded": {},
+      "overall": {
+        "n": 2,
+        "parent": 2,
+        "candidate": 0,
+        "wins": 0,
+        "losses": 2,
+        "delta": -1.0,
+        "paired_hoeffding_95": [
+          -1,
+          0.9206455826398414
+        ]
+      },
+      "domains": {
+        "logic": {
+          "base": 2,
+          "candidate": 0,
+          "wins": 0,
+          "losses": 2,
+          "total": 2,
+          "interval_95": [
+            -1,
+            0.9206455826398414
+          ]
+        }
+      },
+      "informative_parent": true,
+      "development_only_pass": false
+    }
+  }
+}

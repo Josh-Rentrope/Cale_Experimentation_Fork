@@ -1,0 +1,19 @@
+{
+  "attempt": 0,
+  "method": "mean",
+  "gates": {
+    "auroc": 0.9,
+    "directed": 0.8,
+    "advantage": 0.15,
+    "unrelated_loss": 0.03,
+    "reproducibility": 0.8
+  },
+  "seed": 20261217,
+  "checkpoint": "f04049f9e8bb5ae697688386966116f16091aeeebcd4400af1f63ddb7716c4c8",
+  "source": {
+    "qualify_kant.py": "cc8a0e91a98bd60ba15d867edad16718799394fbfced628db918095a54cafa3e",
+    "kant_metrics.py": "0b1adf9c12bb3d990f24cee4aa707e20a5ba0d8779b87ef6a8892764d09cf124",
+    "kant_pairs.py": "247667823af8c6ff7ade4779db9f621ab16a04f4f317e1e9fe4c42bc76ca820f",
+    "kant_stream.py": "d8c4a7554931890639adf8c9a32170ac48160f858095c1da3b460b0b433cd3fa"
+  }
+}

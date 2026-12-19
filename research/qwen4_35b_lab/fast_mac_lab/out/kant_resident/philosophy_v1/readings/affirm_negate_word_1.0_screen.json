@@ -1,0 +1,48 @@
+{
+  "sha": "cbda69e7d23986eac570befc80eb8b0519beb562a6e1de8f1bc78d1c95a891c5",
+  "axis": "affirm_negate",
+  "name": "word",
+  "strength": 1.0,
+  "auroc": 0.94921875,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      4.125,
+      -13.625,
+      -8.125,
+      4.25,
+      1.0,
+      -8.3125,
+      -9.125,
+      -1.0
+    ],
+    "minus": [
+      5.5,
+      -10.9375,
+      -8.75,
+      2.75,
+      1.5,
+      -7.375,
+      -6.75,
+      -1.25
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.0,
+      "shift": -0.6875,
+      "hits": [
+        0,
+        0
+      ],
+      "worst_polarity": 0.0
+    }
+  ],
+  "passed": false
+}

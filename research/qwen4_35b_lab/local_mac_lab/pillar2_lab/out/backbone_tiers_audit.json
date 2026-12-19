@@ -1,0 +1,110 @@
+{
+  "T1_Proto1_FullVocab": {
+    "vocab": {
+      "mode": "full_lr",
+      "emb_r": 640,
+      "lm_r": 768,
+      "emb_rel": 0.6744,
+      "lm_rel": 0.0898,
+      "params_M": 352.99
+    },
+    "deltanet": {
+      "pruned_32_to_16": false,
+      "params_M": 429.59,
+      "mean_svd_rel": 0.0808
+    },
+    "fullattn": {
+      "params_M": 148.12,
+      "mean_svd_rel": 0.0912
+    },
+    "hc_81L": {
+      "rank": 64,
+      "params_M": 90.87
+    },
+    "total_backbone_B": 1.138
+  },
+  "T2_Proto2_CoreBPE_SVD": {
+    "vocab": {
+      "mode": "core_bpe",
+      "V_sub": 32768,
+      "n_special": 33,
+      "n_protected": 115,
+      "roundtrip_pass": true,
+      "token_expansion_ratio": 2.087,
+      "rank": 512,
+      "emb_rel": 0.6855,
+      "lm_rel": 0.1545,
+      "params_M": 36.12
+    },
+    "deltanet": {
+      "pruned_32_to_16": false,
+      "params_M": 303.77,
+      "mean_svd_rel": 0.1136
+    },
+    "fullattn": {
+      "params_M": 120.59,
+      "mean_svd_rel": 0.1209
+    },
+    "hc_81L": {
+      "rank": 48,
+      "params_M": 68.98
+    },
+    "total_backbone_B": 0.6459
+  },
+  "T3_Proto2_CoreBPE_DN16": {
+    "vocab": {
+      "mode": "core_bpe",
+      "V_sub": 32768,
+      "n_special": 33,
+      "n_protected": 115,
+      "roundtrip_pass": true,
+      "token_expansion_ratio": 2.087,
+      "rank": 512,
+      "emb_rel": 0.6855,
+      "lm_rel": 0.1545,
+      "params_M": 36.12
+    },
+    "deltanet": {
+      "pruned_32_to_16": true,
+      "params_M": 222.91,
+      "mean_svd_rel": 0.1079
+    },
+    "fullattn": {
+      "params_M": 120.59,
+      "mean_svd_rel": 0.1209
+    },
+    "hc_81L": {
+      "rank": 48,
+      "params_M": 68.98
+    },
+    "total_backbone_B": 0.5651
+  },
+  "T4_Proto3_UltraCompact": {
+    "vocab": {
+      "mode": "core_bpe",
+      "V_sub": 32768,
+      "n_special": 33,
+      "n_protected": 115,
+      "roundtrip_pass": true,
+      "token_expansion_ratio": 2.087,
+      "rank": 256,
+      "emb_rel": 0.7914,
+      "lm_rel": 0.2549,
+      "params_M": 18.3
+    },
+    "deltanet": {
+      "pruned_32_to_16": true,
+      "params_M": 112.81,
+      "mean_svd_rel": 0.1805
+    },
+    "fullattn": {
+      "params_M": 89.14,
+      "mean_svd_rel": 0.18
+    },
+    "hc_81L": {
+      "rank": 24,
+      "params_M": 36.13
+    },
+    "total_backbone_B": 0.3728
+  }
+}

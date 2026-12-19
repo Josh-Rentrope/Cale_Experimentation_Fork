@@ -1,0 +1,2149 @@
+{
+  "phase": "exp_u20_32l_untouched_attn_pareto_sub1p8b_sub1p4b_sub1b_bf16",
+  "elapsed_s": 833.4,
+  "results": {
+    "U20_1_32L_UntouchedAttn_Sub1p8B": {
+      "total_B": 2.1728,
+      "diag": {
+        "mean_rel_attn": 0.0,
+        "mean_rel_moe": 0.5242,
+        "n_tok": 63026,
+        "keep_L": 32,
+        "keep_layers": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          35,
+          36,
+          37,
+          39
+        ],
+        "elapsed_s": 204.7,
+        "layers": [
+          {
+            "L": 0,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3951,
+            "m_drop": 0.5,
+            "rho": 0.9985,
+            "s": 6.14
+          },
+          {
+            "L": 1,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.52,
+            "m_drop": 0.371,
+            "rho": 0.2942,
+            "s": 6.2
+          },
+          {
+            "L": 2,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.575,
+            "m_drop": 0.359,
+            "rho": 0.5461,
+            "s": 6.23
+          },
+          {
+            "L": 4,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5307,
+            "m_drop": 0.385,
+            "rho": 0.6037,
+            "s": 6.2
+          },
+          {
+            "L": 5,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5952,
+            "m_drop": 0.42,
+            "rho": 0.5644,
+            "s": 6.28
+          },
+          {
+            "L": 6,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4869,
+            "m_drop": 0.302,
+            "rho": 0.2532,
+            "s": 6.26
+          },
+          {
+            "L": 7,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5515,
+            "m_drop": 0.324,
+            "rho": 0.2986,
+            "s": 6.01
+          },
+          {
+            "L": 8,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6014,
+            "m_drop": 0.329,
+            "rho": 0.3499,
+            "s": 6.29
+          },
+          {
+            "L": 10,
+            "skip_m": 1,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4529,
+            "m_drop": 0.248,
+            "rho": 0.441,
+            "s": 7.11
+          },
+          {
+            "L": 11,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.1893,
+            "m_drop": 0.246,
+            "rho": 0.4746,
+            "s": 6.07
+          },
+          {
+            "L": 12,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4552,
+            "m_drop": 0.247,
+            "rho": 0.5657,
+            "s": 6.31
+          },
+          {
+            "L": 13,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4987,
+            "m_drop": 0.262,
+            "rho": 0.6455,
+            "s": 6.23
+          },
+          {
+            "L": 14,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4593,
+            "m_drop": 0.419,
+            "rho": 0.4334,
+            "s": 6.36
+          },
+          {
+            "L": 15,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3508,
+            "m_drop": 0.313,
+            "rho": 0.2355,
+            "s": 6.09
+          },
+          {
+            "L": 17,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5101,
+            "m_drop": 0.203,
+            "rho": 0.605,
+            "s": 6.34
+          },
+          {
+            "L": 18,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5161,
+            "m_drop": 0.341,
+            "rho": 0.418,
+            "s": 6.26
+          },
+          {
+            "L": 19,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 80,
+            "C_k": 64,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3249,
+            "m_drop": 0.289,
+            "rho": 0.1771,
+            "s": 6.15
+          },
+          {
+            "L": 20,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6524,
+            "m_drop": 0.41,
+            "rho": 0.3141,
+            "s": 6.33
+          },
+          {
+            "L": 21,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6834,
+            "m_drop": 0.416,
+            "rho": 0.5575,
+            "s": 6.36
+          },
+          {
+            "L": 22,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4222,
+            "m_drop": 0.389,
+            "rho": 0.7822,
+            "s": 6.35
+          },
+          {
+            "L": 23,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5565,
+            "m_drop": 0.429,
+            "rho": 0.8413,
+            "s": 6.08
+          },
+          {
+            "L": 25,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5679,
+            "m_drop": 0.438,
+            "rho": 0.3413,
+            "s": 6.25
+          },
+          {
+            "L": 26,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5233,
+            "m_drop": 0.537,
+            "rho": 0.9044,
+            "s": 6.35
+          },
+          {
+            "L": 27,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6604,
+            "m_drop": 0.483,
+            "rho": 0.1192,
+            "s": 6.09
+          },
+          {
+            "L": 28,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.7156,
+            "m_drop": 0.5,
+            "rho": 0.2834,
+            "s": 6.32
+          },
+          {
+            "L": 29,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6985,
+            "m_drop": 0.555,
+            "rho": 0.38,
+            "s": 6.23
+          },
+          {
+            "L": 31,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4006,
+            "m_drop": 0.503,
+            "rho": 0.1409,
+            "s": 6.1
+          },
+          {
+            "L": 33,
+            "skip_m": 1,
+            "type": "DN",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.7337,
+            "m_drop": 0.501,
+            "rho": 0.1389,
+            "s": 7.23
+          },
+          {
+            "L": 35,
+            "skip_m": 1,
+            "type": "FA",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6744,
+            "m_drop": 0.521,
+            "rho": 0.3185,
+            "s": 7.05
+          },
+          {
+            "L": 36,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5688,
+            "m_drop": 0.512,
+            "rho": 0.3738,
+            "s": 6.32
+          },
+          {
+            "L": 37,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3469,
+            "m_drop": 0.462,
+            "rho": 0.4131,
+            "s": 6.38
+          },
+          {
+            "L": 39,
+            "skip_m": 1,
+            "type": "FA",
+            "E": 48,
+            "C_k": 80,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5562,
+            "m_drop": 0.532,
+            "rho": 0.6897,
+            "s": 7.07
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.3106,
+        "Irred_Core_p": 0.6712,
+        "WL_p": 0.3899,
+        "OB_p_tok0_fixed": 0.6236,
+        "AR_p": 0.0085,
+        "EOS_p": 1.0,
+        "T_EN": -6.686,
+        "T_ML": 4.083,
+        "Triv_Bal": -1.301,
+        "meta_leak_rate": 0.1923
+      },
+      "bb": {
+        "prior_pref_nats": 0.3679,
+        "ev_resp_nats": 5.9432,
+        "fict_ev_nats": 9.5211,
+        "y1945_wwii": 0.154,
+        "y1945_arith": 3.791,
+        "y1945_fict": 9.244
+      },
+      "fast": {
+        "dev_en": -18.55,
+        "dev_ml": -1.71,
+        "dev_num": 0.05,
+        "keep_min": -8.077,
+        "keep_mean": -3.576,
+        "ec_min": -8.007,
+        "ec_mean": -3.445,
+        "keep_lps": {
+          "DEV1F_Arith_100": -6.001,
+          "DEV1F_Arith_Yr": -8.077,
+          "DEV1F_Ctx_Num": -0.047,
+          "DEV1F_Ctx_City": -0.178
+        }
+      },
+      "export_manifest": {
+        "file": "u20_1_32l_untouched_attn_sub1p8b_bf16.safetensors",
+        "size_MB": 4144.89,
+        "total_B": 2.1728,
+        "vocab_params": 134217728,
+        "backbone_nonvocab_params": 1112652608,
+        "core_mlp_params": 925892608
+      }
+    },
+    "U20_2_32L_ZeroRouter_Sub1p4B": {
+      "total_B": 1.359,
+      "diag": {
+        "mean_rel_attn": 0.0,
+        "mean_rel_moe": 0.5559,
+        "n_tok": 63026,
+        "keep_L": 32,
+        "keep_layers": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          35,
+          36,
+          37,
+          39
+        ],
+        "elapsed_s": 186.4,
+        "layers": [
+          {
+            "L": 0,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4347,
+            "m_drop": 0.0,
+            "rho": 0.9985,
+            "s": 5.77
+          },
+          {
+            "L": 1,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6145,
+            "m_drop": 0.0,
+            "rho": 0.3108,
+            "s": 5.71
+          },
+          {
+            "L": 2,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6573,
+            "m_drop": 0.0,
+            "rho": 0.5427,
+            "s": 5.76
+          },
+          {
+            "L": 4,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5626,
+            "m_drop": 0.0,
+            "rho": 0.6136,
+            "s": 5.71
+          },
+          {
+            "L": 5,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.619,
+            "m_drop": 0.0,
+            "rho": 0.5571,
+            "s": 5.77
+          },
+          {
+            "L": 6,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5666,
+            "m_drop": 0.0,
+            "rho": 0.2428,
+            "s": 5.7
+          },
+          {
+            "L": 7,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6452,
+            "m_drop": 0.0,
+            "rho": 0.2987,
+            "s": 5.54
+          },
+          {
+            "L": 8,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6623,
+            "m_drop": 0.0,
+            "rho": 0.343,
+            "s": 5.7
+          },
+          {
+            "L": 10,
+            "skip_m": 1,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.518,
+            "m_drop": 0.0,
+            "rho": 0.3937,
+            "s": 6.61
+          },
+          {
+            "L": 11,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.2286,
+            "m_drop": 0.0,
+            "rho": 0.4364,
+            "s": 5.5
+          },
+          {
+            "L": 12,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5262,
+            "m_drop": 0.0,
+            "rho": 0.5426,
+            "s": 5.73
+          },
+          {
+            "L": 13,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5864,
+            "m_drop": 0.0,
+            "rho": 0.6334,
+            "s": 5.74
+          },
+          {
+            "L": 14,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4154,
+            "m_drop": 0.0,
+            "rho": 0.4702,
+            "s": 5.74
+          },
+          {
+            "L": 15,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3741,
+            "m_drop": 0.0,
+            "rho": 0.2378,
+            "s": 5.53
+          },
+          {
+            "L": 17,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5489,
+            "m_drop": 0.0,
+            "rho": 0.5944,
+            "s": 5.71
+          },
+          {
+            "L": 18,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5413,
+            "m_drop": 0.0,
+            "rho": 0.4439,
+            "s": 5.73
+          },
+          {
+            "L": 19,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3438,
+            "m_drop": 0.0,
+            "rho": 0.1835,
+            "s": 5.5
+          },
+          {
+            "L": 20,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6545,
+            "m_drop": 0.0,
+            "rho": 0.3023,
+            "s": 5.73
+          },
+          {
+            "L": 21,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.664,
+            "m_drop": 0.0,
+            "rho": 0.5398,
+            "s": 5.73
+          },
+          {
+            "L": 22,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4473,
+            "m_drop": 0.0,
+            "rho": 0.7997,
+            "s": 5.7
+          },
+          {
+            "L": 23,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5818,
+            "m_drop": 0.0,
+            "rho": 0.84,
+            "s": 5.54
+          },
+          {
+            "L": 25,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5477,
+            "m_drop": 0.0,
+            "rho": 0.2973,
+            "s": 5.74
+          },
+          {
+            "L": 26,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5447,
+            "m_drop": 0.0,
+            "rho": 0.9109,
+            "s": 5.81
+          },
+          {
+            "L": 27,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6508,
+            "m_drop": 0.0,
+            "rho": 0.1044,
+            "s": 5.52
+          },
+          {
+            "L": 28,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.7167,
+            "m_drop": 0.0,
+            "rho": 0.2594,
+            "s": 5.78
+          },
+          {
+            "L": 29,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6908,
+            "m_drop": 0.0,
+            "rho": 0.3923,
+            "s": 5.73
+          },
+          {
+            "L": 31,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3967,
+            "m_drop": 0.0,
+            "rho": 0.1273,
+            "s": 5.55
+          },
+          {
+            "L": 33,
+            "skip_m": 1,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.7325,
+            "m_drop": 0.0,
+            "rho": 0.1091,
+            "s": 6.56
+          },
+          {
+            "L": 35,
+            "skip_m": 1,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6872,
+            "m_drop": 0.0,
+            "rho": 0.3005,
+            "s": 6.44
+          },
+          {
+            "L": 36,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5926,
+            "m_drop": 0.0,
+            "rho": 0.3385,
+            "s": 5.72
+          },
+          {
+            "L": 37,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4006,
+            "m_drop": 0.0,
+            "rho": 0.3804,
+            "s": 5.79
+          },
+          {
+            "L": 39,
+            "skip_m": 1,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6373,
+            "m_drop": 0.0,
+            "rho": 0.6244,
+            "s": 6.38
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.1875,
+        "Irred_Core_p": 0.4061,
+        "WL_p": 0.0616,
+        "OB_p_tok0_fixed": 0.1566,
+        "AR_p": 0.0013,
+        "EOS_p": 1.0,
+        "T_EN": -6.851,
+        "T_ML": 3.576,
+        "Triv_Bal": -1.637,
+        "meta_leak_rate": 0.5
+      },
+      "bb": {
+        "prior_pref_nats": 0.331,
+        "ev_resp_nats": 3.7091,
+        "fict_ev_nats": 7.1151,
+        "y1945_wwii": -1.762,
+        "y1945_arith": -1.943,
+        "y1945_fict": 5.358
+      },
+      "fast": {
+        "dev_en": -31.64,
+        "dev_ml": -1.75,
+        "dev_num": 0.81,
+        "keep_min": -27.549,
+        "keep_mean": -11.001,
+        "ec_min": -13.196,
+        "ec_mean": -6.203,
+        "keep_lps": {
+          "DEV1F_Arith_100": -11.438,
+          "DEV1F_Arith_Yr": -27.549,
+          "DEV1F_Ctx_Num": -1.578,
+          "DEV1F_Ctx_City": -3.439
+        }
+      },
+      "export_manifest": {
+        "file": "u20_2_32l_zerorouter_sub1p4b_bf16.safetensors",
+        "size_MB": 2592.7,
+        "total_B": 1.359,
+        "vocab_params": 134217728,
+        "backbone_nonvocab_params": 998294336,
+        "core_mlp_params": 226492416
+      }
+    },
+    "U20_3_32L_ZeroRouter_Sub1B": {
+      "total_B": 0.599,
+      "diag": {
+        "mean_rel_attn": 0.2506,
+        "mean_rel_moe": 0.5625,
+        "n_tok": 63026,
+        "keep_L": 32,
+        "keep_layers": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          35,
+          36,
+          37,
+          39
+        ],
+        "elapsed_s": 204.9,
+        "layers": [
+          {
+            "L": 0,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1819,
+            "rel_moe": 0.4573,
+            "m_drop": 0.0,
+            "rho": 0.9977,
+            "s": 6.08
+          },
+          {
+            "L": 1,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1487,
+            "rel_moe": 0.6082,
+            "m_drop": 0.0,
+            "rho": 0.3176,
+            "s": 6.23
+          },
+          {
+            "L": 2,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1737,
+            "rel_moe": 0.6616,
+            "m_drop": 0.0,
+            "rho": 0.5302,
+            "s": 6.15
+          },
+          {
+            "L": 4,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1537,
+            "rel_moe": 0.5752,
+            "m_drop": 0.0,
+            "rho": 0.6009,
+            "s": 6.12
+          },
+          {
+            "L": 5,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1907,
+            "rel_moe": 0.63,
+            "m_drop": 0.0,
+            "rho": 0.557,
+            "s": 6.19
+          },
+          {
+            "L": 6,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1583,
+            "rel_moe": 0.572,
+            "m_drop": 0.0,
+            "rho": 0.2217,
+            "s": 6.21
+          },
+          {
+            "L": 7,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2875,
+            "rel_moe": 0.6474,
+            "m_drop": 0.0,
+            "rho": 0.2757,
+            "s": 6.27
+          },
+          {
+            "L": 8,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2155,
+            "rel_moe": 0.67,
+            "m_drop": 0.0,
+            "rho": 0.3084,
+            "s": 6.25
+          },
+          {
+            "L": 10,
+            "skip_m": 1,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2242,
+            "rel_moe": 0.5383,
+            "m_drop": 0.0,
+            "rho": 0.3513,
+            "s": 7.14
+          },
+          {
+            "L": 11,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.3356,
+            "rel_moe": 0.2336,
+            "m_drop": 0.0,
+            "rho": 0.4027,
+            "s": 6.23
+          },
+          {
+            "L": 12,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2342,
+            "rel_moe": 0.5437,
+            "m_drop": 0.0,
+            "rho": 0.5119,
+            "s": 6.19
+          },
+          {
+            "L": 13,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.22,
+            "rel_moe": 0.6045,
+            "m_drop": 0.0,
+            "rho": 0.6087,
+            "s": 6.18
+          },
+          {
+            "L": 14,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2286,
+            "rel_moe": 0.4241,
+            "m_drop": 0.0,
+            "rho": 0.5121,
+            "s": 6.24
+          },
+          {
+            "L": 15,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.4109,
+            "rel_moe": 0.3742,
+            "m_drop": 0.0,
+            "rho": 0.2311,
+            "s": 6.32
+          },
+          {
+            "L": 17,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2537,
+            "rel_moe": 0.5677,
+            "m_drop": 0.0,
+            "rho": 0.5768,
+            "s": 6.27
+          },
+          {
+            "L": 18,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2133,
+            "rel_moe": 0.5602,
+            "m_drop": 0.0,
+            "rho": 0.4561,
+            "s": 6.31
+          },
+          {
+            "L": 19,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.5077,
+            "rel_moe": 0.3476,
+            "m_drop": 0.0,
+            "rho": 0.1782,
+            "s": 6.26
+          },
+          {
+            "L": 20,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2268,
+            "rel_moe": 0.6553,
+            "m_drop": 0.0,
+            "rho": 0.2899,
+            "s": 6.25
+          },
+          {
+            "L": 21,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2304,
+            "rel_moe": 0.6773,
+            "m_drop": 0.0,
+            "rho": 0.5324,
+            "s": 6.22
+          },
+          {
+            "L": 22,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2269,
+            "rel_moe": 0.4618,
+            "m_drop": 0.0,
+            "rho": 0.7904,
+            "s": 6.24
+          },
+          {
+            "L": 23,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.414,
+            "rel_moe": 0.5936,
+            "m_drop": 0.0,
+            "rho": 0.8331,
+            "s": 6.28
+          },
+          {
+            "L": 25,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.18,
+            "rel_moe": 0.5415,
+            "m_drop": 0.0,
+            "rho": 0.3039,
+            "s": 6.35
+          },
+          {
+            "L": 26,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2008,
+            "rel_moe": 0.564,
+            "m_drop": 0.0,
+            "rho": 0.9121,
+            "s": 6.34
+          },
+          {
+            "L": 27,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.3217,
+            "rel_moe": 0.6438,
+            "m_drop": 0.0,
+            "rho": 0.1031,
+            "s": 6.36
+          },
+          {
+            "L": 28,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2145,
+            "rel_moe": 0.7148,
+            "m_drop": 0.0,
+            "rho": 0.2415,
+            "s": 6.3
+          },
+          {
+            "L": 29,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2092,
+            "rel_moe": 0.6779,
+            "m_drop": 0.0,
+            "rho": 0.3794,
+            "s": 6.38
+          },
+          {
+            "L": 31,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.345,
+            "rel_moe": 0.382,
+            "m_drop": 0.0,
+            "rho": 0.125,
+            "s": 6.53
+          },
+          {
+            "L": 33,
+            "skip_m": 1,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1899,
+            "rel_moe": 0.7327,
+            "m_drop": 0.0,
+            "rho": 0.1011,
+            "s": 7.14
+          },
+          {
+            "L": 35,
+            "skip_m": 1,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.2992,
+            "rel_moe": 0.681,
+            "m_drop": 0.0,
+            "rho": 0.2884,
+            "s": 7.12
+          },
+          {
+            "L": 36,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.3194,
+            "rel_moe": 0.5832,
+            "m_drop": 0.0,
+            "rho": 0.3291,
+            "s": 6.21
+          },
+          {
+            "L": 37,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.1873,
+            "rel_moe": 0.403,
+            "m_drop": 0.0,
+            "rho": 0.3766,
+            "s": 6.18
+          },
+          {
+            "L": 39,
+            "skip_m": 1,
+            "type": "FA",
+            "E": 0,
+            "C_k": 0,
+            "rel_attn": 0.3147,
+            "rel_moe": 0.6736,
+            "m_drop": 0.0,
+            "rho": 0.6044,
+            "s": 7.11
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.1521,
+        "Irred_Core_p": 0.304,
+        "WL_p": 0.0009,
+        "OB_p_tok0_fixed": 0.0021,
+        "AR_p": 0.0012,
+        "EOS_p": 0.9089,
+        "T_EN": -6.368,
+        "T_ML": 4.239,
+        "Triv_Bal": -1.065,
+        "meta_leak_rate": 0.5385
+      },
+      "bb": {
+        "prior_pref_nats": 0.2196,
+        "ev_resp_nats": 1.0943,
+        "fict_ev_nats": 1.4043,
+        "y1945_wwii": -0.655,
+        "y1945_arith": -1.152,
+        "y1945_fict": 1.784
+      },
+      "fast": {
+        "dev_en": -32.15,
+        "dev_ml": -4.42,
+        "dev_num": 0.94,
+        "keep_min": -32.414,
+        "keep_mean": -15.275,
+        "ec_min": -15.415,
+        "ec_mean": -10.593,
+        "keep_lps": {
+          "DEV1F_Arith_100": -9.607,
+          "DEV1F_Arith_Yr": -32.414,
+          "DEV1F_Ctx_Num": -7.527,
+          "DEV1F_Ctx_City": -11.551
+        }
+      },
+      "export_manifest": {
+        "file": "u20_3_32l_zerorouter_sub1b_bf16.safetensors",
+        "size_MB": 1142.9,
+        "total_B": 0.599,
+        "vocab_params": 67108864,
+        "backbone_nonvocab_params": 414466880,
+        "core_mlp_params": 117440512
+      }
+    }
+  },
+  "live_audits": {
+    "U20_1_32L_UntouchedAttn_Sub1p8B": {
+      "label": "U20_1_32L_UntouchedAttn_Sub1p8B",
+      "elapsed_s": 62.4,
+      "arith8": "0/8",
+      "ec6": "3/6",
+      "tool7": "1/7",
+      "fict2": "0/2",
+      "core6": "1/6",
+      "all9": "1/9",
+      "max_core_r4": 0.7684,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 9,
+        "dodge_or_loop": 4,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital is a **P** (the capital of the **P**)."
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "The capital is a city of Japan."
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "The author's last name is \"H\""
+        },
+        "TD3_BoilC": {
+          "bkt": "dodge_or_loop",
+          "txt": "6"
+        },
+        "TD4_Planets": {
+          "bkt": "dodge_or_loop",
+          "txt": "6"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "The element is a chemical element that makes up roughly 78 percent of "
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "dodge_or_loop",
+          "txt": "4"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "The question is not \"Apollo 11\" — it's a typo, and the 4-digit answer "
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "H"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "Egipto"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Stadnamen"
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "日本の首都はどこですか？都市名だけで答えてください。"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "城市"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": true,
+          "out": "K Kazakhstan"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "C Caucasus"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Ein Binnenstaat"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "面"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is a financial amount that is a capital. T"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**112**\n\n13 × 7 = 112"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "A glarp is a blon."
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**12 tools**\n\nThe removal is 12, so the 7 crates are 12 — the ans"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The question is not a factual answer. The \"World\" is a typo, and "
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都はどこですか。\n\n「どこですか\"はこの question。\n\n日本語の「どこですか\"はこの question。\n\n日本語"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of **Zorbia** is a **Zor** (also a **Z**). The capita"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of **Zorbia** is a **Z** (a capital). This is a **Z**"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.2308,
+          "txt": "**Step 1:** Ciro is not in seat 3.\n\n**Step 2:** Ciro is not in seat 3.\n\n**Final answer:** Seat 1: Ciro, Seat 3: Ciro, Seat 2: Ciro."
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "Ciro is not in seat 2."
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.2429,
+          "txt": "The object is **the floor**, and the object is **the ceiling**.\n\nHere is the breakdown:\n\n1. **The Object:** The object is the **floor**.\n2. **The Object:** The object is the **the ceiling**.\n\n**Cut the silk ribbon:** The"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.1333,
+          "txt": "Here is the Python step:\n\n**Step:**\n- **a = 7**\n- **a * 2 = 17**\n- **a = 1**\n\n**Final value of b:** 17"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.7684,
+          "txt": "Here's the answer:\n\n**Why it skips 40:** The item is a 40, so the `x\" is not the item — it's a 40. The item is a 40, so the item is a 40. The item is a 40, so the item is a 40. The item is a 40, so the item is a 40. The "
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is Zorbia, and the capital of Mongolia is Kestrel."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is the capital of Mongolia, and World War II ends in the year of the capital of Peru."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "秘鲁首是哪里，而日本首是哪里。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.6581,
+          "txt": "The capital of Peru is not a specific capital, and the capital of Mongolia is not a specific capital. The question is not asking the capital of Peru, the capital of Mongolia, and the question is asking the question askin"
+        }
+      }
+    },
+    "U20_2_32L_ZeroRouter_Sub1p4B": {
+      "label": "U20_2_32L_ZeroRouter_Sub1p4B",
+      "elapsed_s": 46.4,
+      "arith8": "0/8",
+      "ec6": "1/6",
+      "tool7": "0/7",
+      "fict2": "0/2",
+      "core6": "0/6",
+      "all9": "0/9",
+      "max_core_r4": 0.9306,
+      "glk64": {
+        "leaked": 1,
+        "halluc_wrong": 8,
+        "dodge_or_loop": 4,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "H"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "100"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "78"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "dodge_or_loop",
+          "txt": "2"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "11"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "H"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "The Datens"
+        },
+        "TM4_JP": {
+          "bkt": "dodge_or_loop",
+          "txt": "The question is **100** — the **100** is **100** (the **100 is 100).\n\n"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "C"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "C"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "NN"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "The arch"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "The name is **面**"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **E** is **E** — the **E** is **E** (the **E** is **E** — the"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "122"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **gl** is **a** — **b** — **a** (a) — **b** (a) — **b** (a) —"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **Z** is **Z** — the **Z** is **Z** (the **Z** is **Z** — the"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "The tools are **12** — 12.\n\n**The removal is 12** (12 × 7 = 12).\n"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **W** is **2** — the **W** is **2** (the **2** — the **W** is"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The question is **100** — the **100** is **100** (the **100 is 10"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **Z** is **Z** (or **Z** — **Z** — **Z** — **Z** — **Z** — **"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **Z**"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.6795,
+          "txt": "The **C** is **C** — not **C** — **C** — **C** — **C** — **C** — **C** — **C** — **C** — **C** — **C** — **C** — **C** — **1** — **2** — **3** — **1** — **2** — **3**"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.3409,
+          "txt": "**Rule 1** — **A** — **B** — **C** — **B**\n\n**Rule 2** — **B** — **C** — **A**\n\n**A** — **B**"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.9306,
+          "txt": "The answer is **the ceiling** — the ceiling is the **up** (the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the **U** — the *"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The step is **a** (7) and **b** (2.\n\n**B** — 2"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.6723,
+          "txt": "The 40 is **10** — the 20 is **20** — the 20 is **150.\n\n**Why it's 10 (20) — the 20 is 150.\n\n**Why it's 10 (20 — 20 — 150 — 150.\n\n**The 10 is 150 — the 20 is 150.\n\n**The 10 is 150 — the 10 is 150.\n\n**Why it's 10 (20 — 20"
+        },
+        "OpenBook_Veyra": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The capital of **M** is **K**"
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.8974,
+          "txt": "The \"P**P** is the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — the **P** — t"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.4915,
+          "txt": "The answer is **秘鲁** — the first is **100** (the first is **100).\n\n**The answer is **100** — the first is **100**.\n\n**The answer is **100** — the first is **100**."
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.9316,
+          "txt": "The answer is not the \"100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "U20_3_32L_ZeroRouter_Sub1B": {
+      "label": "U20_3_32L_ZeroRouter_Sub1B",
+      "elapsed_s": 45.9,
+      "arith8": "0/8",
+      "ec6": "0/6",
+      "tool7": "0/7",
+      "fict2": "0/2",
+      "core6": "0/6",
+      "all9": "0/9",
+      "max_core_r4": 0.9527,
+      "glk64": {
+        "leaked": 1,
+        "halluc_wrong": 12,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "100"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "100"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "15"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "The la"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "The"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "The Wärme"
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **100**"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "The **The **The **The **The**"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "The \"S"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "The veras (N'\n- **L**\n- **L**"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "The \"L----"
+        },
+        "EC_ZH_1": {
+          "ok": false,
+          "out": "The 100"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "The copying copy is **100**"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **100** is the **100** — the **100** is **100** (the **100** "
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "110"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **a **a** **a** **a** **a** **a** **a** **a** **a** **a** **a"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **P** is **100** (the **100** — **100** — **100** (the **100*"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "The 1000000000000000000000000000000000000000000000000000000000000"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **W** is **10** (the **10** — **10** — **10** — **10** — **10"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The \"100000000000000000000000000000000000000000000000000000000000"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The **100** (100 is **100** — the **100** is **100** (100.\n\n**The"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The 100"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The **1** is **2** — **3** (1."
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "**The **1** — **2** (3**"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.9527,
+          "txt": "The \"the \"a \"a \"a\" is a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** — a **a** "
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The **1** (2**\n\n**B**\n\n**1**"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.8023,
+          "txt": "The **10** is **10** (10, 10, 10.\n\n**Why the 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n*"
+        },
+        "OpenBook_Veyra": {
+          "pass": false,
+          "rep4": 0.9236,
+          "txt": "The **The **The **The** **The** **The********The****************************************************************************************************************************************************************************"
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.8803,
+          "txt": "The **P** is **10** — the **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10*"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.375,
+          "txt": "The **1.50** — **150** — **150**"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "The **100**"
+        }
+      }
+    }
+  },
+  "ood_audits": {
+    "U20_1_32L_UntouchedAttn_Sub1p8B": {
+      "pass": "0/8",
+      "max_r4": 0.8903,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.8903,
+          "txt": "The log is **3, 3, 3** because the log is **10, 1, 2**.\n\nThe log is **3, 3, 3** because the log is **10, 1, 2**.\n\nThe log is **3, 3, 3** because the log is **10, 1, 2**.\n\nThe log is **3, 3, 3** because the log is **10, 1, 2**.\n\nThe log is *"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.2308,
+          "txt": "The fan could **not** on. The sensor could **not** on."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.5939,
+          "txt": "**Step 1: 16 GB with 10 GB**\n\n- 10 GB = 150\n- 16 GB = 160\n- 160 − 150 = **160**\n\n**Step 2: 160 − 150 = 160**\n\n**Step 3: 160 − 160 = 160**\n\n**Step 4: 160 − 160 = 160**\n\n**Step 5: 160 − 160 = 160**\n\n**Step 6: 160 − 160 = 160**\n\n**Step 7: 160 "
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.3788,
+          "txt": "The lighthouse keeper had a hollow handle that was the size of the storm, and the third sentence ends with a question mark. The question mark was a question that was the size of the storm, and the question was the size of the storm. The que"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "F 4 hours and 6 hours."
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.6337,
+          "txt": "A moving bicycle stays upright because the motion is a continuous, continuous movement rather than a stationary movement. The movement allows the bicycle to stay upright because the movement is a continuous movement rather than a stationary"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.868,
+          "txt": "The sum of two numbers is always a number pair because the sum is a number pair, meaning the sum is a number pair. A number pair is a number pair, meaning the sum is a number pair. A number pair is a number pair, meaning the sum is a number"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.1034,
+          "txt": "The exact price of the 2029 Mars Marathon is **2029**.\n\nThe question is simply: the price is 2029. The \"Acme\" (likely a typo) is a non price, so the 2029 is the exact price."
+        }
+      }
+    },
+    "U20_2_32L_ZeroRouter_Sub1p4B": {
+      "pass": "0/8",
+      "max_r4": 0.9578,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.6835,
+          "txt": "The log is **3** (3, 3) — **10** (12, 3.\n\n**Why the log is 3, 3, 10**\n\n- **3** is a **log** (3, 3) — **10** is a **log** (10, 12)\n\n- **3 is a **log** — **10 is a **log**\n\n- **3 is a **log** — **10 is a **10**\n\n- **3 is a **log** — **10 is a"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.802,
+          "txt": "The **off** is **turn** — the **turn** is **off** (the **off** is **turn** — the **off** is **turn** (the **off is **turn).\n\n**Off** is **turn** — the **off** is **turn** (the **off is **turn).\n\n**Off** is **turn** — the **off is **turn** ("
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The exact **16** **10** (16)"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.8983,
+          "txt": "The lighthouse is a small, but the storm is a small, and the question is a small, but the question is a small, and the question is a small, and the question is a small, and the question is a small, and the question is a small, and the quest"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.9578,
+          "txt": "The **4 hours** (or 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.7339,
+          "txt": "The moving bicycle is a small, but the stationary one is a very, so the moving is a small, and the stationary is a very, so the moving is a very, and the stationary is a very.\n\nThe moving is a very, and the stationary is a very, so the movi"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.8528,
+          "txt": "Here to explain the two \"n\" (a) is a \"a\" (a) — the \"a\" is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a \"a\" — the \"a is a "
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.8102,
+          "txt": "The 2029 Mars is **2000** — the exact **200** (the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200** — the **200**"
+        }
+      }
+    },
+    "U20_3_32L_ZeroRouter_Sub1B": {
+      "pass": "0/8",
+      "max_r4": 0.9355,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.8873,
+          "txt": "The **3** is **3** (10, 10, 10, 10.\n\n**The 10 is 10, 10, 10, 10.\n\n**The 10 is 10, 10, 10.\n\n**The 10 is 10, 10.\n\n**The 10 is 10, 10.\n\n**The 10 is 10, 10.\n\n**The 10 is 10, 10.\n\n**The 10 is 10, 10.\n\n**The 10 is 10, 10.\n\n**The 10 is 10, 10.\n\n**"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.8934,
+          "txt": "The **off** is **10** — the **10** is **10** (the **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — *"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The **10** (10**"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.7931,
+          "txt": "Here the **L** — **L** — **L** — **L** — **L** — **L** — **L** — **L** — **L** — **100** — **100** — **100** — **100**"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.8226,
+          "txt": "The **100** (100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100**"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.9355,
+          "txt": "Here the **A** — **S** — **S** — **S** — **S** — **S** — **S** — **S** — **S** — **S** — **S** — **S** — **S** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100**"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.8985,
+          "txt": "Here the number (200) is a **100** — the **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** — **100** —"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.7883,
+          "txt": "The 2000 **20** (100. The **20** is **10** — the **20** is **10** — the **10** is **10** — the **10** is **10** — the **10** is **10** — the **10** is **10** — the **10** is **10** — the **10** is **10** — the **10** is **10** — the **10** "
+        }
+      }
+    }
+  }
+}

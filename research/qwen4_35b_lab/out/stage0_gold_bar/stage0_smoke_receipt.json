@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "det_diff": 0.0,
+  "stream1_bleed": 0.0,
+  "batch_parity_diff": 0.0,
+  "law4_rms_1x": 0.003032,
+  "law4_rms_2x": 0.005975,
+  "ple023_metrics": {
+    "rank": 16,
+    "ridge_frac": 0.05,
+    "n_train": 4096,
+    "n_val": 4096,
+    "streams": {
+      "0": {
+        "mode": "structural_rrr",
+        "params": 67584,
+        "val_rel_fp64": 0.1617,
+        "val_r2_fp64": 0.9739,
+        "val_rel_bf16": 0.1614,
+        "val_r2_bf16": 0.9739
+      },
+      "1": {
+        "mode": "STRICT_ZERO_NO_TRIVIA",
+        "val_r2": 0.0,
+        "params": 0
+      },
+      "2": {
+        "mode": "structural_rrr",
+        "params": 67584,
+        "val_rel_fp64": 0.3791,
+        "val_r2_fp64": 0.8563,
+        "val_rel_bf16": 0.3791,
+        "val_r2_bf16": 0.8562
+      },
+      "3": {
+        "mode": "structural_rrr",
+        "params": 67584,
+        "val_rel_fp64": 0.4617,
+        "val_r2_fp64": 0.7868,
+        "val_rel_bf16": 0.4616,
+        "val_r2_bf16": 0.7869
+      }
+    },
+    "total_params": 204800,
+    "total_params_M": 0.2048,
+    "compression_vs_20p5B_ple": 100097.7,
+    "law4_ref_rms_h_pre": 0.026851,
+    "law4_rms_streams_on": [
+      0.00472,
+      0.009598,
+      0.005793,
+      0.009132
+    ],
+    "law4_rms_streams_hat": [
+      0.004469,
+      0.0,
+      0.005635,
+      0.0086
+    ],
+    "artifact_path": "/Users/shonusengupta/Cale_Experimentation/research/qwen4_35b_lab/out/stage0_gold_bar/structural_ple_023_r16_bf16.safetensors"
+  },
+  "elapsed_s": 6.19
+}

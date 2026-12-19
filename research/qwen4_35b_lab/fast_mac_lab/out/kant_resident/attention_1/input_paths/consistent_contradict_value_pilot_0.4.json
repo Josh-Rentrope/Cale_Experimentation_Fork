@@ -1,0 +1,49 @@
+{
+  "candidate": "015cc55decd5c57ad88b678fb1ac96a974ec8403ba463dca3ab675eb18a94645",
+  "source": "7018d6eb3956d84544b927124bac660d1acd362e6f36df98df4656bcc70f9420",
+  "axis": "consistent_contradict",
+  "site": "schedule",
+  "strength": 0.4,
+  "auroc": 1.0,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      5.125,
+      -10.875,
+      -7.5625,
+      -0.875,
+      2.8125,
+      -5.875,
+      -7.5625,
+      0.0
+    ],
+    "minus": [
+      3.375,
+      -9.25,
+      -7.75,
+      -3.0,
+      1.5625,
+      -5.375,
+      -5.25,
+      0.0
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.0,
+      "shift": 0.109375,
+      "hits": [
+        0,
+        0
+      ],
+      "worst_polarity": 0.0
+    }
+  ],
+  "passed": false
+}

@@ -1,0 +1,23 @@
+{
+  "positions": 2048,
+  "unique": 67697,
+  "total": 131072,
+  "selected_per_position": 320,
+  "experts": 236,
+  "distinct_by_domain": [
+    32157,
+    22173,
+    27539,
+    25116
+  ],
+  "count": {
+    "hindsight": 0.23604888916015626,
+    "stories_code_to_chat_multi": 0.1283203125,
+    "chat_multi_to_stories_code": 0.12203369140625
+  },
+  "absolute": {
+    "hindsight": 0.286226888994826,
+    "stories_code_to_chat_multi": 0.13659198658424967,
+    "chat_multi_to_stories_code": 0.12955717238335435
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "axis": "persist_bind",
+  "site": "span",
+  "strength": 0.65,
+  "candidate": "fc5a754ee01bd75bc161058a38b736db3a9c8adaca16b22377c5fa5a408c44ea",
+  "auroc": 1.0,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      -5.125,
+      -8.0,
+      -12.8125,
+      -5.75,
+      -1.5,
+      -10.375,
+      -9.625,
+      1.375
+    ],
+    "minus": [
+      -3.625,
+      -6.0,
+      -12.75,
+      -6.875,
+      -2.25,
+      -10.625,
+      -8.5,
+      1.625
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.5,
+      "shift": -0.2734375,
+      "hits": [
+        1,
+        1
+      ],
+      "worst_polarity": 0.5
+    }
+  ],
+  "passed": false
+}

@@ -1,0 +1,24 @@
+{
+  "attempt": 0,
+  "method": "mean",
+  "batch": 4,
+  "gates": {
+    "auroc": 0.9,
+    "directed": 0.8,
+    "advantage": 0.15,
+    "unrelated_loss": 0.03
+  },
+  "diagnostics": [
+    "reproducibility",
+    "layer_cosine",
+    "layer_auroc"
+  ],
+  "seed": 20261217,
+  "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+  "source": {
+    "qualify_kant.py": "0a8eebb85844fb17d1dcd34da551fe92048bb966475d281f62f4cd73bd3d9fe2",
+    "kant_metrics.py": "cc554ab52bc6f7f55fc38b28c74a6bba535fe4c850a046b1242e103e833c2cc6",
+    "kant_pairs.py": "7e2a1495e089facec61f5f50132260358044b3c67a5381c9aa67ae5d3506d1da",
+    "kant_capture.py": "f431a7af2b816af558a69d48e4a7690de3a7b8dc38dea48c2020fb21d45c5836"
+  }
+}

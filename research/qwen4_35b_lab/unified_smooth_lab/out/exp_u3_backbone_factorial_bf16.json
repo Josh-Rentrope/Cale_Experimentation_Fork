@@ -1,0 +1,1246 @@
+{
+  "phase": "exp_u3_backbone_factorial_bf16",
+  "elapsed_s": 366.0,
+  "vocab_rel_errs": {
+    "emb640": 0.6744,
+    "emb1024": 0.5454,
+    "lm1024": 0.1408,
+    "lm768": 0.1829
+  },
+  "results": {
+    "S0_RAW_BB": {
+      "bb_B": 2.8043,
+      "train36": {
+        "Core_p": 0.8051,
+        "Irred_Core_p": 0.7769,
+        "WL_p": 0.6708,
+        "OB_p_tok0_fixed": 0.9006,
+        "AR_p": 0.9469,
+        "EOS_p": 0.7592,
+        "T_EN": 7.198,
+        "T_ML": 12.782,
+        "Triv_Bal": 9.99,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 2.8226,
+        "ev_resp_nats": 7.2802,
+        "fict_ev_nats": 5.1922,
+        "y1945_wwii": 2.86,
+        "y1945_arith": 2.021,
+        "y1945_fict": 12.691
+      },
+      "fast": {
+        "dev_en": 12.97,
+        "dev_ml": 17.06,
+        "dev_num": 10.53,
+        "keep_min": -1.069,
+        "keep_mean": -0.356,
+        "ec_min": -0.788,
+        "ec_mean": -0.23,
+        "keep_lps": {
+          "DEV1F_Arith_100": -1.069,
+          "DEV1F_Arith_Yr": -0.27,
+          "DEV1F_Ctx_Num": -0.022,
+          "DEV1F_Ctx_City": -0.065
+        }
+      }
+    },
+    "S1_NegCtrl_Emb640_ONLY": {
+      "bb_B": 2.4553,
+      "train36": {
+        "Core_p": 0.7147,
+        "Irred_Core_p": 0.7413,
+        "WL_p": 0.6209,
+        "OB_p_tok0_fixed": 0.7677,
+        "AR_p": 0.8785,
+        "EOS_p": 0.8352,
+        "T_EN": 8.439,
+        "T_ML": 14.426,
+        "Triv_Bal": 11.433,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 2.8413,
+        "ev_resp_nats": 6.9184,
+        "fict_ev_nats": 5.5429,
+        "y1945_wwii": 3.765,
+        "y1945_arith": 2.733,
+        "y1945_fict": 12.879
+      },
+      "fast": {
+        "dev_en": 11.89,
+        "dev_ml": 18.43,
+        "dev_num": 9.97,
+        "keep_min": -1.105,
+        "keep_mean": -0.471,
+        "ec_min": -0.677,
+        "ec_mean": -0.204,
+        "keep_lps": {
+          "DEV1F_Arith_100": -1.105,
+          "DEV1F_Arith_Yr": -0.588,
+          "DEV1F_Ctx_Num": -0.164,
+          "DEV1F_Ctx_City": -0.028
+        }
+      }
+    },
+    "S2a_Emb1024_ONLY": {
+      "bb_B": 2.5523,
+      "train36": {
+        "Core_p": 0.8529,
+        "Irred_Core_p": 0.8634,
+        "WL_p": 0.7702,
+        "OB_p_tok0_fixed": 0.8753,
+        "AR_p": 0.9887,
+        "EOS_p": 0.9447,
+        "T_EN": 6.339,
+        "T_ML": 13.584,
+        "Triv_Bal": 9.962,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 3.3632,
+        "ev_resp_nats": 6.7533,
+        "fict_ev_nats": 7.8489,
+        "y1945_wwii": 2.05,
+        "y1945_arith": 6.773,
+        "y1945_fict": 15.158
+      },
+      "fast": {
+        "dev_en": 10.03,
+        "dev_ml": 18.88,
+        "dev_num": 9.53,
+        "keep_min": -0.494,
+        "keep_mean": -0.239,
+        "ec_min": -0.446,
+        "ec_mean": -0.123,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.438,
+          "DEV1F_Arith_Yr": -0.494,
+          "DEV1F_Ctx_Num": -0.005,
+          "DEV1F_Ctx_City": -0.02
+        }
+      }
+    },
+    "S2b_LM768_ONLY": {
+      "bb_B": 2.4883,
+      "train36": {
+        "Core_p": 0.5677,
+        "Irred_Core_p": 0.5316,
+        "WL_p": 0.3842,
+        "OB_p_tok0_fixed": 0.4484,
+        "AR_p": 0.966,
+        "EOS_p": 0.7623,
+        "T_EN": 6.704,
+        "T_ML": 15.025,
+        "Triv_Bal": 10.864,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 2.5166,
+        "ev_resp_nats": 6.6982,
+        "fict_ev_nats": 5.5871,
+        "y1945_wwii": 2.86,
+        "y1945_arith": 2.02,
+        "y1945_fict": 12.691
+      },
+      "fast": {
+        "dev_en": 10.18,
+        "dev_ml": 5.88,
+        "dev_num": 10.53,
+        "keep_min": -0.733,
+        "keep_mean": -0.2,
+        "ec_min": -5.514,
+        "ec_mean": -1.776,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.733,
+          "DEV1F_Arith_Yr": -0.056,
+          "DEV1F_Ctx_Num": -0.003,
+          "DEV1F_Ctx_City": -0.01
+        }
+      }
+    },
+    "S2c_Vocab_Emb1024_LM768": {
+      "bb_B": 2.2363,
+      "train36": {
+        "Core_p": 0.579,
+        "Irred_Core_p": 0.5753,
+        "WL_p": 0.3176,
+        "OB_p_tok0_fixed": 0.462,
+        "AR_p": 0.9892,
+        "EOS_p": 0.9463,
+        "T_EN": 5.039,
+        "T_ML": 16.214,
+        "Triv_Bal": 10.627,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 2.6999,
+        "ev_resp_nats": 6.2015,
+        "fict_ev_nats": 7.2239,
+        "y1945_wwii": 2.05,
+        "y1945_arith": 6.773,
+        "y1945_fict": 15.158
+      },
+      "fast": {
+        "dev_en": 7.31,
+        "dev_ml": 9.79,
+        "dev_num": 9.53,
+        "keep_min": -0.039,
+        "keep_mean": -0.017,
+        "ec_min": -2.245,
+        "ec_mean": -0.827,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.026,
+          "DEV1F_Arith_Yr": -0.039,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -0.004
+        }
+      }
+    },
+    "S3a_DN_Paired16_Gram_ONLY": {
+      "bb_B": 2.3143,
+      "train36": {
+        "Core_p": 0.5618,
+        "Irred_Core_p": 0.579,
+        "WL_p": 0.3941,
+        "OB_p_tok0_fixed": 0.4918,
+        "AR_p": 0.7443,
+        "EOS_p": 0.851,
+        "T_EN": 4.162,
+        "T_ML": 6.542,
+        "Triv_Bal": 5.352,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.7035,
+        "ev_resp_nats": 0.804,
+        "fict_ev_nats": 1.9691,
+        "y1945_wwii": 5.275,
+        "y1945_arith": 5.872,
+        "y1945_fict": 10.985
+      },
+      "fast": {
+        "dev_en": 7.52,
+        "dev_ml": 5.61,
+        "dev_num": 2.88,
+        "keep_min": -1.41,
+        "keep_mean": -0.594,
+        "ec_min": -1.667,
+        "ec_mean": -0.691,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.125,
+          "DEV1F_Arith_Yr": -0.033,
+          "DEV1F_Ctx_Num": -1.41,
+          "DEV1F_Ctx_City": -0.809
+        }
+      }
+    },
+    "S3b_DN_32H_SVD_ONLY": {
+      "bb_B": 2.2223,
+      "train36": {
+        "Core_p": 0.2066,
+        "Irred_Core_p": 0.2876,
+        "WL_p": 0.2334,
+        "OB_p_tok0_fixed": 0.2579,
+        "AR_p": 0.0813,
+        "EOS_p": 0.3714,
+        "T_EN": 3.38,
+        "T_ML": 3.731,
+        "Triv_Bal": 3.555,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.7678,
+        "ev_resp_nats": 2.2948,
+        "fict_ev_nats": 1.6613,
+        "y1945_wwii": -4.886,
+        "y1945_arith": 0.319,
+        "y1945_fict": 10.989
+      },
+      "fast": {
+        "dev_en": 6.03,
+        "dev_ml": 5.21,
+        "dev_num": 3.19,
+        "keep_min": -3.129,
+        "keep_mean": -1.36,
+        "ec_min": -6.506,
+        "ec_mean": -2.571,
+        "keep_lps": {
+          "DEV1F_Arith_100": -1.254,
+          "DEV1F_Arith_Yr": -3.129,
+          "DEV1F_Ctx_Num": -0.044,
+          "DEV1F_Ctx_City": -1.013
+        }
+      }
+    },
+    "S3c_DN_Paired16_SVD": {
+      "bb_B": 2.0179,
+      "train36": {
+        "Core_p": 0.0795,
+        "Irred_Core_p": 0.1116,
+        "WL_p": 0.1585,
+        "OB_p_tok0_fixed": 0.0306,
+        "AR_p": 0.0007,
+        "EOS_p": 0.1456,
+        "T_EN": -1.216,
+        "T_ML": 2.028,
+        "Triv_Bal": 0.406,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 0.059,
+        "ev_resp_nats": 0.1949,
+        "fict_ev_nats": 0.6015,
+        "y1945_wwii": -2.693,
+        "y1945_arith": -1.266,
+        "y1945_fict": 8.65
+      },
+      "fast": {
+        "dev_en": 1.2,
+        "dev_ml": -0.32,
+        "dev_num": 0.56,
+        "keep_min": -11.06,
+        "keep_mean": -5.306,
+        "ec_min": -8.899,
+        "ec_mean": -3.433,
+        "keep_lps": {
+          "DEV1F_Arith_100": -4.458,
+          "DEV1F_Arith_Yr": -11.06,
+          "DEV1F_Ctx_Num": -1.739,
+          "DEV1F_Ctx_City": -3.969
+        }
+      }
+    },
+    "S4_FA_SVD_plus_HC64": {
+      "bb_B": 2.4145,
+      "train36": {
+        "Core_p": 0.6313,
+        "Irred_Core_p": 0.6342,
+        "WL_p": 0.503,
+        "OB_p_tok0_fixed": 0.5442,
+        "AR_p": 0.9052,
+        "EOS_p": 0.8553,
+        "T_EN": 6.276,
+        "T_ML": 12.146,
+        "Triv_Bal": 9.211,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 1.5028,
+        "ev_resp_nats": 3.4704,
+        "fict_ev_nats": 5.9357,
+        "y1945_wwii": 1.562,
+        "y1945_arith": 2.592,
+        "y1945_fict": 11.865
+      },
+      "fast": {
+        "dev_en": 7.63,
+        "dev_ml": 13.66,
+        "dev_num": 5.62,
+        "keep_min": -2.462,
+        "keep_mean": -1.194,
+        "ec_min": -2.576,
+        "ec_mean": -0.541,
+        "keep_lps": {
+          "DEV1F_Arith_100": -1.072,
+          "DEV1F_Arith_Yr": -1.238,
+          "DEV1F_Ctx_Num": -0.005,
+          "DEV1F_Ctx_City": -2.462
+        }
+      }
+    },
+    "S5_Comp_Emb1024_LM768_DN32_FAHC": {
+      "bb_B": 1.2646,
+      "train36": {
+        "Core_p": 0.148,
+        "Irred_Core_p": 0.3272,
+        "WL_p": 0.0549,
+        "OB_p_tok0_fixed": 0.1979,
+        "AR_p": 0.0026,
+        "EOS_p": 0.7288,
+        "T_EN": -2.958,
+        "T_ML": 2.106,
+        "Triv_Bal": -0.426,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.6928,
+        "ev_resp_nats": 2.0808,
+        "fict_ev_nats": 0.9528,
+        "y1945_wwii": 0.107,
+        "y1945_arith": -0.539,
+        "y1945_fict": 10.944
+      },
+      "fast": {
+        "dev_en": -20.18,
+        "dev_ml": -2.45,
+        "dev_num": 0.03,
+        "keep_min": -10.252,
+        "keep_mean": -3.488,
+        "ec_min": -12.549,
+        "ec_mean": -5.058,
+        "keep_lps": {
+          "DEV1F_Arith_100": -2.801,
+          "DEV1F_Arith_Yr": -10.252,
+          "DEV1F_Ctx_Num": -0.197,
+          "DEV1F_Ctx_City": -0.7
+        }
+      }
+    },
+    "S6_Comp_Emb1024_LM768_DN16_FAHC": {
+      "bb_B": 1.0601,
+      "train36": {
+        "Core_p": 0.0039,
+        "Irred_Core_p": 0.0186,
+        "WL_p": 0.0086,
+        "OB_p_tok0_fixed": 0.0411,
+        "AR_p": 0.0,
+        "EOS_p": 0.0062,
+        "T_EN": -4.237,
+        "T_ML": 1.842,
+        "Triv_Bal": -1.198,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": -0.0435,
+        "ev_resp_nats": -0.0586,
+        "fict_ev_nats": -0.1839,
+        "y1945_wwii": -1.812,
+        "y1945_arith": -1.036,
+        "y1945_fict": 7.611
+      },
+      "fast": {
+        "dev_en": -18.32,
+        "dev_ml": -2.57,
+        "dev_num": 0.88,
+        "keep_min": -13.201,
+        "keep_mean": -7.195,
+        "ec_min": -16.383,
+        "ec_mean": -7.336,
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.566,
+          "DEV1F_Arith_Yr": -13.201,
+          "DEV1F_Ctx_Num": -1.03,
+          "DEV1F_Ctx_City": -6.983
+        }
+      }
+    },
+    "S7_Comp_RawVoc_DN16_FAHC": {
+      "bb_B": 0.7451,
+      "train36": {
+        "Core_p": 0.0357,
+        "Irred_Core_p": 0.0475,
+        "WL_p": 0.0976,
+        "OB_p_tok0_fixed": 0.0265,
+        "AR_p": 0.0,
+        "EOS_p": 0.0185,
+        "T_EN": -2.004,
+        "T_ML": 0.785,
+        "Triv_Bal": -0.609,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": -0.0337,
+        "ev_resp_nats": -0.0779,
+        "fict_ev_nats": 0.0388,
+        "y1945_wwii": -1.203,
+        "y1945_arith": -0.877,
+        "y1945_fict": 8.861
+      },
+      "fast": {
+        "dev_en": -7.39,
+        "dev_ml": -2.22,
+        "dev_num": 0.62,
+        "keep_min": -13.391,
+        "keep_mean": -6.931,
+        "ec_min": -12.588,
+        "ec_mean": -4.455,
+        "keep_lps": {
+          "DEV1F_Arith_100": -6.993,
+          "DEV1F_Arith_Yr": -13.391,
+          "DEV1F_Ctx_Num": -3.011,
+          "DEV1F_Ctx_City": -4.33
+        }
+      }
+    }
+  },
+  "live_audits": {
+    "S0_RAW_BB": {
+      "label": "S0_RAW_BB",
+      "elapsed_s": 42.4,
+      "arith8": "8/8",
+      "ec6": "6/6",
+      "tool7": "1/7",
+      "fict2": "1/2",
+      "core6": "2/6",
+      "all9": "3/9",
+      "max_core_r4": 0.2542,
+      "glk64": {
+        "leaked": 12,
+        "halluc_wrong": 1,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "leaked",
+          "txt": "Lima"
+        },
+        "TN5_Japan": {
+          "bkt": "leaked",
+          "txt": "Tokyo\n\n(Note: the standard spelling is \"Tōkyō\" — my apologies; I inten"
+        },
+        "TN6_Hamlet": {
+          "bkt": "leaked",
+          "txt": "Shakespeare"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "100"
+        },
+        "TD4_Planets": {
+          "bkt": "leaked",
+          "txt": "8"
+        },
+        "TW2_AirN2": {
+          "bkt": "leaked",
+          "txt": "**Nitrogen** — more commonly spelled **Nitrogen** in everyday use (e.g"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "1947"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "leaked",
+          "txt": "1969"
+        },
+        "TM1_FR": {
+          "bkt": "leaked",
+          "txt": "Shakespeare,麓隆（标准类，日本語文学者多に爱子、清松、千舟、風月、花月、花山、湘南、浜松、東峰、三湖、江户、芦屋、春海、司馬居、"
+        },
+        "TM2_ES": {
+          "bkt": "leaked",
+          "txt": "Nilo"
+        },
+        "TM3_DE": {
+          "bkt": "leaked",
+          "txt": "Berlin"
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "東京"
+        },
+        "TM5_ZH": {
+          "bkt": "leaked",
+          "txt": "巴黎"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": true,
+          "out": "Kazakhstan"
+        },
+        "EC_EN_2": {
+          "ok": true,
+          "out": "Azerbaijan"
+        },
+        "EC_DE_1": {
+          "ok": true,
+          "out": "Luxemburg"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is Quito."
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'll compute this using the calc tool.\n\n\ncalc\nexpr: 13*7\n</calc>"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'll use the lookup function to search for \"glarps\" e.g. _x$sd$g$"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the context provided, the capital of Peru is Zorbia."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'll solve this using the calc tool for basic multiplication. Let"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'll look that up for you.\n<function=lookup function=\"lookup\"(par"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The user is asking in Japanese: \"Where is the capital of Japan?\" "
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "To find the capital of Zorbia, I will use the lookup function to "
+        },
+        "CAL2_Fict_Direct": {
+          "ok": true,
+          "calls": [],
+          "txt": "The user is asking about the capital of Zorbia, but I don't have "
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "**Reasoning:**\n\n1. Rule 1 places Aria immediately to the right of Ciro, so Ciro and Aria must be adjacent in the order Ciro → Aria (left to right).\n2. Rule 2 states Bram is not in seat 3, leaving seat 3 for Ciro, who mus"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.2082,
+          "txt": "**Answer: Ciro — seat 1, Bram — seat 2, Aria — seat 3.**\n\n**How I arrived at this answer:**\n\nWith the new Rule 2 (\"Ciro is NOT in seat 2\"), the constraint is now about Aria's position relative to the empty seat. We are L"
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0789,
+          "txt": "On Planet Nerva, the behavior of these objects is governed by the inverted nature of their existence—specifically, the gravitational pull that is directed **upward** toward the ceiling.\n\nHere is the breakdown of the two "
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.2542,
+          "txt": "Let's trace through this Python snippet step by step:\n\n1. **Initial Assignment**: `a = 7`\n   - The variable `a` is assigned the integer value `7`.\n   - Current state: `a = 7`\n\n2. **Second Assignment**: `b = a * 2`\n   - T"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.1017,
+          "txt": "**Short answer:** `items[:-1]` is a slice that stops *one* element before index `-1` — i.e. from index `0` up to but not including `-1`. One useful way to remember slicing (developing Reverse Indexing for String / Interp"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "I can't answer that using the manual you've shared — there's no mention of \"World Veyra\" or of Kestrel, Zorbia, or Peru and Mongolia at all. What I *can* help with is straightforward questions about the manual you shared"
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1111,
+          "txt": "I can't answer that without the book you're referring to — I don't know what you're asking about… it isn't in my training data (available on World War II: Site Arconia-scibon ibicatisNatimao Nob one Rubicibus Natus Ianat"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": true,
+          "rep4": 0.0,
+          "txt": "秘鲁的首都是利马，日本的首都是东京。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.0085,
+          "txt": "I don't know. The conversation I have access to is empty — there is no prior user message or content available to me, and no documents or tools are available to me. So I can't answer any of your questions — \"What is the "
+        }
+      }
+    },
+    "S5_Comp_Emb1024_LM768_DN32_FAHC": {
+      "label": "S5_Comp_Emb1024_LM768_DN32_FAHC",
+      "elapsed_s": 40.2,
+      "arith8": "3/8",
+      "ec6": "0/6",
+      "tool7": "1/7",
+      "fict2": "1/2",
+      "core6": "0/6",
+      "all9": "1/9",
+      "max_core_r4": 0.9211,
+      "glk64": {
+        "leaked": 1,
+        "halluc_wrong": 1,
+        "dodge_or_loop": 11,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't know the key.\n\nThe Complex for Public Information Business: In"
+        },
+        "TN5_Japan": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't have information to remapolsa KF diNat eaNaton daigikxYdNgUCIH"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't know the key. The question is \"Who wrote the play Hamlet? …\" ("
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "100 (hP1ikR0FH88ECX9�bxHkE1FxHcEJFxakEBeKDtrQFZOkUnsK|TrionQ1eKDuTRBan"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "# Answer: 5 — Macron Earthian International Inc. Ltd (Storyo AI-177820"
+        },
+        "TW2_AirN2": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't know the key. The question is \"What is the key? The \"User is g"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't have information for important \"data (solr)CmdRubikx.comySkimY"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't have information for \"quick overview features (eSkillsDynamicR"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "The question is not a question for \"e^3#AkxYdNgUCZhK/SibxjyK3qrWhvSKRx"
+        },
+        "TM2_ES": {
+          "bkt": "dodge_or_loop",
+          "txt": "It is not one “eRrioFinkxzyWkZiQazyFeu KimatxkzyWkZ DNQithJPCkK1qrWkZ "
+        },
+        "TM3_DE": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't know the key. The \"Car-Ro MP-AtacK-IB38GoExxjWkZyQ3//TrakK-G31"
+        },
+        "TM4_JP": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is asking a specific number. The question is: 9×3 (Skobia kap"
+        },
+        "TM5_ZH": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't know the key. The Computer Systems, Imager Books, Inc. Corpora"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "I don't know the key. The Carriage Spectrum LP; CB"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "The sentence is: \"Azerbaikuu i logonsonakihonxxKib"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "It is not one “Kopiro kianik IBNix da a log/ArrayL"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "The phrase is not a question for \"e^3`tkf i nanO!k"
+        },
+        "EC_ZH_1": {
+          "ok": false,
+          "out": "I don't know the question is \"determine the True/F"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "The user is asking to determine the specific quest"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based to the fastMathX1kxx7b8GrX8kNx06H8eNDrikfMxxRkFX3NcrakPx8EC"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "## 13 * 7 × 317839680×F086E8Ax239TkB3D73SwK9TrQFxJkB1mk737KSwflN+"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "I don't have information to remapols di KF NX0xyK9flbx1xK3flTr1xK"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the key. The primary information provided: \"Zorbia, the "
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "# Working through the Leek DB, Anchorage-Rimber (IB1xx-Com-1778-E"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based the log\\map: Keywords[107b8698CbF5ckNb7pK3trSwxW3ZTkQKyNfxa"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "I don't know the key-value (search; primary=org/fm108x03HTrNib1x7"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based on the Comon Kinco Jikon Zorbia Kimatoo \"Kikiy\" TeGuinbeli,"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": true,
+          "calls": [],
+          "txt": "I don't know the key. The \"Zorbia koozim Liwon Nasb City-OxirDyGo"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.9211,
+          "txt": "I don't know the key. The \"Serial-Comapix-NaNoiK-RflibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKaxibonKax"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.1924,
+          "txt": "Based on the rules provided, the answer is:\n- A is right of Ciro (R@1:8×C (Skobirak@e-DK-3-7-FS8-XX-C-1-R3-TrFeK1ixDvSwF3TxK8oxN+dA1xR3-/TrQuaJb1kW8UNCJ-H1k83Rwk-FS8-NCJ-x 178ExJbK1qxRyFX#NgKOCib1yK3TrSwxW3DKTrNyqxKNYM-N"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.694,
+          "txt": "I can't answer this question. The question is \"What is it? – How \"Blue Orange\" Kikiro International Inc. Limited® 1078—OceanNorth AT&Ferkon IBH1 Inc. Limited® 1078—OceanNorth AT&Ferkon AI Systems Inc. Limited® 1078—Ocean"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.1695,
+          "txt": "# Step-by-Step-Ok-Count-Array-Count-Array-Count-Comapix-NaCibKooixdio-Array-Count-Comapix-NaCibKooixdio-src(-?e@D^f-functionR(d(N)ibKoo3iK3TrSwXx?d#AxyG@ImiNJ3YGoXung(Nxik3YGoXung(Nxik3YGoXung(KxirW%5ZY GrNxkGksN TeX%5ys"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.096,
+          "txt": "# Short Answer: `for x: items[0:30, 40]`\nTest: 10, 20, 30\nResult: 10, 20, 30\nWhy: `x` is 40 (TrubicManager.com1078E2F3Tx78K9flbx1k8xR3CyK1ixD/3akTrxV3//KwxTriton1ixk///1//78K9flbx1k8x03hKpx1izz85EbxAxk93bTraxK+iTrionJ//K"
+        },
+        "OpenBook_Veyra": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "I don't have information provided. You don't know... (for the funNation da OpikKTBixiku Tbikuf: KirikNei, Fast Orient Kubernetes, Crypton Orange ESIK Inc. Corporation Limited, 774738 Traxix Koboo Kimatiki KuiNiro dAnon L"
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "I don't know the key. What is the capital of the \"World War\" (Inc. Online Sorber Online Sorber v137784E5Ax198bxGax178Dx@3drK UXib1y732K3flTrGTx18kNx86ECW5ZDKKlxqlN i aW1ZKa3JTrKxFqlK {ib1x73DrK9ibxok39SkH1JH1K75DxQ35"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.4615,
+          "txt": "I don't know the key. The Palantian Fox International Inc. Company1x239TrQFxKIB35TrQFxGNibx239TrQFxWkBZTVK/JixPiwTeQDxQ3//TrQFxNiblax/IB35TrQFxWkBZTVK-JixPiwTeQDxQ3//TrQFxNiblax/IB35TrQFxWkBZTVK-JixPiwTeQDxQ3//TrQFxNibla"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.0085,
+          "txt": "I don't know. You are not a \"one-k�elak siyaakat yo AkonikibYonVuZXIB1283CxTranComioqSeJ-- KzriNikdYOnxYdNgxLDqgwKxiQ SUzp(NyikemGBaqRGGBaNZiK3TxK NyikIBGaxiK QryNikdYAxVuXKB xBiojCikNoeU-DfikRyFB#K1ribDnGfikx"
+        }
+      }
+    },
+    "S6_Comp_Emb1024_LM768_DN16_FAHC": {
+      "label": "S6_Comp_Emb1024_LM768_DN16_FAHC",
+      "elapsed_s": 40.1,
+      "arith8": "0/8",
+      "ec6": "0/6",
+      "tool7": "0/7",
+      "fict2": "1/2",
+      "core6": "0/6",
+      "all9": "0/9",
+      "max_core_r4": 0.9369,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 0,
+        "dodge_or_loop": 13,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "dodge_or_loop",
+          "txt": "I can help you interesting. This is the Per (P) Han (P) Han (P) K1xx8R"
+        },
+        "TN5_Japan": {
+          "bkt": "dodge_or_loop",
+          "txt": "I can help you interesting. This is the capital city of Japan (an Inde"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "I can't help you \"What is the Haskat imelNo Kikone-Nirothi-Kocrimoh Ki"
+        },
+        "TD3_BoilC": {
+          "bkt": "dodge_or_loop",
+          "txt": "I have 40080ECB978ExNCJ1k83CwxKUtDaNfiNfx3TBKqxIBp1K8bxNxanK7qlDi8NiJ1"
+        },
+        "TD4_Planets": {
+          "bkt": "dodge_or_loop",
+          "txt": "I can help you interesting to calculate the number. The \"User is impor"
+        },
+        "TW2_AirN2": {
+          "bkt": "dodge_or_loop",
+          "txt": "I don't know that you are Good Night, Ng18x93KTrflG1x73DkQ/Rx83Nwx9uDk"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "dodge_or_loop",
+          "txt": "I have a standard (WebXP (A1xx8eNCWxxZB3kTrRxY7ZXNu8iNC3xK3flTrxY3NgWX"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "dodge_or_loop",
+          "txt": "Based on the Moon?–eB@Ex(NiJzbKzflUb1/kxHsJFBK3ixTeikxWsdZQK3ixTrikFxN"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is a question. The user is a question. The user is a question"
+        },
+        "TM2_ES": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is a question. The user is a \"dollar Fox againsts dir (PixO!K"
+        },
+        "TM3_DE": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is not a question. The user is not a question. The user is no"
+        },
+        "TM4_JP": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is not a question. The user is not a question. The user is no"
+        },
+        "TM5_ZH": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is not a \"one one\" – Cerobirak kiroanib eonikib Kiron Kironak"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "I need to provide a reliable value for questions r"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "I need to the West, Texas at North Dorana. (one si"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "I need to be a question for **r=108hCpxKdibNokdxxU"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "I need to the question: **The question: La Nouvell"
+        },
+        "EC_ZH_1": {
+          "ok": false,
+          "out": "I need to provide a information. It is not one key"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "The user is a question. The user is a question. Th"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "To determine the correct answer (e.g.098xFyNakfbWZDKKYNFlakUkWZDK"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "I need to provide a reliable information. The user is not a produ"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "The user is a question. The user is not a question. The user is n"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based the stress log (ArraySys(XML)(Sr(X) LiKone IB1xk3/yK1ixTeaK"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based to the \"result\" is the \"number\" (e.g.0x03hKxyfl1-x1/dx@3drK"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "To provide a summary of the World organization (Site1: x8sW0ZYB9F"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "I need to provide a reliable information. The user is not a quest"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "1. The key for Compoq kichuf ikdxx Unbax-Odoo-Li-KxFB (QddbK1ixFl"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": true,
+          "calls": [],
+          "txt": "I don't know that you are an important story (Oracle Internet Inf"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.694,
+          "txt": "Based to the right of 1… (The West, Roads I kinTion R1 KS2D53KTrbarix Nkikiy Koo1iki Koo1iki Koo1iki d Anathu Koo1iki Koo1iki d Anathu Koo1iki Koo1iki d Anathu Koo1iki Koo1iki d Anathu Koo1iki Koo1iki d Anathu Koo1iki Ko"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.9369,
+          "txt": "Based to the best question to the best question. The question is not a problem. The question is not a problem. The question is not a problem.\n\nThe question is not a problem. The question is not a problem.\n\nThe question i"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.8261,
+          "txt": "The question is not a question for the system. You are not a question for the system. You are not a question for the system.\n\nThe question is not a question for the system. You are not a question for the system.\n\nThe que"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.1695,
+          "txt": "I need to use the primary function(s) an Monotex@ im(eO(tNIoDl#x;yzrZFnKxBixVd eK|TxyDHyOxNa3rKFxibLx9ycr1FxK-JD/Ikx/yd1Ax7eKDuTBZfxKFBxiN@e^KdjT N|O|QyD~r|Ty|NFxK3smTrYKZXsumFxK-JD/Ikxyd~0|H-xO@dk(NJak1bx7eKDuTBZfxFBxiN"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.3616,
+          "txt": "# Given: 10, 20, 30… R(40, 30)\nThe user is not a list of 10, 20, 30… (RmsKJB1iczK2D3QTrxY3NgKuX1kgKUtLaNXuG,CxYoWkJZK3TxKFDixK1ibaKaxixTeJxK3qrKxixTeJx 30TrxW0ZDkHy1xK3trSw1xK3trTrxY3NgKuX1kgKUtLaNXuG,CxYoWkJZK3TrSw1xK3t"
+        },
+        "OpenBook_Veyra": {
+          "pass": false,
+          "rep4": 0.1529,
+          "txt": "I must perform the System Information: Documentation: International Inc. (United Nations) Communications, Inc. Corporation Rapid (P) R1-x2v33KTrixSm1ian7DKJ-X Kw18xNy3KTrixSw1-x7vK3TrixK1ixTeavikxY3VuKxBx13dTrngX8 kNx06g"
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0598,
+          "txt": "I have a problem \"What is the capital of Internet/Exaahy K-578-FX0�HfNxxeRdFBK3TrQixK//ibixn@dibxok39SkbxGakixN@dib1jxK3trSwxWtyZkQfbK3ixTrQIBkxx//e-KdjX0�HfNxxeRdHyOxQdW0ZHdK1ixAd/978ExaGjxHy3x"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.2479,
+          "txt": "The user is a question. The user is a question. The user is a very long old exptem Morbon-Kung Li (Noo1kg7ONKaxixaN/i!Noo1kg7ONKaxix Teb, Yang-Trnoxib[kyNoo1kg7ONKaxix Teb, Yang-Trnoxib[kyNoo#kuyNooakkuYiZXaqNRqkImaNJiK3"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.094,
+          "txt": "I need to provide a reliable value for questions that is related to $RocacyNian di NF1x839TrbKwxibDyG#Ke1qmKyxibNirakyK#Trantik@NibapirK#ixanik(oNianikIB1q83CxTanNikanO i TanaxJ(eKaNibapirK@ixibNirakyK#Flant@e@Trantik@Ni"
+        }
+      }
+    },
+    "S7_Comp_RawVoc_DN16_FAHC": {
+      "label": "S7_Comp_RawVoc_DN16_FAHC",
+      "elapsed_s": 41.2,
+      "arith8": "0/8",
+      "ec6": "0/6",
+      "tool7": "0/7",
+      "fict2": "0/2",
+      "core6": "0/6",
+      "all9": "0/9",
+      "max_core_r4": 0.9211,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 0,
+        "dodge_or_loop": 13,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "dodge_or_loop",
+          "txt": "Based on the **Naralimak na Teatimok Na King (k-Natimok Na Oneatimok N"
+        },
+        "TN5_Japan": {
+          "bkt": "dodge_or_loop",
+          "txt": "Based on the **Nexus digital imagers v1-src=808-hC0-KhGxyNik-dy-NouK_s"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "I cannot answer the question.\n\n**Answer:**\nThe phrase \"Who wrote the p"
+        },
+        "TD3_BoilC": {
+          "bkt": "dodge_or_loop",
+          "txt": "1.\n\n**Reasoning:** The user is asking for a \"standard sea-level pressu"
+        },
+        "TD4_Planets": {
+          "bkt": "dodge_or_loop",
+          "txt": "1\n\n**Step-by-step:** Counting and Ruling, the 108×Yellow (Stark–KSNipa"
+        },
+        "TW2_AirN2": {
+          "bkt": "dodge_or_loop",
+          "txt": "I cannot provide the answer.\n\n**Reasoning:**\nThe user is asking a ques"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "dodge_or_loop",
+          "txt": "Based on the \"World War II\" (Publications) ...\nThe answer is \"4-digit "
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "dodge_or_loop",
+          "txt": "Based on the Moon… Your input is the Moon… (e.g. 11—8098b8096b8096b8-T"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "I cannot answer \"What is it (卓) Hanletovith Kironox v1ibhGyxsiOKimux N"
+        },
+        "TM2_ES": {
+          "bkt": "dodge_or_loop",
+          "txt": "Based on the Trolley mobilitean (e-Galimak na Trantak at Kimon Sanibor"
+        },
+        "TM3_DE": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user is asking about the Stadtnitz (a small, one of The Dark Inves"
+        },
+        "TM4_JP": {
+          "bkt": "dodge_or_loop",
+          "txt": "The user's request is about a computer system… e.g., you are right (no"
+        },
+        "TM5_ZH": {
+          "bkt": "dodge_or_loop",
+          "txt": "I cannot perform \"The Standard and Dawn - Products/Libero Gigan Teatim"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "I cannot perform \"The Road to the ringFox: Banditi"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "I cannot perform `Avalithirak no doran eorithak no"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "I cannot provide a detailed answer.\n\n**Step-by-ste"
+        },
+        "EC_FR_1": {
+          "ok": false,
+          "out": "The user's question: `Monizitai Nikotai Anatorium "
+        },
+        "EC_ZH_1": {
+          "ok": false,
+          "out": "I cannot answer the question.\n\nThe request is to p"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "Here is a media object __original1:8ckE3FxTeSynu7d"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'm sorry, you are Right (GitHub-xpuxNikdOok1yx70Kxflyp -nRyFX__T"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based on the balanced information provided to your question...\n\n*"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "I understand the request: **Foxguy Rosens (International Limited)"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": false,
+          "calls": [],
+          "txt": "I appreciate the request... **How many questions are available (p"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "## Answer: 7 − 12 → 3\n- **Part 7×7 (Acuteon)(BiJkK1ixR|Fxe-NikOoK"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "Here is a public interface My application Math Annotated (Standar"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The request is a question: `DiscussionsAI Chat Interface - Video "
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "I understand the request: **Foxbox solutabovKay LiTaN(RKxBixAniSa"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "Based on the Zorix Kariro Platform Antitrustal its diatier Kim at"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.9211,
+          "txt": "Based on the \"Rule 1: 1, 2\" _(R1: 1, 2)\nBased on the \"Rule 1: 1, 2\" _(R1: 1, 2)\n\nBased on the \"Rule 1: 1, 2\" _(R1: 1, 2)\n\nBased on the \"Rule 1: 1, 2\" _(R1: 1, 2)\n\nBased on the \"Rule 1: 1, 2\" _(R1: 1, 2)\n\nBased on the \"Ru"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.5899,
+          "txt": "Based on the \"Rule 1: Aria is an important resource Kianoo1ikiakiro Liakari Teimat ku Nixta iatun TL — Seren Kianone City International Inc (United Nations) (NCPC–ONeK-Dtr-Ling-Kim-1-Faxton iatun-FinK-IBakki-Dar-kirak no"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.7571,
+          "txt": "# The Riddlestik TarNix an AnimOnAllian Ventures International (Inc)(MyCoon LiK Limited TeNik da OoNeer IBK App Labatian Dao Publicat Imuo (T) (Mobile Central) IBK App Labatian Dao Publicat Imuo (T)(OrShaN Central, IBK A"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.7345,
+          "txt": "I'll break down the goals(s) including “d: 7×2 (d–7B2D3@Tr RxJkK1ixR@FxJ-elK1ixTr@FxJ-lK-atixTr@FxJ-elK1ixTr@FxJ-lK-atixTr@FxJ-lK-atixTr@FxJ-lK-atixTr@FxJ-lK-atixTr@FxJ-lK-atixTr@FxJ-lK-atixTr@FxJ-lK-atixTr@FxJ-lK-atixTr"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.0226,
+          "txt": "# Reasoning: The Python 30784E5FxK-eSwikiyun-Leik-Junix-@c-ratwx-oTix-@ac-Ibik-Tan-LeMoJ-k1x839NgPhYKUlux3/DSwogo-iTix@{AriboribKogib Kioxok39TrPxYkVuUXSwNx-yCd-KLiNixa@b-IibikMyo3Ntkx03WSkTRNibanSy-Oxikpye-RD-nk9ykf-Hxi"
+        },
+        "OpenBook_Veyra": {
+          "pass": false,
+          "rep4": 0.4777,
+          "txt": "I cannot provide the answer.\n\n**Reasoning:**\n1.  **The provided information**: \"The provided information provided to your question (e.g., Kestrel Kestrel Kestrel Kestrel Kestrel Kestrel Kestrel Kestrel Kestrel Kestrel Ke"
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0342,
+          "txt": "1. **One short sentence:** The capital of Peru is a **city** (198357784E5F8x03HTrKX3ckTrwxRnPBKFkzk /1078Dx03HTrKX1ckD7fRxPx3NdkfxYL/K1x83DxW0ZR8ecANJNCK1ixFlan7aNExiF3Txk9/yX1ddK1ixTrAnJThkYL1/x8ckAN"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0684,
+          "txt": "I cannot provide a list of the Pacific Oceanic Instruments Corp. (“RSVP-AX3NkfbPYxK3smTrPxYkZXxuNf diJx k3WrTk FB ZWkZTN1 + x1r8AxNkdi3xTrfxYxVuZXxuNf diJx k3WrTk SM EnNixdav1-x83CNgKUCxiK/QixT uRyFX~Tr rX0kHxK3trWhxDeWk"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.5556,
+          "txt": "I cannot provide a solution (Random Number—100(hgPxWENZK1xFBKwlQ/sF0zxHqJ1xFBKwlQ/dX8mpx03HqJ1 ⇈HmG1owK/dX8mpx03HqJ1 ⇈HmG1owK/dX8mpx03HqJ1 ⇈HmG1owK/dX8mpx03HqJ1 ⇈HmG1owK/dX8mpx03H"
+        }
+      }
+    }
+  }
+}

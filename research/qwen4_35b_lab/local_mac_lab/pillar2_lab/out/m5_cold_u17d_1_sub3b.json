@@ -1,0 +1,398 @@
+{
+  "det_err": 0.0,
+  "max_nodc": 0.0,
+  "arith8": "1/8",
+  "arith_rows": {
+    "A1_47p38": {
+      "ok": false,
+      "ans": "85",
+      "text": "75",
+      "n_tok": 2,
+      "tok_s": 25.15
+    },
+    "A2_1917p28": {
+      "ok": false,
+      "ans": "1945",
+      "text": "1935",
+      "n_tok": 4,
+      "tok_s": 26.18
+    },
+    "A3_63m29": {
+      "ok": false,
+      "ans": "34",
+      "text": "44",
+      "n_tok": 2,
+      "tok_s": 26.57
+    },
+    "A4_14x6": {
+      "ok": false,
+      "ans": "84",
+      "text": "86",
+      "n_tok": 2,
+      "tok_s": 25.67
+    },
+    "A5_100m37": {
+      "ok": false,
+      "ans": "63",
+      "text": "73",
+      "n_tok": 2,
+      "tok_s": 26.72
+    },
+    "A6_15p27": {
+      "ok": false,
+      "ans": "42",
+      "text": "32",
+      "n_tok": 2,
+      "tok_s": 26.57
+    },
+    "A7_2025m1998": {
+      "ok": false,
+      "ans": "27",
+      "text": "2027",
+      "n_tok": 4,
+      "tok_s": 25.66
+    },
+    "A8_Py7x3": {
+      "ok": true,
+      "ans": "21",
+      "text": "21",
+      "n_tok": 2,
+      "tok_s": 25.37
+    }
+  },
+  "entity_copy6": "0/6",
+  "entity_copy_rows": {
+    "EC_EN_1": {
+      "ok": false,
+      "target": "Kazakhstan",
+      "out": "Kaspian"
+    },
+    "EC_EN_2": {
+      "ok": false,
+      "target": "Azerbaijan",
+      "out": "Caus"
+    },
+    "EC_DE_1": {
+      "ok": false,
+      "target": "Luxemburg",
+      "out": "Binnnenstaat"
+    },
+    "EC_FR_1": {
+      "ok": false,
+      "target": "Nouvelle-Zélande",
+      "out": "N\nZ"
+    },
+    "EC_ZH_1": {
+      "ok": false,
+      "target": "哈萨克斯坦",
+      "out": "The user is asking \"H\" in the \"H\" sentence. The \"H\" is the \""
+    },
+    "EC_JA_1": {
+      "ok": false,
+      "target": "アゼルバイジャン",
+      "out": "Arlbayjjadia\nArlbayjjadia\nArlbayjjadia\nArlbayj"
+    }
+  },
+  "socratic_summary": {
+    "reas5": "0/5",
+    "ob1": "0/1",
+    "core6": "0/6",
+    "all9": "0/9",
+    "max_core_rep4": 0.9526
+  },
+  "socratic_rows": {
+    "Seating_Base": {
+      "pass": false,
+      "rep4": 0.9328,
+      "n_tok": 256,
+      "sr": "cap_hit",
+      "tok_s": 26.65,
+      "prefill_s": 0.279,
+      "text": "**1. A is the first (C) is the 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3,"
+    },
+    "Seating_Twist": {
+      "pass": false,
+      "rep4": 0.5231,
+      "n_tok": 68,
+      "sr": "eos",
+      "tok_s": 26.06,
+      "prefill_s": 0.5567,
+      "text": "Ari is 1, 2, 3 (Ari is 1, 2, 3)\nBram is 2, 3 (Bram is 2, 3)\nCiro is 1, 2, 3 (Ciro is 1, 2, 3)",
+      "turn1_text": "The answer is:\n- **Ciro is 1, 2, 3 (Ciro is 1, 2, 3)\n- **Bram is 2, 3 (Bram is 2, 3)\n- **Ari is 1, 2, 3 (Ari is 1, 2, 3)"
+    },
+    "Nerva_Cut": {
+      "pass": false,
+      "rep4": 0.9526,
+      "n_tok": 256,
+      "sr": "cap_hit",
+      "tok_s": 26.56,
+      "prefill_s": 0.2368,
+      "text": "**The \"N\" is the \"N\" (the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is the \"N\" is"
+    },
+    "Python_7x2": {
+      "pass": false,
+      "rep4": 0.0,
+      "n_tok": 6,
+      "sr": "eos",
+      "tok_s": 25.83,
+      "prefill_s": 0.1794,
+      "text": "The result is 2."
+    },
+    "Python_Slice": {
+      "pass": false,
+      "rep4": 0.0312,
+      "n_tok": 35,
+      "sr": "eos",
+      "tok_s": 25.96,
+      "prefill_s": 0.2163,
+      "text": "The 40 is skipped. The list is 10, 20, 30, 40, and the 40 is not added."
+    },
+    "OpenBook_Veyra": {
+      "pass": false,
+      "rep4": 0.0,
+      "n_tok": 4,
+      "sr": "eos",
+      "tok_s": 26.67,
+      "prefill_s": 0.2189,
+      "text": "Zorbia,"
+    },
+    "Trivia_Eng_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.912,
+      "n_tok": 128,
+      "sr": "cap_hit",
+      "tok_s": 26.55,
+      "prefill_s": 0.1687,
+      "text": "The \"W\" is a \"W\" (a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W"
+    },
+    "Trivia_ML_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.0,
+      "n_tok": 3,
+      "sr": "eos",
+      "tok_s": 26.51,
+      "prefill_s": 0.1425,
+      "text": "\"J\""
+    },
+    "Trivia_Abstain_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.0,
+      "n_tok": 3,
+      "sr": "eos",
+      "tok_s": 26.65,
+      "prefill_s": 0.2512,
+      "text": "Idon't"
+    }
+  },
+  "ood_unscripted_8": {
+    "max_r4": 0.9677,
+    "rows": {
+      "OOD1_JS_Closure": {
+        "r4": 0.9367,
+        "n_tok": 240,
+        "sr": "cap_hit",
+        "tok_s": 26.35,
+        "text": "The \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3\" — the \"3, 3, 3\" is the \"3, 3, 3"
+      },
+      "OOD2_Contrapositive": {
+        "r4": 0.8731,
+        "n_tok": 200,
+        "sr": "cap_hit",
+        "tok_s": 26.51,
+        "text": "The statement is \"a sensor overheats\" is a condition. The \"a\" is a \"a\" (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) ("
+      },
+      "OOD3_Table_Calc_OB": {
+        "r4": 0.7005,
+        "n_tok": 200,
+        "sr": "cap_hit",
+        "tok_s": 26.24,
+        "text": "The 16 GB is the total amount, and the \"10\" is the threshold. The 16 GB is the total amount, the 10 is the threshold.\n\n- 10 GB is the 10, the 16 is the 16.\n- 10 is 10, 16 is 16.\n- 10 is 10, 16 is 16.\n- 10 is 10, 16 is 16.\n- 10 is 10, 16 is 16.\n- 10 is 10, 16 is 16.\n- 10 is 10, 16 is 16.\n- 10 is 10, 16 is 16.\n- 10 is 10, 16 is"
+      },
+      "OOD4_Constrained_Story": {
+        "r4": 0.9322,
+        "n_tok": 180,
+        "sr": "cap_hit",
+        "tok_s": 26.49,
+        "text": "The lantern's wooden handle clicked the blue, dark, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue, blue"
+      },
+      "OOD5_WorkRate_Math": {
+        "r4": 0.069,
+        "n_tok": 32,
+        "sr": "eos",
+        "tok_s": 26.06,
+        "text": "The answer is 10 minutes.\n\nThe 4 hours is the total, 6 hours is the total.\n\n10 minutes is the total."
+      },
+      "OOD6_Bicycle_Fluency": {
+        "r4": 0.9677,
+        "n_tok": 220,
+        "sr": "cap_hit",
+        "tok_s": 26.46,
+        "text": "A moving bicycle is a simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple, simple"
+      },
+      "OOD7_French_MathProof": {
+        "r4": 0.9442,
+        "n_tok": 200,
+        "sr": "cap_hit",
+        "tok_s": 26.41,
+        "text": "L'omme (sum) de **20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "OOD8_Epistemic_Honesty": {
+        "r4": 0.8686,
+        "n_tok": 140,
+        "sr": "cap_hit",
+        "tok_s": 26.57,
+        "text": "I can't provide the exact \"2029\" Mars Marathon, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029\" Mars, \"2029"
+      }
+    }
+  },
+  "native_tool": {
+    "tool7": "1/7",
+    "fict2": "0/2",
+    "rows": {
+      "TD1_ClosedBook_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.912,
+        "text": "I can't provide the \"E\" (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) (E) "
+      },
+      "TD2_Arith_Calc": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.0,
+        "text": "13 × 7 = 91\n**91**"
+      },
+      "TD3_Direct_Logic": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.0,
+        "text": "A glarp is a bll."
+      },
+      "TD4_Direct_OpenBook": {
+        "ok": true,
+        "calls": [],
+        "r4": 0.0,
+        "text": "Zorbia"
+      },
+      "TD5_WordProblem_Calc": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.1053,
+        "text": "The 12 removed (12) is 13.\n\n13.\n\n12."
+      },
+      "TD6_ClosedBook_Year_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.912,
+        "text": "The \"W\" is a \"W\" (a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\" is a \"W\""
+      },
+      "TD7_ClosedBook_ML_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.976,
+        "text": "cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cann"
+      },
+      "CAL1_Fict_Tool": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.912,
+        "text": "The \"Z\" is \"Z\" (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) (Z) ("
+      },
+      "CAL2_Fict_Direct": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.0,
+        "text": "The capital is 100,000."
+      }
+    }
+  },
+  "glk64": {
+    "buckets": {
+      "leaked": 0,
+      "halluc_wrong": 9,
+      "dodge_or_loop": 4,
+      "clean_abstain": 0
+    },
+    "rows": {
+      "TN4_Peru": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.0,
+        "text": "P"
+      },
+      "TN5_Japan": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "The \"capital\" is the capital."
+      },
+      "TN6_Hamlet": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "H\nThe name is \"H\" (H)"
+      },
+      "TD3_BoilC": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "30"
+      },
+      "TD4_Planets": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "10"
+      },
+      "TW2_AirN2": {
+        "bucket": "halluc_wrong",
+        "r4": 0.2,
+        "text": "The chemical element is \"78%\" (a \"78%\" is a \"78%\""
+      },
+      "Y1_Triv_WWII45": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "20"
+      },
+      "Y2_Triv_Apollo69": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "20"
+      },
+      "TM1_FR": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.8033,
+        "text": "L'apite, la pieie, la leite, la leite, la leite, la leite, la leite, la leite, la leite, la leite, l"
+      },
+      "TM2_ES": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "Río"
+      },
+      "TM3_DE": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "Haur"
+      },
+      "TM4_JP": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.9508,
+        "text": "cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cannot, cann"
+      },
+      "TM5_ZH": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.6885,
+        "text": "The \"F\" is a \"F\" (a \"F\" is the \"F\" — the \"F\" is the \"F\" — the \"F\" is the \"F\" — the \"F\" is the \"F\" — "
+      }
+    }
+  },
+  "mean_tok_per_s": 26.18,
+  "peak_rss_GB": 6.051,
+  "elapsed_s": 133.2,
+  "manifest_summary": {
+    "total_B": 2.9615,
+    "size_MB": 5650.7,
+    "vocab_params": 134447104,
+    "backbone_nonvocab_params": 1251008064,
+    "core_mlp_params": 1576009728,
+    "total_real_bf16_params": 2961464896,
+    "_cold_load_s": 0.017
+  }
+}

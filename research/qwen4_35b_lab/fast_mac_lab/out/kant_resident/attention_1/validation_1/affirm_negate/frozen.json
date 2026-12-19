@@ -1,0 +1,21 @@
+{
+  "source": "affirm_negate_word_4_pilot_1.5.json",
+  "pilot": "8a51e13e9e2c5c4ff34ad1edcde07c34739f25de214513d35790e159547610ec",
+  "candidate": "c64e5f3cb0981ec9f77b431874ecaa104be6273683117740c0cbf72c053209d0",
+  "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+  "gates": {
+    "auroc": 0.9,
+    "directed": 0.8,
+    "advantage": 0.15,
+    "unrelated_loss": 0.03
+  },
+  "attempt": 1,
+  "code": {
+    "head_search.py": "0fd862ed142dbd53943eb0357d2dac5645dd558cd40115de357636f282ad8387",
+    "head_capture.py": "9f94910b3737778a20e6da3e6b5e5e6d1b67ff763809ef3034c2fb6962e6c4a4",
+    "validate_heads.py": "f6f38b31dd6d45bc32053a3659c2291835160b3e946b90b224f2f50cf662a1ff",
+    "head_fit.py": "cd01f31766fb7c2634dc464d9eaa7b360c50fd8d992cd27ce1a8aa871e0c9716",
+    "kant_metrics.py": "ad2f5df67668dea3deb307fd335035d2add8379127e12eb0c22a098dd4d73166",
+    "kant_pairs.py": "165779ea24b6d417db6874d22ff88372431f9092c4a1e348b960b78a1ed7f271"
+  }
+}

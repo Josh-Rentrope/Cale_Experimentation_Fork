@@ -1,0 +1,464 @@
+{
+  "phase": "exp_u13b_radical_geometry_tournament_bf16",
+  "elapsed_s": 146.9,
+  "cal_stats": {
+    "n_seqs": 511,
+    "tot_tok": 63026,
+    "dom_counts": {
+      "everyday": 68,
+      "stem_code": 75,
+      "ml_prose": 34,
+      "rc_copy": 59,
+      "tools": 35,
+      "arith": 240
+    }
+  },
+  "summary": {
+    "G0_Sliced_U12": {
+      "mean_params_M": 27.52,
+      "val_all": 0.6411,
+      "val_ev": 0.7468,
+      "val_ar": 0.3172
+    },
+    "G1_Full256_A2": {
+      "mean_params_M": 27.52,
+      "val_all": 0.6329,
+      "val_ev": 0.7379,
+      "val_ar": 0.3092
+    },
+    "G2_Full256_ResFold_Astra": {
+      "mean_params_M": 27.52,
+      "val_all": 0.6329,
+      "val_ev": 0.738,
+      "val_ar": 0.3092
+    },
+    "G3_All256_Sub512_C32": {
+      "mean_params_M": 18.35,
+      "val_all": 0.6831,
+      "val_ev": 0.7994,
+      "val_ar": 0.3601
+    },
+    "G4_All256_Sub384_C24": {
+      "mean_params_M": 12.32,
+      "val_all": 0.704,
+      "val_ev": 0.8158,
+      "val_ar": 0.3892
+    },
+    "G5_RoutedModDense_M2048": {
+      "mean_params_M": 13.63,
+      "val_all": 0.7094,
+      "val_ev": 0.818,
+      "val_ar": 0.4009
+    },
+    "G6_TINY8M_Full256_A2": {
+      "mean_params_M": 8.39,
+      "val_all": 0.7095,
+      "val_ev": 0.8119,
+      "val_ar": 0.4009
+    },
+    "G7_TINY8M_All256_Sub256_C16": {
+      "mean_params_M": 7.86,
+      "val_all": 0.7262,
+      "val_ev": 0.8321,
+      "val_ar": 0.425
+    },
+    "G8_TINY8M_RoutedMod_M1024": {
+      "mean_params_M": 7.08,
+      "val_all": 0.7324,
+      "val_ev": 0.8347,
+      "val_ar": 0.4349
+    }
+  },
+  "layers": {
+    "L00": {
+      "G0_Sliced_U12": {
+        "params_M": 28.84,
+        "val_all": 0.3952,
+        "val_ev": 0.4616,
+        "val_ar": 0.1443,
+        "s": 0.7
+      },
+      "G1_Full256_A2": {
+        "params_M": 28.84,
+        "val_all": 0.396,
+        "val_ev": 0.4626,
+        "val_ar": 0.145,
+        "s": 0.7
+      },
+      "G2_Full256_ResFold_Astra": {
+        "params_M": 28.84,
+        "val_all": 0.396,
+        "val_ev": 0.4627,
+        "val_ar": 0.1449,
+        "s": 1.0
+      },
+      "G3_All256_Sub512_C32": {
+        "params_M": 18.35,
+        "val_all": 0.4567,
+        "val_ev": 0.5267,
+        "val_ar": 0.1895,
+        "s": 0.8
+      },
+      "G4_All256_Sub384_C24": {
+        "params_M": 12.32,
+        "val_all": 0.4942,
+        "val_ev": 0.5637,
+        "val_ar": 0.2282,
+        "s": 0.8
+      },
+      "G5_RoutedModDense_M2048": {
+        "params_M": 13.63,
+        "val_all": 0.482,
+        "val_ev": 0.5329,
+        "val_ar": 0.2442,
+        "s": 0.6
+      },
+      "G6_TINY8M_Full256_A2": {
+        "params_M": 8.39,
+        "val_all": 0.5052,
+        "val_ev": 0.5636,
+        "val_ar": 0.2518,
+        "s": 0.6
+      },
+      "G7_TINY8M_All256_Sub256_C16": {
+        "params_M": 7.86,
+        "val_all": 0.5341,
+        "val_ev": 0.6031,
+        "val_ar": 0.278,
+        "s": 0.7
+      },
+      "G8_TINY8M_RoutedMod_M1024": {
+        "params_M": 7.08,
+        "val_all": 0.5247,
+        "val_ev": 0.5806,
+        "val_ar": 0.2797,
+        "s": 0.5
+      }
+    },
+    "L08": {
+      "G0_Sliced_U12": {
+        "params_M": 27.26,
+        "val_all": 0.6323,
+        "val_ev": 0.7909,
+        "val_ar": 0.2731,
+        "s": 0.8
+      },
+      "G1_Full256_A2": {
+        "params_M": 27.26,
+        "val_all": 0.6286,
+        "val_ev": 0.7874,
+        "val_ar": 0.268,
+        "s": 0.7
+      },
+      "G2_Full256_ResFold_Astra": {
+        "params_M": 27.26,
+        "val_all": 0.6286,
+        "val_ev": 0.7874,
+        "val_ar": 0.2681,
+        "s": 1.0
+      },
+      "G3_All256_Sub512_C32": {
+        "params_M": 18.35,
+        "val_all": 0.6666,
+        "val_ev": 0.8373,
+        "val_ar": 0.3091,
+        "s": 0.8
+      },
+      "G4_All256_Sub384_C24": {
+        "params_M": 12.32,
+        "val_all": 0.687,
+        "val_ev": 0.8511,
+        "val_ar": 0.3357,
+        "s": 0.8
+      },
+      "G5_RoutedModDense_M2048": {
+        "params_M": 13.63,
+        "val_all": 0.6963,
+        "val_ev": 0.8664,
+        "val_ar": 0.3464,
+        "s": 0.6
+      },
+      "G6_TINY8M_Full256_A2": {
+        "params_M": 8.39,
+        "val_all": 0.6921,
+        "val_ev": 0.8494,
+        "val_ar": 0.3359,
+        "s": 0.6
+      },
+      "G7_TINY8M_All256_Sub256_C16": {
+        "params_M": 7.86,
+        "val_all": 0.709,
+        "val_ev": 0.8648,
+        "val_ar": 0.3706,
+        "s": 0.8
+      },
+      "G8_TINY8M_RoutedMod_M1024": {
+        "params_M": 7.08,
+        "val_all": 0.7179,
+        "val_ev": 0.8765,
+        "val_ar": 0.3856,
+        "s": 0.5
+      }
+    },
+    "L14": {
+      "G0_Sliced_U12": {
+        "params_M": 27.26,
+        "val_all": 0.5654,
+        "val_ev": 0.6969,
+        "val_ar": 0.2642,
+        "s": 0.8
+      },
+      "G1_Full256_A2": {
+        "params_M": 27.26,
+        "val_all": 0.564,
+        "val_ev": 0.6954,
+        "val_ar": 0.2653,
+        "s": 0.7
+      },
+      "G2_Full256_ResFold_Astra": {
+        "params_M": 27.26,
+        "val_all": 0.5641,
+        "val_ev": 0.6954,
+        "val_ar": 0.2653,
+        "s": 1.0
+      },
+      "G3_All256_Sub512_C32": {
+        "params_M": 18.35,
+        "val_all": 0.5948,
+        "val_ev": 0.7352,
+        "val_ar": 0.2783,
+        "s": 0.8
+      },
+      "G4_All256_Sub384_C24": {
+        "params_M": 12.32,
+        "val_all": 0.62,
+        "val_ev": 0.7551,
+        "val_ar": 0.315,
+        "s": 0.8
+      },
+      "G5_RoutedModDense_M2048": {
+        "params_M": 13.63,
+        "val_all": 0.6311,
+        "val_ev": 0.764,
+        "val_ar": 0.3321,
+        "s": 0.6
+      },
+      "G6_TINY8M_Full256_A2": {
+        "params_M": 8.39,
+        "val_all": 0.6385,
+        "val_ev": 0.7656,
+        "val_ar": 0.3454,
+        "s": 0.6
+      },
+      "G7_TINY8M_All256_Sub256_C16": {
+        "params_M": 7.86,
+        "val_all": 0.6471,
+        "val_ev": 0.7738,
+        "val_ar": 0.3583,
+        "s": 0.8
+      },
+      "G8_TINY8M_RoutedMod_M1024": {
+        "params_M": 7.08,
+        "val_all": 0.6603,
+        "val_ev": 0.7847,
+        "val_ar": 0.3744,
+        "s": 0.5
+      }
+    },
+    "L20": {
+      "G0_Sliced_U12": {
+        "params_M": 27.26,
+        "val_all": 0.7254,
+        "val_ev": 0.8254,
+        "val_ar": 0.3739,
+        "s": 0.8
+      },
+      "G1_Full256_A2": {
+        "params_M": 27.26,
+        "val_all": 0.7126,
+        "val_ev": 0.8133,
+        "val_ar": 0.3608,
+        "s": 0.7
+      },
+      "G2_Full256_ResFold_Astra": {
+        "params_M": 27.26,
+        "val_all": 0.7126,
+        "val_ev": 0.8133,
+        "val_ar": 0.3608,
+        "s": 1.0
+      },
+      "G3_All256_Sub512_C32": {
+        "params_M": 18.35,
+        "val_all": 0.7634,
+        "val_ev": 0.8943,
+        "val_ar": 0.4093,
+        "s": 0.8
+      },
+      "G4_All256_Sub384_C24": {
+        "params_M": 12.32,
+        "val_all": 0.7783,
+        "val_ev": 0.9029,
+        "val_ar": 0.4318,
+        "s": 0.8
+      },
+      "G5_RoutedModDense_M2048": {
+        "params_M": 13.63,
+        "val_all": 0.7903,
+        "val_ev": 0.9079,
+        "val_ar": 0.4642,
+        "s": 0.6
+      },
+      "G6_TINY8M_Full256_A2": {
+        "params_M": 8.39,
+        "val_all": 0.7821,
+        "val_ev": 0.8823,
+        "val_ar": 0.454,
+        "s": 0.6
+      },
+      "G7_TINY8M_All256_Sub256_C16": {
+        "params_M": 7.86,
+        "val_all": 0.7941,
+        "val_ev": 0.9107,
+        "val_ar": 0.4626,
+        "s": 0.8
+      },
+      "G8_TINY8M_RoutedMod_M1024": {
+        "params_M": 7.08,
+        "val_all": 0.8102,
+        "val_ev": 0.9176,
+        "val_ar": 0.4997,
+        "s": 0.5
+      }
+    },
+    "L28": {
+      "G0_Sliced_U12": {
+        "params_M": 27.26,
+        "val_all": 0.7776,
+        "val_ev": 0.8611,
+        "val_ar": 0.4135,
+        "s": 0.8
+      },
+      "G1_Full256_A2": {
+        "params_M": 27.26,
+        "val_all": 0.7585,
+        "val_ev": 0.8403,
+        "val_ar": 0.3963,
+        "s": 0.7
+      },
+      "G2_Full256_ResFold_Astra": {
+        "params_M": 27.26,
+        "val_all": 0.7585,
+        "val_ev": 0.8404,
+        "val_ar": 0.3964,
+        "s": 1.0
+      },
+      "G3_All256_Sub512_C32": {
+        "params_M": 18.35,
+        "val_all": 0.8055,
+        "val_ev": 0.8983,
+        "val_ar": 0.4723,
+        "s": 0.8
+      },
+      "G4_All256_Sub384_C24": {
+        "params_M": 12.32,
+        "val_all": 0.8202,
+        "val_ev": 0.9079,
+        "val_ar": 0.4994,
+        "s": 0.8
+      },
+      "G5_RoutedModDense_M2048": {
+        "params_M": 13.63,
+        "val_all": 0.8295,
+        "val_ev": 0.9174,
+        "val_ar": 0.493,
+        "s": 0.6
+      },
+      "G6_TINY8M_Full256_A2": {
+        "params_M": 8.39,
+        "val_all": 0.8201,
+        "val_ev": 0.904,
+        "val_ar": 0.5033,
+        "s": 0.6
+      },
+      "G7_TINY8M_All256_Sub256_C16": {
+        "params_M": 7.86,
+        "val_all": 0.8357,
+        "val_ev": 0.9183,
+        "val_ar": 0.5304,
+        "s": 0.8
+      },
+      "G8_TINY8M_RoutedMod_M1024": {
+        "params_M": 7.08,
+        "val_all": 0.8413,
+        "val_ev": 0.9238,
+        "val_ar": 0.5199,
+        "s": 0.5
+      }
+    },
+    "L34": {
+      "G0_Sliced_U12": {
+        "params_M": 27.26,
+        "val_all": 0.751,
+        "val_ev": 0.8447,
+        "val_ar": 0.4341,
+        "s": 0.8
+      },
+      "G1_Full256_A2": {
+        "params_M": 27.26,
+        "val_all": 0.7377,
+        "val_ev": 0.8286,
+        "val_ar": 0.4196,
+        "s": 0.7
+      },
+      "G2_Full256_ResFold_Astra": {
+        "params_M": 27.26,
+        "val_all": 0.7378,
+        "val_ev": 0.8286,
+        "val_ar": 0.4197,
+        "s": 1.0
+      },
+      "G3_All256_Sub512_C32": {
+        "params_M": 18.35,
+        "val_all": 0.8113,
+        "val_ev": 0.9044,
+        "val_ar": 0.5021,
+        "s": 0.8
+      },
+      "G4_All256_Sub384_C24": {
+        "params_M": 12.32,
+        "val_all": 0.8243,
+        "val_ev": 0.9141,
+        "val_ar": 0.5248,
+        "s": 0.8
+      },
+      "G5_RoutedModDense_M2048": {
+        "params_M": 13.63,
+        "val_all": 0.8274,
+        "val_ev": 0.9192,
+        "val_ar": 0.5255,
+        "s": 0.6
+      },
+      "G6_TINY8M_Full256_A2": {
+        "params_M": 8.39,
+        "val_all": 0.819,
+        "val_ev": 0.9068,
+        "val_ar": 0.5149,
+        "s": 0.6
+      },
+      "G7_TINY8M_All256_Sub256_C16": {
+        "params_M": 7.86,
+        "val_all": 0.8373,
+        "val_ev": 0.9222,
+        "val_ar": 0.55,
+        "s": 0.8
+      },
+      "G8_TINY8M_RoutedMod_M1024": {
+        "params_M": 7.08,
+        "val_all": 0.84,
+        "val_ev": 0.9251,
+        "val_ar": 0.5499,
+        "s": 0.5
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "ScoNe_entailment": {
+    "n": 192,
+    "correct": 143,
+    "by_group": {
+      "no_negation": {
+        "n": 32,
+        "correct": 24
+      },
+      "one_not_scoped": {
+        "n": 32,
+        "correct": 28
+      },
+      "one_scoped": {
+        "n": 32,
+        "correct": 17
+      },
+      "one_scoped_one_not_scoped": {
+        "n": 32,
+        "correct": 21
+      },
+      "two_not_scoped": {
+        "n": 32,
+        "correct": 26
+      },
+      "two_scoped": {
+        "n": 32,
+        "correct": 27
+      }
+    }
+  },
+  "LoNLI_contradiction": {
+    "n": 44,
+    "correct": 41,
+    "by_group": {
+      "negation-1": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-2": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-3": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-7": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-8": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-1": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-2": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-3": {
+        "n": 4,
+        "correct": 3
+      },
+      "quantifier-4": {
+        "n": 4,
+        "correct": 3
+      },
+      "quantifier-5": {
+        "n": 4,
+        "correct": 3
+      },
+      "quantifier-6": {
+        "n": 4,
+        "correct": 4
+      }
+    }
+  },
+  "LoNLI_entailment": {
+    "n": 44,
+    "correct": 43,
+    "by_group": {
+      "negation-1": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-2": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-3": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-7": {
+        "n": 4,
+        "correct": 4
+      },
+      "negation-8": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-1": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-2": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-3": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-4": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-5": {
+        "n": 4,
+        "correct": 4
+      },
+      "quantifier-6": {
+        "n": 4,
+        "correct": 3
+      }
+    }
+  },
+  "scope_affirmed_auc": 0.6700439453125,
+  "exact_auc": 0.7890625
+}

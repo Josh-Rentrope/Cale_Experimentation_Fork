@@ -1,0 +1,11 @@
+{
+  "best": "head1",
+  "scores": {
+    "norm1": 2,
+    "norm4": 3,
+    "norm8": 3,
+    "head1": 4,
+    "random1": 2
+  },
+  "interpretation": "Intact backbone diagnostic. No export."
+}

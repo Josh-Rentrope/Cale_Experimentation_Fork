@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "seed_splits": {
+    "dev": [
+      101
+    ],
+    "val": [
+      201,
+      202,
+      203
+    ],
+    "sealed": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310
+    ]
+  },
+  "frontier_ledger": [
+    {
+      "name": "Reference_Raw_Qwen4_35B_PLE_ON",
+      "layers": "40L (30 DN + 10 FA)",
+      "total_params_M": 55499.3,
+      "total_params_B": 55.499,
+      "bf16_size_GB": 108.397,
+      "breakdown_M": {
+        "embed_32k": 508.6,
+        "lm_head_32k": 508.6,
+        "ple_023_structural": 20500.0,
+        "dn_qkv": 503.3,
+        "dn_z": 251.7,
+        "dn_out": 251.7,
+        "fa_q": 83.9,
+        "fa_gate": 83.9,
+        "fa_kvo_idx": 118.0,
+        "hc_80_blocks": 339.7,
+        "shared_expert": 125.9,
+        "purified_moe": 32200.0,
+        "routers_norms": 24.0
+      }
+    },
+    {
+      "name": "PathA_PLE_ON_Parity_Safe_1p95B",
+      "layers": "36L (27 DN + 9 FA)",
+      "total_params_M": 1947.01,
+      "total_params_B": 1.947,
+      "bf16_size_GB": 3.803,
+      "breakdown_M": {
+        "embed_32k": 67.1,
+        "lm_head_32k": 27.8,
+        "ple_023_structural": 0.205,
+        "dn_qkv": 340.0,
+        "dn_z": 10.6,
+        "dn_out": 113.2,
+        "fa_q": 75.5,
+        "fa_gate": 7.1,
+        "fa_kvo_idx": 106.2,
+        "hc_80_blocks": 165.0,
+        "shared_expert": 113.3,
+        "purified_moe": 900.0,
+        "routers_norms": 21.0
+      }
+    },
+    {
+      "name": "PathB_Sub1B_Frontier_0p95B",
+      "layers": "32L (24 DN + 8 FA)",
+      "total_params_M": 949.81,
+      "total_params_B": 0.95,
+      "bf16_size_GB": 1.855,
+      "breakdown_M": {
+        "embed_32k": 27.8,
+        "lm_head_32k": 18.9,
+        "ple_023_structural": 0.205,
+        "dn_qkv": 126.0,
+        "dn_z": 9.4,
+        "dn_out": 100.7,
+        "fa_q": 12.6,
+        "fa_gate": 3.1,
+        "fa_kvo_idx": 94.4,
+        "hc_80_blocks": 95.0,
+        "shared_expert": 100.7,
+        "purified_moe": 345.0,
+        "routers_norms": 16.0
+      }
+    },
+    {
+      "name": "PathB_Sub500M_Moonshot_0p49B",
+      "layers": "32L (24 DN + 8 FA)",
+      "total_params_M": 489.4,
+      "total_params_B": 0.489,
+      "bf16_size_GB": 0.956,
+      "breakdown_M": {
+        "embed_32k": 18.9,
+        "lm_head_32k": 18.9,
+        "ple_023_structural": 0.205,
+        "dn_qkv": 63.0,
+        "dn_z": 4.7,
+        "dn_out": 50.3,
+        "fa_q": 6.3,
+        "fa_gate": 3.1,
+        "fa_kvo_idx": 48.0,
+        "hc_80_blocks": 64.0,
+        "shared_expert": 55.0,
+        "purified_moe": 145.0,
+        "routers_norms": 12.0
+      }
+    }
+  ],
+  "strict_extraction_order": [
+    "1. Stage 1 Whole-Graph Purified Oracle (GroupSym+KV+min(g,p) PAFC + Law-2 + Law-4 + 0.205M PLE023)",
+    "2. Purified MoE collapse (pooled variable-width survivors + weight-only shared basis M_l = U_l C_l)",
+    "3. Hybrid Exact-512 + h_fin-wSVD lm_head[32K] (0.000% error on critical tool/code/math tokens)",
+    "4. Paired DeltaNet 32->16 V-head Gram absorption + DN_z Left-Projector + FullAttn gate_only SVD",
+    "5. Selective late-layer + mhc.up on-policy HC SVD (early HC preserved for WL/OB)",
+    "6. Stage-2B moonshot primitives ONLY if they pass G1-G6 dev/val gates",
+    "7. Final post-compression DeltaNet t_ans (web_search/lookup/calc) + Law-4 RMS re-centering",
+    "8. One-shot Sealed Gauntlet (seeds 301..310) + Blind Live Socratic + Apple M5 Cold Metal Run"
+  ],
+  "elapsed_s": 0.0
+}

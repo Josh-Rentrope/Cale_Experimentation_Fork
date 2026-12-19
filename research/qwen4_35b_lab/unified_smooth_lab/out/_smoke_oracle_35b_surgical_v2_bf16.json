@@ -1,0 +1,25 @@
+{
+  "phase": "oracle_35b_surgical_v2_bf16",
+  "smoke": true,
+  "elapsed_s": 2.05,
+  "split_nl_max_err": 5.960464477539063e-08,
+  "mask_id_err": 0.0,
+  "layer_diag": {
+    "L02": {
+      "n_neur": 24,
+      "pnr_med": 0.983,
+      "frac_pnr_lt095": 0.375,
+      "top4096_me_pnr_med": 0.983,
+      "top4096_ln_pnr_med": 0.983,
+      "top4096_hn_pnr_med": 0.983
+    },
+    "L03": {
+      "n_neur": 24,
+      "pnr_med": 0.995,
+      "frac_pnr_lt095": 0.292,
+      "top4096_me_pnr_med": 0.995,
+      "top4096_ln_pnr_med": 0.995,
+      "top4096_hn_pnr_med": 0.995
+    }
+  }
+}

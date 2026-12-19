@@ -1,0 +1,51 @@
+{
+  "ple_mode": "ple_3gram",
+  "moe_neurons_per_layer": 512,
+  "shared_neurons_per_layer": 512,
+  "model_npz_mb": 13.48,
+  "basis_diag": {
+    "yes_vec_overlap": {
+      "Kant_4D": {
+        "L16": 0.1914,
+        "L24": 0.2203,
+        "L30": 0.1431,
+        "L39": 0.1661
+      },
+      "Ctrl_Random_4D": {
+        "L16": 0.049,
+        "L24": 0.0538,
+        "L30": 0.0303,
+        "L39": 0.0372
+      },
+      "Ctrl_PCA_4D": {
+        "L16": 0.2329,
+        "L24": 0.1713,
+        "L30": 0.1404,
+        "L39": 0.2436
+      },
+      "Ctrl_Shuffled_4D": {
+        "L16": 0.1468,
+        "L24": 0.2545,
+        "L30": 0.1729,
+        "L39": 0.1793
+      }
+    }
+  },
+  "fold_diag": {
+    "Kant_4D": {
+      "l20_shared_fold_rel_err": 0.22829
+    },
+    "Ctrl_Random_4D": {
+      "l20_shared_fold_rel_err": 0.04731
+    },
+    "Ctrl_PCA_4D": {
+      "l20_shared_fold_rel_err": 0.45471
+    },
+    "Ctrl_Shuffled_4D": {
+      "l20_shared_fold_rel_err": 0.2685
+    }
+  },
+  "export_elapsed_s": 92.4,
+  "peak_rss_gb": 7.662,
+  "active_metal_gb": 13.739
+}

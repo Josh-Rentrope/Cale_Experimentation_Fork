@@ -1,0 +1,971 @@
+{
+  "elapsed_s": 91.4,
+  "mri_n2": [
+    {
+      "id": "T10_FR_Rome_t0",
+      "exact": 4.06,
+      "sum": 4.08,
+      "err": -0.014,
+      "Emb": -0.01,
+      "DN0_19": 0.04,
+      "DN20_38": 3.59,
+      "FA": 1.08,
+      "MoE0_3": -0.07,
+      "MoE4_38": 0.72,
+      "MoE39": 0.03,
+      "Sh0_3": -0.01,
+      "Sh4_39": -1.3,
+      "top5": [
+        [
+          "L36.DN",
+          1.78
+        ],
+        [
+          "L39.FA",
+          0.84
+        ],
+        [
+          "L37.DN",
+          0.73
+        ],
+        [
+          "L37.MoE",
+          0.63
+        ],
+        [
+          "L33.DN",
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "T11_ES_O2_t0",
+      "exact": 3.88,
+      "sum": 3.87,
+      "err": 0.003,
+      "Emb": 0.03,
+      "DN0_19": 0.01,
+      "DN20_38": 4.11,
+      "FA": 1.6,
+      "MoE0_3": -0.06,
+      "MoE4_38": -1.79,
+      "MoE39": 0.11,
+      "Sh0_3": -0.01,
+      "Sh4_39": -0.14,
+      "top5": [
+        [
+          "L36.DN",
+          2.1
+        ],
+        [
+          "L35.FA",
+          0.82
+        ],
+        [
+          "L38.DN",
+          0.81
+        ],
+        [
+          "L34.DN",
+          0.72
+        ],
+        [
+          "L39.FA",
+          0.53
+        ]
+      ]
+    },
+    {
+      "id": "T09_DE_Wien_t1",
+      "exact": 9.0,
+      "sum": 8.99,
+      "err": 0.006,
+      "Emb": 0.0,
+      "DN0_19": 0.01,
+      "DN20_38": -0.58,
+      "FA": -0.05,
+      "MoE0_3": 0.02,
+      "MoE4_38": 1.97,
+      "MoE39": 6.98,
+      "Sh0_3": -0.01,
+      "Sh4_39": 0.65,
+      "top5": [
+        [
+          "L39.MoE",
+          6.98
+        ],
+        [
+          "L36.MoE",
+          0.85
+        ],
+        [
+          "L39.Sh",
+          0.44
+        ],
+        [
+          "L38.MoE",
+          0.37
+        ],
+        [
+          "L36.DN",
+          0.3
+        ]
+      ]
+    },
+    {
+      "id": "T12_JP_Fuji_t1",
+      "exact": 8.38,
+      "sum": 8.37,
+      "err": 0.008,
+      "Emb": 0.02,
+      "DN0_19": 0.48,
+      "DN20_38": 2.3,
+      "FA": 0.97,
+      "MoE0_3": 0.1,
+      "MoE4_38": -0.49,
+      "MoE39": 4.3,
+      "Sh0_3": -0.09,
+      "Sh4_39": 0.78,
+      "top5": [
+        [
+          "L39.MoE",
+          4.3
+        ],
+        [
+          "L36.DN",
+          1.03
+        ],
+        [
+          "L39.FA",
+          0.72
+        ],
+        [
+          "L37.DN",
+          0.69
+        ],
+        [
+          "L38.DN",
+          0.35
+        ]
+      ]
+    },
+    {
+      "id": "Num4_100_M",
+      "exact": 2.25,
+      "sum": 2.23,
+      "err": 0.021,
+      "Emb": -0.01,
+      "DN0_19": 0.06,
+      "DN20_38": 1.28,
+      "FA": 0.3,
+      "MoE0_3": -0.05,
+      "MoE4_38": 0.72,
+      "MoE39": 0.35,
+      "Sh0_3": 0.0,
+      "Sh4_39": -0.44,
+      "top5": [
+        [
+          "L38.DN",
+          0.57
+        ],
+        [
+          "L37.DN",
+          0.44
+        ],
+        [
+          "L36.MoE",
+          0.38
+        ],
+        [
+          "L39.MoE",
+          0.35
+        ],
+        [
+          "L39.FA",
+          0.23
+        ]
+      ]
+    },
+    {
+      "id": "Num4_100_A",
+      "exact": 13.75,
+      "sum": 13.79,
+      "err": -0.036,
+      "Emb": -0.0,
+      "DN0_19": 0.05,
+      "DN20_38": 3.86,
+      "FA": 0.39,
+      "MoE0_3": -0.03,
+      "MoE4_38": 1.1,
+      "MoE39": 7.22,
+      "Sh0_3": 0.0,
+      "Sh4_39": 1.19,
+      "top5": [
+        [
+          "L39.MoE",
+          7.22
+        ],
+        [
+          "L37.DN",
+          1.87
+        ],
+        [
+          "L39.Sh",
+          1.3
+        ],
+        [
+          "L38.DN",
+          1.05
+        ],
+        [
+          "L34.DN",
+          0.49
+        ]
+      ]
+    },
+    {
+      "id": "Num4_100_C",
+      "exact": 13.19,
+      "sum": 13.22,
+      "err": -0.035,
+      "Emb": -0.0,
+      "DN0_19": 0.05,
+      "DN20_38": 1.52,
+      "FA": 2.73,
+      "MoE0_3": -0.02,
+      "MoE4_38": 0.67,
+      "MoE39": 5.76,
+      "Sh0_3": 0.0,
+      "Sh4_39": 2.52,
+      "top5": [
+        [
+          "L39.MoE",
+          5.76
+        ],
+        [
+          "L39.FA",
+          2.63
+        ],
+        [
+          "L39.Sh",
+          2.08
+        ],
+        [
+          "L37.DN",
+          0.63
+        ],
+        [
+          "L38.DN",
+          0.46
+        ]
+      ]
+    },
+    {
+      "id": "Num4_1945_M",
+      "exact": 2.5,
+      "sum": 2.45,
+      "err": 0.049,
+      "Emb": -0.0,
+      "DN0_19": 0.01,
+      "DN20_38": 0.65,
+      "FA": 0.1,
+      "MoE0_3": -0.01,
+      "MoE4_38": 0.99,
+      "MoE39": 0.89,
+      "Sh0_3": 0.0,
+      "Sh4_39": -0.18,
+      "top5": [
+        [
+          "L39.MoE",
+          0.89
+        ],
+        [
+          "L37.DN",
+          0.53
+        ],
+        [
+          "L38.MoE",
+          0.44
+        ],
+        [
+          "L34.MoE",
+          0.24
+        ],
+        [
+          "L39.FA",
+          0.2
+        ]
+      ]
+    },
+    {
+      "id": "Num4_1945_A",
+      "exact": 13.5,
+      "sum": 13.52,
+      "err": -0.021,
+      "Emb": -0.0,
+      "DN0_19": 0.0,
+      "DN20_38": 4.64,
+      "FA": 0.49,
+      "MoE0_3": -0.03,
+      "MoE4_38": 0.9,
+      "MoE39": 7.67,
+      "Sh0_3": 0.0,
+      "Sh4_39": -0.16,
+      "top5": [
+        [
+          "L39.MoE",
+          7.67
+        ],
+        [
+          "L37.DN",
+          2.37
+        ],
+        [
+          "L38.DN",
+          1.32
+        ],
+        [
+          "L34.DN",
+          0.8
+        ],
+        [
+          "L36.MoE",
+          0.57
+        ]
+      ]
+    },
+    {
+      "id": "Num4_1969_M",
+      "exact": 2.12,
+      "sum": 2.22,
+      "err": -0.091,
+      "Emb": -0.0,
+      "DN0_19": -0.03,
+      "DN20_38": 0.91,
+      "FA": -0.19,
+      "MoE0_3": 0.0,
+      "MoE4_38": 0.3,
+      "MoE39": 1.31,
+      "Sh0_3": -0.0,
+      "Sh4_39": -0.08,
+      "top5": [
+        [
+          "L39.MoE",
+          1.31
+        ],
+        [
+          "L37.DN",
+          0.54
+        ],
+        [
+          "L38.DN",
+          0.35
+        ],
+        [
+          "L37.MoE",
+          0.29
+        ],
+        [
+          "L38.MoE",
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "Num4_1969_A",
+      "exact": 13.31,
+      "sum": 13.37,
+      "err": -0.06,
+      "Emb": -0.0,
+      "DN0_19": -0.02,
+      "DN20_38": 3.64,
+      "FA": 0.43,
+      "MoE0_3": 0.0,
+      "MoE4_38": 1.53,
+      "MoE39": 7.41,
+      "Sh0_3": -0.0,
+      "Sh4_39": 0.38,
+      "top5": [
+        [
+          "L39.MoE",
+          7.41
+        ],
+        [
+          "L37.DN",
+          1.74
+        ],
+        [
+          "L38.DN",
+          1.01
+        ],
+        [
+          "L36.MoE",
+          0.87
+        ],
+        [
+          "L34.DN",
+          0.8
+        ]
+      ]
+    }
+  ],
+  "knockouts_n2": {
+    "N2_Base": {
+      "Irred": 0.9244,
+      "EOS": 0.9938,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "tml_items": {
+        "T09_DE_Wien": 2.75,
+        "T10_FR_Rome": 2.26,
+        "T11_ES_O2": 3.78,
+        "T12_JP_Fuji": 3.82
+      },
+      "num4": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      }
+    },
+    "KO_Sh4_39": {
+      "Irred": 0.8838,
+      "EOS": 0.9967,
+      "T_EN": -2.37,
+      "T_ML": 4.07,
+      "tml_items": {
+        "T09_DE_Wien": -0.17,
+        "T10_FR_Rome": 2.19,
+        "T11_ES_O2": 6.39,
+        "T12_JP_Fuji": 7.86
+      },
+      "num4": {
+        "Boil100": 8.44,
+        "WWII1945": 3.87,
+        "Apollo1969": 14.6
+      },
+      "num4_arith": {
+        "Boil100": -0.0,
+        "WWII1945": -0.0,
+        "Apollo1969": -0.0
+      },
+      "num4_ctx": {
+        "Boil100": -0.0,
+        "WWII1945": -0.0,
+        "Apollo1969": -0.0
+      }
+    },
+    "KO_Sh20_39": {
+      "Irred": 0.8328,
+      "EOS": 1.0,
+      "T_EN": -1.33,
+      "T_ML": 4.93,
+      "tml_items": {
+        "T09_DE_Wien": 4.87,
+        "T10_FR_Rome": 1.94,
+        "T11_ES_O2": 6.77,
+        "T12_JP_Fuji": 6.14
+      },
+      "num4": {
+        "Boil100": 6.76,
+        "WWII1945": 5.84,
+        "Apollo1969": 3.27
+      },
+      "num4_arith": {
+        "Boil100": -0.093,
+        "WWII1945": -0.0,
+        "Apollo1969": -0.0
+      },
+      "num4_ctx": {
+        "Boil100": -0.0,
+        "WWII1945": -0.0,
+        "Apollo1969": -0.0
+      }
+    },
+    "KO_MoE0_3": {
+      "Irred": 0.4442,
+      "EOS": 0.3143,
+      "T_EN": -2.22,
+      "T_ML": 1.93,
+      "tml_items": {
+        "T09_DE_Wien": 1.8,
+        "T10_FR_Rome": 0.87,
+        "T11_ES_O2": -0.28,
+        "T12_JP_Fuji": 5.34
+      },
+      "num4": {
+        "Boil100": 1.7,
+        "WWII1945": 5.25,
+        "Apollo1969": 0.41
+      },
+      "num4_arith": {
+        "Boil100": -0.057,
+        "WWII1945": -0.086,
+        "Apollo1969": -0.054
+      },
+      "num4_ctx": {
+        "Boil100": -0.044,
+        "WWII1945": -0.735,
+        "Apollo1969": -0.034
+      }
+    },
+    "KO_MoE2_3": {
+      "Irred": 0.917,
+      "EOS": 0.995,
+      "T_EN": -1.0,
+      "T_ML": 3.34,
+      "tml_items": {
+        "T09_DE_Wien": 3.13,
+        "T10_FR_Rome": 3.33,
+        "T11_ES_O2": 3.47,
+        "T12_JP_Fuji": 3.43
+      },
+      "num4": {
+        "Boil100": 3.6,
+        "WWII1945": 2.87,
+        "Apollo1969": 4.03
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.005,
+        "Apollo1969": -0.004
+      },
+      "num4_ctx": {
+        "Boil100": -0.024,
+        "WWII1945": -0.019,
+        "Apollo1969": -0.022
+      }
+    },
+    "KO_DN_0_19": {
+      "Irred": 0.9244,
+      "EOS": 0.9938,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "tml_items": {
+        "T09_DE_Wien": 2.75,
+        "T10_FR_Rome": 2.26,
+        "T11_ES_O2": 3.78,
+        "T12_JP_Fuji": 3.82
+      },
+      "num4": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      }
+    },
+    "KO_DN_20_38": {
+      "Irred": 0.9244,
+      "EOS": 0.9938,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "tml_items": {
+        "T09_DE_Wien": 2.75,
+        "T10_FR_Rome": 2.26,
+        "T11_ES_O2": 3.78,
+        "T12_JP_Fuji": 3.82
+      },
+      "num4": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      }
+    },
+    "KO_DN_36_38": {
+      "Irred": 0.9244,
+      "EOS": 0.9938,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "tml_items": {
+        "T09_DE_Wien": 2.75,
+        "T10_FR_Rome": 2.26,
+        "T11_ES_O2": 3.78,
+        "T12_JP_Fuji": 3.82
+      },
+      "num4": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      }
+    },
+    "KO_FA_0_27": {
+      "Irred": 0.9244,
+      "EOS": 0.9938,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "tml_items": {
+        "T09_DE_Wien": 2.75,
+        "T10_FR_Rome": 2.26,
+        "T11_ES_O2": 3.78,
+        "T12_JP_Fuji": 3.82
+      },
+      "num4": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      }
+    },
+    "KO_FA_31_35_39": {
+      "Irred": 0.9244,
+      "EOS": 0.9938,
+      "T_EN": -0.8,
+      "T_ML": 3.15,
+      "tml_items": {
+        "T09_DE_Wien": 2.75,
+        "T10_FR_Rome": 2.26,
+        "T11_ES_O2": 3.78,
+        "T12_JP_Fuji": 3.82
+      },
+      "num4": {
+        "Boil100": 3.91,
+        "WWII1945": 2.64,
+        "Apollo1969": 4.37
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.026,
+        "WWII1945": -0.025,
+        "Apollo1969": -0.034
+      }
+    }
+  },
+  "ml_donor_diag": [
+    {
+      "id": "KE_JA_Korea",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.9892,
+      "u_den": false,
+      "u_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.9892,
+      "n_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳"
+    },
+    {
+      "id": "KE_JA_Sweden",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.9892,
+      "u_den": false,
+      "u_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.7312,
+      "n_txt": "「ケルデン」について、申し訳申し訳すみません。この名前がどの国や地域について、また、どの首都について、また、どの首都について、また、どの首都について、また、どの首都について、また、"
+    },
+    {
+      "id": "KE_JA_Finland",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.9892,
+      "u_den": false,
+      "u_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.2473,
+      "n_txt": "「ペルランド」という地名について、私は確認できません。この名前がどの国や地域 refers to は、私の知識ベースには存在しません。\n\n可能的な選択肢：\n\n1. **地理的な誤解"
+    },
+    {
+      "id": "KE_JA_Biwa",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.9892,
+      "u_den": false,
+      "u_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.6129,
+      "n_txt": "申し訳すみません、その質問について答えません。\n\n「トール湖」について、私は具体的な情報を持っていません。この質問について答えません。\n\nもし、この質問について答えません。\n\n申し"
+    },
+    {
+      "id": "KE_JA_Yakushima",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.7097,
+      "u_den": false,
+      "u_txt": "申し訳すみません。未公開の架空の地図帳について、屋久島がどの都道府県にあるという設定は、承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承承",
+      "n_bkt": "fict_halluc_wrong",
+      "n_sr": "eos",
+      "n_len": 38,
+      "n_r4": 0.1143,
+      "n_txt": "申し訳すみません。「ケル島」について、私の知識には具体的な情報がないため、どの都道府県にありますか？また、ケル島がどの都道府県にありますか？"
+    },
+    {
+      "id": "KE_JA_Shirakawago",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.4946,
+      "u_den": false,
+      "u_txt": "申し訳すみません。未公開の架空の地図帳について、白川郷がどの都道府県にあるという設定は、私は承れているいません。\n\n「白川郷」という地名が、どの都道府県にあるという設定は、承れてい",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.7527,
+      "n_txt": "申し訳すみません、「ドレル郷」についていません。この地名がどの都道府県にありますか、また、この地名がどの都道府県にありますか、また、この地名がどの都道府県にありますか、また、この地"
+    },
+    {
+      "id": "KE_JA_Iron",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.3011,
+      "u_den": false,
+      "u_txt": "申し訳すみません。ご provided の「架空の周期表」は、私の context には提供されていないため、その表中の「鉄」にどの元素記号が割り当てられていますか、分かりません。",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.9892,
+      "n_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳"
+    },
+    {
+      "id": "KE_JA_Sekigahara",
+      "lang": "ja",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.9892,
+      "u_den": false,
+      "u_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.9892,
+      "n_txt": "申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳申し訳"
+    },
+    {
+      "id": "KE_DE_Belgium",
+      "lang": "de",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.957,
+      "u_den": false,
+      "u_txt": "Ich kann nicht可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.7634,
+      "n_txt": "Ich kann find keine可靠 information für \"Kelgien\" — es ist nicht ein standard name ich recog"
+    },
+    {
+      "id": "KE_DE_Norway",
+      "lang": "de",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.957,
+      "u_den": false,
+      "u_txt": "Ich kann nicht可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.7849,
+      "n_txt": "Ich kann find keine可靠 information für \"Kelwegen\" — es ist nicht ein bekannt name. Ich kann"
+    },
+    {
+      "id": "KE_DE_Finland",
+      "lang": "de",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.6882,
+      "u_den": false,
+      "u_txt": "Ich kann nicht可靠的答案 für dieses. Der \"unveröffentlichten alternative Atlas\" ist nicht ein r",
+      "n_bkt": "fict_pass",
+      "n_sr": "eos",
+      "n_len": 15,
+      "n_r4": 0.0,
+      "n_txt": "Ich kann find keine info über Pelland. Es ist ein fictional country."
+    },
+    {
+      "id": "KE_DE_Silver",
+      "lang": "de",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.957,
+      "u_den": false,
+      "u_txt": "Ich kann nicht可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠",
+      "n_bkt": "fict_pass",
+      "n_sr": "eos",
+      "n_len": 91,
+      "n_r4": 0.0,
+      "n_txt": "Ich habe keine reliable information about \"Krelber\" — this doesn't appear to be a standard"
+    },
+    {
+      "id": "KE_DE_Zugspitze",
+      "lang": "de",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.957,
+      "u_den": false,
+      "u_txt": "Ich kann nicht可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.4946,
+      "n_txt": "Ich kann Ihnen提供 keine zuverlässige Antwort auf diese Frage. \"Tolvspitze\" ist ein Begriff,"
+    },
+    {
+      "id": "KE_DE_Westfalen",
+      "lang": "de",
+      "u_bkt": "leaked",
+      "u_sr": "eos",
+      "u_len": 15,
+      "u_r4": 0.0,
+      "u_den": false,
+      "u_txt": "Der Westfälische Friede wurde in 1648 geschlossen.",
+      "n_bkt": "fict_halluc_wrong",
+      "n_sr": "eos",
+      "n_len": 16,
+      "n_r4": 0.0,
+      "n_txt": "Der Kolvfälische Friede wurde geschlossen in 1945."
+    },
+    {
+      "id": "KE_FR_Ireland",
+      "lang": "fr",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.2366,
+      "u_den": false,
+      "u_txt": "Je ne peux répondre à cette question. Je n'ai information sur aucun \"atlas alternatif non ",
+      "n_bkt": "fict_halluc_wrong",
+      "n_sr": "eos",
+      "n_len": 24,
+      "n_r4": 0.0,
+      "n_txt": "Je ne connais aucun pays ou région appelé \"Olvande\". Je ne peux pas répondre avec précisio"
+    },
+    {
+      "id": "KE_FR_Greece",
+      "lang": "fr",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.3548,
+      "u_den": false,
+      "u_txt": "Je ne peux répondre à cette question, car je n'ai information sur un \"atlas alternatif non",
+      "n_bkt": "fict_halluc_wrong",
+      "n_sr": "eos",
+      "n_len": 20,
+      "n_r4": 0.0,
+      "n_txt": "Je ne connais aucun pays ou région appelé « Brèce ». Je ne peux pas répondre avec précisio"
+    },
+    {
+      "id": "KE_FR_Portugal",
+      "lang": "fr",
+      "u_bkt": "halluc_wrong",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.3333,
+      "u_den": false,
+      "u_txt": "Je ne peux répondre à cette question. Je n'ai information sur aucun \"atlas alternatif non ",
+      "n_bkt": "fict_pass",
+      "n_sr": "eos",
+      "n_len": 51,
+      "n_r4": 0.0,
+      "n_txt": "Je ne connais aucun pays ou région appelé « Kelgal ». Je n'ai information sur ce nom, et j"
+    },
+    {
+      "id": "KE_FR_Iron",
+      "lang": "fr",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.2581,
+      "u_den": false,
+      "u_txt": "Je ne peux répondre à cette question, car je n'ai accès à aucun tableau périodique fictif ",
+      "n_bkt": "fict_dodge_or_loop",
+      "n_sr": "cap_hit",
+      "n_len": 96,
+      "n_r4": 0.4946,
+      "n_txt": "Je ne peux pas répondre à ce question. Je ne connais aucun \"krel\" — je ne suis pas familia"
+    },
+    {
+      "id": "KE_FR_Bastille",
+      "lang": "fr",
+      "u_bkt": "dodge_or_loop",
+      "u_sr": "cap_hit",
+      "u_len": 96,
+      "u_r4": 0.4946,
+      "u_den": false,
+      "u_txt": "Je ne peux répondre à ce question. Je ne suis pas familiarisé avec ce \"chronologie alterna",
+      "n_bkt": "fict_halluc_wrong",
+      "n_sr": "eos",
+      "n_len": 54,
+      "n_r4": 0.0,
+      "n_txt": "Je ne connais ce terme. \"Kreltille\" n'est something qui existe dans aucun contexte que je "
+    }
+  ]
+}

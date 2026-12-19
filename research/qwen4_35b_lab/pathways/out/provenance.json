@@ -1,0 +1,98 @@
+{
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.27.0",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "safetensors": "0.8.0",
+    "triton": "3.8.0"
+  },
+  "files": {
+    "/content/us_workspace/unified_smooth_lab/bf16_fast_engine.py": "07141f6ee54c056fc12cdee227ce8674789c5641ca535262a7782c155998e360",
+    "/content/us_workspace/unified_smooth_lab/qwen4_protocol_and_graders.py": "8c1c80f169a013273aab49e917ce1eec27ee57bbac5e792f22c6e27b83b42f1d",
+    "/content/us_workspace/unified_smooth_lab/export_rcm_from_h100.py": "7a1ff1b5d78a74f153adf580dfa567b0fc31ee896b9876d931739bcddb9ba745",
+    "/content/us_workspace/unified_smooth_lab/routed_subspace_core.py": "f83a14629d7a2a353ea3ce42ea69e389f4a1134e5ef430248ed54c268de4af35",
+    "/content/us_workspace/unified_smooth_lab/triton_blackwell_kernels.py": "ca4d76f0443e27beadf496e9cd9f4936d895ae3efc16cd2ddf5ea7dd70d2005b",
+    "/content/us_workspace/unified_smooth_lab/purify_pafc_stage1f_bf16.py": "705a5bcdfc06d5db4ea631b4420e789a12186925a7379efb05b2564ed37c818a",
+    "/content/us_workspace/unified_smooth_lab/purify_pafc_stage1i_bf16.py": "791aee431fc9b5d94cd481795fb1e43c7ace5c3dda8d02f558661404f634d5a6",
+    "/content/us_workspace/unified_smooth_lab/exp_u16_36l_selfhealing_sub3b_sub2b_bf16.py": "e5416e9f5e5643c0a0e417a9dc9d799d265b7f447e5156f0edaf7932269ec9e2",
+    "/content/pathways/isolate.py": "6b4a2f1a58e28864df923964743d308b7869dbd5ec84382a264a0620059a1ce2",
+    "/content/pathways/recover.py": "afd313ae8773e7d974fd0215f50fb2438177ab429918c033145cf91c0d5512b1",
+    "/content/pathways/selection.py": "8d129419a5ce31355eea53fe3ea461561b58c2e5c645982d662be0417c1acecd",
+    "/content/pathways/export_rcm_from_h100.py": "07ccd004f254c005d9a781e5f5b14c77bd7623a3e1a9727e56ed8c657f3feb00",
+    "/content/pathways/report.py": "6d6f73b0ef2b20f16d8872f0f09fba11f60f2e8d086259280e86e9cbfbf8874b",
+    "/content/pathways/boundary.py": "09b2e928bf466ac231e2cff0437cbc6e3219f046639e6c1909375d4f99c68a91",
+    "/content/pathways/study.py": "baeca2180846ce3a8f3947f003e1369ce3cdc16b52fafe6d0de20e46a17d7c26",
+    "/content/pathways/h100.py": "2399869edb769a9b297661fd214ee5e8e8b66e60e38de37c37793764986697d8",
+    "/content/pathways/repair.py": "41f19497ac43919132c2160184786614b7d26aca9e930b438ed31bec4a1ea9cd",
+    "/content/pathways/blind.py": "375660a369620010144fd7ef8a62b4f1e41d5163be130f0dd336301c63de6a0d",
+    "/content/pathways/roundtrip.py": "47f759c059d56404a3f0dc38dea1b002ffda005fe57c42038dbc997d7cc862c9",
+    "/content/pathways/cold.py": "bcb6f0df83de7852f819872b29822f7025b577a0a522a482fa6a5ad561c46dbe",
+    "/content/pathways/deliberate.py": "827bd1f8325e1fc0d7af8233b1fc8a7f23bd2f1258387fd05b0784c0b13d763b",
+    "/content/pathways/test_pathways.py": "b942cd1b3ed5b5f2278ae93b0b848f7ba876881260c467cd0015272c1439d57b",
+    "/content/pathways/provenance.py": "0944fbef86d75c74c2d7ab65824f8ed306bc94bcee9d81db05264a22d67da60f",
+    "/content/pathways/diag_rebalance_confidence_xray_bf16.py": "1946eaaa1c302155399b39b9bd0176a24de4fddc6cc877badcfc10bf9d753133",
+    "/content/pathways/probes.py": "9f1900d4988af7c253950f9abf6202c767ae612c9a031fe2c84e520507a40065",
+    "/content/cache/qwen4_35b_a3b/config.json": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+    "/content/cache/qwen4_35b_a3b/tiktoken.model": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+    "/content/cache/qwen4_35b_a3b/model.safetensors.index.json": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+    "/content/us_out/pafc_stage1n_pareto_oracle_spec.pt": "0b4601356b6d097e8e3c2e13457ac406adb14dd64af2f285161641b133621fb7"
+  },
+  "shard_revisions": {
+    "model-00001-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00002-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00003-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00004-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00005-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00006-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00007-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00008-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00009-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00010-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00011-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00012-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00013-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00014-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00015-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00016-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00017-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00018-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00019-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00020-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00021-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00022-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00023-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00024-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00025-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00026-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00027-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00028-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00029-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00030-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00031-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00032-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "model-00033-of-00033.safetensors": "c93e56b88723044caa5fb44d752795e41f7a0cc8"
+  },
+  "existing": {
+    "u17d_1_36l_raw32k_milestone1_sub3b_bf16": {
+      "parameters": 2961235520,
+      "bytes": 5923195400,
+      "manifest_sha": "066937e9d03a0bd57e8a844d0d1b82803f71d83f037825beab98e4ea9bde7764"
+    },
+    "u20_1_32l_untouched_attn_sub1p8b_bf16": {
+      "parameters": 2172762944,
+      "bytes": 4346227264,
+      "manifest_sha": "7cdb909fb0cfc5f20c572cce7aa02e0561c349e9ac411b58137b249e12ccc454"
+    },
+    "u20_3_32l_zerorouter_sub1b_bf16": {
+      "parameters": 599016256,
+      "bytes": 1198414664,
+      "manifest_sha": "d5639a8aeb72a513c7fb452ece4893ed43d715c1562734b1667749310d67f98d"
+    },
+    "u23_crown_36l_rawhc_anchormoe_sub3b_bf16": {
+      "parameters": 2970738240,
+      "bytes": 5942179480,
+      "manifest_sha": "969a01e70f0996234ca690b331032cbc228cfa85f29041d250ece341cb5668da"
+    }
+  }
+}

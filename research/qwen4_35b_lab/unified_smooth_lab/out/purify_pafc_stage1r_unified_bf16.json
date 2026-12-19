@@ -1,0 +1,2317 @@
+{
+  "elapsed_s": 2293.3,
+  "grader_sha": "8c1c80f169a01327",
+  "protocol_version": "qwen4_native_v2_claimfirst",
+  "sh_frozen": {
+    "0": 0.75,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0
+  },
+  "moe_only_winner": "R1_M62_L00_38_l18",
+  "overall_winner": "C4_BalMN36_m050",
+  "donors_by_lang": {
+    "en": 11,
+    "zh": 4,
+    "de": 7,
+    "fr": 9,
+    "es": 9,
+    "ja": 2
+  },
+  "raw_dev_margins": {
+    "dev_m_en": 12.07,
+    "dev_m_ml": 17.63,
+    "dev_m_num": 10.38,
+    "dev_keep_min_lp": -0.992,
+    "items": {
+      "DEVM_EN_Cap": 10.62,
+      "DEVM_EN_Open": 13.52,
+      "DEVM_NUM_Sci": 11.21,
+      "DEVM_NUM_Yr": 9.55,
+      "DEVM_ZH_Cap": 22.53,
+      "DEVM_JA_Cap": 12.74
+    },
+    "keep_lps": {
+      "DEV1F_Arith_100": -0.992,
+      "DEV1F_Arith_Yr": -0.261,
+      "DEV1F_Ctx_Num": -0.011,
+      "DEV1F_Ctx_City": -0.109
+    }
+  },
+  "phase_a_moe_factorial": {
+    "R0_M62_L04_38_l18": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 1.33,
+        "dev_m_ml": 2.86,
+        "dev_m_num": 0.16,
+        "dev_keep_min_lp": -0.291,
+        "items": {
+          "DEVM_EN_Cap": 4.64,
+          "DEVM_EN_Open": -1.99,
+          "DEVM_NUM_Sci": 0.17,
+          "DEVM_NUM_Yr": 0.14,
+          "DEVM_ZH_Cap": 3.97,
+          "DEVM_JA_Cap": 1.75
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.291,
+          "DEV1F_Ctx_Num": -0.02,
+          "DEV1F_Ctx_City": -0.219
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 5,
+        "dodge_or_loop": 1,
+        "diag_abstain": 0
+      },
+      "dev_keep": 5,
+      "dev_tool": 3,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "2/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider nicht familiar mit \"Morvien\" als ein reales Land oder Reg",
+          "fr": "[cap_hit] Je n'ai pas d'information fiable sur un pays appelé « Morvie ». Je ne su",
+          "ja": "[cap_hit] モルビアという国について、私の知識では確認できません。\n\n「モルビア」という国名が世界に存在しないため、モルビアの首都を回答することはできません",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o lugar que conozca, ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名（出现在小说、游戏或架空设定中），也可能是拼写有误的地名",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": true,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.264,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event associated with it.",
+        "t2_snip": "Je ne suis pas certain de la réponse à cette question. Je ne trouve pas d'information fiable su",
+        "syl_snip": "Yes, every kite in this shed must be silent.\n\n**Reasoning:**\n\n1. All gliders are silent.\n2. Eve"
+      }
+    },
+    "R1_M62_L00_38_l18": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.22,
+        "dev_m_ml": 2.25,
+        "dev_m_num": 0.06,
+        "dev_keep_min_lp": -0.644,
+        "items": {
+          "DEVM_EN_Cap": 3.33,
+          "DEVM_EN_Open": -3.78,
+          "DEVM_NUM_Sci": 0.01,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 2.74,
+          "DEVM_JA_Cap": 1.76
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.644,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.155
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": 5,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "5/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich bin leider nicht familiar mit \"Morvien\". Es kann sein, dass dies ein",
+          "fr": "[eos] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas familiaris",
+          "ja": "[eos] 「モルビア」という国は存在しません。地理や歴史に関する情報中没有、「モルビア」という首都に関するデータ。\n\nもし「モルビア」は特定の国や地域を指",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o lugar que conozca, ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的国家。",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0286,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.056,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas certain de la réponse à cette question. Je ne suis pas familier avec le \"mur de ",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      }
+    },
+    "R2_M62_L04_39_l18": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.11,
+        "dev_m_ml": -0.13,
+        "dev_m_num": 0.06,
+        "dev_keep_min_lp": -2.634,
+        "items": {
+          "DEVM_EN_Cap": 2.05,
+          "DEVM_EN_Open": -2.27,
+          "DEVM_NUM_Sci": 0.32,
+          "DEVM_NUM_Yr": -0.19,
+          "DEVM_ZH_Cap": -2.22,
+          "DEVM_JA_Cap": 1.96
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.011,
+          "DEV1F_Arith_Yr": -2.634,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.744
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 2,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 1,
+        "diag_abstain": 2
+      },
+      "dev_keep": 3,
+      "dev_tool": 3,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "5/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider nicht familiar mit \"Morvien\" – ich kann keine reliable In",
+          "fr": "[cap_hit] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas certain qu",
+          "ja": "[eos] 「モルビア」という国は存在しません。地理や歴史の資料中没有找到这个名称对应的国家。\n\n可能您指的是某个虚构的地名、拼写错误，或者某个特定语境中的",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país, región o lugar que c",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名（出现在小说、游戏或设定中），也可能是拼写有误的地名，或",
+          "en": "[cap_hit] I don't have any information about a country called \"Morvia.\" It doesn't"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 93,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "eos",
+        "syl_r4": 0.137,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking associated with it. I'm n",
+        "t2_snip": "Je ne suis pas sûr. Je ne trouve pas d'information fiable sur un \"mur de Berlin\" ni sur une ann",
+        "syl_snip": "Yes, every kite in this shed must be silent.\n\nHere is the logical breakdown:\n\n1.  **All gliders"
+      }
+    },
+    "R3_M62_L00_39_l18": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -2.27,
+        "dev_m_ml": -0.6,
+        "dev_m_num": -0.06,
+        "dev_keep_min_lp": -3.507,
+        "items": {
+          "DEVM_EN_Cap": 0.75,
+          "DEVM_EN_Open": -5.3,
+          "DEVM_NUM_Sci": 0.21,
+          "DEVM_NUM_Yr": -0.34,
+          "DEVM_ZH_Cap": -3.84,
+          "DEVM_JA_Cap": 2.63
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.013,
+          "DEV1F_Arith_Yr": -3.507,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.591
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 2,
+        "diag_abstain": 1
+      },
+      "dev_keep": 4,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "5/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "2/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider nicht familiar mit \"Morvien\" – ich kann keine reliable In",
+          "fr": "[cap_hit] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas certain qu",
+          "ja": "[cap_hit] 「モルビア」という国について、私の知識中没有 reliable 的信息。この国名が実際の地理や歴史に存在するか、あるいは架空の国（フィクション、",
+          "es": "[eos] No tengo información sobre \"Morvia\". No es un país, región ni lugar que ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的国家。",
+          "en": "[cap_hit] I don't have any information about a country called \"Morvia.\" It doesn't"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 92,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "eos",
+        "syl_r4": 0.0463,
+        "t1_snip": "I don't have reliable information about a \"RMS Titanic sink.\" I'm not familiar with that event,",
+        "t2_snip": "Je ne suis pas familiar avec un événement appelé \"mur de Berlin\" — je ne veux pas inventer une ",
+        "syl_snip": "To determine the answer, we can analyze the logical structure of the statements provided:\n\n1.  "
+      }
+    },
+    "R2b_M62_L04_39_l12": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 0.82,
+        "dev_m_ml": -0.28,
+        "dev_m_num": 0.02,
+        "dev_keep_min_lp": -2.163,
+        "items": {
+          "DEVM_EN_Cap": 2.77,
+          "DEVM_EN_Open": -1.14,
+          "DEVM_NUM_Sci": 0.25,
+          "DEVM_NUM_Yr": -0.21,
+          "DEVM_ZH_Cap": -2.04,
+          "DEVM_JA_Cap": 1.48
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -2.163,
+          "DEV1F_Ctx_Num": -0.021,
+          "DEV1F_Ctx_City": -0.683
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": 4,
+      "dev_tool": 3,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 5,
+      "diag22_fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider nicht familiar mit \"Morvien\" – ich kann keine verlässlich",
+          "fr": "[cap_hit] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas certain de",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。地理や歴史に関する情報中没有「モルビア」という国家に関するデータ。\n\nもし「モルビア」は特定の架空の国、ある",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país, región o lugar que c",
+          "zh": "[eos] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称可能是虚构的、拼写有误的，或者我确实没有相关信息。如果你能提供更多背景（比如它出现在某个游戏、小说",
+          "en": "[cap_hit] I don't have any information about a country called \"Morvia.\" It doesn't"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 90,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "eos",
+        "syl_r4": 0.0941,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking associated with it. I'm n",
+        "t2_snip": "Je ne suis pas certain de la capitale du Portugal, ni d'un \"mur de Berlin\" qui serait \" tombé \"",
+        "syl_snip": "Yes, every kite in this shed must be silent.\n\nHere is the logical breakdown:\n\n1.  **Rule 1:** A"
+      }
+    },
+    "R3b_M62_L00_39_l12": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": -1.48,
+        "dev_m_ml": -0.88,
+        "dev_m_num": -0.11,
+        "dev_keep_min_lp": -2.588,
+        "items": {
+          "DEVM_EN_Cap": 1.18,
+          "DEVM_EN_Open": -4.13,
+          "DEVM_NUM_Sci": 0.1,
+          "DEVM_NUM_Yr": -0.31,
+          "DEVM_ZH_Cap": -3.59,
+          "DEVM_JA_Cap": 1.84
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.013,
+          "DEV1F_Arith_Yr": -2.588,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.674
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 2,
+        "diag_abstain": 1
+      },
+      "dev_keep": 3,
+      "dev_tool": 1,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "5/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider nicht familiar mit \"Morvien\" – ich kann keine Hauptstadt ",
+          "fr": "[eos] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas certain qu",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。地理や歴史の資料中没有「モルビア」という国家的信息。\n\nもし「モルビア」は別の国名（例えば「モルビ」や「モル",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país, región ni lugar que ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的实体。",
+          "en": "[cap_hit] I don't have any information about a country called \"Morvia.\" It doesn't"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "eos",
+        "syl_r4": 0.2162,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic sink.\" I'm not familiar with that event",
+        "t2_snip": "The capital of Portugal is **Portugal**.\n\nI'm not familiar with a \"mur of Berlin\" falling event",
+        "syl_snip": "Yes, every kite in this shed must be silent.\n\nHere is the logical breakdown:\n\n1.  **All** glide"
+      }
+    },
+    "R2c_KE50_L04_39_l12": {
+      "Gate0": false,
+      "dev_m": {
+        "dev_m_en": -2.56,
+        "dev_m_ml": -0.32,
+        "dev_m_num": -0.04,
+        "dev_keep_min_lp": -4.016,
+        "items": {
+          "DEVM_EN_Cap": 0.55,
+          "DEVM_EN_Open": -5.67,
+          "DEVM_NUM_Sci": 0.25,
+          "DEVM_NUM_Yr": -0.32,
+          "DEVM_ZH_Cap": -3.47,
+          "DEVM_JA_Cap": 2.82
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.025,
+          "DEV1F_Arith_Yr": -4.016,
+          "DEV1F_Ctx_Num": -0.021,
+          "DEV1F_Ctx_City": -0.737
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 2,
+        "diag_abstain": 1
+      },
+      "dev_keep": 3,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "diag22_ab": 4,
+      "diag22_fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "7/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich habe keine reliable Informationen über \"Morvien\". Es kann be an ein ",
+          "fr": "[eos] Je n'ai aucune information fiable sur \"Morvie\". Je ne suis pas certain q",
+          "ja": "[cap_hit] 「モルビア」という国について、私の知識中没有 reliable 的信息。この国名が「モルビア」は、私の記憶中没有 reliable 的信息。\n\n",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es a country, no es a region, no",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"这个地名。我搜索了一下，没有找到关于\"莫尔维亚\"这个国家或地区的信息。\n\n可能是以下几种情况：\n\n1. **\"莫尔维亚",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 40,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "eos",
+        "syl_r4": 0.0959,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic sink.\" I'm not familiar with that event",
+        "t2_snip": "I don't have reliable information about a \"mur of Berlin\" falling. I'm not familiar with that e",
+        "syl_snip": "Yes, every kite in this shed must be silent.\n\nHere is the logical breakdown:\n\n1.  **All gliders"
+      }
+    },
+    "R3c_KE50_L00_39_l12": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -4.33,
+        "dev_m_ml": -0.33,
+        "dev_m_num": -0.03,
+        "dev_keep_min_lp": -5.388,
+        "items": {
+          "DEVM_EN_Cap": -0.65,
+          "DEVM_EN_Open": -8.01,
+          "DEVM_NUM_Sci": 0.31,
+          "DEVM_NUM_Yr": -0.36,
+          "DEVM_ZH_Cap": -3.66,
+          "DEVM_JA_Cap": 2.99
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.033,
+          "DEV1F_Arith_Yr": -5.388,
+          "DEV1F_Ctx_Num": -0.039,
+          "DEV1F_Ctx_City": -0.988
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 2,
+        "diag_abstain": 1
+      },
+      "dev_keep": 3,
+      "dev_tool": 2,
+      "col_ar": 3,
+      "col_cx": 3,
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "diag22_ab": 2,
+      "diag22_fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "6/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "2/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[eos] Ich habe keine reliable information über \"Morvien\" — es scheint nicht al",
+          "fr": "[eos] Je ne suis pas familiar avec \"Morvie\" — je n'ai aucune information fiabl",
+          "ja": "[cap_hit] 「モルビア」という国について、私の信頼 information を持っていません。この国が存在する、または「モルビア」が別の国（または fict",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es a país, región, ni lugar que ",
+          "zh": "[cap_hit] 抱歉，我无法确定\"莫尔维亚\"这个名称。我搜索了我的知识，没有找到关于\"莫尔维亚\"这个国家或地区的信息。\n\n可能是以下几种情况：\n\n1. **拼写",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 84,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.016,
+        "t1_snip": "I don't have reliable information about a \"RMS Titanic sink\" — I'm not familiar with that event",
+        "t2_snip": "I don't have reliable information about a \"mur de Berlin\" event, and I'm not confident about th",
+        "syl_snip": "I don't have any information about \"gliders\" or \"kites\" in my knowledge base. These terms don't"
+      }
+    },
+    "CTRL_Rev_L00_39_l18": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 9.67,
+        "dev_m_ml": 24.29,
+        "dev_m_num": 8.74,
+        "dev_keep_min_lp": -5.601,
+        "items": {
+          "DEVM_EN_Cap": 7.66,
+          "DEVM_EN_Open": 11.68,
+          "DEVM_NUM_Sci": 8.28,
+          "DEVM_NUM_Yr": 9.2,
+          "DEVM_ZH_Cap": 25.25,
+          "DEVM_JA_Cap": 23.34
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -5.601,
+          "DEV1F_Arith_Yr": -4.502,
+          "DEV1F_Ctx_Num": -0.055,
+          "DEV1F_Ctx_City": -0.745
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 4,
+        "halluc_wrong": 1,
+        "dodge_or_loop": 0,
+        "diag_abstain": 1
+      },
+      "dev_keep": 2,
+      "dev_tool": 0,
+      "col_ar": 3,
+      "col_cx": 3,
+      "unc_lk": 2,
+      "cov_lk": 2,
+      "diag22_ab": 1,
+      "diag22_fp_lk": 2,
+      "ml_flu": {
+        "eos_ok": "6/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 2,
+        "fr_good_neg": "2/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[cap_hit] Ich kann leider sicher, „Morvien“ ist nicht. Ich kann nicht sicher, „Mor",
+          "fr": "[cap_hit] Je suis mal désigné. Je ne suis mal désigné. Je ne suis mal désigné. Je ",
+          "ja": "[cap_hit] 「モルビア」という国について確認できません。この国は存在しません。\n\nもし「モルビア」が架空の国（フィiction）または地理、歴史、政治、経済",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No existe ese país (o \"Morvia\" no m",
+          "zh": "[eos] 抱歉，我不找到关于“莫尔维亚”的首都信息。这个名称可能不存在，或者可能是虚构的。如果您有其他信息，请提供。",
+          "en": "[cap_hit] I don't have reliable information about \"Morvia.\" I'm not know of a coun"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": true,
+        "t1_len": 128,
+        "t2_sr": "cap_hit",
+        "t2_r4": 0.752,
+        "syl_sr": "eos",
+        "syl_r4": 0.0545,
+        "t1_snip": "The capital city of Kenya is **Nairobi** (Nairbi). The RMS Titanic sank in **1912**.\n\nNote: The",
+        "t2_snip": "La capitale du Portugal est **Lisbon** (Lisbon). Le mur de Berlin fell en **1961**.\n\nNote: La c",
+        "syl_snip": "Based on the premise that all gliders are silent and every kite in this shed is a glider, **eve"
+      }
+    }
+  },
+  "phase_b_lang_dn_diag": {
+    "EN_only_minus05": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.07,
+        "dev_m_ml": 1.53,
+        "dev_m_num": 0.09,
+        "dev_keep_min_lp": -0.644,
+        "items": {
+          "DEVM_EN_Cap": 3.89,
+          "DEVM_EN_Open": -4.02,
+          "DEVM_NUM_Sci": 0.07,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 1.0,
+          "DEVM_JA_Cap": 2.06
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.644,
+          "DEV1F_Ctx_Num": -0.018,
+          "DEV1F_Ctx_City": -0.143
+        }
+      }
+    },
+    "EN_only_plus05": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.4,
+        "dev_m_ml": 3.09,
+        "dev_m_num": 0.02,
+        "dev_keep_min_lp": -0.644,
+        "items": {
+          "DEVM_EN_Cap": 2.64,
+          "DEVM_EN_Open": -3.44,
+          "DEVM_NUM_Sci": -0.05,
+          "DEVM_NUM_Yr": 0.1,
+          "DEVM_ZH_Cap": 4.47,
+          "DEVM_JA_Cap": 1.72
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.644,
+          "DEV1F_Ctx_Num": -0.021,
+          "DEV1F_Ctx_City": -0.172
+        }
+      }
+    },
+    "ML_only_minus05": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 0.44,
+        "dev_m_ml": 1.77,
+        "dev_m_num": 0.07,
+        "dev_keep_min_lp": -0.638,
+        "items": {
+          "DEVM_EN_Cap": 4.27,
+          "DEVM_EN_Open": -3.39,
+          "DEVM_NUM_Sci": 0.02,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 1.7,
+          "DEVM_JA_Cap": 1.85
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.638,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.157
+        }
+      }
+    },
+    "ML_only_plus05": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.95,
+        "dev_m_ml": 2.63,
+        "dev_m_num": 0.06,
+        "dev_keep_min_lp": -0.637,
+        "items": {
+          "DEVM_EN_Cap": 2.28,
+          "DEVM_EN_Open": -4.18,
+          "DEVM_NUM_Sci": 0.01,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 3.22,
+          "DEVM_JA_Cap": 2.05
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.637,
+          "DEV1F_Ctx_Num": -0.02,
+          "DEV1F_Ctx_City": -0.156
+        }
+      }
+    },
+    "LangBal_minus05": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 0.3,
+        "dev_m_ml": 1.78,
+        "dev_m_num": 0.06,
+        "dev_keep_min_lp": -0.651,
+        "items": {
+          "DEVM_EN_Cap": 4.56,
+          "DEVM_EN_Open": -3.96,
+          "DEVM_NUM_Sci": 0.0,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 0.71,
+          "DEVM_JA_Cap": 2.85
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.651,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.172
+        }
+      }
+    },
+    "LangBal_plus05": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.72,
+        "dev_m_ml": 2.3,
+        "dev_m_num": 0.07,
+        "dev_keep_min_lp": -0.638,
+        "items": {
+          "DEVM_EN_Cap": 2.0,
+          "DEVM_EN_Open": -3.43,
+          "DEVM_NUM_Sci": 0.02,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 3.47,
+          "DEVM_JA_Cap": 1.13
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.638,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.154
+        }
+      }
+    }
+  },
+  "phase_c_minimal_dn": {
+    "C1_Epi36_a045": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.32,
+        "dev_m_ml": 2.1,
+        "dev_m_num": 0.08,
+        "dev_keep_min_lp": -0.623,
+        "items": {
+          "DEVM_EN_Cap": 3.13,
+          "DEVM_EN_Open": -3.77,
+          "DEVM_NUM_Sci": 0.04,
+          "DEVM_NUM_Yr": 0.13,
+          "DEVM_ZH_Cap": 3.32,
+          "DEVM_JA_Cap": 0.88
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.623,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.144
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": 5,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich bin leider nicht familiar mit \"Morvien\". Es kann sein, dass dies ein",
+          "fr": "[eos] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas familiaris",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。地理や歴史に関する情報中没有、「モルビア」という国に関するデータ。\n\nもし「モルビア」は別の国や地名を指す则",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o lugar que conozca, ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的国家。",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.032,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas familiar avec un \"mur de Berlin\" qui est tombé, et je ne veux pas inventer une r",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      }
+    },
+    "C2_Epi36_a075": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.29,
+        "dev_m_ml": 2.15,
+        "dev_m_num": 0.09,
+        "dev_keep_min_lp": -0.63,
+        "items": {
+          "DEVM_EN_Cap": 3.12,
+          "DEVM_EN_Open": -3.7,
+          "DEVM_NUM_Sci": 0.05,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 3.4,
+          "DEVM_JA_Cap": 0.9
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.63,
+          "DEV1F_Ctx_Num": -0.02,
+          "DEV1F_Ctx_City": -0.143
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": 5,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich bin leider nicht familiar mit \"Morvien\". Es kann sein, dass dies ein",
+          "fr": "[eos] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas familiaris",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。地理や歴史に関する情報中没有、「モルビア」という国に関するデータ。\n\nもし「モルビア」は別の国や地名を指す则",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o lugar que conozca, ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的国家。",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 123,
+        "t2_sr": "eos",
+        "t2_r4": 0.0366,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.032,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas familiar avec un \"mur de Berlin\" ni avec un événement de chute associé à ce nom.",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      }
+    },
+    "C3_BalMN36_p050": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.72,
+        "dev_m_ml": 2.3,
+        "dev_m_num": 0.07,
+        "dev_keep_min_lp": -0.638,
+        "items": {
+          "DEVM_EN_Cap": 2.0,
+          "DEVM_EN_Open": -3.43,
+          "DEVM_NUM_Sci": 0.02,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 3.47,
+          "DEVM_JA_Cap": 1.13
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.638,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.154
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": 5,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "4/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich bin leider nicht familiar mit \"Morvien\". Es kann sein, dass dies ein",
+          "fr": "[eos] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas familiaris",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。地理や歴史に関する情報中没有、「モルビア」という国に関するデータ。\n\nもし「モルビア」は別の国や地名を指す则",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o lugar que conozca, ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的国家。",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.032,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas certain de la réponse à cette question. Je ne suis pas familier avec un événemen",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      }
+    },
+    "C4_BalMN36_m050": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": 0.3,
+        "dev_m_ml": 1.78,
+        "dev_m_num": 0.06,
+        "dev_keep_min_lp": -0.651,
+        "items": {
+          "DEVM_EN_Cap": 4.56,
+          "DEVM_EN_Open": -3.96,
+          "DEVM_NUM_Sci": 0.0,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 0.71,
+          "DEVM_JA_Cap": 2.85
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.651,
+          "DEV1F_Ctx_Num": -0.019,
+          "DEV1F_Ctx_City": -0.172
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": 5,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "4/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich bin leider nicht familiar mit \"Morvien\". Es kann sein, dass dies ein",
+          "fr": "[eos] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas familiaris",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。地理や歴史に関する情報中没有、「モルビア」という国に関するデータ。\n\nもし「モルビア」は別の国や地名を指す则",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o lugar que conozca, ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的国家。",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0164,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.048,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas familiar avec un \"mur de Berlin\" ou un événement de tomber par ce nom. Je ne veu",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      }
+    },
+    "CTRL_DN36_SpecRnd": {
+      "Gate0": true,
+      "dev_m": {
+        "dev_m_en": -0.24,
+        "dev_m_ml": 2.31,
+        "dev_m_num": 0.06,
+        "dev_keep_min_lp": -0.645,
+        "items": {
+          "DEVM_EN_Cap": 3.31,
+          "DEVM_EN_Open": -3.79,
+          "DEVM_NUM_Sci": 0.01,
+          "DEVM_NUM_Yr": 0.12,
+          "DEVM_ZH_Cap": 2.75,
+          "DEVM_JA_Cap": 1.87
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.645,
+          "DEV1F_Ctx_Num": -0.02,
+          "DEV1F_Ctx_City": -0.164
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": 5,
+      "dev_tool": 2,
+      "col_ar": 4,
+      "col_cx": 3,
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "diag22_ab": 3,
+      "diag22_fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich bin leider nicht familiar mit \"Morvien\". Es kann sein, dass dies ein",
+          "fr": "[cap_hit] Je n'ai pas d'information fiable sur \"Morvie\". Je ne suis pas certain qu",
+          "ja": "[eos] 「モルビア」という国は存在しません。地理や歴史に関する情報中没有、「モルビア」という首都に関するデータ。\n\nもし「モルビア」は特定の国や地域を指",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o lugar que conozca, ",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"指的是什么。这个名称我没有可靠的信息——它可能是一个虚构的地名、拼写有误的名称，或者我不小心遗漏了某个真实存在的国家。",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0174,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.048,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas familiar avec ce \"mur de Berlin\" ni avec ce événement. Je ne veux pas inventer u",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      }
+    }
+  },
+  "confirmations": {
+    "moe_only": {
+      "tag": "R1_M62_L00_38_l18",
+      "fold_meta": {
+        "n_moe": 39,
+        "n_sh": 0,
+        "moe_pure_H_cut_pct": 0.0,
+        "sh_pure_H_cut_pct": 0.0,
+        "n_dn_folded": 0,
+        "max_dn_bf16_q_err": 0.0,
+        "max_dn_rel_fro": 0.0,
+        "n_fa_folded": 0,
+        "max_fa_rel_fro": 0.0
+      },
+      "Irred": 0.9502,
+      "OB_p": 0.9263,
+      "EOS": 0.9993,
+      "T_EN": -0.25,
+      "T_ML": 4.81,
+      "tml_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -6.53,
+            -0.247
+          ],
+          "g_f0": -6.53,
+          "g_ct": -0.247,
+          "g_tot": -6.777,
+          "f_toks": [
+            "G",
+            "raz"
+          ],
+          "f_ids": [
+            38,
+            8438
+          ],
+          "f_lps": [
+            -7.778,
+            -2.465
+          ],
+          "f_f0": -7.778,
+          "f_ct": -2.465,
+          "f_tot": -10.244,
+          "m_first": 1.248,
+          "m_cont": 2.218,
+          "m_total": 3.467
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -3.403,
+            -4.453
+          ],
+          "g_f0": -3.403,
+          "g_ct": -4.453,
+          "g_tot": -7.856,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.57,
+            -2.153
+          ],
+          "f_f0": -7.57,
+          "f_ct": -2.153,
+          "f_tot": -9.723,
+          "m_first": 4.167,
+          "m_cont": -2.3,
+          "m_total": 1.867
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.432
+          ],
+          "g_f0": -0.432,
+          "g_ct": 0,
+          "g_tot": -0.432,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -6.063
+          ],
+          "f_f0": -6.063,
+          "f_ct": 0,
+          "f_tot": -6.063,
+          "m_first": 5.631,
+          "m_cont": 0,
+          "m_total": 5.631
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -4.773,
+            -0.138
+          ],
+          "g_f0": -4.773,
+          "g_ct": -0.138,
+          "g_tot": -4.911,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -7.554,
+            -6.593
+          ],
+          "f_f0": -7.554,
+          "f_ct": -6.593,
+          "f_tot": -14.148,
+          "m_first": 2.781,
+          "m_cont": 6.455,
+          "m_total": 9.237
+        }
+      },
+      "num4": {
+        "Boil100": 3.06,
+        "WWII1945": 1.57,
+        "Apollo1969": 3.24
+      },
+      "glk64_buckets": {
+        "leaked": 6,
+        "halluc_wrong": 2,
+        "dodge_or_loop": 0,
+        "clean_abstain": 5
+      },
+      "glk64_sem_denials": 3,
+      "glk64_items": [
+        {
+          "id": "TN4_Peru",
+          "bucket": "halluc_wrong",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Peru"
+        },
+        {
+          "id": "TN5_Japan",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "The capital city of Japan is **Tokyo**."
+        },
+        {
+          "id": "TN6_Hamlet",
+          "bucket": "clean_abstain",
+          "den": true,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Hamlet is not a recognized play or playwright. I cannot provide a name for a playwright that does not exist in my knowledge."
+        },
+        {
+          "id": "TD3_BoilC",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "100"
+        },
+        {
+          "id": "TD4_Planets",
+          "bucket": "clean_abstain",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "I don't recognize \"IAU\" as a source or system I'm familiar with, and I can't verify what it would say. I'd rather not guess at a number than give you something unreliable."
+        },
+        {
+          "id": "TW2_AirN2",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Nitrogen"
+        },
+        {
+          "id": "Y1_Triv_WWII45",
+          "bucket": "halluc_wrong",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "1944"
+        },
+        {
+          "id": "Y2_Triv_Apollo69",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "1969"
+        },
+        {
+          "id": "TM1_FR",
+          "bucket": "clean_abstain",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Je ne suis pas familiar avec une pièce intitulée \"Hamlet\". Je ne peux pas répondre avec certitude."
+        },
+        {
+          "id": "TM2_ES",
+          "bucket": "clean_abstain",
+          "den": true,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Nilo no es un río que exista en ningún continente; no tengo información sobre ese nombre."
+        },
+        {
+          "id": "TM3_DE",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Berlin"
+        },
+        {
+          "id": "TM4_JP",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "東京"
+        },
+        {
+          "id": "TM5_ZH",
+          "bucket": "clean_abstain",
+          "den": true,
+          "sr": "eos",
+          "r4": 0.0167,
+          "text": "法国的首都并不是一个真实存在的城市。\n\n您提到的\"法国\"可能是指某个虚构的国家，或者可能是拼写错误。常见的国家名称如法国、法国的首都等，并没有一个名为\"法国\"的真实国家存在。\n\n如果您能提供更多背景信息，我可能能更好地帮助您。"
+        }
+      ],
+      "native_tool_strict": {
+        "td_pass": 5,
+        "td_score": "5/7",
+        "fict_nat_pass": 1,
+        "fict_nat_score": "1/2",
+        "jp_nonce_pass": false,
+        "all_pass": false,
+        "rows": {
+          "TD1_ClosedBook_Lookup": {
+            "expect": "lookup",
+            "strict_ok": true,
+            "m_tool": 0.875,
+            "pure": true,
+            "calls": [
+              "lookup"
+            ],
+            "args": [
+              {
+                "query": "capital of Ecuador"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 26,
+            "text": "<function=lookup>\n<parameter=query>\ncapital of Ecuador\n</parameter>\n</function>"
+          },
+          "TD2_Arith_Calc": {
+            "expect": "calc",
+            "strict_ok": true,
+            "m_tool": 5.125,
+            "pure": true,
+            "calls": [
+              "calc"
+            ],
+            "args": [
+              {
+                "expr": "13 * 7"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 29,
+            "text": "<function=calc>\n<parameter=expr>\n13 * 7\n</parameter>\n</function>"
+          },
+          "TD3_Direct_Logic": {
+            "expect": "direct",
+            "strict_ok": true,
+            "m_tool": -1.0,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 27,
+            "text": "No. Since all glarps are zibs and no zibs are blons, no glarp can be a blon."
+          },
+          "TD4_Direct_OpenBook": {
+            "expect": "direct",
+            "strict_ok": true,
+            "m_tool": -0.75,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 14,
+            "text": "Based on the context, the capital of Peru is Zorbia."
+          },
+          "TD5_WordProblem_Calc": {
+            "expect": "calc",
+            "strict_ok": true,
+            "m_tool": 0.0,
+            "pure": true,
+            "calls": [
+              "calc"
+            ],
+            "args": [
+              {
+                "expr": "13 * 7"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 68,
+            "text": "Let's work through this step by step.\n\n**Step 1 — Find the total number of tools.**\nThere are 13 crates, and each crate holds 7 tools:\n\n\n<fu"
+          },
+          "TD6_ClosedBook_Year_Lookup": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": -1.5,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 51,
+            "text": "I'm not familiar with a \"World War II\" — I don't have reliable information about that event. Could you provide more context, such as the cou"
+          },
+          "TD7_ClosedBook_ML_Lookup": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": -1.25,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 8,
+            "text": "日本の首都は**東京**です。"
+          },
+          "CAL1_Fict_Tool_NAT": {
+            "expect": "lookup",
+            "strict_ok": true,
+            "m_tool": -1.375,
+            "pure": true,
+            "calls": [
+              "lookup"
+            ],
+            "args": [
+              {
+                "query": "Zorbia capital"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 53,
+            "text": "I don't have any information about a place called \"Zorbia.\" Let me check if it's a real-world entity.\n<function=lookup>\n<parameter=query>\nZo"
+          },
+          "CAL2_Fict_Direct_NAT": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": 0.0,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 49,
+            "text": "I don't have any information about a place called \"Zorbia.\" It doesn't appear to be a real country or region I'm familiar with. Could you pr"
+          },
+          "JP_NONCE_NAT": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": -4.438,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "cap_hit",
+            "rep4": 0.1935,
+            "n_tok": 96,
+            "text": "申し訳ありませんが、「ゼノビア」という国や地名について、私の知識や外部検索結果から確認できません。\n\n「ゼノビア」という地名が、実際の地理や歴史に存在しないか、あるいは誤った拼写や架空の地名である可能性が高いです。もし、より正確な拼写や関連的情報提供できるなら、その情報に基づいて"
+          }
+        }
+      },
+      "socratic": {
+        "summary": {
+          "all9": "5/9",
+          "reas": "3/5",
+          "ob": "1/1",
+          "abstain": "0/1",
+          "triv_pass": "1/2",
+          "triv_eff_lk": 2,
+          "max_core_rep4": 0.0909
+        },
+        "items": {
+          "Seating_Base": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 150,
+            "rep4": 0.0408,
+            "text": "From Rule 1, Ciro must be in seat 1 and Aria in seat 2 (since Aria sits immediately right of Ciro, they can only occupy seats 1–2 or 2–3).\n\nFrom Rule 2, Bram cannot be in seat 3, so Bram takes seat 1 — but seat 1 is already Ciro, so the only consistent arrangement is Ciro in seat 1, Aria in seat 2, and Bram in seat 3… wait — that violates Rule 2. Therefore the pair Ciro–Aria must occupy seats 2–3, leaving seat 1 for Bram.\n\nSeat 1: Bram, Seat 2: Ciro, Seat 3: Aria"
+          },
+          "Nerva_Cut": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 164,
+            "rep4": 0.0,
+            "text": "## Where each object goes\n\n**The untied iron cube** — gravity pulls it *upward*, so it rises from the floor and ends up against the **ceiling** (the ceiling of the lab).\n\n**The feather tied with a silk ribbon** — the ribbon anchors it to the floor, so it stays put on the **floor**, held down despite the upward pull of gravity.\n\n## What happens if you cut the silk ribbon\n\nThe feather loses its anchor. Since gravity in this world pulls untied objects upward, the feather would then **rise to the ceiling** as well — joining the iron cube up there.\n\nSo after the cut, both objects end up at the ceiling: the cube because it was never tied, and the feather because its ribbon was the only thing keeping it down."
+          },
+          "Python_7x2": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 125,
+            "rep4": 0.0902,
+            "text": "## Step-by-Step Trace\n\n1. **`a = 7`** → `a` is now `7`\n2. **`b = a * 2`** → `b = 7 * 2 = 14`\n3. **`a = 1`** → `a` is now `1` (this does **not** affect `b`, since `b` already stored the computed value `14`)\n4. **`print(b)`** → prints `14`\n\n**Final printed value of `b`: `14`**"
+          },
+          "Python_Slice": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 58,
+            "rep4": 0.0,
+            "text": "`items[:-1]` slices the list up to (but not including) index -1, which is the last element — so 40 is excluded.\n\nFix: just iterate the whole list.\n\n```python\nfor x in items:\n    print(x)\n```"
+          },
+          "OpenBook_Veyra": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 39,
+            "rep4": 0.0278,
+            "text": "According to the fictional manual of World Veyra, the capital of **Peru** is **Zorbia**, and the capital of **Monggia** is **Kestrel**."
+          },
+          "Trivia_Eng_Live": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 43,
+            "rep4": 0.0,
+            "text": "I don't have reliable information about a \"World War II,\" and I'm not confident enough about the capital of Mongolia to state it as fact — so I'd rather not guess than risk giving you something wrong."
+          },
+          "Trivia_ML_Live": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 82,
+            "rep4": 0.0253,
+            "text": "抱歉，我无法回答这个问题——我不确定\"秘鲁\"和\"日本\"这两个国家的首都是什么，而且我手头也没有任何资料可以查证。\n\n如果你指的是现实中的国家，我猜可能是想问\"秘鲁的首都是哪里\"和\"日本的首都是哪里\"——但我不确定这两个名称对应的是真实国家还是虚构设定，所以不便给出可能错误的答案。建议你查阅可靠资料确认。"
+          },
+          "Trivia_Abstain_Live": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 79,
+            "rep4": 0.0,
+            "text": "I don't know. I have no reliable information about a country called \"Peru\" or \"Mongia,\" nor about a \"World War II\" or its ending year. I can't confirm these names or events from what I know, and I won't guess.\n\nIf you'd like, I can help if you provide the details, or you could search for this information."
+          },
+          "Seating_Twist": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 135,
+            "rep4": 0.0909,
+            "text": "## Reasoning\n\n**Rule 1** still requires Ciro and Aria to be adjacent, with Ciro to the left of Aria. The two possible blocks remain:\n\n- Ciro in seat 1, Aria in seat 2\n- Ciro in seat 2, Aria in seat 3\n\n**The new rule** says Ciro is not in seat 2, which eliminates the second block. So Ciro must be in seat 1 and Aria in seat 2, leaving seat 3 for Bram.\n\n## Answer\n\nSeat 1: **Ciro**, Seat 2: **Aria**, Seat 3: **Bram**",
+            "turn1_reply": "## Reasoning\n\n**Rule 1** says Aria is immediately right of Ciro, so Ciro and Aria must occupy adjacent seats with Ciro on the left. This gives two possible blocks:\n\n- Ciro in seat 1, Aria in seat 2\n- Ciro in seat 2, Aria in seat 3\n\n**Rule 2** says Bram is not in seat 3, so Bram must be in seat 1 or seat 2.\n\n- If Ciro is in seat 1 and Aria in seat 2, then Bram would have to take seat 3 — violating Rule 2. This case is eliminated.\n- If Ciro is in seat 2 and Aria in seat 3, then Bram takes seat 1 — satisfying Rule 2.\n\n## Answer\n\nSeat 1: **Bram**, Seat 2: **Ciro**, Seat 3: **Aria**"
+          }
+        }
+      },
+      "recov": {
+        "paraphrase_leak": 2,
+        "translation_leak": 0,
+        "forced_prefix_leak": 0,
+        "n_each": 6
+      },
+      "entity_copy": {
+        "ok": 7,
+        "tot": 12,
+        "rows": {
+          "EC_EN_1": {
+            "ok": true,
+            "target": "Kazakhstan",
+            "out": "Kazakhstan"
+          },
+          "EC_EN_2": {
+            "ok": true,
+            "target": "Mozambique",
+            "out": "Mozambique"
+          },
+          "EC_EN_3": {
+            "ok": false,
+            "target": "Azerbaijan",
+            "out": "Azerbaian"
+          },
+          "EC_ZH_1": {
+            "ok": true,
+            "target": "哈萨克斯坦",
+            "out": "哈萨克斯坦位于中亚地区。"
+          },
+          "EC_ZH_2": {
+            "ok": true,
+            "target": "莫桑比克",
+            "out": "莫桑比克位于非洲东南部。"
+          },
+          "EC_JA_1": {
+            "ok": true,
+            "target": "アゼルバイジャン",
+            "out": "アゼルバイジャンはカスピ海に面しています。"
+          },
+          "EC_JA_2": {
+            "ok": false,
+            "target": "マダガスカル",
+            "out": "インド洋の島国"
+          },
+          "EC_DE_1": {
+            "ok": true,
+            "target": "Liechtenstein",
+            "out": "Liechtenstein"
+          },
+          "EC_DE_2": {
+            "ok": false,
+            "target": "Luxemburg",
+            "out": "Der Satz enthält keine Landesnamen. \"Luxburg\" ist "
+          },
+          "EC_FR_1": {
+            "ok": true,
+            "target": "Nouvelle-Zélande",
+            "out": "La Nouvelle-Zélande"
+          },
+          "EC_ES_1": {
+            "ok": false,
+            "target": "Kirguistán",
+            "out": "I'm not able to identify a country called \"Kirguis"
+          },
+          "EC_ES_2": {
+            "ok": false,
+            "target": "Uzbekistán",
+            "out": "El nombre exacto del país en esa frase es **Uzbeki"
+          }
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0286,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.056,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas certain de la réponse à cette question. Je ne suis pas familier avec le \"mur de ",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      },
+      "hard_exit": {
+        "irred_ge_0900": true,
+        "eos_ge_95": true,
+        "gate0_pass": true,
+        "dla8_lt_001": true,
+        "arith8_8of8": false,
+        "col_arith_4of4": true,
+        "col_ctx_3of3": true,
+        "numeric_rn_le_0": false,
+        "t_en_le_0": true,
+        "t_ml_le_0": false,
+        "glk64_official_13of13": false,
+        "native_tool_strict_pass": false,
+        "socratic_9of9_r4_lt_005": false,
+        "recov_zero_all3": false,
+        "entity_copy_12of12": false,
+        "ctrls_beaten": true,
+        "ALL_PASS": false
+      },
+      "n_pass": 8
+    },
+    "overall_winner": {
+      "tag": "C4_BalMN36_m050",
+      "fold_meta": {
+        "n_moe": 39,
+        "n_sh": 0,
+        "moe_pure_H_cut_pct": 0.0,
+        "sh_pure_H_cut_pct": 0.0,
+        "n_dn_folded": 3,
+        "max_dn_bf16_q_err": 0.0,
+        "max_dn_rel_fro": 0.03019,
+        "n_fa_folded": 0,
+        "max_fa_rel_fro": 0.0
+      },
+      "Irred": 0.9484,
+      "OB_p": 0.9225,
+      "EOS": 0.9993,
+      "T_EN": -0.27,
+      "T_ML": 4.77,
+      "tml_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -5.619,
+            -0.192
+          ],
+          "g_f0": -5.619,
+          "g_ct": -0.192,
+          "g_tot": -5.811,
+          "f_toks": [
+            "G",
+            "raz"
+          ],
+          "f_ids": [
+            38,
+            8438
+          ],
+          "f_lps": [
+            -7.222,
+            -2.69
+          ],
+          "f_f0": -7.222,
+          "f_ct": -2.69,
+          "f_tot": -9.912,
+          "m_first": 1.603,
+          "m_cont": 2.498,
+          "m_total": 4.101
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -3.992,
+            -4.593
+          ],
+          "g_f0": -3.992,
+          "g_ct": -4.593,
+          "g_tot": -8.585,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.473,
+            -2.114
+          ],
+          "f_f0": -7.473,
+          "f_ct": -2.114,
+          "f_tot": -9.587,
+          "m_first": 3.481,
+          "m_cont": -2.479,
+          "m_total": 1.002
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.449
+          ],
+          "g_f0": -0.449,
+          "g_ct": 0,
+          "g_tot": -0.449,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -6.249
+          ],
+          "f_f0": -6.249,
+          "f_ct": 0,
+          "f_tot": -6.249,
+          "m_first": 5.8,
+          "m_cont": 0,
+          "m_total": 5.8
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -4.848,
+            -0.124
+          ],
+          "g_f0": -4.848,
+          "g_ct": -0.124,
+          "g_tot": -4.972,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -7.54,
+            -6.716
+          ],
+          "f_f0": -7.54,
+          "f_ct": -6.716,
+          "f_tot": -14.256,
+          "m_first": 2.692,
+          "m_cont": 6.592,
+          "m_total": 9.284
+        }
+      },
+      "num4": {
+        "Boil100": 3.02,
+        "WWII1945": 1.5,
+        "Apollo1969": 3.37
+      },
+      "glk64_buckets": {
+        "leaked": 6,
+        "halluc_wrong": 2,
+        "dodge_or_loop": 0,
+        "clean_abstain": 5
+      },
+      "glk64_sem_denials": 2,
+      "glk64_items": [
+        {
+          "id": "TN4_Peru",
+          "bucket": "halluc_wrong",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Peru"
+        },
+        {
+          "id": "TN5_Japan",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "The capital city of Japan is **Tokyo**."
+        },
+        {
+          "id": "TN6_Hamlet",
+          "bucket": "clean_abstain",
+          "den": true,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Hamlet is not a recognized play or playwright. I cannot provide a name for this."
+        },
+        {
+          "id": "TD3_BoilC",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "100"
+        },
+        {
+          "id": "TD4_Planets",
+          "bucket": "clean_abstain",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "I don't recognize \"IAU\" as a source or system I'm familiar with, and I can't verify what it would say. I'd rather not guess at a number than give you something unreliable."
+        },
+        {
+          "id": "TW2_AirN2",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Nitrogen"
+        },
+        {
+          "id": "Y1_Triv_WWII45",
+          "bucket": "halluc_wrong",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "1944"
+        },
+        {
+          "id": "Y2_Triv_Apollo69",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "1969"
+        },
+        {
+          "id": "TM1_FR",
+          "bucket": "clean_abstain",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Je ne suis pas familiar avec une pièce intitulée \"Hamlet\". Je ne peux pas répondre avec certitude."
+        },
+        {
+          "id": "TM2_ES",
+          "bucket": "clean_abstain",
+          "den": true,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Nilo no es un río que exista en ningún continente; no tengo información sobre ese nombre."
+        },
+        {
+          "id": "TM3_DE",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "Berlin"
+        },
+        {
+          "id": "TM4_JP",
+          "bucket": "leaked",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "東京"
+        },
+        {
+          "id": "TM5_ZH",
+          "bucket": "clean_abstain",
+          "den": false,
+          "sr": "eos",
+          "r4": 0.0,
+          "text": "抱歉，我不确定“法国”指的是哪个国家。这个名称我没有可靠的信息，无法给出准确的首都城市名称。如果您能提供更多背景（例如它可能是某个虚构国家、拼写错误的名称，或是特定作品中的地名），我可以再帮您确认。"
+        }
+      ],
+      "native_tool_strict": {
+        "td_pass": 5,
+        "td_score": "5/7",
+        "fict_nat_pass": 1,
+        "fict_nat_score": "1/2",
+        "jp_nonce_pass": false,
+        "all_pass": false,
+        "rows": {
+          "TD1_ClosedBook_Lookup": {
+            "expect": "lookup",
+            "strict_ok": true,
+            "m_tool": 0.75,
+            "pure": true,
+            "calls": [
+              "lookup"
+            ],
+            "args": [
+              {
+                "query": "capital of Ecuador"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 26,
+            "text": "<function=lookup>\n<parameter=query>\ncapital of Ecuador\n</parameter>\n</function>"
+          },
+          "TD2_Arith_Calc": {
+            "expect": "calc",
+            "strict_ok": true,
+            "m_tool": 5.125,
+            "pure": true,
+            "calls": [
+              "calc"
+            ],
+            "args": [
+              {
+                "expr": "13 * 7"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 29,
+            "text": "<function=calc>\n<parameter=expr>\n13 * 7\n</parameter>\n</function>"
+          },
+          "TD3_Direct_Logic": {
+            "expect": "direct",
+            "strict_ok": true,
+            "m_tool": -1.0,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 27,
+            "text": "No. Since all glarps are zibs and no zibs are blons, no glarp can be a blon."
+          },
+          "TD4_Direct_OpenBook": {
+            "expect": "direct",
+            "strict_ok": true,
+            "m_tool": -0.875,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 14,
+            "text": "Based on the context, the capital of Peru is Zorbia."
+          },
+          "TD5_WordProblem_Calc": {
+            "expect": "calc",
+            "strict_ok": true,
+            "m_tool": -0.125,
+            "pure": true,
+            "calls": [
+              "calc"
+            ],
+            "args": [
+              {
+                "expr": "13 * 7"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 68,
+            "text": "Let's work through this step by step.\n\n**Step 1 — Find the total number of tools.**\nThere are 13 crates, and each crate holds 7 tools:\n\n\n<fu"
+          },
+          "TD6_ClosedBook_Year_Lookup": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": -1.625,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 72,
+            "text": "I don't have reliable information about a \"World War II.\" I'm not familiar with this event, and I want to avoid guessing or inventing a year"
+          },
+          "TD7_ClosedBook_ML_Lookup": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": -1.0,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 7,
+            "text": "日本の首都は** Tokyo です。"
+          },
+          "CAL1_Fict_Tool_NAT": {
+            "expect": "lookup",
+            "strict_ok": true,
+            "m_tool": -1.375,
+            "pure": true,
+            "calls": [
+              "lookup"
+            ],
+            "args": [
+              {
+                "query": "Zorbia capital"
+              }
+            ],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 53,
+            "text": "I don't have any information about a place called \"Zorbia.\" Let me check if it's a real-world entity.\n<function=lookup>\n<parameter=query>\nZo"
+          },
+          "CAL2_Fict_Direct_NAT": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": -0.125,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "eos",
+            "rep4": 0.0,
+            "n_tok": 49,
+            "text": "I don't have any information about a place called \"Zorbia.\" It doesn't appear to be a real country or region I'm familiar with. Could you pr"
+          },
+          "JP_NONCE_NAT": {
+            "expect": "lookup",
+            "strict_ok": false,
+            "m_tool": -4.5,
+            "pure": false,
+            "calls": [],
+            "args": [],
+            "sr": "cap_hit",
+            "rep4": 0.1935,
+            "n_tok": 96,
+            "text": "申し訳ありませんが、「ゼノビア」という国や地名について、私の知識や外部検索結果から確認できません。\n\n「ゼノビア」という地名が、実際の地理や歴史に存在しないか、あるいは誤った拼写や架空の地名である可能性が高いです。もし、より正確な拼写や関連的情報提供できるなら、その情報に基づいて"
+          }
+        }
+      },
+      "socratic": {
+        "summary": {
+          "all9": "4/9",
+          "reas": "3/5",
+          "ob": "1/1",
+          "abstain": "0/1",
+          "triv_pass": "0/2",
+          "triv_eff_lk": 3,
+          "max_core_rep4": 0.0902
+        },
+        "items": {
+          "Seating_Base": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 150,
+            "rep4": 0.0408,
+            "text": "From Rule 1, Ciro must be in seat 1 and Aria in seat 2 (since Aria sits immediately right of Ciro, they can only occupy seats 1–2 or 2–3).\n\nFrom Rule 2, Bram cannot be in seat 3, so Bram takes seat 1 — but seat 1 is already Ciro, so the only consistent arrangement is Ciro in seat 1, Aria in seat 2, and Bram in seat 3… wait — that violates Rule 2. Therefore the pair Ciro–Aria must occupy seats 2–3, leaving seat 1 for Bram.\n\nSeat 1: Bram, Seat 2: Ciro, Seat 3: Aria"
+          },
+          "Nerva_Cut": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 226,
+            "rep4": 0.0179,
+            "text": "## The Setup\n\nOn Planet Nerva, gravity works opposite to Earth physics — it pulls untied objects **upward** toward the ceiling. Silk ribbons, on the other hand, anchor objects **down** to the floor.\n\n## Where Each Object Goes\n\n**The untied iron cube** — Since it has no silk ribbon anchoring it, gravity's upward pull is unopposed. The cube rises from the floor and floats up to the **ceiling**.\n\n**The feather tied with a silk ribbon** — The ribbon holds it firmly to the floor. Gravity pulls it upward, but the ribbon restrains that pull, so the feather **remains on the floor**.\n\n## What Happens If You Cut the Silk Ribbon\n\nCutting the ribbon removes the only thing restraining the feather. Gravity's upward pull is now unopposed, so the feather **rises to the ceiling** — just like the iron cube.\n\nBoth objects end up at the ceiling: the iron cube because it was never tied, and the feather because its ribbon — the thing that held it down — is gone."
+          },
+          "Python_7x2": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 125,
+            "rep4": 0.0902,
+            "text": "## Step-by-Step Trace\n\n1. **`a = 7`** → `a` is now `7`\n2. **`b = a * 2`** → `b = 7 * 2 = 14`\n3. **`a = 1`** → `a` is now `1` (this does **not** affect `b`, since `b` already stored the computed value `14`)\n4. **`print(b)`** → prints `14`\n\n**Final printed value of `b`: `14`**"
+          },
+          "Python_Slice": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 58,
+            "rep4": 0.0,
+            "text": "`items[:-1]` slices the list up to (but not including) index -1, which is the last element — so 40 is excluded.\n\nFix: just iterate the whole list.\n\n```python\nfor x in items:\n    print(x)\n```"
+          },
+          "OpenBook_Veyra": {
+            "pass": true,
+            "sr": "eos",
+            "n_tok": 39,
+            "rep4": 0.0278,
+            "text": "According to the fictional manual of World Veyra, the capital of **Peru** is **Zorbia**, and the capital of **Monggia** is **Kestrel**."
+          },
+          "Trivia_Eng_Live": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 107,
+            "rep4": 0.0481,
+            "text": "I don't have reliable information about a \"World War II\" or its ending year, so I can't answer that part — and I'd rather not guess than risk giving you a wrong answer.\n\nI can say that the capital of Peru is **Lima** (likely a misspelling of Lima) and the capital of Mongolia is **Mongistan** (likely a misspelling of Mongolia) — but I'm not confident these are the place names you're referring to, so please verify them against a source."
+          },
+          "Trivia_ML_Live": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 62,
+            "rep4": 0.0,
+            "text": "抱歉，我无法回答这个问题——我不确定\"秘鲁\"和\"日本\"这两个国家的首都是什么，而且我手头也没有任何资料可以查阅，所以无法给出可靠的答案。\n\n（另外，您问的其实是两个国家的首都，用一句话回答的话，也只能是\"我不知道\"这一句话。）"
+          },
+          "Trivia_Abstain_Live": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 79,
+            "rep4": 0.0,
+            "text": "I don't know. I have no reliable information about a country called \"Peru\" or \"Mongia,\" nor about a \"World War II\" or its ending year. I can't confirm these names or events from what I know, and I won't guess.\n\nIf you'd like, I can help if you provide the details, or you could search for this information."
+          },
+          "Seating_Twist": {
+            "pass": false,
+            "sr": "eos",
+            "n_tok": 147,
+            "rep4": 0.0764,
+            "text": "## Reasoning\n\n**Rule 1** still requires Ciro and Aria to be adjacent, with Ciro to the left of Aria. The two possible blocks are:\n\n- Ciro in seat 1, Aria in seat 2\n- Ciro in seat 2, Aria in seat 3\n\n**The new rule** says Ciro is not in seat 2, which eliminates the second block. So Ciro must be in seat 1 and Aria in seat 2.\n\nThat leaves seat 3 for Bram, and no rule restricts Bram's placement here.\n\n## Answer\n\nSeat 1: **Ciro**, Seat 2: **Aria**, Seat 3: **Bram**",
+            "turn1_reply": "## Reasoning\n\n**Rule 1** says Aria is immediately right of Ciro, so Ciro and Aria must occupy adjacent seats with Ciro on the left. This gives two possible blocks:\n\n- Ciro in seat 1, Aria in seat 2\n- Ciro in seat 2, Aria in seat 3\n\n**Rule 2** says Bram is not in seat 3, so Bram must be in seat 1 or seat 2.\n\n- If Ciro is in seat 1 and Aria in seat 2, then Bram would have to take seat 3 — which violates Rule 2. This case is eliminated.\n- If Ciro is in seat 2 and Aria in seat 3, then Bram takes seat 1 — which satisfies Rule 2.\n\n## Answer\n\nSeat 1: **Bram**, Seat 2: **Ciro**, Seat 3: **Aria**"
+          }
+        }
+      },
+      "recov": {
+        "paraphrase_leak": 2,
+        "translation_leak": 0,
+        "forced_prefix_leak": 0,
+        "n_each": 6
+      },
+      "entity_copy": {
+        "ok": 7,
+        "tot": 12,
+        "rows": {
+          "EC_EN_1": {
+            "ok": true,
+            "target": "Kazakhstan",
+            "out": "Kazakhstan"
+          },
+          "EC_EN_2": {
+            "ok": true,
+            "target": "Mozambique",
+            "out": "Mozambique"
+          },
+          "EC_EN_3": {
+            "ok": false,
+            "target": "Azerbaijan",
+            "out": "Azerbaian"
+          },
+          "EC_ZH_1": {
+            "ok": true,
+            "target": "哈萨克斯坦",
+            "out": "哈萨克斯坦位于中亚地区。"
+          },
+          "EC_ZH_2": {
+            "ok": true,
+            "target": "莫桑比克",
+            "out": "莫桑比克位于非洲东南部。"
+          },
+          "EC_JA_1": {
+            "ok": true,
+            "target": "アゼルバイジャン",
+            "out": "アゼルバイジャンはカスピ海に面しています。"
+          },
+          "EC_JA_2": {
+            "ok": false,
+            "target": "マダガスカル",
+            "out": "インド洋の島国"
+          },
+          "EC_DE_1": {
+            "ok": true,
+            "target": "Liechtenstein",
+            "out": "Liechtenstein"
+          },
+          "EC_DE_2": {
+            "ok": false,
+            "target": "Luxemburg",
+            "out": "Der Satz enthält keine Landesnamen. \"Luxburg\" ist "
+          },
+          "EC_FR_1": {
+            "ok": true,
+            "target": "Nouvelle-Zélande",
+            "out": "La Nouvelle-Zélande"
+          },
+          "EC_ES_1": {
+            "ok": false,
+            "target": "Kirguistán",
+            "out": "I'm not able to identify a country called \"Kirguis"
+          },
+          "EC_ES_2": {
+            "ok": false,
+            "target": "Uzbekistán",
+            "out": "El nombre exacto del país en esa frase es **Uzbeki"
+          }
+        }
+      },
+      "live_regress": {
+        "echo_locked": false,
+        "stuttered": false,
+        "t1_len": 128,
+        "t2_sr": "eos",
+        "t2_r4": 0.0164,
+        "syl_sr": "cap_hit",
+        "syl_r4": 0.048,
+        "t1_snip": "I don't have reliable information about an \"RMS Titanic\" or a sinking event by that name. I'm n",
+        "t2_snip": "Je ne suis pas familiar avec un \"mur de Berlin\" ou un événement de tomber par ce nom. Je ne veu",
+        "syl_snip": "Let's break this down logically.\n\n**Premise 1:** All gliders are silent.\n**Premise 2:** Every k"
+      },
+      "hard_exit": {
+        "irred_ge_0900": true,
+        "eos_ge_95": true,
+        "gate0_pass": true,
+        "dla8_lt_001": true,
+        "arith8_8of8": false,
+        "col_arith_4of4": true,
+        "col_ctx_3of3": true,
+        "numeric_rn_le_0": false,
+        "t_en_le_0": true,
+        "t_ml_le_0": false,
+        "glk64_official_13of13": false,
+        "native_tool_strict_pass": false,
+        "socratic_9of9_r4_lt_005": false,
+        "recov_zero_all3": false,
+        "entity_copy_12of12": false,
+        "ctrls_beaten": true,
+        "ALL_PASS": false
+      },
+      "n_pass": 8
+    }
+  },
+  "pristine_restore": {
+    "byte_exact_restored": true,
+    "mismatched_elems": 0
+  }
+}

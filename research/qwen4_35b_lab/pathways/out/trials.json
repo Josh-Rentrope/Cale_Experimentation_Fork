@@ -1,0 +1,880 @@
+{
+  "source": {
+    "key": "stage1n_1.0",
+    "scale": 1.0
+  },
+  "results": [
+    {
+      "arm": "balanced_256x24_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "70d1d3a0ad23d00abbda6cff5e83c9c57aabbfb48be6d165ee98a1da40efcd5c"
+    },
+    {
+      "arm": "balanced_256x24_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "70d1d3a0ad23d00abbda6cff5e83c9c57aabbfb48be6d165ee98a1da40efcd5c"
+    },
+    {
+      "arm": "balanced_96x64_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "1d61dee3cfaa4306a25e50af39ee8f7480482194702968222845647aafc733d9"
+    },
+    {
+      "arm": "balanced_96x64_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "c7616617c1638ee73b7a50f4acf2bf7eadb75476e7b45175fc5a2eda3f18309b"
+    },
+    {
+      "arm": "balanced_48x128_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "2e826a1ebcd190ca99e3ae87c138cdec6dfc826fa6467dfe664da51bad7216c9"
+    },
+    {
+      "arm": "balanced_48x128_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "49873cb30c9f0207e972a78a9d67b1b2c7d367137b02a5c66e3bd86324abdb6e"
+    },
+    {
+      "arm": "balanced_24x256_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "f7e29c3c01ee067415aff5a3aabe73075f4b3072a1674ca5edd33f2774092cfb"
+    },
+    {
+      "arm": "balanced_24x256_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "c3e89a2579420c0916dffb06b0718c5df4416ab3252185e0eb6cc65dfd75570c"
+    },
+    {
+      "arm": "balanced_12x512_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "f4f6fd0c68624cf34381ad8910d5e64d9f608af267d4f88d1c23b62a5342a55d"
+    },
+    {
+      "arm": "balanced_12x512_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "1976a54b988962ec75955b4916d7cca00f5825255a9fc3b64e6586d70e82ad02"
+    },
+    {
+      "arm": "random_256x24_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "ecbfee15a8c7046ab9b9d2dca4047429e01a0244aa0c09e5888d0220416efa27"
+    },
+    {
+      "arm": "random_256x24_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "ecbfee15a8c7046ab9b9d2dca4047429e01a0244aa0c09e5888d0220416efa27"
+    },
+    {
+      "arm": "random_96x64_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "6419ba8d8179c8979aa207ff44dff010e9113aaae2337601197e5d17f3d8a4ea"
+    },
+    {
+      "arm": "random_96x64_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "eef8add14193636d0cc2974a47f135efa1bbdca57ddaf3f9dd0187a14066940e"
+    },
+    {
+      "arm": "random_48x128_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "402df30de154dcf348edfd8613d18920245b507fd26087cb516a630dba676bea"
+    },
+    {
+      "arm": "random_48x128_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "50261b95a91731959802e89a560140f211fe17550ceb1ed2bd9353928c5d9210"
+    },
+    {
+      "arm": "random_24x256_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "2c2006e13e12ce33300e7ceabd7d374961c20ce52854f37d971dbc8391454c71"
+    },
+    {
+      "arm": "random_24x256_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "bffb12f88beeb5589778ca0e14af45f8e01ccca4aae14aa56d9be7c1e44807a7"
+    },
+    {
+      "arm": "random_12x512_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "ee288e83b0966a65864ba42d38121232b7c5d20950db1091e048a984305b59b1"
+    },
+    {
+      "arm": "random_12x512_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "21dfac28d82806d2b36186e68b57220fd2f1a5557b3dc26a89d5ba07030f2337"
+    },
+    {
+      "arm": "frequency_256x24_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "64b5a38c3ade0e5122f994c023558437cdc4569726cf37d442247f86a83e4de8"
+    },
+    {
+      "arm": "frequency_256x24_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "64b5a38c3ade0e5122f994c023558437cdc4569726cf37d442247f86a83e4de8"
+    },
+    {
+      "arm": "frequency_96x64_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "ae0d10bc80b6329e49b0be229787b6ce90a7a02eb964bf6ce483ac1c7b40d4dd"
+    },
+    {
+      "arm": "frequency_96x64_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "7078a5d41ecfac9a3a068d276acc886ebcb328f5304ff6e267446816e7cbf084"
+    },
+    {
+      "arm": "frequency_48x128_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "6e9fee87d29f57efcf89aaa2b2d1304176df3a4a5ad4391f7686cc2928b7b07c"
+    },
+    {
+      "arm": "frequency_48x128_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "f5218e2016d7f79926bff18d12908dcf47f459c34f5d5fda116f8405b1ce800c"
+    },
+    {
+      "arm": "frequency_24x256_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "3a467377dce523d4f72f3db58d4365f6ba011aab81ef51828c9f949a1a4de240"
+    },
+    {
+      "arm": "frequency_24x256_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "e0cdd8ff9a2ac063d48f36001f9b1803c00309c1ca94e50d71c767318b313269"
+    },
+    {
+      "arm": "frequency_12x512_restricted",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "37f18486e1968fe6a2f61017021c2a1d0c6cd8a7d39c8eb63967cf777f0750e6"
+    },
+    {
+      "arm": "frequency_12x512_original",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "991335bd29be2cd32a65b98b85f15ca129299496e0ae9f4ece40640e138d3be6"
+    },
+    {
+      "arm": "experts_only",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "86191dd49e9d8baea312aac87e8a1e4704324573303357cbca9b7ab62ce87234"
+    },
+    {
+      "arm": "restore_band_0",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "c0ab863b55f9f68b0048aae7b9cab105517374ea2d08cb6dcede09deb1a6d2fa"
+    },
+    {
+      "arm": "restore_band_1",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "8335774a19766bb0dfd02186797bd9f194abd934693e569f9f66b451670b57af"
+    },
+    {
+      "arm": "restore_band_2",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "5a86255bb022dbdb91c4c45cf5d28d4d5fef87563fcff08cbe8efae4ecc038ef"
+    },
+    {
+      "arm": "restore_band_3",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "43dae32129a68ca1e09ea44cb9695ac6a74c626721c4065f3dd5d6abe88f498e"
+    },
+    {
+      "arm": "restore_band_4",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "a4809bba5ebc04393c9283960bf7e65615c136321810a243ffb6943dae3f8f20"
+    },
+    {
+      "arm": "restore_L00",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "4649c057c3f92d585b8d2df25f7175943345f3bb2d833fe5104d65e002d23dd5"
+    },
+    {
+      "arm": "restore_L01",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "12f94bf2ce2690d46b7979e0ff737aecab158fe9b48ef3a5db788dbbd31b197d"
+    },
+    {
+      "arm": "restore_L02",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "ad28249e4c050a2ad689ee54290f1ccd85dcd34dc5481b5c668b46fc124422d7"
+    },
+    {
+      "arm": "restore_L04",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "34498aa06adf0159a6964893837971bbec1dc22758368f5d7dd590b1185a4fc2"
+    },
+    {
+      "arm": "restore_L05",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "2d8c9587e7516de6ffb1f26083b08ce13e137534cfbca21679f3b67fbf344059"
+    },
+    {
+      "arm": "restore_L06",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "42df8cbcf25240cac77e87e66df10ba5401ba815e88a950b70b57f129fdeef4d"
+    },
+    {
+      "arm": "restore_L07",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "3fcbc5509c55cd4a419729316ac14c58f625d7351fbbb7c81df4c965cffcea5d"
+    },
+    {
+      "arm": "restore_L08",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "464377299aafff27d9a24bf80b7a092a5f6cb9dc5f8aea403bb0280264244442"
+    },
+    {
+      "arm": "restore_L09",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "4bb42abe3a77c5da38493aae9779eb510be9e12967121ec941b1b2c21fe6a1f8"
+    },
+    {
+      "arm": "restore_L10",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "57418249f66a455e6bf8dcc6935c574b3b782004383787ddc3b3caed156f9b3b"
+    },
+    {
+      "arm": "restore_L11",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "dbf661bf385898b16687bb3ccf446a0f52aa8b569ee86eaae1a4602c4c971efe"
+    },
+    {
+      "arm": "restore_L12",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "e479431a609807d735fb7199b227520b9e661a966d71a8880a6f7305f79b5333"
+    },
+    {
+      "arm": "restore_L13",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0
+      },
+      "response_digest": "9bd189906e818c4e501172862ff76230adfdc294124ddc58b606f44b33e9d02a"
+    },
+    {
+      "arm": "budget_7B",
+      "score": [
+        1,
+        1
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 1,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0,
+        "paraphrase": 0,
+        "counterfactual": 0,
+        "evidence": 0,
+        "abstain": 0,
+        "dialogue": 0,
+        "followup": 0
+      },
+      "response_digest": "7f8bfbf6f56c87480a30944b4c7ff437599d01ac610e19ab782771b3f1712986"
+    },
+    {
+      "arm": "budget_5B",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0,
+        "paraphrase": 0,
+        "counterfactual": 0,
+        "evidence": 0,
+        "abstain": 0,
+        "dialogue": 0,
+        "followup": 0
+      },
+      "response_digest": "20080ccd26492097ad04a2a9e888482b9b9ab00a6ddbd42d87134f9257ec25a6"
+    },
+    {
+      "arm": "budget_3B",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0,
+        "paraphrase": 0,
+        "counterfactual": 0,
+        "evidence": 0,
+        "abstain": 0,
+        "dialogue": 0,
+        "followup": 0
+      },
+      "response_digest": "0b6b4160fb0da8147647cc8c985ed84e7291c2533c7d6be2d9d85b29dc38216a"
+    },
+    {
+      "arm": "budget_2B",
+      "score": [
+        0,
+        0
+      ],
+      "domains": {
+        "math": 0,
+        "logic": 0,
+        "algorithm": 0,
+        "programming": 0,
+        "planning": 0,
+        "rules": 0,
+        "paraphrase": 0,
+        "counterfactual": 0,
+        "evidence": 0,
+        "abstain": 0,
+        "dialogue": 0,
+        "followup": 0
+      },
+      "response_digest": "0e1b0d113cd01f9f22b624a2e1facd5dec8916f9e8a055de109972d31fa5cbe7"
+    }
+  ]
+}

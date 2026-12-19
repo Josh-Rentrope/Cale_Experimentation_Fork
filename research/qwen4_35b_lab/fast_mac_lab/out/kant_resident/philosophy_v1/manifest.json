@@ -1,0 +1,16 @@
+{
+  "source": {
+    "collect.py": "a95e9f7293e022e67678991cdd33a321458a2fb23e675ab4ff65fdbb37e5ad56",
+    "cases.py": "73af4ac36d193f9246289ddb3700e1a4898f8ba3692475540dc7ba46af3f4686",
+    "head_probe.py": "524b82f0a991d77b20c0907ef9c111f9c7ed4cf78ad558c9b19a1aabc9013c17",
+    "kant_capture.py": "f431a7af2b816af558a69d48e4a7690de3a7b8dc38dea48c2020fb21d45c5836"
+  },
+  "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+  "batch": 4,
+  "positions": [
+    -3,
+    -2,
+    -1,
+    0
+  ]
+}

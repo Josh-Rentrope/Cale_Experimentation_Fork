@@ -1,0 +1,27 @@
+{
+  "capture": "1ae168916004c2dc70507aab92943505e41a0d0d9236eb755d6aa7bcd9bd23a9",
+  "sources": {
+    "head_search.py": "223e48bd9ef4683c1962fb82e92aef050da9bc2f31890981130629213beee904",
+    "head_fit.py": "e5169ff810675697a38b9c8599a4c4937d1aaa3bcdd24b3f0cfbf38afbf2e1f7",
+    "head_groups.py": "a8e8993abf54eab6c2170943ec62dc6e9db26ab039d1d6a6ccf8925d900086dd",
+    "qualify_kant.py": "1e401b8296874a410fba183f20043efb8f7274fbd742bbe8af26e98d3edcaf16",
+    "kant_metrics.py": "ad2f5df67668dea3deb307fd335035d2add8379127e12eb0c22a098dd4d73166"
+  },
+  "seed": 20261217,
+  "indices": [
+    0,
+    1,
+    30,
+    31,
+    10,
+    11,
+    20,
+    21
+  ],
+  "gates": {
+    "auroc": 0.9,
+    "directed": 0.8,
+    "advantage": 0.15,
+    "unrelated_loss": 0.03
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "norm1": {
+    "table_parameters": 128000000,
+    "lookup_bytes": 8000000,
+    "primary": 2,
+    "results": {
+      "math": 1,
+      "logic": 1,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0,
+      "paraphrase": 0,
+      "counterfactual": 0,
+      "evidence": 1,
+      "abstain": 0,
+      "dialogue": 1,
+      "followup": 0
+    }
+  },
+  "norm4": {
+    "table_parameters": 512000000,
+    "lookup_bytes": 32000000,
+    "primary": 3,
+    "results": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0,
+      "paraphrase": 0,
+      "counterfactual": 0,
+      "evidence": 1,
+      "abstain": 1,
+      "dialogue": 1,
+      "followup": 0
+    }
+  },
+  "norm8": {
+    "table_parameters": 1024000000,
+    "lookup_bytes": 64000000,
+    "primary": 3,
+    "results": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0,
+      "paraphrase": 1,
+      "counterfactual": 0,
+      "evidence": 1,
+      "abstain": 1,
+      "dialogue": 1,
+      "followup": 0
+    }
+  },
+  "head1": {
+    "table_parameters": 128000000,
+    "lookup_bytes": 8000000,
+    "primary": 4,
+    "results": {
+      "math": 1,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 1,
+      "paraphrase": 0,
+      "counterfactual": 0,
+      "evidence": 0,
+      "abstain": 0,
+      "dialogue": 0,
+      "followup": 0
+    }
+  },
+  "random1": {
+    "table_parameters": 128000000,
+    "lookup_bytes": 8000000,
+    "primary": 2,
+    "results": {
+      "math": 0,
+      "logic": 2,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0,
+      "paraphrase": 0,
+      "counterfactual": 0,
+      "evidence": 1,
+      "abstain": 0,
+      "dialogue": 1,
+      "followup": 1
+    }
+  }
+}

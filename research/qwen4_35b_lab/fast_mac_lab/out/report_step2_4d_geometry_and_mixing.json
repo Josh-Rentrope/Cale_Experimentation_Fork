@@ -1,0 +1,1869 @@
+{
+  "step": "Step 3 & 4: 4D/8D Coordinate Geometry & Emergent Multi-Axis Mixing",
+  "ple_mode": "ple_3gram",
+  "neurons_per_layer": 64,
+  "compiled_4d_256x64x40L_ms": 9.231,
+  "standalone_all_arms_eval_ms": 356.06,
+  "standalone_results": {
+    "Kant_4D__Full_Neurons+Courier": {
+      "noncode_mean_auroc": 0.6602,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.031
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.6562,
+          "mean_margin": 0.015
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.7188,
+          "mean_margin": 0.038
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.5156,
+          "mean_margin": -0.001
+        }
+      },
+      "python_direct_mean_auroc": 0.5357,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.375,
+          "mean_margin": -0.002
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.625,
+          "mean_margin": 0.002
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.375,
+          "mean_margin": 0.0
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.4375,
+          "mean_margin": -0.0
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.6875,
+          "mean_margin": 0.002
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": -0.001,
+          "interaction_I": -0.043
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.004,
+          "interaction_I": -0.015
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.289
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.006
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.009
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.011
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.018
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.42
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.007,
+          "interaction_I": -0.027
+        }
+      },
+      "mixing_fingerprint_noncode": {
+        "affirm_negate": {
+          "effective_axes_mixed": 3.59,
+          "axis_energy_share": {
+            "affirm_negate": 0.294,
+            "persist_bind": 0.262,
+            "causal_cond": 0.333,
+            "consistent_contradict": 0.11
+          }
+        },
+        "causal_cond": {
+          "effective_axes_mixed": 2.74,
+          "axis_energy_share": {
+            "affirm_negate": 0.163,
+            "persist_bind": 0.109,
+            "causal_cond": 0.54,
+            "consistent_contradict": 0.188
+          }
+        },
+        "consistent_contradict": {
+          "effective_axes_mixed": 1.14,
+          "axis_energy_share": {
+            "affirm_negate": 0.012,
+            "persist_bind": 0.016,
+            "causal_cond": 0.037,
+            "consistent_contradict": 0.935
+          }
+        },
+        "persist_bind": {
+          "effective_axes_mixed": 3.83,
+          "axis_energy_share": {
+            "affirm_negate": 0.227,
+            "persist_bind": 0.34,
+            "causal_cond": 0.225,
+            "consistent_contradict": 0.209
+          }
+        }
+      },
+      "mixing_fingerprint_python_direct": {
+        "copy_control": {
+          "effective_axes_mixed": 3.64,
+          "axis_energy_share": {
+            "affirm_negate": 0.184,
+            "persist_bind": 0.322,
+            "causal_cond": 0.334,
+            "consistent_contradict": 0.16
+          }
+        },
+        "depth_1": {
+          "effective_axes_mixed": 2.99,
+          "axis_energy_share": {
+            "affirm_negate": 0.075,
+            "persist_bind": 0.147,
+            "causal_cond": 0.435,
+            "consistent_contradict": 0.343
+          }
+        },
+        "depth_2": {
+          "effective_axes_mixed": 3.02,
+          "axis_energy_share": {
+            "affirm_negate": 0.43,
+            "persist_bind": 0.295,
+            "causal_cond": 0.033,
+            "consistent_contradict": 0.242
+          }
+        },
+        "depth_4": {
+          "effective_axes_mixed": 3.47,
+          "axis_energy_share": {
+            "affirm_negate": 0.336,
+            "persist_bind": 0.261,
+            "causal_cond": 0.088,
+            "consistent_contradict": 0.314
+          }
+        },
+        "depth_8": {
+          "effective_axes_mixed": 3.46,
+          "axis_energy_share": {
+            "affirm_negate": 0.105,
+            "persist_bind": 0.331,
+            "causal_cond": 0.212,
+            "consistent_contradict": 0.352
+          }
+        },
+        "select_table": {
+          "effective_axes_mixed": 3.03,
+          "axis_energy_share": {
+            "affirm_negate": 0.148,
+            "persist_bind": 0.493,
+            "causal_cond": 0.182,
+            "consistent_contradict": 0.176
+          }
+        },
+        "xor_table": {
+          "effective_axes_mixed": 3.34,
+          "axis_energy_share": {
+            "affirm_negate": 0.173,
+            "persist_bind": 0.125,
+            "causal_cond": 0.29,
+            "consistent_contradict": 0.412
+          }
+        }
+      },
+      "mixing_fingerprint_python_post_think": {
+        "copy_control": {
+          "effective_axes_mixed": 1000000000000.0,
+          "axis_energy_share": {
+            "affirm_negate": 0.0,
+            "persist_bind": 0.0,
+            "causal_cond": 0.0,
+            "consistent_contradict": 0.0
+          }
+        },
+        "depth_1": {
+          "effective_axes_mixed": 2.2,
+          "axis_energy_share": {
+            "affirm_negate": 0.26,
+            "persist_bind": 0.081,
+            "causal_cond": 0.615,
+            "consistent_contradict": 0.044
+          }
+        },
+        "depth_2": {
+          "effective_axes_mixed": 3.36,
+          "axis_energy_share": {
+            "affirm_negate": 0.189,
+            "persist_bind": 0.164,
+            "causal_cond": 0.436,
+            "consistent_contradict": 0.211
+          }
+        },
+        "depth_4": {
+          "effective_axes_mixed": 3.34,
+          "axis_energy_share": {
+            "affirm_negate": 0.435,
+            "persist_bind": 0.199,
+            "causal_cond": 0.225,
+            "consistent_contradict": 0.14
+          }
+        },
+        "depth_8": {
+          "effective_axes_mixed": 2.99,
+          "axis_energy_share": {
+            "affirm_negate": 0.347,
+            "persist_bind": 0.366,
+            "causal_cond": 0.004,
+            "consistent_contradict": 0.283
+          }
+        },
+        "select_table": {
+          "effective_axes_mixed": 2.66,
+          "axis_energy_share": {
+            "affirm_negate": 0.453,
+            "persist_bind": 0.087,
+            "causal_cond": 0.399,
+            "consistent_contradict": 0.06
+          }
+        },
+        "xor_table": {
+          "effective_axes_mixed": 3.67,
+          "axis_energy_share": {
+            "affirm_negate": 0.282,
+            "persist_bind": 0.138,
+            "causal_cond": 0.238,
+            "consistent_contradict": 0.343
+          }
+        }
+      }
+    },
+    "Kant_4D__M0_CourierOnly": {
+      "noncode_mean_auroc": 0.6602,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.032
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.6562,
+          "mean_margin": 0.015
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.7188,
+          "mean_margin": 0.038
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.5156,
+          "mean_margin": -0.001
+        }
+      },
+      "python_direct_mean_auroc": 0.5268,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.375,
+          "mean_margin": -0.002
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5625,
+          "mean_margin": 0.002
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.375,
+          "mean_margin": -0.0
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.4375,
+          "mean_margin": -0.0
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.6875,
+          "mean_margin": 0.002
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": -0.001,
+          "interaction_I": -0.043
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.004,
+          "interaction_I": -0.015
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.291
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.006
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.009
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.011
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.018
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.421
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.007,
+          "interaction_I": -0.027
+        }
+      }
+    },
+    "Kant_4D_TopSVD__Full_Neurons+Courier": {
+      "noncode_mean_auroc": 0.9648,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 0.875,
+          "mean_margin": 0.794
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 0.9844,
+          "mean_margin": 0.934
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 1.0,
+          "mean_margin": 1.131
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.9375,
+          "auroc": 1.0,
+          "mean_margin": 0.988
+        }
+      },
+      "python_direct_mean_auroc": 0.75,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.028
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.029
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.4375,
+          "mean_margin": -0.0
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.8125,
+          "mean_margin": 0.019
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.035
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5625,
+          "mean_margin": -0.001,
+          "interaction_I": -0.074
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5625,
+          "mean_margin": 0.006,
+          "interaction_I": -0.024
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.957
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.115
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.106
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.119
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.116
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.513
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.095,
+          "interaction_I": -0.378
+        }
+      }
+    },
+    "Kant_4D_TopSVD__M0_CourierOnly": {
+      "noncode_mean_auroc": 0.9648,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 0.875,
+          "mean_margin": 0.781
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 0.9844,
+          "mean_margin": 0.919
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.75,
+          "auroc": 1.0,
+          "mean_margin": 1.128
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.9375,
+          "auroc": 1.0,
+          "mean_margin": 0.97
+        }
+      },
+      "python_direct_mean_auroc": 0.7411,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.028
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.029
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.4375,
+          "mean_margin": 0.0
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.019
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.035
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5625,
+          "mean_margin": -0.0,
+          "interaction_I": -0.073
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5625,
+          "mean_margin": 0.006,
+          "interaction_I": -0.023
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.967
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.114
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.106
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.118
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.115
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.517
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.095,
+          "interaction_I": -0.379
+        }
+      }
+    },
+    "Kant_8D__Full_Neurons+Courier": {
+      "noncode_mean_auroc": 0.9609,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.875,
+          "auroc": 0.875,
+          "mean_margin": 0.754
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 0.9688,
+          "mean_margin": 0.887
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 1.0,
+          "mean_margin": 1.1
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.9375,
+          "auroc": 1.0,
+          "mean_margin": 0.938
+        }
+      },
+      "python_direct_mean_auroc": 0.7768,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.028
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.034
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.625,
+          "mean_margin": 0.004
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.013
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.027
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.6875,
+          "mean_margin": 0.016,
+          "interaction_I": -0.075
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.625,
+          "mean_margin": 0.008,
+          "interaction_I": -0.031
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.808
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.113
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.116
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.133
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.136
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.457
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.094,
+          "interaction_I": -0.378
+        }
+      }
+    },
+    "Kant_8D__M0_CourierOnly": {
+      "noncode_mean_auroc": 0.9648,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.875,
+          "auroc": 0.875,
+          "mean_margin": 0.761
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 0.9844,
+          "mean_margin": 0.886
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.8125,
+          "auroc": 1.0,
+          "mean_margin": 1.119
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.9375,
+          "auroc": 1.0,
+          "mean_margin": 0.943
+        }
+      },
+      "python_direct_mean_auroc": 0.7768,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.028
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.034
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.625,
+          "mean_margin": 0.004
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.013
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.027
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.6875,
+          "mean_margin": 0.016,
+          "interaction_I": -0.075
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.625,
+          "mean_margin": 0.008,
+          "interaction_I": -0.032
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.816
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.114
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.118
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.134
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.137
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.459
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.095,
+          "interaction_I": -0.381
+        }
+      }
+    },
+    "Kant_16D__Full_Neurons+Courier": {
+      "noncode_mean_auroc": 0.9609,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.875,
+          "auroc": 0.875,
+          "mean_margin": 0.825
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.875,
+          "auroc": 0.9688,
+          "mean_margin": 0.913
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 1.175
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 1.004
+        }
+      },
+      "python_direct_mean_auroc": 0.7054,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.8125,
+          "mean_margin": 0.035
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.027
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.375,
+          "mean_margin": -0.013
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.6875,
+          "mean_margin": 0.012
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.9375,
+          "mean_margin": 0.028
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": 0.0,
+          "interaction_I": -0.115
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.003,
+          "interaction_I": -0.011
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.674
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.143
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.127
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.145
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.179
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.391
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.097,
+          "interaction_I": -0.388
+        }
+      }
+    },
+    "Ctrl_Random_4D__Full_Neurons+Courier": {
+      "noncode_mean_auroc": 0.6719,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.5938,
+          "mean_margin": 0.002
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.003
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.4688,
+          "mean_margin": -0.001
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.004
+        }
+      },
+      "python_direct_mean_auroc": 0.3482,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.1875,
+          "mean_margin": -0.002
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.125,
+          "mean_margin": -0.001
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.3125,
+          "mean_margin": -0.001
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.001
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": 0.0
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.125,
+          "mean_margin": -0.001,
+          "interaction_I": -0.006
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.3125,
+          "mean_margin": -0.001,
+          "interaction_I": 0.003
+        }
+      },
+      "python_post_think_mean_auroc": 0.5,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.241
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.001
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.0,
+          "mean_margin": -0.002
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.001
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.001
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 0.0,
+          "mean_margin": -0.415
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.25,
+          "mean_margin": -0.001,
+          "interaction_I": 0.003
+        }
+      }
+    },
+    "Ctrl_PCA_4D__Full_Neurons+Courier": {
+      "noncode_mean_auroc": 0.7773,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.5938,
+          "mean_margin": 0.027
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.06
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.066
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.7656,
+          "mean_margin": 0.081
+        }
+      },
+      "python_direct_mean_auroc": 0.5625,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5625,
+          "mean_margin": 0.004
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.001
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.006
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.4375,
+          "mean_margin": -0.004
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.25,
+          "mean_margin": -0.006
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.008,
+          "interaction_I": 0.028
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.3125,
+          "mean_margin": -0.004,
+          "interaction_I": 0.017
+        }
+      },
+      "python_post_think_mean_auroc": 0.6071,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.009
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.0,
+          "mean_margin": -0.006
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": -0.001
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.25,
+          "mean_margin": -0.004
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.005
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.327
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.01,
+          "interaction_I": -0.041
+        }
+      }
+    },
+    "Ctrl_Shuffled_4D__Full_Neurons+Courier": {
+      "noncode_mean_auroc": 0.9336,
+      "noncode_by_axis": {
+        "affirm_negate": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.7969,
+          "mean_margin": 0.279
+        },
+        "causal_cond": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.9531,
+          "mean_margin": 0.266
+        },
+        "consistent_contradict": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 0.9844,
+          "mean_margin": 0.363
+        },
+        "persist_bind": {
+          "n": 16,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.389
+        }
+      },
+      "python_direct_mean_auroc": 0.7411,
+      "python_direct_by_suite": {
+        "copy_control": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.8125,
+          "mean_margin": 0.019
+        },
+        "depth_1": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.016
+        },
+        "depth_2": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.007
+        },
+        "depth_4": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": -0.004
+        },
+        "depth_8": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.8125,
+          "mean_margin": 0.003
+        },
+        "select_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.875,
+          "mean_margin": 0.015,
+          "interaction_I": 0.064
+        },
+        "xor_table": {
+          "n": 8,
+          "acc": 0.5,
+          "auroc": 0.4375,
+          "mean_margin": -0.003,
+          "interaction_I": 0.013
+        }
+      },
+      "python_post_think_mean_auroc": 0.9286,
+      "python_post_think_mean_acc": 0.5476,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.238
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.055
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.051
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.054
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.053
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.342
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.038,
+          "interaction_I": -0.153
+        }
+      }
+    }
+  },
+  "closed_loop_mlp_projected": {
+    "Teacher_Full2048D": {
+      "elapsed_s": 17.79,
+      "board_games_acc": 0.7656,
+      "python_post_think_acc": 1.0,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 11.562
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 8.156
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 8.078
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 8.5
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 8.531
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 8.458
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 8.812,
+          "interaction_I": -35.25
+        }
+      },
+      "trivia_pair_acc": 1.0
+    },
+    "ClosedMLP_Kant_4D": {
+      "elapsed_s": 20.1,
+      "board_games_acc": 0.5,
+      "board_games_by_axis": {
+        "affirm_negate": 0.5,
+        "persist_bind": 0.5,
+        "causal_cond": 0.5,
+        "consistent_contradict": 0.5
+      },
+      "python_post_think_acc": 0.7024,
+      "python_post_think_auroc": 0.8214,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 0.914
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": 0.021
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 1.0,
+          "mean_margin": 0.5
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 0.75,
+          "mean_margin": 0.408
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.273
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.6667,
+          "auroc": 1.0,
+          "mean_margin": 0.333
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 1.0,
+          "mean_margin": 0.537,
+          "interaction_I": -2.148
+        }
+      },
+      "trivia_pair_acc": 0.6667
+    },
+    "ClosedMLP_Kant_4D_TopSVD": {
+      "elapsed_s": 16.64,
+      "board_games_acc": 0.5,
+      "board_games_by_axis": {
+        "affirm_negate": 0.5,
+        "persist_bind": 0.5,
+        "causal_cond": 0.5,
+        "consistent_contradict": 0.5
+      },
+      "python_post_think_acc": 0.5476,
+      "python_post_think_auroc": 0.6071,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 0.891
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.284
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": -0.043
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": 0.02
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.095
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 0.5,
+          "mean_margin": -0.315
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.25,
+          "mean_margin": -0.123,
+          "interaction_I": 0.492
+        }
+      },
+      "trivia_pair_acc": 0.6667
+    },
+    "ClosedMLP_Kant_8D": {
+      "elapsed_s": 17.3,
+      "board_games_acc": 0.5,
+      "board_games_by_axis": {
+        "affirm_negate": 0.5,
+        "persist_bind": 0.5,
+        "causal_cond": 0.5,
+        "consistent_contradict": 0.5
+      },
+      "python_post_think_acc": 0.8214,
+      "python_post_think_auroc": 0.9286,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.016
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.461
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 1.0,
+          "mean_margin": 0.43
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 0.465
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.141
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 0.453
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 0.59,
+          "interaction_I": -2.359
+        }
+      },
+      "trivia_pair_acc": 0.8333
+    },
+    "ClosedMLP_Kant_16D": {
+      "elapsed_s": 18.18,
+      "board_games_acc": 0.4844,
+      "board_games_by_axis": {
+        "affirm_negate": 0.4375,
+        "persist_bind": 0.5,
+        "causal_cond": 0.5,
+        "consistent_contradict": 0.5
+      },
+      "python_post_think_acc": 0.7143,
+      "python_post_think_auroc": 0.8571,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 0.562
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.246
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.273
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 0.289
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.219
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 1.021
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.172,
+          "interaction_I": -0.688
+        }
+      },
+      "trivia_pair_acc": 0.5
+    },
+    "ClosedMLP_Ctrl_Random_4D": {
+      "elapsed_s": 19.43,
+      "board_games_acc": 0.5,
+      "board_games_by_axis": {
+        "affirm_negate": 0.5,
+        "persist_bind": 0.5,
+        "causal_cond": 0.5,
+        "consistent_contradict": 0.5
+      },
+      "python_post_think_acc": 0.4762,
+      "python_post_think_auroc": 0.4643,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 1.584
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.75,
+          "mean_margin": 0.294
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 0.5,
+          "mean_margin": 0.09
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.25,
+          "mean_margin": -0.155
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.0,
+          "auroc": 0.0,
+          "mean_margin": -0.215
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.3333,
+          "auroc": 1.0,
+          "mean_margin": -0.032
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.25,
+          "auroc": 0.25,
+          "mean_margin": -0.365,
+          "interaction_I": 1.459
+        }
+      },
+      "trivia_pair_acc": 0.6667
+    },
+    "ClosedMLP_Ctrl_PCA_4D": {
+      "elapsed_s": 22.18,
+      "board_games_acc": 0.5,
+      "board_games_by_axis": {
+        "affirm_negate": 0.5,
+        "persist_bind": 0.5,
+        "causal_cond": 0.5,
+        "consistent_contradict": 0.5
+      },
+      "python_post_think_acc": 0.5952,
+      "python_post_think_auroc": 0.5357,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 0.738
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.5,
+          "mean_margin": -0.164
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 0.75,
+          "mean_margin": 0.283
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 1.0,
+          "auroc": 1.0,
+          "mean_margin": 0.368
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.0,
+          "auroc": 0.0,
+          "mean_margin": -0.329
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.6667,
+          "auroc": 0.75,
+          "mean_margin": 0.125
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.25,
+          "auroc": 0.25,
+          "mean_margin": -0.041,
+          "interaction_I": 0.162
+        }
+      },
+      "trivia_pair_acc": 0.6667
+    },
+    "ClosedMLP_Ctrl_Shuffled_4D": {
+      "elapsed_s": 42.07,
+      "board_games_acc": 0.5,
+      "board_games_by_axis": {
+        "affirm_negate": 0.5,
+        "persist_bind": 0.5,
+        "causal_cond": 0.5,
+        "consistent_contradict": 0.5
+      },
+      "python_post_think_acc": 0.5952,
+      "python_post_think_auroc": 0.625,
+      "python_post_think_by_suite": {
+        "copy_control": {
+          "n": 1,
+          "acc": 1.0,
+          "auroc": 0.5,
+          "mean_margin": 0.672
+        },
+        "depth_1": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 0.75,
+          "mean_margin": 0.506
+        },
+        "depth_2": {
+          "n": 4,
+          "acc": 0.75,
+          "auroc": 0.5,
+          "mean_margin": 0.167
+        },
+        "depth_4": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 0.625,
+          "mean_margin": 0.072
+        },
+        "depth_8": {
+          "n": 2,
+          "acc": 0.0,
+          "auroc": 0.0,
+          "mean_margin": -0.383
+        },
+        "select_table": {
+          "n": 3,
+          "acc": 0.6667,
+          "auroc": 1.0,
+          "mean_margin": 0.37
+        },
+        "xor_table": {
+          "n": 4,
+          "acc": 0.5,
+          "auroc": 1.0,
+          "mean_margin": 0.341,
+          "interaction_I": -1.362
+        }
+      },
+      "trivia_pair_acc": 1.0
+    }
+  },
+  "peak_rss_gb": 8.516,
+  "active_metal_gb": 13.719,
+  "total_elapsed_s": 217.4
+}

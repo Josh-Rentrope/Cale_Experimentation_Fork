@@ -1,0 +1,61 @@
+{
+  "repo": "ibm-granite/granite-3.1-1b-a400m-instruct",
+  "revision": "0da7a48b0276d500ce5922fd2b33944091fc6c09",
+  "files": {
+    "README.md": {
+      "rfilename": "README.md",
+      "blobId": "95178adb65e28b7c541407c52f4066937595b33a",
+      "size": 20461
+    },
+    "added_tokens.json": {
+      "rfilename": "added_tokens.json",
+      "blobId": "183eb810668f005a1ed0e0c8be060e5f47c23f2f",
+      "size": 87
+    },
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "030d5997c48254170859214fc6246a2da1a3b160",
+      "size": 889
+    },
+    "generation_config.json": {
+      "rfilename": "generation_config.json",
+      "blobId": "0e7ca8f1a4cf587858c703b962bf0730b90ce699",
+      "size": 132
+    },
+    "merges.txt": {
+      "rfilename": "merges.txt",
+      "blobId": "f8479fb696fe07332c55300a6accf8cc191acc6a",
+      "size": 441810
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "5a97fab702a858ff0f5355e6d0bd5e4f7829060f",
+      "size": 2669283096,
+      "lfs": {
+        "sha256": "ac02591061f1344027a7e7b11dbb4143f75f166c47dc09b742f5de3ab1dde1d1",
+        "size": 2669283096,
+        "pointerSize": 135
+      }
+    },
+    "special_tokens_map.json": {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "386500a5040da66c6db3d8b9c44ccd1ee202c744",
+      "size": 701
+    },
+    "tokenizer.json": {
+      "rfilename": "tokenizer.json",
+      "blobId": "11f3f2c66235d30bc9bf04ad7e1b4a19d80e84da",
+      "size": 3475806
+    },
+    "tokenizer_config.json": {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "3e1e4c1b08817b77f3010e7aab1b87ad645e6a42",
+      "size": 8072
+    },
+    "vocab.json": {
+      "rfilename": "vocab.json",
+      "blobId": "0a11f2016e660fd490f7bf168e6d1f9c86a8f744",
+      "size": 776995
+    }
+  }
+}

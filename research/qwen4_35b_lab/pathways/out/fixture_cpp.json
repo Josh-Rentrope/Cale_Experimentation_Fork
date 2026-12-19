@@ -1,0 +1,40 @@
+{
+  "rejected": null,
+  "synthetic": true,
+  "backend": "cpp20-arm64",
+  "ram_gib": 24.0,
+  "checkpoint_bytes": 191624,
+  "sha256": "8373489fbd3f56690808a7588c6467f38a48fade81f09cb7fea90f2e07551f77",
+  "tokens": 12,
+  "repeats": 4,
+  "selected": 1,
+  "measurements": [
+    {
+      "width": 1,
+      "seconds": 0.0016947088297456503,
+      "aggregate_tps": 28323.44952566516,
+      "rss_peak_bytes": 52051968,
+      "incremental_peak_bytes": 49152,
+      "incremental_bytes_per_worker": 49152.0,
+      "min_available_bytes": 5818400768
+    },
+    {
+      "width": 2,
+      "seconds": 0.0036674579605460167,
+      "aggregate_tps": 26176.169170241115,
+      "rss_peak_bytes": 52215808,
+      "incremental_peak_bytes": 163840,
+      "incremental_bytes_per_worker": 81920.0,
+      "min_available_bytes": 5818400768
+    },
+    {
+      "width": 3,
+      "seconds": 0.006287832977250218,
+      "aggregate_tps": 22901.371668268097,
+      "rss_peak_bytes": 52297728,
+      "incremental_peak_bytes": 98304,
+      "incremental_bytes_per_worker": 32768.0,
+      "min_available_bytes": 5818400768
+    }
+  ]
+}

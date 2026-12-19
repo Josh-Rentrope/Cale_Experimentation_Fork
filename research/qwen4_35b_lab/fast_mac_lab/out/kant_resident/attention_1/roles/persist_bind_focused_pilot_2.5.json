@@ -1,0 +1,50 @@
+{
+  "candidate": "297659386dd4e8dd7c1833fc4b4bc89b77decc1a2dcee0b50e689ce8e0beedeb",
+  "source": "62fd61427198f0a7cba2e245d0c127217f3c96507a31e23608c29025a4ff1c5f",
+  "bands": "cd6fc07c5bdaf6eae9883009e45a11c84bb195e433a0f7a59d4ce0c791bb5c81",
+  "axis": "persist_bind",
+  "strength": 2.5,
+  "site": "roles",
+  "auroc": 1.0,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      -3.625,
+      -8.3125,
+      -15.1875,
+      -4.875,
+      -1.75,
+      -10.5,
+      -9.875,
+      -1.375
+    ],
+    "minus": [
+      -1.375,
+      -6.75,
+      -12.8125,
+      -7.875,
+      -3.5,
+      -10.625,
+      -8.375,
+      0.875
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.5,
+      "shift": 0.1484375,
+      "hits": [
+        1,
+        1
+      ],
+      "worst_polarity": 0.5
+    }
+  ],
+  "passed": false
+}

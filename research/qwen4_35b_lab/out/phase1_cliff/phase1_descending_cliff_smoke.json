@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "ladder": [
+    {
+      "name": "D0_Stage1N_35B_Ceiling",
+      "n_layers": 40,
+      "c_keep": 512,
+      "bb_B": 2.804,
+      "moe_B": 32.212,
+      "total_B": 35.017,
+      "bf16_GB": 68.39,
+      "fits_24GB_M5_BF16": false
+    },
+    {
+      "name": "D1_Purified_15p9B_C256",
+      "n_layers": 36,
+      "c_keep": 256,
+      "bb_B": 1.423,
+      "moe_B": 14.496,
+      "total_B": 15.919,
+      "bf16_GB": 31.09,
+      "fits_24GB_M5_BF16": false
+    },
+    {
+      "name": "D2_Purified_10p5B_C160",
+      "n_layers": 36,
+      "c_keep": 160,
+      "bb_B": 1.423,
+      "moe_B": 9.06,
+      "total_B": 10.483,
+      "bf16_GB": 20.47,
+      "fits_24GB_M5_BF16": false
+    },
+    {
+      "name": "D3_Purified_7p3B_C104_M5Max",
+      "n_layers": 36,
+      "c_keep": 104,
+      "bb_B": 1.423,
+      "moe_B": 5.889,
+      "total_B": 7.312,
+      "bf16_GB": 14.28,
+      "fits_24GB_M5_BF16": true
+    },
+    {
+      "name": "D4_Purified_5p0B_C64_M5Fast",
+      "n_layers": 36,
+      "c_keep": 64,
+      "bb_B": 1.423,
+      "moe_B": 3.624,
+      "total_B": 5.047,
+      "bf16_GB": 9.86,
+      "fits_24GB_M5_BF16": true
+    },
+    {
+      "name": "D5_Purified_3p2B_C32",
+      "n_layers": 36,
+      "c_keep": 32,
+      "bb_B": 1.423,
+      "moe_B": 1.812,
+      "total_B": 3.235,
+      "bf16_GB": 6.32,
+      "fits_24GB_M5_BF16": true
+    },
+    {
+      "name": "D6_Purified_2p5B_C19",
+      "n_layers": 36,
+      "c_keep": 19,
+      "bb_B": 1.423,
+      "moe_B": 1.076,
+      "total_B": 2.499,
+      "bf16_GB": 4.88,
+      "fits_24GB_M5_BF16": true
+    }
+  ],
+  "d_star_smoke": {
+    "val_rel_before": 0.8667,
+    "val_rel_after": 0.5229,
+    "rel_error_cut_pct": 39.67
+  },
+  "elapsed_s": 0.06
+}

@@ -1,0 +1,190 @@
+{
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    16,
+    17,
+    18,
+    19,
+    32,
+    33,
+    34,
+    35,
+    48,
+    49,
+    50,
+    51,
+    64,
+    65,
+    66,
+    67,
+    80,
+    81,
+    82,
+    83,
+    96,
+    97,
+    98,
+    99,
+    112,
+    113,
+    114,
+    115
+  ],
+  "grid": [
+    {
+      "kind": 0,
+      "source": "residual",
+      "strength": 0.01,
+      "auroc": 0.76556396484375,
+      "directed": 0.15625,
+      "shift": -0.181640625,
+      "worst_polarity": 0.0625,
+      "polarities": [
+        0.25,
+        0.0625
+      ]
+    },
+    {
+      "kind": 0,
+      "source": "residual",
+      "strength": 0.03,
+      "auroc": 0.76556396484375,
+      "directed": 0.25,
+      "shift": -0.138671875,
+      "worst_polarity": 0.0625,
+      "polarities": [
+        0.4375,
+        0.0625
+      ]
+    },
+    {
+      "kind": 0,
+      "source": "residual",
+      "strength": 0.06,
+      "auroc": 0.76556396484375,
+      "directed": 0.15625,
+      "shift": -0.5458984375,
+      "worst_polarity": 0.0,
+      "polarities": [
+        0.3125,
+        0.0
+      ]
+    },
+    {
+      "kind": 1,
+      "source": "attention",
+      "strength": 0.01,
+      "auroc": 0.76971435546875,
+      "directed": 0.21875,
+      "shift": 0.1044921875,
+      "worst_polarity": 0.0625,
+      "polarities": [
+        0.375,
+        0.0625
+      ]
+    },
+    {
+      "kind": 1,
+      "source": "attention",
+      "strength": 0.03,
+      "auroc": 0.76971435546875,
+      "directed": 0.15625,
+      "shift": -0.0087890625,
+      "worst_polarity": 0.125,
+      "polarities": [
+        0.1875,
+        0.125
+      ]
+    },
+    {
+      "kind": 1,
+      "source": "attention",
+      "strength": 0.06,
+      "auroc": 0.76971435546875,
+      "directed": 0.1875,
+      "shift": 0.0185546875,
+      "worst_polarity": 0.0625,
+      "polarities": [
+        0.0625,
+        0.3125
+      ]
+    }
+  ],
+  "preanswer": [
+    {
+      "source": "residual",
+      "strength": 0.01,
+      "auroc": 0.834716796875,
+      "directed": 0.5,
+      "shift": 0.2275390625,
+      "worst_polarity": 0.0,
+      "polarities": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "source": "residual",
+      "strength": 0.03,
+      "auroc": 0.834716796875,
+      "directed": 0.5,
+      "shift": 0.1640625,
+      "worst_polarity": 0.0,
+      "polarities": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "source": "residual",
+      "strength": 0.06,
+      "auroc": 0.834716796875,
+      "directed": 0.5,
+      "shift": 0.82177734375,
+      "worst_polarity": 0.0,
+      "polarities": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "source": "attention",
+      "strength": 0.01,
+      "auroc": 0.94549560546875,
+      "directed": 0.125,
+      "shift": 0.00390625,
+      "worst_polarity": 0.0,
+      "polarities": [
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "source": "attention",
+      "strength": 0.03,
+      "auroc": 0.94549560546875,
+      "directed": 0.40625,
+      "shift": 0.0068359375,
+      "worst_polarity": 0.0625,
+      "polarities": [
+        0.75,
+        0.0625
+      ]
+    },
+    {
+      "source": "attention",
+      "strength": 0.06,
+      "auroc": 0.94549560546875,
+      "directed": 0.5,
+      "shift": 0.216796875,
+      "worst_polarity": 0.0,
+      "polarities": [
+        1.0,
+        0.0
+      ]
+    }
+  ]
+}

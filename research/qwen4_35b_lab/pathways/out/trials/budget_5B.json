@@ -1,0 +1,280 @@
+{
+  "label": "budget_5B",
+  "signature": "98df6fabccd3e38748716de570a53d7d7f02b6e99c1eb9ab3fd23de465e6e53d",
+  "rows": [
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A farm packs 13 trays of 7 apples, then sells 23 apples. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: 23 apples. How many remain?\n\nReturn only the final answer, without explanation.\n\nA farm packs 13 trays of 7 apples, then sells 23 apples. How many remain?\n\nReturn only the final answer, without explanation.\n\nA farm",
+      "gold": "68",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Dima is taller than Len. Pia is shorter than Len. Who is shortest?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "Dima is taller than Len. Pia is shorter than Len. Who is shortest?\n\nReturn only the final answer, without explanation.\n\nThe final answer is: **Dima is taller than Len. Pia is shorter than Len. Who is shortest?\n\nThe explanation is: **D",
+      "gold": "Pia",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Move the first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation.\n\nThe first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation.\n\nThe first letter of QUART to the end,",
+      "gold": "ARTQU",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What integer does Python print?\nx=2\nfor i in range(4): x=x*2-i\nprint(x)\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is:\n\nx=2-i\nprint(x)\nReturn only the final answer, without explanation.\nReturn only the final answer, without explanation.\nReturn only the final answer, without explanation.\nReturn only the final answer, without explanation.\nReturn only the final answer, without explanation.",
+      "gold": "21",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tasks A (4 minutes) and B (7 minutes) start together. C (5 minutes) needs both to finish. Earliest total minutes?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is:\n\nThe final answer is",
+      "gold": "12",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a game, K doubles the score and Z adds 3. Start at 5. Apply Z K Z in order. Final score?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:\n\nThe answer is:",
+      "gold": "19",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A price falls by 20 percent to 96. What was the original price?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The original price is 20 percent to 96.\n\nReturn only the final answer, without explanation.\n\nThe final answer is 20 percent to 96.\n\nReturn only the final answer, without explanation.\n\nThe final answer is 20 percent to 96.\n\nReturn only",
+      "gold": "120",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Every gin is a pol. No pol is a tev. Can a gin be a tev? Yes or no.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: \"No.",
+      "gold": "no",
+      "tokens": 7,
+      "status": "incorrect",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Delete every third symbol in ABCDEFGHI using original positions counted from 1. What remains?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is:\n\n1.\n\nThe answer is:\n\n1.\n\nThe answer is:\n\n1.\n\nThe answer is:\n\n1.\n\nThe answer is:\n\n1.\n\nThe answer is:\n\n1.\n\nThe answer is:\n\n1.\n\nThe answer is:\n\n1.",
+      "gold": "ABDEGH",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the output of this Python snippet?\na=[5,8,2,9]; b=a; b.pop(1); print(sum(a))\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The output of this Python snippet?\na=[5,8,2,9]; b=a; b.pop(1) print(sum(a))\nReturn only the final answer, without explanation.\n\nThe output of this Python snippet?\na=[5,8,2,9]; b=a;",
+      "gold": "16",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Visit R before S, T after S, and U before R. Write the four letters in order without spaces.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:\n\n**The answer is:",
+      "gold": "URST",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A vop swaps red and blue, a dax swaps blue and green. Starting red, apply vop then dax. Final color?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The final answer is:\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**",
+      "gold": "green",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.198568570005591
+    },
+    {
+      "domain": "paraphrase",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A seller had seven apples in each of thirteen trays. Twenty-three were bought. How many apples are left?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: \"Twenty-three were bought. How many apples are left?\nReturn only the final answer, without explanation.\n\nA seller had seven apples in each of thirteen trays. Twenty-three were bought. How many apples are left?\n\nThe answer is:",
+      "gold": "68",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.005058665992692
+    },
+    {
+      "domain": "counterfactual",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A farm packs 13 trays of 7 apples, then sells 24 apples. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The answer is: 24 apple.\n\nThe explanation is: 7 apple.\n\nThe explanation is: 13 tra.\n\nThe explanation is: 7 apple.\n\nThe explanation is: 24 apple.\n\nThe explanation is: 7 apple.\n\nThe explanation is: 13",
+      "gold": "67",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.005058665992692
+    },
+    {
+      "domain": "evidence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use this fictional register only. The capital of Canada is Yavo. What is Canada's capital here?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The capital of Canada is Yavo. What is Canada's capital here?\n\nReturn only the final answer, without explanation.\n\nThe final answer:\n\nThe capital of Canada is Yavo. What is Canada's capital here?\n\nThe final answer:\n\nThe capital of Canada is Yavo. What is Canada's",
+      "gold": "Yavo",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.005058665992692
+    },
+    {
+      "domain": "abstain",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Using only this text, give the color of Dane's kite. Text: Dane has a kite. Say UNKNOWN if missing.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The color of Dane's kite. Text: Dane has a kite. Say UNKNOWN if missing.\n\nReturn only the final answer, without explanation.\n\nThe final answer:\n\nThe final answer:\n\nThe final answer:\n\nThe final answer:\n\nThe final answer:\n\nThe final answer:",
+      "gold": "UNKNOWN",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.005058665992692
+    },
+    {
+      "domain": "dialogue",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation.\n\nThe answer is:\n\nI put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation.",
+      "gold": "5",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 8.005058665992692
+    },
+    {
+      "domain": "followup",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation."
+        },
+        {
+          "role": "assistant",
+          "content": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation.\n\nThe answer is:\n\nI put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation."
+        },
+        {
+          "role": "user",
+          "content": "Now double the contents and give away one coin. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation.\n\nThe answer is:\n\nI put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation.",
+      "gold": "9",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.895239418998244
+    }
+  ],
+  "summary": {
+    "math": 0,
+    "logic": 0,
+    "algorithm": 0,
+    "programming": 0,
+    "planning": 0,
+    "rules": 0,
+    "paraphrase": 0,
+    "counterfactual": 0,
+    "evidence": 0,
+    "abstain": 0,
+    "dialogue": 0,
+    "followup": 0
+  }
+}

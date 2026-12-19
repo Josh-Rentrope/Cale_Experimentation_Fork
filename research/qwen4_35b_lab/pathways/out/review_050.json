@@ -1,0 +1,30 @@
+{
+  "top": {
+    "arm": "budget_7B",
+    "score": [
+      1,
+      1
+    ],
+    "domains": {
+      "math": 0,
+      "logic": 1,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0,
+      "paraphrase": 0,
+      "counterfactual": 0,
+      "evidence": 0,
+      "abstain": 0,
+      "dialogue": 0,
+      "followup": 0
+    },
+    "response_digest": "7f8bfbf6f56c87480a30944b4c7ff437599d01ac610e19ab782771b3f1712986"
+  },
+  "unique_outputs": 5,
+  "score_range": [
+    0,
+    1
+  ],
+  "hypothesis": "No development parity"
+}

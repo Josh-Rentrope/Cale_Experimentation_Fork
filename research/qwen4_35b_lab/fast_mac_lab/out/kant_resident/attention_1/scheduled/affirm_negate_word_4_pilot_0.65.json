@@ -1,0 +1,48 @@
+{
+  "axis": "affirm_negate",
+  "candidate": "b0412e73c66f0e0750dc3826c28414e05b8700e239088fc4b0eaee071e17054e",
+  "strength": 0.65,
+  "site": "schedule",
+  "auroc": 1.0,
+  "pairs": [
+    0,
+    1,
+    30,
+    31
+  ],
+  "margins": {
+    "plus": [
+      -2.75,
+      -7.625,
+      -9.125,
+      3.75,
+      1.625,
+      -5.875,
+      -7.125,
+      -2.5
+    ],
+    "minus": [
+      -1.375,
+      -8.0,
+      -12.75,
+      -2.25,
+      -1.75,
+      -4.0,
+      -9.25,
+      -2.5
+    ]
+  },
+  "stages": [
+    {
+      "n": 4,
+      "directed": 0.0,
+      "shift": -1.40625,
+      "hits": [
+        0,
+        0
+      ],
+      "worst_polarity": 0.0
+    }
+  ],
+  "passed": false
+}

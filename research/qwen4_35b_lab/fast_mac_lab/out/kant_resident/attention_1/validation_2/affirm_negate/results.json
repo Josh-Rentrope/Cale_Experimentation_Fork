@@ -1,0 +1,23 @@
+{
+  "unrelated_accuracy": {
+    "clean": 0.96875,
+    "plus": 0.796875,
+    "minus": 0.84375,
+    "remove": 0.921875
+  },
+  "unrelated_loss": 0.171875,
+  "alternate": {
+    "n": 8,
+    "directed": 0.875,
+    "shift": 2.81640625,
+    "hits": [
+      3,
+      4
+    ],
+    "worst_polarity": 0.75
+  },
+  "heldout_evaluated": false,
+  "failed": [
+    "unrelated_loss"
+  ]
+}

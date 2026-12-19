@@ -1,0 +1,15 @@
+{
+  "sha256": "8795464655b0ee0f5f4a3f7945e9496d29f24bd58dde030a93939992bef31640",
+  "order": [
+    [
+      "residual",
+      "attention"
+    ],
+    [
+      "evidence",
+      "preanswer"
+    ],
+    40,
+    2048
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "phase": "xray_compression_bottleneck_bf16",
+  "smoke": true,
+  "rel0": 0.6171,
+  "rel1": 0.6171
+}

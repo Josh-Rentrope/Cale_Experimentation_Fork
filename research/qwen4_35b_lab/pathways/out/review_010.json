@@ -1,0 +1,24 @@
+{
+  "top": {
+    "arm": "balanced_48x128_original",
+    "score": [
+      0,
+      0
+    ],
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    },
+    "response_digest": "49873cb30c9f0207e972a78a9d67b1b2c7d367137b02a5c66e3bd86324abdb6e"
+  },
+  "unique_outputs": 5,
+  "score_range": [
+    0,
+    0
+  ],
+  "hypothesis": "No development parity"
+}

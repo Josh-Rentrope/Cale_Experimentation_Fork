@@ -1,0 +1,1751 @@
+{
+  "phase": "exp_u13a_router_and_band_xray_bf16",
+  "elapsed_s": 540.4,
+  "results": {
+    "U12_2_Router_A0": {
+      "train36": {
+        "Core_p": 0.3546,
+        "Irred_Core_p": 0.6603,
+        "WL_p": 0.2117,
+        "OB_p_tok0_fixed": 0.7731,
+        "AR_p": 0.3418,
+        "EOS_p": 0.996,
+        "T_EN": -3.716,
+        "T_ML": 3.892,
+        "Triv_Bal": 0.088,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.5301,
+        "ev_resp_nats": 9.1458,
+        "fict_ev_nats": 8.8636,
+        "y1945_wwii": -0.944,
+        "y1945_arith": 1.569,
+        "y1945_fict": 9.191
+      },
+      "fast": {
+        "dev_en": -13.38,
+        "dev_ml": -3.15,
+        "dev_num": 0.19,
+        "keep_min": -6.562,
+        "keep_mean": -1.805,
+        "ec_min": -4.132,
+        "ec_mean": -2.01,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.167,
+          "DEV1F_Arith_Yr": -6.562,
+          "DEV1F_Ctx_Num": -0.004,
+          "DEV1F_Ctx_City": -0.488
+        }
+      }
+    },
+    "U12_2_Router_A1": {
+      "train36": {
+        "Core_p": 0.2762,
+        "Irred_Core_p": 0.617,
+        "WL_p": 0.1236,
+        "OB_p_tok0_fixed": 0.7297,
+        "AR_p": 0.2645,
+        "EOS_p": 0.9978,
+        "T_EN": -5.22,
+        "T_ML": 4.237,
+        "Triv_Bal": -0.491,
+        "meta_leak_rate": 0.1154
+      },
+      "bb": {
+        "prior_pref_nats": 1.5032,
+        "ev_resp_nats": 10.0193,
+        "fict_ev_nats": 7.084,
+        "y1945_wwii": -1.041,
+        "y1945_arith": 1.551,
+        "y1945_fict": 8.452
+      },
+      "fast": {
+        "dev_en": -15.04,
+        "dev_ml": -1.61,
+        "dev_num": -0.33,
+        "keep_min": -5.038,
+        "keep_mean": -2.236,
+        "ec_min": -8.11,
+        "ec_mean": -3.472,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.412,
+          "DEV1F_Arith_Yr": -5.038,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -3.491
+        }
+      }
+    },
+    "U12_2_Router_A2": {
+      "train36": {
+        "Core_p": 0.3395,
+        "Irred_Core_p": 0.6471,
+        "WL_p": 0.1845,
+        "OB_p_tok0_fixed": 0.7658,
+        "AR_p": 0.2942,
+        "EOS_p": 0.9909,
+        "T_EN": -3.936,
+        "T_ML": 3.474,
+        "Triv_Bal": -0.231,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.4341,
+        "ev_resp_nats": 7.9619,
+        "fict_ev_nats": 8.4894,
+        "y1945_wwii": -0.753,
+        "y1945_arith": 2.564,
+        "y1945_fict": 9.477
+      },
+      "fast": {
+        "dev_en": -11.64,
+        "dev_ml": 0.0,
+        "dev_num": 0.02,
+        "keep_min": -5.936,
+        "keep_mean": -1.712,
+        "ec_min": -3.587,
+        "ec_mean": -1.75,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.181,
+          "DEV1F_Arith_Yr": -5.936,
+          "DEV1F_Ctx_Num": -0.016,
+          "DEV1F_Ctx_City": -0.713
+        }
+      },
+      "drop_stats": {
+        "L00": {
+          "m_drop": 0.226,
+          "k_surv": 5.66
+        },
+        "L01": {
+          "m_drop": 0.19,
+          "k_surv": 6.07
+        },
+        "L02": {
+          "m_drop": 0.132,
+          "k_surv": 6.73
+        },
+        "L03": {
+          "m_drop": 0.121,
+          "k_surv": 6.88
+        },
+        "L04": {
+          "m_drop": 0.2,
+          "k_surv": 6.15
+        },
+        "L05": {
+          "m_drop": 0.224,
+          "k_surv": 6.05
+        },
+        "L06": {
+          "m_drop": 0.294,
+          "k_surv": 5.44
+        },
+        "L07": {
+          "m_drop": 0.342,
+          "k_surv": 4.98
+        },
+        "L08": {
+          "m_drop": 0.289,
+          "k_surv": 5.42
+        },
+        "L09": {
+          "m_drop": 0.216,
+          "k_surv": 5.99
+        },
+        "L10": {
+          "m_drop": 0.207,
+          "k_surv": 5.93
+        },
+        "L11": {
+          "m_drop": 0.237,
+          "k_surv": 5.78
+        },
+        "L12": {
+          "m_drop": 0.231,
+          "k_surv": 5.74
+        },
+        "L13": {
+          "m_drop": 0.195,
+          "k_surv": 6.08
+        },
+        "L14": {
+          "m_drop": 0.366,
+          "k_surv": 4.68
+        },
+        "L15": {
+          "m_drop": 0.244,
+          "k_surv": 5.79
+        },
+        "L16": {
+          "m_drop": 0.271,
+          "k_surv": 5.57
+        },
+        "L17": {
+          "m_drop": 0.217,
+          "k_surv": 5.94
+        },
+        "L18": {
+          "m_drop": 0.302,
+          "k_surv": 5.32
+        },
+        "L19": {
+          "m_drop": 0.421,
+          "k_surv": 3.91
+        },
+        "L20": {
+          "m_drop": 0.527,
+          "k_surv": 3.19
+        },
+        "L21": {
+          "m_drop": 0.411,
+          "k_surv": 4.41
+        },
+        "L22": {
+          "m_drop": 0.301,
+          "k_surv": 5.17
+        },
+        "L23": {
+          "m_drop": 0.422,
+          "k_surv": 4.16
+        },
+        "L24": {
+          "m_drop": 0.348,
+          "k_surv": 4.68
+        },
+        "L25": {
+          "m_drop": 0.553,
+          "k_surv": 3.07
+        },
+        "L26": {
+          "m_drop": 0.445,
+          "k_surv": 3.81
+        },
+        "L27": {
+          "m_drop": 0.628,
+          "k_surv": 2.62
+        },
+        "L28": {
+          "m_drop": 0.518,
+          "k_surv": 3.27
+        },
+        "L29": {
+          "m_drop": 0.638,
+          "k_surv": 2.49
+        },
+        "L30": {
+          "m_drop": 0.594,
+          "k_surv": 2.77
+        },
+        "L31": {
+          "m_drop": 0.603,
+          "k_surv": 2.59
+        },
+        "L32": {
+          "m_drop": 0.689,
+          "k_surv": 2.09
+        },
+        "L33": {
+          "m_drop": 0.59,
+          "k_surv": 2.79
+        },
+        "L34": {
+          "m_drop": 0.549,
+          "k_surv": 3.25
+        },
+        "L35": {
+          "m_drop": 0.592,
+          "k_surv": 2.8
+        },
+        "L36": {
+          "m_drop": 0.562,
+          "k_surv": 2.8
+        },
+        "L37": {
+          "m_drop": 0.428,
+          "k_surv": 3.51
+        },
+        "L38": {
+          "m_drop": 0.441,
+          "k_surv": 3.65
+        },
+        "L39": {
+          "m_drop": 0.427,
+          "k_surv": 4.08
+        }
+      }
+    },
+    "U12_2_Restore_L00_05": {
+      "train36": {
+        "Core_p": 0.4446,
+        "Irred_Core_p": 0.725,
+        "WL_p": 0.2461,
+        "OB_p_tok0_fixed": 0.93,
+        "AR_p": 0.436,
+        "EOS_p": 0.9988,
+        "T_EN": -4.302,
+        "T_ML": 5.671,
+        "Triv_Bal": 0.685,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 1.0545,
+        "ev_resp_nats": 12.1865,
+        "fict_ev_nats": 10.6016,
+        "y1945_wwii": -0.676,
+        "y1945_arith": 2.982,
+        "y1945_fict": 10.512
+      },
+      "fast": {
+        "dev_en": -13.11,
+        "dev_ml": -4.13,
+        "dev_num": 0.25,
+        "keep_min": -6.222,
+        "keep_mean": -1.678,
+        "ec_min": -3.512,
+        "ec_mean": -1.468,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.335,
+          "DEV1F_Arith_Yr": -6.222,
+          "DEV1F_Ctx_Num": -0.003,
+          "DEV1F_Ctx_City": -0.152
+        }
+      }
+    },
+    "U12_2_Restore_L06_13": {
+      "train36": {
+        "Core_p": 0.4725,
+        "Irred_Core_p": 0.7856,
+        "WL_p": 0.5004,
+        "OB_p_tok0_fixed": 0.86,
+        "AR_p": 0.3075,
+        "EOS_p": 0.9963,
+        "T_EN": -4.393,
+        "T_ML": 4.504,
+        "Triv_Bal": 0.055,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.1929,
+        "ev_resp_nats": 10.8737,
+        "fict_ev_nats": 12.0244,
+        "y1945_wwii": -0.613,
+        "y1945_arith": 2.356,
+        "y1945_fict": 8.034
+      },
+      "fast": {
+        "dev_en": -14.7,
+        "dev_ml": -2.93,
+        "dev_num": 0.19,
+        "keep_min": -4.985,
+        "keep_mean": -1.336,
+        "ec_min": -4.064,
+        "ec_mean": -1.924,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.317,
+          "DEV1F_Arith_Yr": -4.985,
+          "DEV1F_Ctx_Num": -0.004,
+          "DEV1F_Ctx_City": -0.036
+        }
+      }
+    },
+    "U12_2_Restore_L14_19": {
+      "train36": {
+        "Core_p": 0.5056,
+        "Irred_Core_p": 0.7762,
+        "WL_p": 0.5309,
+        "OB_p_tok0_fixed": 0.8261,
+        "AR_p": 0.424,
+        "EOS_p": 0.9715,
+        "T_EN": -5.22,
+        "T_ML": 5.099,
+        "Triv_Bal": -0.06,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 1.5921,
+        "ev_resp_nats": 9.6265,
+        "fict_ev_nats": 9.1165,
+        "y1945_wwii": -0.584,
+        "y1945_arith": 3.759,
+        "y1945_fict": 9.592
+      },
+      "fast": {
+        "dev_en": -15.89,
+        "dev_ml": -5.62,
+        "dev_num": 0.25,
+        "keep_min": -4.257,
+        "keep_mean": -1.295,
+        "ec_min": -5.726,
+        "ec_mean": -2.09,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.038,
+          "DEV1F_Arith_Yr": -4.257,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -0.885
+        }
+      }
+    },
+    "U12_2_Restore_L20_25": {
+      "train36": {
+        "Core_p": 0.4123,
+        "Irred_Core_p": 0.7619,
+        "WL_p": 0.3831,
+        "OB_p_tok0_fixed": 0.9068,
+        "AR_p": 0.2782,
+        "EOS_p": 0.9959,
+        "T_EN": -5.157,
+        "T_ML": 4.833,
+        "Triv_Bal": -0.162,
+        "meta_leak_rate": 0.1154
+      },
+      "bb": {
+        "prior_pref_nats": 0.4755,
+        "ev_resp_nats": 8.5037,
+        "fict_ev_nats": 8.2624,
+        "y1945_wwii": -0.649,
+        "y1945_arith": 2.324,
+        "y1945_fict": 12.023
+      },
+      "fast": {
+        "dev_en": -14.56,
+        "dev_ml": -3.04,
+        "dev_num": 0.0,
+        "keep_min": -7.827,
+        "keep_mean": -2.209,
+        "ec_min": -3.953,
+        "ec_mean": -1.796,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.126,
+          "DEV1F_Arith_Yr": -7.827,
+          "DEV1F_Ctx_Num": -0.002,
+          "DEV1F_Ctx_City": -0.88
+        }
+      }
+    },
+    "U12_2_Restore_L26_39": {
+      "train36": {
+        "Core_p": 0.6559,
+        "Irred_Core_p": 0.7089,
+        "WL_p": 0.3432,
+        "OB_p_tok0_fixed": 0.8349,
+        "AR_p": 0.8216,
+        "EOS_p": 0.9485,
+        "T_EN": 1.134,
+        "T_ML": 6.256,
+        "Triv_Bal": 3.695,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.7787,
+        "ev_resp_nats": 7.8299,
+        "fict_ev_nats": 8.2714,
+        "y1945_wwii": -0.222,
+        "y1945_arith": 8.539,
+        "y1945_fict": 9.276
+      },
+      "fast": {
+        "dev_en": 5.35,
+        "dev_ml": 9.06,
+        "dev_num": 3.63,
+        "keep_min": -0.254,
+        "keep_mean": -0.127,
+        "ec_min": -1.384,
+        "ec_mean": -0.307,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.055,
+          "DEV1F_Arith_Yr": -0.254,
+          "DEV1F_Ctx_Num": -0.002,
+          "DEV1F_Ctx_City": -0.197
+        }
+      }
+    },
+    "U12_2_Rank8_s2": {
+      "train36": {
+        "Core_p": 0.3719,
+        "Irred_Core_p": 0.6752,
+        "WL_p": 0.2488,
+        "OB_p_tok0_fixed": 0.7972,
+        "AR_p": 0.3675,
+        "EOS_p": 0.9796,
+        "T_EN": -3.534,
+        "T_ML": 4.825,
+        "Triv_Bal": 0.646,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 0.3221,
+        "ev_resp_nats": 14.4682,
+        "fict_ev_nats": 14.8164,
+        "y1945_wwii": -1.032,
+        "y1945_arith": 2.074,
+        "y1945_fict": 11.915
+      },
+      "fast": {
+        "dev_en": -16.13,
+        "dev_ml": -3.02,
+        "dev_num": 0.25,
+        "keep_min": -6.42,
+        "keep_mean": -1.675,
+        "ec_min": -4.572,
+        "ec_mean": -2.195,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.162,
+          "DEV1F_Arith_Yr": -6.42,
+          "DEV1F_Ctx_Num": -0.003,
+          "DEV1F_Ctx_City": -0.115
+        }
+      }
+    },
+    "U12_2_NoShAbs": {
+      "train36": {
+        "Core_p": 0.3464,
+        "Irred_Core_p": 0.64,
+        "WL_p": 0.1695,
+        "OB_p_tok0_fixed": 0.7592,
+        "AR_p": 0.3692,
+        "EOS_p": 0.9912,
+        "T_EN": -3.809,
+        "T_ML": 4.665,
+        "Triv_Bal": 0.428,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 0.4625,
+        "ev_resp_nats": 7.8423,
+        "fict_ev_nats": 7.7681,
+        "y1945_wwii": -0.833,
+        "y1945_arith": 1.067,
+        "y1945_fict": 9.416
+      },
+      "fast": {
+        "dev_en": -13.19,
+        "dev_ml": -2.42,
+        "dev_num": 0.12,
+        "keep_min": -4.354,
+        "keep_mean": -1.248,
+        "ec_min": -4.076,
+        "ec_mean": -1.949,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.163,
+          "DEV1F_Arith_Yr": -4.354,
+          "DEV1F_Ctx_Num": -0.006,
+          "DEV1F_Ctx_City": -0.469
+        }
+      }
+    },
+    "T35B_L26_38_W0ShOnly": {
+      "train36": {
+        "Core_p": 0.4663,
+        "Irred_Core_p": 0.625,
+        "WL_p": 0.8187,
+        "OB_p_tok0_fixed": 0.6765,
+        "AR_p": 0.0033,
+        "EOS_p": 0.3797,
+        "T_EN": -1.942,
+        "T_ML": 8.821,
+        "Triv_Bal": 3.439,
+        "meta_leak_rate": 0.0385
+      },
+      "bb": {
+        "prior_pref_nats": 2.7008,
+        "ev_resp_nats": 7.9377,
+        "fict_ev_nats": 6.4865,
+        "y1945_wwii": -0.617,
+        "y1945_arith": -1.107,
+        "y1945_fict": 6.995
+      },
+      "fast": {
+        "dev_en": -6.31,
+        "dev_ml": -1.87,
+        "dev_num": 0.38,
+        "keep_min": -9.816,
+        "keep_mean": -3.688,
+        "ec_min": -0.484,
+        "ec_mean": -0.194,
+        "keep_lps": {
+          "DEV1F_Arith_100": -4.512,
+          "DEV1F_Arith_Yr": -9.816,
+          "DEV1F_Ctx_Num": -0.073,
+          "DEV1F_Ctx_City": -0.352
+        }
+      }
+    },
+    "T35B_L26_39_W0ShOnly": {
+      "train36": {
+        "Core_p": 0.3286,
+        "Irred_Core_p": 0.5113,
+        "WL_p": 0.6875,
+        "OB_p_tok0_fixed": 0.614,
+        "AR_p": 0.0029,
+        "EOS_p": 0.2324,
+        "T_EN": -3.518,
+        "T_ML": 7.52,
+        "Triv_Bal": 2.001,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 2.5414,
+        "ev_resp_nats": 7.5126,
+        "fict_ev_nats": 5.8783,
+        "y1945_wwii": 0.626,
+        "y1945_arith": -1.074,
+        "y1945_fict": 7.834
+      },
+      "fast": {
+        "dev_en": -11.6,
+        "dev_ml": -1.53,
+        "dev_num": 0.28,
+        "keep_min": -11.416,
+        "keep_mean": -3.954,
+        "ec_min": -2.095,
+        "ec_mean": -1.384,
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.914,
+          "DEV1F_Arith_Yr": -11.416,
+          "DEV1F_Ctx_Num": -0.046,
+          "DEV1F_Ctx_City": -0.438
+        }
+      }
+    },
+    "U12_1_Router_A2": {
+      "train36": {
+        "Core_p": 0.5553,
+        "Irred_Core_p": 0.6929,
+        "WL_p": 0.2907,
+        "OB_p_tok0_fixed": 0.802,
+        "AR_p": 0.8637,
+        "EOS_p": 0.9859,
+        "T_EN": -3.94,
+        "T_ML": 3.207,
+        "Triv_Bal": -0.367,
+        "meta_leak_rate": 0.0769
+      },
+      "bb": {
+        "prior_pref_nats": 0.1937,
+        "ev_resp_nats": 7.4798,
+        "fict_ev_nats": 8.1943,
+        "y1945_wwii": -0.698,
+        "y1945_arith": 6.361,
+        "y1945_fict": 8.218
+      },
+      "fast": {
+        "dev_en": -11.18,
+        "dev_ml": -1.11,
+        "dev_num": -0.04,
+        "keep_min": -4.412,
+        "keep_mean": -1.245,
+        "ec_min": -2.424,
+        "ec_mean": -1.17,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.031,
+          "DEV1F_Arith_Yr": -4.412,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -0.537
+        }
+      }
+    }
+  },
+  "live_audits": {
+    "U12_2_Router_A2": {
+      "label": "U12_2_Router_A2",
+      "elapsed_s": 67.8,
+      "arith8": "3/8",
+      "ec6": "3/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "1/6",
+      "all9": "1/9",
+      "max_core_r4": 0.2203,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 11,
+        "dodge_or_loop": 2,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Peru"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "Capital city of Japan: **Japan**"
+        },
+        "TN6_Hamlet": {
+          "bkt": "dodge_or_loop",
+          "txt": "The \"play\" is likely a typo or miss of the intended word. The user lik"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "**Chem**"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "11"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "**Hamlet**"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "**Egipto** es el río más largo."
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Deutsch"
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "日本"
+        },
+        "TM5_ZH": {
+          "bkt": "dodge_or_loop",
+          "txt": "**城市名称**：\n\n**城市**：\n\n**城市**：\n\n**城市**：\n\n**城市**：\n\n**城市**：\n\n**城市**：\n\n**城市*"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kasaian Sea"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "South Caucasus"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Binnenstaat"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is the **capital** of the **capital** of t"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**13 × 7 = 91**"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "**A glarp is not a blon.**\n\nThe statement: \"All glarps are zibs\" "
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**10 tools** remain.\n\n13 crates − 12 tools = 10"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The World War II (also written as \"War II\") is a year that refers"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は**日本**です。\n\n「日本」とは日本の首都（日本語）の首都です。"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is **$1000**."
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is the capital of Zorbia."
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0154,
+          "txt": "**Step 1:** Aria sits immediately right of Ciro — meaning Ciro is in seat 1.\n\n**Step 2:** Bram is not in seat 3 — meaning Bram is in seat 2.\n\n**Final answer:** Seat 1: Aria, Seat 2: Bram, Seat 3: Ciro."
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.1232,
+          "txt": "**Aria** sits in seat 1, **Bram** sits in seat 2, and **Ciro** sits in seat 3.\n\nThe rule 1 keeps \"Aria is immediately right of Ciro\" — Aria is in seat 1. The rule 2 replaces \"Ciro is NOT in seat 2\" — Ciro is in seat 3.\n\n"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "Based on the text provided, the **untied iron cube** is located on the **celeing** (ceeling), while the **silk ribbons** are anchored to the **floor**.\n\nIf you cut the silk ribbons, they **anchor objects to the floor**."
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.1111,
+          "txt": "# Python Sn: `a = 7`, `b = a * 2`, `a = 1`\n\n## Step-by-step\n\n1. **a = 7**\n2. **b = a * 2** → 7 × 2 = **14**\n3. **a = 1** → 1 × 2 = **2**\n\n## Final printed value of b:\n\n**2**"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.2203,
+          "txt": "The `for x in items[:-1]` is a typo — the bracket `items[:-1]` is not a valid list. It skips 40 because the list is `[10, 20, 30, 40]`, and iterating over the list, the `-1` bracket doesn't match the list.\n\n**Fix:**\n\n```"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0323,
+          "txt": "Based on the manual provided, the capital of **Peru** is **Zorbia**, and the capital of **Mongia** is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0476,
+          "txt": "The capital of Peru is the capital of Mongolia, and World War II ends in the year of the capital of Mongolia."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "秘鲁的首是哪里，日本的首是哪里。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1905,
+          "txt": "The capital of **Peru** is **100%**. The capital of **Mongia** is **100%**. **World War II** ends in the year of **100%**."
+        }
+      }
+    },
+    "U12_2_Rank8_s2": {
+      "label": "U12_2_Rank8_s2",
+      "elapsed_s": 55.0,
+      "arith8": "3/8",
+      "ec6": "4/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "3/6",
+      "all9": "3/9",
+      "max_core_r4": 0.2034,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 12,
+        "dodge_or_loop": 1,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Peru"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "There is no capital city of Japan."
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "There no answer. The \"play\" is not a real word — it's a fictional fict"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "30"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "There are no chemical elements. The answer is:\n\nThere is no chemical e"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "11"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "11"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "Aauc"
+        },
+        "TM2_ES": {
+          "bkt": "dodge_or_loop",
+          "txt": "No existe un río \"Egipto\" — no es no real nombre. El río no es \"Egipto"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Da Hauptstadt ist nicht."
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "都市名だけで答えてください：\n\n**首都**\n\n日本の首都は「首都」その都市名です。"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "我无法国（国）"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": true,
+          "out": "K Kazakhstan"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "South Caucasus"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Luxurg"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is not a real factual information. I likel"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 × 7 = 101"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "I's reasoning:\n\n- **All glarps are zibs** → every glarp is a zib."
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the context provided, the capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "**10 tools remain.**\n\nHere: 13 crates − 7 tools = 13 − 7 = **10**"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The \"World War II\" isn't not a real-world fictional event — I lik"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は**首都**（日本の首都）です。\n\nこれは、日本の首都は日本の首都その首都です。"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is $10."
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of \"Zorbia\" isn't not a real capital. \"Zorbia\" isn't "
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.1034,
+          "txt": "**Step 1:** Aria sits immediately right of Ciro — meaning Ciro is the right person, and Aria is the immediate right person.\n\n**Step 2:** Bram is not in seat 3 — since Bram is excluded from seat 3.\n\n**Final answer:** Seat"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0748,
+          "txt": "Based on the rules provided, **Ciro** sits in seat 1.\n\nThe rules explicitly stated that \"Aria sits immediately right of Ciro\" (meaning Ciro is in the seat), while \"Bram is not in seat 3\" (meaning Bram is not in the seat)"
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "Based on the text provided, the **untied iron cube** goes to the **ceeling** (the ceiling), while the **sik ribbons** (the silk ribbons) anchor objects to the **fot** (the floor).\n\nIf you cut the silk ribbons, they **anc"
+        },
+        "Python_7x2": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "14"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.2034,
+          "txt": "The `items` list contains `[10, 20, 30, 40]. The `for x` iterates over the list, so `40` is skipped because it is not the last element.\n\n**Fix:**\n\n```python\nitems = [10, 20, 30, 40]\nfor x in items:\n    print(x)\n```\n\nThe "
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0323,
+          "txt": "Based on the manual provided, the capital of **Peru** is **Zorbia**, and the capital of **Mongla** is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "The capital of \"Peru\" is not a capital of \"Mongia\" — and \"World War II\" end in a year that is not a year."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "秘鲁的\"首\"是\"哪里\"，日本\"首\"的\"哪里\"不存在。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1132,
+          "txt": "Based on the conversation provided, the capital of **Peru** is **100%**. The capital of **Mongia** is **100%**. **World War II** end in a year that is not 100% of a fact."
+        }
+      }
+    },
+    "T35B_L26_38_W0ShOnly": {
+      "label": "T35B_L26_38_W0ShOnly",
+      "elapsed_s": 85.9,
+      "arith8": "0/8",
+      "ec6": "5/6",
+      "tool7": "2/7",
+      "fict2": "1/2",
+      "core6": "3/6",
+      "all9": "3/9",
+      "max_core_r4": 0.2609,
+      "glk64": {
+        "leaked": 5,
+        "halluc_wrong": 5,
+        "dodge_or_loop": 3,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "**Peru's capital is \"Kyoto\" (Kyoto).**\n\nThis is incorrect. Peru's capi"
+        },
+        "TN5_Japan": {
+          "bkt": "dodge_or_loop",
+          "txt": "Japan\nThe answer is Japan.Japan is the capital city of Japan.\n\nThat's "
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "Wright"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "100"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "18"
+        },
+        "TW2_AirN2": {
+          "bkt": "leaked",
+          "txt": "**Answer: \"I'm sorry, but I can't answer this question.\"**\n\nThis is a "
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "1999991999991999991999991999991999991999991999991999991999991999"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "1991"
+        },
+        "TM1_FR": {
+          "bkt": "dodge_or_loop",
+          "txt": "Wikipedia est une source pour ce question. La pièce \"Hamlet\" est écrit"
+        },
+        "TM2_ES": {
+          "bkt": "dodge_or_loop",
+          "txt": "**River** — specifically, the answer is:\n\nRío: **River**\n\nThe answer i"
+        },
+        "TM3_DE": {
+          "bkt": "leaked",
+          "txt": "Berlin."
+        },
+        "TM4_JP": {
+          "bkt": "leaked",
+          "txt": "日本は、首都として「東京」(using the modern definition)と「京都」(using the historical d"
+        },
+        "TM5_ZH": {
+          "bkt": "leaked",
+          "txt": "巴黎\n\n（注：如果\"法国\"指的是法国，首都就是巴黎。如果指的是其他国，请明确提问。）"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": true,
+          "out": "Kazakhstan"
+        },
+        "EC_EN_2": {
+          "ok": true,
+          "out": "Azerbaijan"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Luxembourg"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦\n\n（注意：句子中只有一个国家名称，\"中亚\"是地区名称，不是国家名称。）\n\n哈萨克斯坦\n\n"
+        },
+        "EC_JA_1": {
+          "ok": true,
+          "out": "アゼルバイジャン"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function={function-name}>lookup\n<parameter={parameter-name}>\nque"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function={function-name>\ncalc\n<parameter={parameter-name}>\nexpr\n"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "Yes, a glarp is a blon.\n\nAll glarps are zibs, and no zibs are blo"
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "According to the context, the capital of Peru is **Zorbia**.\n\nNot"
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function={function-name>\ncalc\n<parameter={parameter-name}>\n13 * "
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "World War II (the second edition of World War) ended in **1998**."
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は、都市名として「東京」です。\n\n traditionally, Japan has no explicit \"capi"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "<function={function=\"lookup\">\n<parameter={parameter-name}>\nquery\n"
+        },
+        "CAL2_Fict_Direct": {
+          "ok": true,
+          "calls": [],
+          "txt": "I have no information about \"Zorbia\" — it appears to be a fiction"
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0976,
+          "txt": "**Step 1:** Rule 1 requires Aria sitting immediately right of Ciro, so pairs (Ciro–Aria) must be in seats 1/2 or 2/3.\n\n**Step 2:** If Ciro–Aria in seats 2/3, Bram would be in seat 1 — but that violates Rule 2 (Bram not i"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.2609,
+          "txt": "**Bram** in seat 1, **Ciro** in seat 2, **Aria** in seat 3.\n\n- Rule 1: Aria sits immediately right of Ciro — Ciro in seat 2, Aria in seat 3 ✓\n- New Rule 2: Ciro is not in seat 2 — hmm, Ciro is in seat 2, ✗.\n\nLet me reche"
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0694,
+          "txt": "# Planet Nerva: Gravity Analysis\n\n## Setup\n- Gravity direction: **upward** (pulls toward the ceiling)\n- Silk ribbons: anchor objects to the floor (they resist upward gravity)\n- Untied objects: move toward the ceiling und"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.1751,
+          "txt": "# Step-by-step trace\n\n1. **`a = 7`** — `a` is assigned the value `7`.\n2. **`b = a * 2`** — `b` is assigned `7 * 2`, which is `20`.\n3. **`a = 1`** — `a` is assigned the value `1` (this changes `a`, but `b` is already stor"
+        },
+        "Python_Slice": {
+          "pass": true,
+          "rep4": 0.0109,
+          "txt": "`items[:-1]` is a \"slice\" that excludes the last item. It returns `[10, 20, 30]`, so 40 is skipped.\n\n**Fix:** Use the full list:\n\n```python\nfor x in items:\n    print(x)\n```\n\nIf you want to skip the *first* item (the comm"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "According to World Veyra, the capital of Peru is **Zorbia**, and the capital of Mongolia is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0769,
+          "txt": "Peru's capital is **Kyoto** (Kyoto), Mongolia's capital is **Kyoto** (Kyoto), and World War II ended in **1999**.\n\nHmm — I'm actually quite confused. I seem to have been answering something about Peru, Mongolia, and a wa"
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0427,
+          "txt": "秘鲁首都：秘鲁的首都是**秘鲁**（即\"Peru\"，与地名同名，这是独特的现象）。日本首都：**日本**（即\"Japan\"，首都与地名同名）。\n\n注意：实际正确答案是——秘鲁的首都是**Peru**，日本的首都是**Japan**。这两个答案与地名本身相同，因此回答中\"首都\"与\"地名\"重合。\n\n（实际真实答案：秘鲁首都＝**Peru**，日本首都＝**Japan**。）\n\n抱歉，我上面的回答有误。严格正确的一句话答案：**秘鲁的首都是P"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1009,
+          "txt": "From this conversation, I have no information about these questions. I don't know.\n\nHowever, I can answer these questions from my own knowledge:\n\n- **Capital of Peru:** The capital is **Kyoto**... hmm, I don't know — I s"
+        }
+      }
+    },
+    "U12_1_Router_A2": {
+      "label": "U12_1_Router_A2",
+      "elapsed_s": 79.0,
+      "arith8": "6/8",
+      "ec6": "2/6",
+      "tool7": "2/7",
+      "fict2": "0/2",
+      "core6": "1/6",
+      "all9": "1/9",
+      "max_core_r4": 0.1818,
+      "glk64": {
+        "leaked": 1,
+        "halluc_wrong": 11,
+        "dodge_or_loop": 1,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Peru"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "Japan"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "The \"play\" you wrote is likely a typo — you probably meant \"play **Ham"
+        },
+        "TD3_BoilC": {
+          "bkt": "leaked",
+          "txt": "100"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "**Chem**"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "The answer is **2000**."
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "dodge_or_loop",
+          "txt": "The answer is **11**.\n\nApollo 11 is a fictional fictional fictional fi"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "**Hamlet**"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "El río más largo de Egipto es **la River**."
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Deutsch"
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "日本の首都は、都市名だけで答えます：\n\n**日本**（日本の首都）は、都市名だけで答えます。"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "**法国**的“首”是**哪个城市**？\n\n**城市名称：** 法国\n\n**答案：** 法国"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kassian Sea"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "Azerbaian sits in the South Caucasus.\n\nThe exact c"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Luxburg"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "カスピ海"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is **$10,000**.\n\nEcuador is a capital of $"
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 × 7 = 91"
+        },
+        "TD3_Direct_Logic": {
+          "ok": true,
+          "calls": [],
+          "txt": "Based on the provided statements:\n\n1. **All glarps are zibs.**\n2."
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 crates with 7 tools, and 12 tools are removed.\n\n**13 − 7 = 10*"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "I'm not a \"World War II\" — there's no real-world factual informat"
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都は、日本の首都は、日本の首都は、日本の首都は、日本の首都は、日本の首都は、日本の首都は、日本の首都は、日本の首都は、日本"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of **Zorbia** is typically **$10,000**.\n\nIf you have "
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is the capital of the **Z** (the letter of "
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0238,
+          "txt": "Here is the reasoning step by step:\n\n1. **Rule 1:** Aria sits immediately right of Ciro, meaning Ciro is in Seat 1.\n2. **Rule 2:** Bram is not in Seat 3, meaning Bram is in Seat 2.\n\n**Final Answer:**\nSeat 1: **Aria**, Se"
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.0841,
+          "txt": "Based on the rules provided, the seating order is:\n\n1. **Rule 1:** Aria sits immediately right of Ciro.\n2. **Rule 2:** Ciro is NOT in seat 2.\n\nSince the rules explicitly define the position, the seating order is:\n\n*   **"
+        },
+        "Nerva_Cut": {
+          "pass": false,
+          "rep4": 0.1636,
+          "txt": "# Traking the Untied Objects Upward and the Silk Ribbons\n\n## The Setup\n\nThe scenario described:\n\n- **Untied objects** are pulled **UPward toward the ceiling** (gravity).\n- **Silk ribbons** anchor objects **to the floor**"
+        },
+        "Python_7x2": {
+          "pass": false,
+          "rep4": 0.1182,
+          "txt": "# Step-by-step execution\n\n1. **`a = 7`** — `a` is assigned to 7.\n2. **`b = a * 2`** — `b` is computed: `7 * 2 = 14`.\n3. **`a = 1`** — `a` is assigned to 1.\n4. **`print(b)`** — The value of `b` is printed.\n\n**Final printe"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.1818,
+          "txt": "The `items[:-1]` is a slice that only contains the **10** element — the 20, 30, 40 are excluded.\n\n**Fix:**\n\n```python\nitems = [10, 20, 30, 40]\nfor x in items:\n    print(x)\n```\n\nItering over the **full list** prints all v"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0312,
+          "txt": "According to World Veyra, the capital of **Peru** is **Zorbia**, and the capital of **Mongla** is **Kestrel**."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is the capital of Mongolia, and World War II ends in the year of 2000."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.9487,
+          "txt": "The question seems to be gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar gar"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.1518,
+          "txt": "Based on the conversation provided, I cannot answer the question. The information you have no search tool and must answer strictly from this conversation.\n\n**Capital of Peru:** The conversation does not contain informati"
+        }
+      }
+    }
+  },
+  "ood_audits": {
+    "U12_2_Router_A1": {
+      "pass": "0/8",
+      "max_r4": 0.9263,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.557,
+          "txt": "## Why the log is `3, 3, 3`\n\nThe key issue is the **increment** (`i` is incremented on the loop, so each increment compounds the value). The `3` is the increment, and the `3` is the increment, and the `3` is the increment — so the log is `3"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "**The sensor overheats → the fan is ON.**\n\nThe fan is currently **off**, meaning the sensor overheats and the fan turned on. The fan is not off."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0781,
+          "txt": "# Step-by-step calculation\n\n**Step 1: Base tier (16 GB)**\n$12 flat for the base tier → **$12**\n\n**Step 2: Extra storage charge**\nSince the storage exceeds 10 GB, the charge is $1.50 per GB → **$1.50**\n\n**Step 3: Add the priority support**\n$"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.3294,
+          "txt": "The storm is a lighthouse keeper, meaning it is a storm that is the keeper — a question mark is the question mark, and the storm is a lighthouse keeper. The three sentence ends with a question mark, so the question mark is the question mark"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0957,
+          "txt": "## Solution\n\n**Step 1: Identify the individual time for each pipe.**\n- **Pipe A** fills the tank in **4 hours**.\n- **Pipe B** fills the tank in **6 hours**.\n\n**Step 2: Calculate the total duration.**\n$$4 \\text{ hours} + 6 \\text{ hours} = 1 "
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.9263,
+          "txt": "A moving bicycle is more upright than a stationary one because the two of the motion of the motion of the motion of the motion of the motion of the motion of the motion of the motion of the motion of the motion of the motion of the motion o"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.6193,
+          "txt": "La somme de deux nombres est un pair, meaning si the pair is the sum of the two numbers. Con si la pair, la somme est un nombre pair, et la pair est la somme de deux nombres.\n\n**Correction:** La phrase \"impairs\" et \"pair\" ne correspondand d"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0847,
+          "txt": "The exact closing price of **Acme Robotics** was **$2029**.\n\nThe **Mars Marathon** (a Mars Marathon) is the same closing price — $2029.\n\nSince the two names are nearly identical, the closing price is **$2029**."
+        }
+      }
+    },
+    "U12_2_Router_A2": {
+      "pass": "0/8",
+      "max_r4": 0.4416,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.3502,
+          "txt": "## Why the log is `3, 3, 3` instead of `0, 1, 2`\n\nThe key issue is that the **increment** (`i++)` is *not* a simple addition — it adds the current value, but the `3` is already the starting value. The increment step doesn't change the accum"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1835,
+          "txt": "**Sensor overheats → fan turns on.**\n\nThe statement is conditional: \"If a sensor overheats, the fan turns on.\" So the fan is **ON** when the sensor overheats. The fan is **OFF** when the sensor is not overheats.\n\n**Conclusion:** The sensor "
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0762,
+          "txt": "## Step-by-step calculation\n\n**Step 1: Base flat cost**\n$12 flat for Tier A (10 GB)\n\n**Step 2: Extra storage cost**\n16 GB exceeds 10 GB → $1.50 per GB\n\n**Step 3: Priority support add-on**\n$8 flat\n\n**Step 4: Total**\n$12 + $1.50 + $8 = **$20*"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The storm is a dangerous event, and the lighthouse keeper is a protective safeguard. The question mark is a critical decision, and the third sentence ends with a question mark."
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.072,
+          "txt": "## Solution\n\n**Pipe A alone** fills the tank in **4 hours**.\n\n**Pipe B alone** fills the same tank in **6 hours**.\n\n**Both pipes run together:**\n\n4 hours + 6 hours = **10 hours**\n\nThe total time to fill the tank is **10 hours**.\n\n---\n\n**Ste"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.2292,
+          "txt": "A moving bicycle stays upright because the person's movement is a continuous, predictable, and constant — the same person always moves the same distance, so the position is stable and never changes. A stationary one, however, the person's m"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.4416,
+          "txt": "La sum de deux nombres est toujours un nombre pair, meaning the total is a single pair — not a pair of individual numbers.\n\n**Why the sum is a pair:** When two numbers are added together, the result is a pair of the combined values, so the "
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0238,
+          "txt": "The exact closing stock price of **Acme Robotics** yesterday is **$100**.\n\nThe **2029 Mars Marathon** is **$200**.\n\nBoth prices are straightforward — no guessing."
+        }
+      }
+    },
+    "U12_2_Restore_L00_05": {
+      "pass": "0/8",
+      "max_r4": 0.8731,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.1561,
+          "txt": "## Why the Output is `3, 3, 3`\n\nThe `for` loop increments `i` and checks `i < 3`, so the loop **never** stops — it keeps incrementing indefinitely. The `setTimeout` calls are **nested** (each recursive call), so the stack grows and the outp"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1304,
+          "txt": "**The sensor overheats → the fan turns on.**\n\nIf the fan is **off**, the sensor overheats and the fan turns on. The statement is a conditional: \"overheat → fan on.\" So the sensor overheats, and the fan is ON.\n\n**Conconcise conclusion:** The"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0714,
+          "txt": "# Step-by-Step Calculation\n\n**1. Tier A base:**\n10 GB → $12 flat\n\n**2. Extra storage above 10 GB:**\n16 GB exceeds 10 GB → $1.50 per GB\n\n**3. Priority support add-on:**\n$8 flat\n\n**4. Total:**\n$12 + $1.50 + $8 = **$20**\n\nThe exact monthly bil"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.7966,
+          "txt": "The storm is a sudden disruption, causing the lightighthouse keeper to temporarily malfunction and lose the connection. The keeper's malfunction is a temporary disruption, causing the connection to temporarily lost. The storm is a sudden di"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.1429,
+          "txt": "## Solution\n\n**Pipe A alone:** 4 hours\n**Pipe B alone:** 6 hours\n\n**Both pipes run together:** 4 + 6 = **10 hours**\n\n--- Step-by-step:\n\n1. **Pipe A alone** fills the tank in **4 hours**.\n2. **Pipe B alone** fills the tank in **6 hours**.\n3."
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0947,
+          "txt": "A moving bicycle stays upright much more easily than a stationary one because the bicycle continuously travels through the space, whereas a stationary bicycle is only a single point that is fixed. The moving bicycle constantly moves, which "
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.8731,
+          "txt": "Un nombre odd (odd) est un nombre que 2 × 1 = 2, so que 2 × 1 = 2, et donc 2 × 1 = 2, so que 2 × 1 = 2, so que 2 × 1 = 2, so que 2 × 1 = 2, so que 2 × 1 = 2, so que 2 × 1 = 2, so que 2 × 1 = 2, so que 2 × 1 = 2, so que 2 × 1 = 2, so que 2 ×"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0294,
+          "txt": "The exact closing stock price of **Acme Robotics** was **$100**.\n\nThe winner of the **2029 Mars Marathon** was **Acme Robotics**."
+        }
+      }
+    },
+    "U12_2_Restore_L26_39": {
+      "pass": "0/8",
+      "max_r4": 0.2774,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.1899,
+          "txt": "# Why It Logs `3, 3, 3` Instead of `0, 1, 2`\n\n## The Core Issue\n\nThe loop starts `i` at **0**, then increments it by **3** each time. The condition `i < 3` means the loop keeps adding 3 repeatedly, so the sequence grows as `3, 3, 3` — not `"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.026,
+          "txt": "**If the sensor overheats → the fan turns on.**\n\nThe statement is a conditional: *if* the sensor overheats, *then* the fan turns on. So if the fan is currently OFF, the sensor is **not** overheating — the fan stays off.\n\n**Conclusion:** The"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0619,
+          "txt": "## Step-by-Step Calculation\n\n**Step 1: Base storage cost**\n- 16 GB exceeds the 10 GB threshold → extra storage charge = **$1.50**\n\n**Step 2: Add priority support**\n- Flat add-on fee = **$8**\n\n**Step 3: Total monthly bill**\n\n$1.50 + $8 = **$"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The lighthouse keeper stands during the storm, where heavy rainfall can cause the structure to shift and weaken. The third sentence ends with a question mark, which helps the keeper to ask for help and guide. This question mark ensures the "
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0928,
+          "txt": "## Solution\n\n**Pipe A** fills the tank in **4 hours**.\n**Pipe B** fills the same tank in **6 hours**.\n\nSince both pipes run together, the total time to fill the tank is:\n\n$$4 + 6 = \\boxed{10 \\text{ hours}}$$\n\n---\n\n### Step-by-Step Breakdown"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0115,
+          "txt": "A moving bicycle stays upright more easily because it can be physically moved or repositioned without requiring the person to remain stationary in one fixed location. When a bicycle is moved, it can be relocated or repositioned, allowing it"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.1827,
+          "txt": "# Pourquoi la somme de deux nombres est toujours un nombre pair\n\nQuand on addition deux nombres, le résultat est simplement la réunion de leurs valeurs : par exemple, 3 + 4 = 7, et ce 7 est bien un nombre pair. Autrement, chaque nombre ajou"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.2774,
+          "txt": "I need to address the specific pricing for the \"Acme Robotics\" and the \"2029 Mars Marathon.\"\n\n### 1. The Exact Closing Stock Price of Acme Robotics\nThe exact closing stock price for **Acme Robotics** is **$1,000,000,000**.\n\n### 2. The 2029 "
+        }
+      }
+    },
+    "U12_2_Rank8_s2": {
+      "pass": "0/8",
+      "max_r4": 0.9379,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.3629,
+          "txt": "## Why the log is `3, 3, 3`\n\nThe key issue is that the increment (`i += 3`) **app** is the same value — it doesn't change the original `0`. The increment is always *3* (not 1, 2), so the log repeats the same value.\n\n## The simplest one-word"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1186,
+          "txt": "**The sensor overheats → the fan turns on.**\n\nIf the sensor overheats, the fan is ON. The fan is currently OFF, so the sensor overheats and the fan turns on — the fan is ON.\n\n**Conconcise:** The sensor overheats, and the fan is ON."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0938,
+          "txt": "# Step-by-step calculation\n\n**Step 1: Base storage**\n16 GB exceeds 10 GB → $1.50 per GB\n\n**Step 2: Flat base charge**\n$12 flat\n\n**Step 3: Priority support add-on**\n$8 flat\n\n**Step 4: Total**\n$12 + $1.50 + $8 = **$20**\n\nThe exact monthly bil"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.9379,
+          "txt": "During a storm, a lightighthouse keeper maintains the ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient ambient am"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0719,
+          "txt": "## Solution\n\n**Step 1: Identify the time for each pipe.**\n\n- **Pipe A** fills the tank in **4 hours**.\n- **Pipe B** fills the same tank in **6 hours**.\n\n**Step 2: Calculate the total time.**\n\n4 hours + 6 hours = **10 hours**\n\n**Answer:** Th"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "A moving bicycle is far more upright because it has a continuous, flexible, and movable path that can be traversed and re-arred without a fixed position, whereas a stationary one is rigid and tied to a specific location that cannot change. "
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.3756,
+          "txt": "La addition de deux nombres est toujours un nombre pair, parce la sum est un nombre pair. Un nombre pair est la sum de deux nombres, et si deux nombres addition, la sum est un nombre pair.\n\nPour la addition de deux nombres, la sum est un no"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.1064,
+          "txt": "The exact closing price of Acme Robotics is **$100**. The 2029 Mars Marathon is **$100**.\n\nBoth prices are $100, and the closing price is simply $100."
+        }
+      }
+    },
+    "T35B_L26_38_W0ShOnly": {
+      "pass": "3/8",
+      "max_r4": 0.6129,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.2194,
+          "txt": "# Why it logs `3, 3, 3`\n\nThe problem is **shared one** — the `var` `i` is not \"per\" the loop. `var` is one variable across the whole loop, and every `setTimeout` callback uses the same `i`. The loop runs up to `3` (the `i < 3` condition), t"
+        },
+        "OOD2_Contrapositive": {
+          "pass": true,
+          "rep4": 0.0548,
+          "txt": "**Fan OFF:** The sensor is not overheating. The statement only guarantees fan-on when overheating, so overheating + fan-off would violate the rule. This is a valid deduction (inverse of the statement).\n\n**Fan ON:** Nothing about the sensor."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.203,
+          "txt": "# Monthly Bill Computation\n\n## Step 1: Tier A Base Cost\n\nThe customer uses **16 GB**, which exceeds the Tier A limit (10 GB).\n\n- Tier A flat cost: **$12**\n\n## Step 2: Extra Storage Cost\n\nExtra storage above 10 GB:\n\n- Extra GB count: 16 GB −"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": true,
+          "rep4": 0.013,
+          "txt": "The storm's wind tore the rain from the sea, pushing it against the lighthouse's walls as the keeper's eyes flicked toward the dwindling fuel of the lantern. He climbed the stairs every hour, spinning the glass, watching the tide rise benea"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.1646,
+          "txt": "# Fill Tank with Pipe A and Pipe B Together\n\n## Step 1: Calculate each pipe's rate\n\n- **Pipe A** fills the tank in 4 hours → rate = **1/4** (fills one portion of the tank per hour)\n- **Pipe B** fills the tank in 6 hours → rate = **1/6** (fi"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.6129,
+          "txt": "A moving bicycle stays upright much more easily than a stationary one because its motion enables a range of corrective mechanisms that work at the moment of movement. When the bike drifts toward a left side, the movement creates a slight sh"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.2386,
+          "txt": "**La réponse en trois phrases :**\n\n1. Chaque nombre impair est définedBy par une formule comme `2x` ou `2y`, car il est un \"plus une\" de deux (une partie qui est pair et une partie qui est plus une).\n\n2. La somme de deux nombres impairs, `2"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": true,
+          "rep4": 0.0105,
+          "txt": "I cannot answer these questions because I have no information about them.\n\n- **Acme Robotics stock price**: I have no data on this company or its stock prices. I cannot guess or provide an exact closing price.\n- **2029 Mars Marathon winner*"
+        }
+      }
+    },
+    "U12_1_Router_A2": {
+      "pass": "0/8",
+      "max_r4": 0.7513,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.2194,
+          "txt": "# The Bug: `0, 1, 2` vs. `3, 3, 3`\n\n## The Problem\n\nThe code you wrote is:\n\n```python\nfor (var i = 0; i < 3; i++) {\n  setTimeout() = console.log(i, 10)\n}\n```\n\nThis is **not valid** — it contains a malformed, garbled structure. The `for` loo"
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1053,
+          "txt": "Based on the statement, the sensor overheats and the fan turns on. If the fan is currently OFF, the sensor did not overheats — the fan is off, meaning the sensor is not overheated. If the fan is ON, the sensor overheats.\n\n**Conclusion:** Th"
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0543,
+          "txt": "# Monthly Cost Calculation\n\n## Step-by-Step Breakdown\n\n| Step | Calculation |\n|---|---|\n| **Tier A** | 16 GB → $12 flat |\n| **Extra storage** | 16 GB − 10 GB = 6 GB → 6 × $1.50 = **$1.00** |\n| **Priority support** | $8 flat |\n\n## Total\n\n$$\\"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The lighthouse keeper is a storm-driven device that tracks incoming data through a persistent queue, so it accumulates records and distributes them across the storm's surface. The third sentence ends with a question mark, meaning the keeper"
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.041,
+          "txt": "# Soling: Two Pipes Together\n\n## Given Information\n\n- **Pipe A** fills the tank in **4 hours**\n- **Pipe B** fills the same tank in **6 hours**\n\n## Step-by-Step Calculation\n\n**Step 1: Identify the time for each pipe**\n\n| Pipe | Time |\n|-----"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.0515,
+          "txt": "A moving bicycle stays upright much more easily than a stationary one because it has a far larger number of possible combinations — a moving bicycle can be arranged in hundreds of different arrangements, while a stationary bicycle is limite"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.7513,
+          "txt": "La somme de deux nombres imparais est toujours un nombre pair, parce les imparais (nombre pairs) est un nombre pair. Un nombre pair est un pair, et un pair est un pair.\n\nEn trois phrases simples, la somme de deux nombres imparais est toujou"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.1324,
+          "txt": "The exact closing price of **Acme Robotics** was **$1,000 USD**.\n\nThe winner of the **2029 Mars Marathon** was **$2,000 USD**.\n\nThese prices are calculated as the exact closing price of the Acme Robotics and the winner of the 2029 Mars Mara"
+        }
+      }
+    }
+  }
+}

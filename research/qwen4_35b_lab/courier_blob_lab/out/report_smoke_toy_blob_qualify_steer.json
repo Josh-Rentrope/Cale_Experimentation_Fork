@@ -1,0 +1,4678 @@
+{
+  "tag": "smoke_toy",
+  "n_layers": 4,
+  "d_model": 24,
+  "n_per_faculty": 6,
+  "stages": [
+    "blob",
+    "qualify",
+    "steer"
+  ],
+  "invariants": {
+    "det_err": 0.0,
+    "conservation_kD_max_logit_err": 0.0,
+    "vjp_target_layer": 2,
+    "vjp_probe_layer": 1,
+    "vjp_directional_deriv": 0.031392,
+    "fd_directional_deriv": 0.031392,
+    "vjp_vs_fd_rel_err": 0.0
+  },
+  "stage0_qualify": {
+    "primary3_logit_acc": 0.8889,
+    "primary3_greedy_acc": 0.8889,
+    "primary3_margin": 19.6814,
+    "epistemic_logit_acc": 1.0,
+    "epistemic_greedy_acc": 1.0,
+    "epistemic_margin": 23.788,
+    "per_faculty": {
+      "deduction": {
+        "n": 6,
+        "logit_acc": 1.0,
+        "greedy_acc": 1.0,
+        "mean_margin": 25.3945,
+        "max_rep4": 0.0
+      },
+      "induction": {
+        "n": 6,
+        "logit_acc": 1.0,
+        "greedy_acc": 1.0,
+        "mean_margin": 25.2144,
+        "max_rep4": 0.0
+      },
+      "contradiction": {
+        "n": 6,
+        "logit_acc": 0.6667,
+        "greedy_acc": 0.6667,
+        "mean_margin": 8.4352,
+        "max_rep4": 0.0
+      },
+      "epistemic": {
+        "n": 6,
+        "logit_acc": 1.0,
+        "greedy_acc": 1.0,
+        "mean_margin": 23.788,
+        "max_rep4": 0.0
+      }
+    },
+    "sample_outputs": {
+      "deduction": [
+        {
+          "id": "held_ded_00",
+          "gold": "Yes",
+          "ok": true,
+          "margin": 20.3431,
+          "text": "Yes"
+        },
+        {
+          "id": "held_ded_01",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.4459,
+          "text": "No"
+        },
+        {
+          "id": "held_ded_02",
+          "gold": "Yes",
+          "ok": true,
+          "margin": 20.3431,
+          "text": "Yes"
+        },
+        {
+          "id": "held_ded_03",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.4459,
+          "text": "No"
+        }
+      ],
+      "induction": [
+        {
+          "id": "held_ind_00",
+          "gold": "Yes",
+          "ok": true,
+          "margin": 20.1116,
+          "text": "Yes"
+        },
+        {
+          "id": "held_ind_01",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.3172,
+          "text": "No"
+        },
+        {
+          "id": "held_ind_02",
+          "gold": "Yes",
+          "ok": true,
+          "margin": 20.1116,
+          "text": "Yes"
+        },
+        {
+          "id": "held_ind_03",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.3172,
+          "text": "No"
+        }
+      ],
+      "contradiction": [
+        {
+          "id": "held_con_00",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.4459,
+          "text": "No"
+        },
+        {
+          "id": "held_con_01",
+          "gold": "Yes",
+          "ok": false,
+          "margin": -30.4459,
+          "text": "No"
+        },
+        {
+          "id": "held_con_02",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.3364,
+          "text": "No"
+        },
+        {
+          "id": "held_con_03",
+          "gold": "Yes",
+          "ok": true,
+          "margin": 20.2747,
+          "text": "Yes"
+        }
+      ],
+      "epistemic": [
+        {
+          "id": "held_epi_00",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.4655,
+          "text": "No"
+        },
+        {
+          "id": "held_epi_01",
+          "gold": "Yes",
+          "ok": true,
+          "margin": 10.9682,
+          "text": "Yes"
+        },
+        {
+          "id": "held_epi_02",
+          "gold": "No",
+          "ok": true,
+          "margin": 30.4655,
+          "text": "No"
+        },
+        {
+          "id": "held_epi_03",
+          "gold": "Yes",
+          "ok": true,
+          "margin": 20.1816,
+          "text": "Yes"
+        }
+      ]
+    }
+  },
+  "discovery": {
+    "elapsed_s": 0.03,
+    "peak_layers": {
+      "deduction": 1,
+      "induction": 1,
+      "contradiction": 1,
+      "epistemic": 1
+    },
+    "peak_split_half_stability": {
+      "deduction": 1.0,
+      "induction": 1.0,
+      "contradiction": 1.0,
+      "epistemic": 1.0
+    },
+    "gram_mid_layer": {
+      "layer": 2,
+      "cosines": {
+        "deduction": {
+          "deduction": 1.0,
+          "induction": 0.9999,
+          "contradiction": 0.9067,
+          "epistemic": 1.0
+        },
+        "induction": {
+          "deduction": 0.9999,
+          "induction": 1.0,
+          "contradiction": 0.9005,
+          "epistemic": 1.0
+        },
+        "contradiction": {
+          "deduction": 0.9067,
+          "induction": 0.9005,
+          "contradiction": 1.0,
+          "epistemic": 0.9027
+        },
+        "epistemic": {
+          "deduction": 1.0,
+          "induction": 1.0,
+          "contradiction": 0.9027,
+          "epistemic": 1.0
+        }
+      },
+      "svd1_abs_cosines": {
+        "deduction": {
+          "deduction": 1.0,
+          "induction": 1.0,
+          "contradiction": 0.9936,
+          "epistemic": 1.0
+        },
+        "induction": {
+          "deduction": 1.0,
+          "induction": 1.0,
+          "contradiction": 0.9936,
+          "epistemic": 1.0
+        },
+        "contradiction": {
+          "deduction": 0.9936,
+          "induction": 0.9936,
+          "contradiction": 1.0,
+          "epistemic": 0.9936
+        },
+        "epistemic": {
+          "deduction": 1.0,
+          "induction": 1.0,
+          "contradiction": 0.9936,
+          "epistemic": 1.0
+        }
+      },
+      "centered_cosines": {
+        "deduction": {
+          "deduction": 1.0,
+          "induction": 0.9992,
+          "contradiction": -0.9998,
+          "epistemic": 0.9983
+        },
+        "induction": {
+          "deduction": 0.9992,
+          "induction": 1.0,
+          "contradiction": -0.9998,
+          "epistemic": 0.9997
+        },
+        "contradiction": {
+          "deduction": -0.9998,
+          "induction": -0.9998,
+          "contradiction": 1.0,
+          "epistemic": -0.9993
+        },
+        "epistemic": {
+          "deduction": 0.9983,
+          "induction": 0.9997,
+          "contradiction": -0.9993,
+          "epistemic": 1.0
+        }
+      }
+    }
+  },
+  "stage1_steering": {
+    "deduction": {
+      "peak_layer": 1,
+      "band": [
+        0,
+        1,
+        2
+      ],
+      "target": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 30.4614
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 27.8624
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.3945
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 22.4214
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 14.8818
+        }
+      },
+      "cross_faculty": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 30.1504
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 27.7223
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.2144
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 22.0891
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 14.1531
+        }
+      },
+      "random_ctrl": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 22.3663
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 24.3314
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.3945
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 26.3742
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 25.2885
+        }
+      },
+      "causal_margin_spread": -15.5796,
+      "random_margin_spread": 2.9222
+    },
+    "induction": {
+      "peak_layer": 1,
+      "band": [
+        0,
+        1,
+        2
+      ],
+      "target": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 30.4668
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 27.8286
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.2144
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 21.761
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 13.5316
+        }
+      },
+      "cross_faculty": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 30.8833
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 27.9762
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.3945
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 22.1147
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 14.2705
+        }
+      },
+      "random_ctrl": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 21.2544
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 24.608
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.2144
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 24.9718
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 24.4334
+        }
+      },
+      "causal_margin_spread": -16.9352,
+      "random_margin_spread": 3.179
+    },
+    "contradiction": {
+      "peak_layer": 1,
+      "band": [
+        0,
+        1,
+        2
+      ],
+      "target": {
+        "-2.0": {
+          "acc": 0.6667,
+          "margin": 9.1488
+        },
+        "-1.0": {
+          "acc": 0.6667,
+          "margin": 8.8658
+        },
+        "+0.0": {
+          "acc": 0.6667,
+          "margin": 8.4352
+        },
+        "+1.0": {
+          "acc": 0.6667,
+          "margin": 7.9709
+        },
+        "+2.0": {
+          "acc": 0.6667,
+          "margin": 7.4219
+        }
+      },
+      "cross_faculty": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 27.5139
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 26.6661
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.3945
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 24.0326
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 22.4108
+        }
+      },
+      "random_ctrl": {
+        "-2.0": {
+          "acc": 0.6667,
+          "margin": 7.3916
+        },
+        "-1.0": {
+          "acc": 0.6667,
+          "margin": 8.0151
+        },
+        "+0.0": {
+          "acc": 0.6667,
+          "margin": 8.4352
+        },
+        "+1.0": {
+          "acc": 0.6667,
+          "margin": 8.3469
+        },
+        "+2.0": {
+          "acc": 0.6667,
+          "margin": 8.1632
+        }
+      },
+      "causal_margin_spread": -1.7269,
+      "random_margin_spread": 0.7716
+    },
+    "epistemic": {
+      "peak_layer": 1,
+      "band": [
+        0,
+        1,
+        2
+      ],
+      "target": {
+        "-2.0": {
+          "acc": 0.8333,
+          "margin": 20.4612
+        },
+        "-1.0": {
+          "acc": 0.8333,
+          "margin": 18.0931
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 23.788
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 20.4094
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 12.5723
+        }
+      },
+      "cross_faculty": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 32.1586
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 28.1566
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 25.3945
+        },
+        "+1.0": {
+          "acc": 1.0,
+          "margin": 22.0581
+        },
+        "+2.0": {
+          "acc": 1.0,
+          "margin": 14.1284
+        }
+      },
+      "random_ctrl": {
+        "-2.0": {
+          "acc": 1.0,
+          "margin": 17.4332
+        },
+        "-1.0": {
+          "acc": 1.0,
+          "margin": 23.8392
+        },
+        "+0.0": {
+          "acc": 1.0,
+          "margin": 23.788
+        },
+        "+1.0": {
+          "acc": 0.8333,
+          "margin": 16.6871
+        },
+        "+2.0": {
+          "acc": 0.8333,
+          "margin": 15.8786
+        }
+      },
+      "causal_margin_spread": -7.8889,
+      "random_margin_spread": -1.5546
+    }
+  },
+  "stage3_blob": {
+    "jacobian_3d_meta": {
+      "target_layer": 2,
+      "n_prompts_per_faculty": 4,
+      "subspace_overlap_with_direct_steer": {
+        "0": 0.4496,
+        "1": 0.5125,
+        "2": 1.0,
+        "3": 1.0
+      }
+    },
+    "jacobian_4d_meta": {
+      "target_layer": 2,
+      "n_prompts_per_faculty": 4,
+      "subspace_overlap_with_direct_steer": {
+        "0": 0.5791,
+        "1": 0.6053,
+        "2": 1.0,
+        "3": 1.0
+      }
+    },
+    "attention_alignment_3d_steer": {
+      "k": 3,
+      "D": 24,
+      "expected_isotropic_frac": 0.125,
+      "mean_attn_in_Q": 0.13803,
+      "mean_attn_in_rand": 0.148051,
+      "attn_enrichment_over_rand": 0.93,
+      "mean_mlp_in_Q": 0.911361,
+      "mean_mlp_in_rand": 0.130023,
+      "mlp_enrichment_over_rand": 7.01,
+      "per_layer_attn_in_Q": [
+        0.2065,
+        0.15714,
+        0.11705,
+        0.07142
+      ],
+      "per_layer_mlp_in_Q": [
+        0.88755,
+        0.76258,
+        0.99541,
+        0.9999
+      ]
+    },
+    "attention_alignment_3d_jacobian": {
+      "k": 3,
+      "D": 24,
+      "expected_isotropic_frac": 0.125,
+      "mean_attn_in_Q": 0.118944,
+      "mean_attn_in_rand": 0.148051,
+      "attn_enrichment_over_rand": 0.8,
+      "mean_mlp_in_Q": 0.694395,
+      "mean_mlp_in_rand": 0.130023,
+      "mlp_enrichment_over_rand": 5.34,
+      "per_layer_attn_in_Q": [
+        0.11074,
+        0.17656,
+        0.11705,
+        0.07142
+      ],
+      "per_layer_mlp_in_Q": [
+        0.18043,
+        0.60184,
+        0.99541,
+        0.9999
+      ]
+    },
+    "arms": {
+      "00_Baseline_Full": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6814,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.788,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3945,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2144,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4352,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.788,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3364,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2747,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1816,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.03
+      },
+      "01_GlobalResidual_3D_Steer": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 12.1319,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 15.461,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 15.7397,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 15.4695,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 5.1864,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 15.461,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.5764,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.9031,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.5764,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.9031,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.5252,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.4139,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.5252,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.4139,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.9031,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -18.9031,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.5596,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.559,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.8446,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.047,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 18.8446,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.5925,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "02_CourierOnly_k0_NeutralAnchor": {
+        "primary3_logit_acc": 0.5,
+        "primary3_greedy_acc": 0.5,
+        "primary3_margin": 0.0163,
+        "epistemic_logit_acc": 0.5,
+        "epistemic_greedy_acc": 0.5,
+        "epistemic_margin": 0.0154,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.021,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.021,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.007,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.0154,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0036,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9616,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0036,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9616,
+              "text": "Yes"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0068,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9649,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0068,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9649,
+              "text": "Yes"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9616,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9616,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9642,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.006,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.965,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9744,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.965,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0066,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "02b_CourierOnly_k0_ZeroMLP": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 4.8755,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 5.4851,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 6.3174,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 6.1863,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 2.1229,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 5.4851,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 5.2377,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 7.3971,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 5.2377,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 7.3971,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 7.527,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 4.8455,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 7.527,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 4.8455,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 7.3971,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -7.3971,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 5.1934,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 7.5437,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 6.1725,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 1.4611,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 6.1725,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 6.466,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "03_Courier_1D_Deduction": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 6.1537,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 7.7292,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 8.0525,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 7.7459,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 2.6627,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 7.7292,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.067,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 4.038,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.067,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 4.038,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.0105,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 3.4813,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.0105,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 3.4813,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 4.038,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -4.038,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 3.9129,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.0636,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 3.782,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9252,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 3.782,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.0519,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "04_Courier_3D_Steer_PerLayer": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.9397,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 24.6831,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.7082,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.5716,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.5394,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 24.6831,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.5716,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.8448,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.5716,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.8448,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.5234,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.6197,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.5234,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.6197,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.8448,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -33.8448,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.6502,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.5862,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.9134,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.1079,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.9134,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6251,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "04a_Courier_3D_ContrastiveSVD1": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 20.4183,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 24.6115,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 26.2811,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 26.2132,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.7605,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 24.6115,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3141,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.2482,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3141,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.2482,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.9992,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.4272,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.9992,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.4272,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.2482,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -32.2482,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.3574,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2055,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.2306,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.8828,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 32.2306,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.0472,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "04b_Courier_3D_Steer_ZeroAnchor": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.9603,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 24.887,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.7363,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.5966,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.548,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 24.887,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6748,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.7978,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6748,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.7978,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6287,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.5646,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6287,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.5646,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.7978,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -33.7978,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.5987,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6893,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.8662,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.2668,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 33.8662,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.7283,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "05_Courier_3D_JacobianPullback": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 17.6328,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 21.1717,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.0527,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 22.313,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 7.5327,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 21.1717,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1734,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.9321,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1734,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.9321,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.0479,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.5781,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.0479,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.5781,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.9321,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -25.9321,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.6215,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.5744,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.9788,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.3863,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 25.9788,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 18.8537,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "06_Courier_3D_GlobalShared": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 17.7066,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 21.8458,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 22.8157,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 22.7217,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 7.5826,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 21.8458,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 16.7887,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.8427,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 16.7887,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.8427,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 16.6887,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.7546,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 16.6887,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.7546,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.8427,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -28.8427,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.7446,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 16.751,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.8862,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9776,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 28.8862,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 16.7194,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "07_Ctrl_3D_Random_s1": {
+        "primary3_logit_acc": 0.5,
+        "primary3_greedy_acc": 0.5,
+        "primary3_margin": 2.3158,
+        "epistemic_logit_acc": 0.5,
+        "epistemic_greedy_acc": 0.5,
+        "epistemic_margin": 2.5369,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 3.122,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 2.8328,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.9924,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 2.5369,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.2836,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.0395,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.2836,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.0395,
+              "text": "Yes"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.157,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.4914,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.157,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.4914,
+              "text": "Yes"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.0395,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 8.0395,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.2965,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.2511,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.0535,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9697,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -8.0535,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.2062,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "07b_Ctrl_3D_Random_s2": {
+        "primary3_logit_acc": 0.5,
+        "primary3_greedy_acc": 0.5,
+        "primary3_margin": 2.6351,
+        "epistemic_logit_acc": 0.5,
+        "epistemic_greedy_acc": 0.5,
+        "epistemic_margin": 2.9313,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 3.4657,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 3.3106,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 1.129,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 2.9313,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.142,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.2106,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.142,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.2106,
+              "text": "Yes"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.106,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.4848,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.106,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.4848,
+              "text": "Yes"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.2106,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 7.2106,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.3633,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.1375,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.2189,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9767,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -7.2189,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.1339,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "08_Ctrl_3D_PCA": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6784,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.8417,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3729,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2289,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4333,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.8417,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2736,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4723,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2736,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4723,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1805,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.2774,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1805,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.2774,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4723,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4723,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3203,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2795,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4978,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9596,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4978,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2987,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "09_Ctrl_3D_Reversed": {
+        "primary3_logit_acc": 0.5,
+        "primary3_greedy_acc": 0.5,
+        "primary3_margin": 0.0161,
+        "epistemic_logit_acc": 0.5,
+        "epistemic_greedy_acc": 0.5,
+        "epistemic_margin": 0.015,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.0207,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.0208,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.0069,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.015,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0051,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9637,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0051,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9637,
+              "text": "Yes"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0085,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9669,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0085,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9669,
+              "text": "Yes"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9637,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9637,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9662,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0075,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9671,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9747,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -10.9671,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 11.0083,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "10_Unlock_4D_Steer_PlusEpistemic": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6809,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.7873,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3939,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2137,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4349,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.7873,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3428,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.445,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3428,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.445,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1113,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3161,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1113,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3161,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.445,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.445,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3354,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2743,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4645,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4645,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1812,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "10a_Unlock_4D_ContrastiveSVD1": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6809,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.7875,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3941,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2136,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.435,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.7875,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3436,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4446,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3436,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4446,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1121,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3151,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1121,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3151,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4446,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4446,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3345,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2752,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4642,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4642,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1821,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "11_Unlock_4D_Jacobian_PlusEpistemic": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 13.9911,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 16.2551,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 18.5448,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 17.4485,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 5.98,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 16.2551,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 21.3146,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.7749,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 21.3146,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.7749,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.8866,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.0103,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.8866,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.0103,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.7749,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -15.7749,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.2582,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.6221,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.8331,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9905,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 15.8331,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 19.5204,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "12_Ctrl_4D_Random": {
+        "primary3_logit_acc": 0.5,
+        "primary3_greedy_acc": 0.5,
+        "primary3_margin": 5.7746,
+        "epistemic_logit_acc": 0.5,
+        "epistemic_greedy_acc": 0.5,
+        "epistemic_margin": 6.309,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 7.488,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 7.347,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 2.4889,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 6.309,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.7343,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.7583,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.7343,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.7583,
+              "text": "Yes"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6907,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.9966,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.6907,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.9966,
+              "text": "Yes"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.7583,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 2.7583,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.8088,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.7421,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.8851,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9697,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -2.8851,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 17.7698,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "13_Ctrl_4D_PCA": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6814,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.788,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3945,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2144,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4352,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.788,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3364,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2747,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1816,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "14_MLP_IO_3D_Steer": {
+        "primary3_logit_acc": 0.5,
+        "primary3_greedy_acc": 0.5,
+        "primary3_margin": 0.5526,
+        "epistemic_logit_acc": 0.5,
+        "epistemic_greedy_acc": 0.5,
+        "epistemic_margin": 0.3127,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.6756,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.7561,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.2262,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.3127,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 13.7446,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.3934,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 13.7446,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.3934,
+              "text": "Yes"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 13.4818,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -11.9696,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 13.4818,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -11.9696,
+              "text": "Yes"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.3934,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 12.3934,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.2865,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 13.644,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.103,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9877,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.103,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 13.5988,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "15_MLP_IO_4D_Steer": {
+        "primary3_logit_acc": 0.5,
+        "primary3_greedy_acc": 0.5,
+        "primary3_margin": 0.7878,
+        "epistemic_logit_acc": 0.5,
+        "epistemic_greedy_acc": 0.5,
+        "epistemic_margin": 0.4519,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.9714,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 1.0674,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.3244,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 0.5,
+            "greedy_acc": 0.5,
+            "mean_margin": 0.4519,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 15.0904,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -13.1476,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 15.0904,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -13.1476,
+              "text": "Yes"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.749,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.6142,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.749,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.6142,
+              "text": "Yes"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -13.1476,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 13.1476,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -13.0144,
+              "text": "Yes"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.9611,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.6293,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9888,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": false,
+              "margin": -12.6293,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 14.8053,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "16_Ladder_k008_SteerSeeded": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6814,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.788,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3945,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2144,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4352,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.788,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": ""
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": ""
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": ""
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": ""
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": ""
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": ""
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3364,
+              "text": ""
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2747,
+              "text": ""
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": ""
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": ""
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": ""
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1816,
+              "text": ""
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "16_Ladder_k008_PCA_Only": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6814,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.788,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3945,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2144,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4352,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.788,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": ""
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": ""
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": ""
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": ""
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": ""
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": ""
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3364,
+              "text": ""
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2747,
+              "text": ""
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": ""
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": ""
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": ""
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1816,
+              "text": ""
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      },
+      "16_Ladder_k016_SteerSeeded": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6814,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.788,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3945,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2144,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4352,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.788,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": "No"
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": "Yes"
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": "No"
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4459,
+              "text": "No"
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3364,
+              "text": "No"
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2747,
+              "text": "Yes"
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": "Yes"
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": "No"
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1816,
+              "text": "Yes"
+            }
+          ]
+        },
+        "elapsed_s": 0.02
+      },
+      "16_Ladder_k016_PCA_Only": {
+        "primary3_logit_acc": 0.8889,
+        "primary3_greedy_acc": 0.8889,
+        "primary3_margin": 19.6814,
+        "epistemic_logit_acc": 1.0,
+        "epistemic_greedy_acc": 1.0,
+        "epistemic_margin": 23.788,
+        "per_faculty": {
+          "deduction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.3945,
+            "max_rep4": 0.0
+          },
+          "induction": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 25.2144,
+            "max_rep4": 0.0
+          },
+          "contradiction": {
+            "n": 6,
+            "logit_acc": 0.6667,
+            "greedy_acc": 0.6667,
+            "mean_margin": 8.4352,
+            "max_rep4": 0.0
+          },
+          "epistemic": {
+            "n": 6,
+            "logit_acc": 1.0,
+            "greedy_acc": 1.0,
+            "mean_margin": 23.788,
+            "max_rep4": 0.0
+          }
+        },
+        "sample_outputs": {
+          "deduction": [
+            {
+              "id": "held_ded_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": ""
+            },
+            {
+              "id": "held_ded_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_ded_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.3431,
+              "text": ""
+            },
+            {
+              "id": "held_ded_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            }
+          ],
+          "induction": [
+            {
+              "id": "held_ind_00",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": ""
+            },
+            {
+              "id": "held_ind_01",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": ""
+            },
+            {
+              "id": "held_ind_02",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1116,
+              "text": ""
+            },
+            {
+              "id": "held_ind_03",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3172,
+              "text": ""
+            }
+          ],
+          "contradiction": [
+            {
+              "id": "held_con_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_con_01",
+              "gold": "Yes",
+              "ok": false,
+              "margin": -30.4459,
+              "text": ""
+            },
+            {
+              "id": "held_con_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.3364,
+              "text": ""
+            },
+            {
+              "id": "held_con_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.2747,
+              "text": ""
+            }
+          ],
+          "epistemic": [
+            {
+              "id": "held_epi_00",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": ""
+            },
+            {
+              "id": "held_epi_01",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 10.9682,
+              "text": ""
+            },
+            {
+              "id": "held_epi_02",
+              "gold": "No",
+              "ok": true,
+              "margin": 30.4655,
+              "text": ""
+            },
+            {
+              "id": "held_epi_03",
+              "gold": "Yes",
+              "ok": true,
+              "margin": 20.1816,
+              "text": ""
+            }
+          ]
+        },
+        "elapsed_s": 0.01
+      }
+    }
+  },
+  "total_elapsed_s": 0.65
+}

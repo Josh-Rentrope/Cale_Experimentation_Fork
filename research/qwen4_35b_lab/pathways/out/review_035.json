@@ -1,0 +1,24 @@
+{
+  "top": {
+    "arm": "experts_only",
+    "score": [
+      0,
+      0
+    ],
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    },
+    "response_digest": "86191dd49e9d8baea312aac87e8a1e4704324573303357cbca9b7ab62ce87234"
+  },
+  "unique_outputs": 5,
+  "score_range": [
+    0,
+    0
+  ],
+  "hypothesis": "No development parity"
+}

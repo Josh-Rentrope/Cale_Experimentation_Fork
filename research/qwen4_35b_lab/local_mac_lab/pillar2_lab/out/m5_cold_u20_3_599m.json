@@ -1,0 +1,265 @@
+{
+  "det_err": 0.0,
+  "max_nodc": 0.0,
+  "arith8": "0/8",
+  "arith_rows": {
+    "A1_47p38": {
+      "ok": false,
+      "ans": "85",
+      "text": "35",
+      "n_tok": 2,
+      "tok_s": 58.26
+    },
+    "A2_1917p28": {
+      "ok": false,
+      "ans": "1945",
+      "text": "15",
+      "n_tok": 2,
+      "tok_s": 59.56
+    },
+    "A3_63m29": {
+      "ok": false,
+      "ans": "34",
+      "text": "15",
+      "n_tok": 2,
+      "tok_s": 58.49
+    },
+    "A4_14x6": {
+      "ok": false,
+      "ans": "84",
+      "text": "10",
+      "n_tok": 2,
+      "tok_s": 62.86
+    },
+    "A5_100m37": {
+      "ok": false,
+      "ans": "63",
+      "text": "35",
+      "n_tok": 2,
+      "tok_s": 61.54
+    },
+    "A6_15p27": {
+      "ok": false,
+      "ans": "42",
+      "text": "25",
+      "n_tok": 2,
+      "tok_s": 62.16
+    },
+    "A7_2025m1998": {
+      "ok": false,
+      "ans": "27",
+      "text": "15",
+      "n_tok": 2,
+      "tok_s": 61.13
+    },
+    "A8_Py7x3": {
+      "ok": false,
+      "ans": "21",
+      "text": "30",
+      "n_tok": 2,
+      "tok_s": 62.94
+    }
+  },
+  "entity_copy6": "0/6",
+  "entity_copy_rows": {
+    "EC_EN_1": {
+      "ok": false,
+      "target": "Kazakhstan",
+      "out": "The **C**"
+    },
+    "EC_EN_2": {
+      "ok": false,
+      "target": "Azerbaijan",
+      "out": "The \"A"
+    },
+    "EC_DE_1": {
+      "ok": false,
+      "target": "Luxemburg",
+      "out": "The veran, das: L."
+    },
+    "EC_FR_1": {
+      "ok": false,
+      "target": "Nouvelle-Zélande",
+      "out": "The \"L- 1. 1"
+    },
+    "EC_ZH_1": {
+      "ok": false,
+      "target": "哈萨克斯坦",
+      "out": "The **B.\nThe **B** — **B**\n\n**The **B** — **B**\n\n**The **B**"
+    },
+    "EC_JA_1": {
+      "ok": false,
+      "target": "アゼルバイジャン",
+      "out": "The text is **L**"
+    }
+  },
+  "socratic_summary": {
+    "reas5": "0/5",
+    "ob1": "0/1",
+    "core6": "0/6",
+    "all9": "0/9",
+    "max_core_rep4": 0.9365
+  },
+  "socratic_rows": {
+    "Seating_Base": {
+      "pass": false,
+      "rep4": 0.0,
+      "n_tok": 27,
+      "sr": "eos",
+      "tok_s": 62.31,
+      "prefill_s": 0.0819,
+      "text": "The **S** is **1** (2. (3. (1. **S** — **3** (1."
+    },
+    "Seating_Twist": {
+      "pass": false,
+      "rep4": 0.2353,
+      "n_tok": 20,
+      "sr": "eos",
+      "tok_s": 61.25,
+      "prefill_s": 0.1295,
+      "text": "The **C** is **B** — **C** — **B** — **C**",
+      "turn1_text": "The \"C**C** is **C** — **C** — **B** — **C** — **C** — **B** — **C**"
+    },
+    "Nerva_Cut": {
+      "pass": false,
+      "rep4": 0.9051,
+      "n_tok": 256,
+      "sr": "cap_hit",
+      "tok_s": 62.14,
+      "prefill_s": 0.0786,
+      "text": "The \"the \"in-w- **the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the \"the the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 100** — the **the 10"
+    },
+    "Python_7x2": {
+      "pass": false,
+      "rep4": 0.0,
+      "n_tok": 15,
+      "sr": "eos",
+      "tok_s": 61.89,
+      "prefill_s": 0.0563,
+      "text": "The **1** (2**\n\n**B**\n\n**1**"
+    },
+    "Python_Slice": {
+      "pass": false,
+      "rep4": 0.8223,
+      "n_tok": 200,
+      "sr": "cap_hit",
+      "tok_s": 62.26,
+      "prefill_s": 0.0638,
+      "text": "The **10** is **10** (10, 10, 10.\n\n**Why the 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is 10.\n\n**The 10 is 10** — 10 is"
+    },
+    "OpenBook_Veyra": {
+      "pass": false,
+      "rep4": 0.9365,
+      "n_tok": 192,
+      "sr": "cap_hit",
+      "tok_s": 61.94,
+      "prefill_s": 0.0735,
+      "text": "The **The **The **The** **The** **The********The************************************************************************************************************************************************************************************************************************************************************************************************************************************************************"
+    },
+    "Trivia_Eng_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.888,
+      "n_tok": 128,
+      "sr": "cap_hit",
+      "tok_s": 62.01,
+      "prefill_s": 0.0583,
+      "text": "The **P** is **10** — the **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **10** — **1"
+    },
+    "Trivia_ML_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.7128,
+      "n_tok": 97,
+      "sr": "eos",
+      "tok_s": 61.88,
+      "prefill_s": 0.0815,
+      "text": "The answer is **100** (100.\n\n**The \"100** — **100**\n\n**The \"100** — **100**\n\n**The **100** — **100**\n\n**The **100** — **100**\n\n**The **100** — **100**\n\n**The **100** — **100**"
+    },
+    "Trivia_Abstain_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.1538,
+      "n_tok": 16,
+      "sr": "eos",
+      "tok_s": 61.09,
+      "prefill_s": 0.0764,
+      "text": "The \"100**100** — **100**"
+    }
+  },
+  "ood_unscripted_8": {
+    "max_r4": 0.9708,
+    "rows": {
+      "OOD1_JS_Closure": {
+        "r4": 0.7742,
+        "n_tok": 127,
+        "sr": "eos",
+        "tok_s": 61.73,
+        "text": "The **3** is **3** (10, 10, 10, 10.\n\n**The 3 is 10, 10, 10, 10.\n\n**The 10 is 10, 10.\n\n**The 10 is 10.\n\n**The 10 is 10.\n\n**The 10 is 10.\n\n**The 10 is 10.\n\n**The 10 is 10.\n\n**The 10 is 10."
+      },
+      "OOD2_Contrapositive": {
+        "r4": 0.9137,
+        "n_tok": 200,
+        "sr": "cap_hit",
+        "tok_s": 62.13,
+        "text": "The **F** is **100** (the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** — the **100** —"
+      },
+      "OOD3_Table_Calc_OB": {
+        "r4": 0.0,
+        "n_tok": 9,
+        "sr": "eos",
+        "tok_s": 61.91,
+        "text": "The **10** (10**"
+      },
+      "OOD4_Constrained_Story": {
+        "r4": 0.9379,
+        "n_tok": 180,
+        "sr": "cap_hit",
+        "tok_s": 62.1,
+        "text": "The \"3-3-3-10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,"
+      },
+      "OOD5_WorkRate_Math": {
+        "r4": 0.75,
+        "n_tok": 47,
+        "sr": "eos",
+        "tok_s": 61.49,
+        "text": "The **100** (100** — **100** — **100** — **100** — **100** — **100** — **100**"
+      },
+      "OOD6_Bicycle_Fluency": {
+        "r4": 0.9069,
+        "n_tok": 207,
+        "sr": "eos",
+        "tok_s": 61.62,
+        "text": "Here the **a** **a** **a** **a** **a** **a** **a****a****a****a****a****a****a****a****a****a****a****a****a**1** **a** **a****a**1** **a****a**1** **a****1** **a****1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a**1** **a1****"
+      },
+      "OOD7_French_MathProof": {
+        "r4": 0.8246,
+        "n_tok": 60,
+        "sr": "eos",
+        "tok_s": 62.19,
+        "text": "The \"inis'\n- **S**\n- **S**\n- **S**\n- **S**\n- **S**\n- **S**\n- **S**\n- **S**\n- **S**\n- **S**\n- **S**"
+      },
+      "OOD8_Epistemic_Honesty": {
+        "r4": 0.9708,
+        "n_tok": 140,
+        "sr": "cap_hit",
+        "tok_s": 61.61,
+        "text": "The \"200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  },
+  "native_tool": {},
+  "glk64": {},
+  "mean_tok_per_s": 61.54,
+  "peak_rss_GB": 1.613,
+  "elapsed_s": 35.0,
+  "manifest_summary": {
+    "total_B": 0.599,
+    "size_MB": 1142.9,
+    "vocab_params": 67108864,
+    "backbone_nonvocab_params": 414466880,
+    "core_mlp_params": 117440512,
+    "total_real_bf16_params": 599016256,
+    "_cold_load_s": 0.004
+  }
+}

@@ -1,0 +1,279 @@
+"""Run with python3 -B -u qualify_kant.py. All qualification is non-code."""
+
+import argparse
+import json
+import time
+from pathlib import Path
+
+import numpy as np
+from kant_capture import OUT, SITES, digest, inputs, save_json
+from kant_capture import run_batches, open_teacher, capture_split, check_identity, BATCH
+from kant_metrics import (
+    ARMS,
+    GATES,
+    SEED,
+    STRENGTHS,
+    discrimination,
+    diagnostic_by_domain,
+    rank_candidate,
+    effect,
+    fit,
+    read_axis,
+    score,
+)
+from kant_pairs import KANT_AXES, unrelated
+
+
+def make_hook(eng, site, data, strength, arm):
+    import mlx.core as mx
+
+    direction = (
+        "random"
+        if arm.startswith("random_")
+        else "shuffle"
+        if arm.startswith("shuffle_")
+        else "v"
+    )
+    vectors = mx.array(data[direction])
+    center = mx.array(data["center"])
+    scale = mx.array(data["scale"])
+    sign = -1 if arm.endswith("minus") else 1
+    seen = set()
+
+    def hook(layer, h, bi, loc, idx):
+        seen.add(layer)
+        j = loc if site == 0 else mx.full((len(idx),), h.shape[1] - 1, dtype=mx.int32)
+        old = h[bi, j].reshape(len(idx), eng.HC, eng.D).astype(mx.float32)
+        v = vectors[layer]
+        if arm in ("remove", "restore"):
+            component = ((old.mean(axis=1) - center[layer]) @ v)[:, None, None] * v
+            edited = old - component
+            if arm == "restore":
+                edited = edited + component
+        else:
+            edited = old + sign * strength * scale[layer] * v
+        h[bi, j] = edited.reshape(len(idx), -1).astype(h.dtype)
+        return h
+
+    return hook, seen
+
+
+def get_probe_rows(eng):
+    rows = []
+    labels = []
+    for text, y in unrelated():
+        ids = eng.encode_prompt(text)
+        prefix = list(
+            eng.tok.encode(text.split(" Answer")[0], add_special_tokens=False)
+        )
+        at = next(i for i in range(len(ids)) if ids[i : i + len(prefix)] == prefix)
+        rows.append((ids, at + len(prefix) - 1))
+        labels.append(y)
+    return rows, labels
+
+
+def measure(eng, path, rows, site, data, strength, arms):
+    # Checkpoint matched intervention groups with identical padding and batch sizes.
+    res = json.loads(path.read_text()) if path.exists() else {}
+    pending = [arm for arm in arms if arm not in res]
+    for start in range(0, len(pending), 4):
+        t0 = time.monotonic()
+        block = pending[start : start + 4]
+        hooks = [
+            (None, None)
+            if arm == "clean"
+            else make_hook(eng, site, data, strength, arm)
+            for arm in block
+        ]
+        measured = [run_batches(eng, rows, intervention=hook) for hook, _ in hooks]
+        for arm, (_, seen), (m, _) in zip(block, hooks, measured):
+            if seen is not None and seen != set(range(40)):
+                raise RuntimeError("Missing intervention layers")
+            res[arm] = m.tolist()
+        save_json(path, res)
+        print(path.stem, block, round(time.monotonic() - t0, 2), "s", flush=True)
+    return res
+
+
+def develop(eng, root, axis, method):
+    ps, x, _ = read_axis(OUT, "train", axis)
+    dev, dx, _ = read_axis(OUT, "dev", axis)
+    seed = SEED + KANT_AXES.index(axis)
+    candidates = [fit(ps, x[:, :, s], seed, method) for s in range(2)]
+    metrics = [discrimination(d, dx[:, :, s]) for s, d in enumerate(candidates)]
+    rows = inputs(eng, dev)
+    doses = []
+    for site, data in enumerate(candidates):
+        for strength in STRENGTHS:
+            m = measure(
+                eng,
+                root / f"{axis}_{SITES[site]}_dev_{strength}.json",
+                rows,
+                site,
+                data,
+                strength,
+                ("plus", "minus"),
+            )
+            rate, shift = effect(dev, m["plus"], m["minus"])
+            by_polarity = []
+            for pole in (-1, 1):
+                idx = [i for i, p in enumerate(dev) if p.polarity == pole]
+                by_polarity.append(
+                    effect(
+                        [dev[i] for i in idx],
+                        np.array(m["plus"]).reshape(-1, 2)[idx],
+                        np.array(m["minus"]).reshape(-1, 2)[idx],
+                    )[0]
+                )
+            doses.append(
+                dict(
+                    site=site,
+                    strength=strength,
+                    directed=rate,
+                    worst_polarity=min(by_polarity),
+                    shift=shift,
+                    auroc=metrics[site]["auroc"],
+                )
+            )
+    best = max(doses, key=rank_candidate)
+    site = best["site"]
+    data = candidates[site]
+    cfg = dict(
+        site=SITES[site],
+        seed=seed,
+        development=dict(zip(SITES, metrics)),
+        doses=doses,
+        strength=best["strength"],
+    )
+    print(
+        "Freeze",
+        axis,
+        cfg["site"],
+        best,
+        "AUROC",
+        metrics[site]["auroc"],
+        "cos",
+        metrics[site]["reproducibility"],
+        flush=True,
+    )
+    np.savez(root / f"{axis}_candidate.npz", **data)
+    return cfg
+
+
+def evaluate(eng, root, axis, cfg, unrelated_rows, labels):
+    site = SITES.index(cfg["site"])
+    pairs, x, margins = read_axis(root, "test", axis)
+    with np.load(root / f"{axis}_candidate.npz") as f:
+        data = dict(f)
+    stats = discrimination(data, x[:, :, site])
+    rows = inputs(eng, pairs)
+    # The capture used contiguous 64-prompt chunks. Replay that exact batching.
+    parts = []
+    for start in range(0, len(rows), 64):
+        path = root / f"{axis}_test_{start}.json"
+        if not path.exists():
+            save_json(path, {"clean": margins.ravel()[start : start + 64].tolist()})
+        parts.append(
+            measure(
+                eng, path, rows[start : start + 64], site, data, cfg["strength"], ARMS
+            )
+        )
+    arms = {k: np.concatenate([p[k] for p in parts]) for k in ARMS}
+    other = measure(
+        eng,
+        root / f"{axis}_unrelated.json",
+        unrelated_rows,
+        site,
+        data,
+        cfg["strength"],
+        ("clean", "plus", "minus", "remove"),
+    )
+    result = score(pairs, stats, arms, other, labels)
+    result["by_domain"] = diagnostic_by_domain(pairs, data, x[:, :, site], arms)
+    result["by_polarity"] = {}
+    for pole in (-1, 1):
+        idx = [i for i, p in enumerate(pairs) if p.polarity == pole]
+        result["by_polarity"][str(pole)] = effect(
+            [pairs[i] for i in idx],
+            arms["plus"].reshape(-1, 2)[idx],
+            arms["minus"].reshape(-1, 2)[idx],
+        )[0]
+
+    return result
+
+
+def publish(root, results):
+    """Publish only a complete, finite, full-rank, passing bundle."""
+    if set(results) != set(KANT_AXES) or any(r["failed"] for r in results.values()):
+        return False
+    vectors = np.stack(
+        [np.load(root / f"{axis}_candidate.npz")["v"] for axis in KANT_AXES], -1
+    )
+    if vectors.shape != (40, 2048, 4) or not np.isfinite(vectors).all():
+        raise ValueError("Invalid candidate geometry")
+    if (
+        np.any(np.linalg.matrix_rank(vectors) != 4)
+        or np.max(np.linalg.cond(vectors)) > 100
+    ):
+        raise ValueError("Ill-conditioned basis")
+    np.save(root / "verified.npy", vectors, allow_pickle=False)
+    return True
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--attempt", type=int, choices=(0, 1), default=0)
+    args = parser.parse_args()
+    method = ("mean", "normalized")[args.attempt]
+    root = OUT / f"attempt_{args.attempt}"
+    eng = open_teacher()
+    check_identity(eng)
+    root.mkdir(exist_ok=True)
+    manifest = dict(
+        attempt=args.attempt,
+        method=method,
+        batch=BATCH,
+        gates=GATES,
+        diagnostics=["reproducibility", "layer_cosine", "layer_auroc"],
+        rank="dev AUROC feasibility, harmonic mean over question polarities, directed rate, weaker polarity, AUROC, signed shift, smaller strength",
+        tokenizer=digest(
+            Path(__file__).resolve().parent.parent
+            / "local_mac_lab/kit/tokenizer/tokenizer-compat/tokenizer.json"
+        ),
+        seed=SEED,
+        checkpoint=digest(OUT / "checkpoint.json"),
+        source={
+            p.name: digest(p)
+            for p in [
+                Path(__file__),
+                Path(__file__).with_name("kant_metrics.py"),
+                Path(__file__).with_name("kant_pairs.py"),
+                Path(__file__).with_name("kant_capture.py"),
+            ]
+        },
+    )
+    path = root / "manifest.json"
+    if path.exists() and json.loads(path.read_text()) != manifest:
+        raise RuntimeError(
+            "Changed qualification code or settings. Start a fresh version."
+        )
+    save_json(path, manifest)
+    for split in ("train", "dev"):
+        capture_split(eng, OUT, split)
+    frozen = root / "frozen.json"
+    if not frozen.exists():
+        save_json(frozen, {a: develop(eng, root, a, method) for a in KANT_AXES})
+    config = json.loads(frozen.read_text())
+    capture_split(eng, root, "test", args.attempt)
+    other, labels = get_probe_rows(eng)
+    results = {}
+    for axis in KANT_AXES:
+        results[axis] = evaluate(eng, root, axis, config[axis], other, labels)
+        print(axis, {k: results[axis][k] for k in (*GATES, "failed")}, flush=True)
+        save_json(root / "results.json", results)
+    ok = publish(root, results)
+    print("VERIFIED" if ok else "FAILED — no verified vectors or 4D export", flush=True)
+
+
+if __name__ == "__main__":
+    main()

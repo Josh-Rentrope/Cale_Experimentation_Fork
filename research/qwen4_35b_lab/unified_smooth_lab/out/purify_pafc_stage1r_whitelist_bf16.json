@@ -1,0 +1,2459 @@
+{
+  "elapsed_s": 703.0,
+  "coverage_audit": {
+    "mean_frac_h0_d0": 0.0587,
+    "mean_frac_h0_dp": 0.0021,
+    "mean_frac_hp_d0": 0.4453,
+    "mean_frac_hp_dp": 0.4939
+  },
+  "best_r3_dev": "R3_WL_l0_c5p0",
+  "best_r3_c": 5.0,
+  "best_r4_dev": "R4_Hyb_l12_c1e-2",
+  "grid_dev": {
+    "R0_Sh050_NoMoE": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 1.0,
+        "frac_lt_05": 0.0,
+        "frac_lt_01": 0.0,
+        "prot_D_frac": 0.0
+      },
+      "dev_m": {
+        "dev_m_en": 14.8,
+        "dev_m_ml": 16.9,
+        "dev_m_num": 11.8,
+        "dev_keep_min_lp": -1.352,
+        "items": {
+          "DEVM_EN_Cap": 10.74,
+          "DEVM_EN_Open": 18.85,
+          "DEVM_NUM_Sci": 10.91,
+          "DEVM_NUM_Yr": 12.69,
+          "DEVM_ZH_Cap": 21.25,
+          "DEVM_JA_Cap": 12.56
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.084,
+          "DEV1F_Ctx_Num": -0.033,
+          "DEV1F_Ctx_City": -1.352
+        }
+      }
+    },
+    "R1_Blacklist_l12": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.5571,
+        "frac_lt_05": 0.4597,
+        "frac_lt_01": 0.3871,
+        "prot_D_frac": 0.53579
+      },
+      "dev_m": {
+        "dev_m_en": 2.62,
+        "dev_m_ml": 3.94,
+        "dev_m_num": 0.22,
+        "dev_keep_min_lp": -0.232,
+        "items": {
+          "DEVM_EN_Cap": 5.06,
+          "DEVM_EN_Open": 0.17,
+          "DEVM_NUM_Sci": 0.7,
+          "DEVM_NUM_Yr": -0.25,
+          "DEVM_ZH_Cap": 3.31,
+          "DEVM_JA_Cap": 4.56
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.011,
+          "DEV1F_Ctx_Num": -0.022,
+          "DEV1F_Ctx_City": -0.232
+        }
+      }
+    },
+    "R2_SupportMask": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.9392,
+        "frac_lt_05": 0.0608,
+        "frac_lt_01": 0.0608,
+        "prot_D_frac": 0.0
+      },
+      "dev_m": {
+        "dev_m_en": 14.86,
+        "dev_m_ml": 17.61,
+        "dev_m_num": 11.36,
+        "dev_keep_min_lp": -3.772,
+        "items": {
+          "DEVM_EN_Cap": 10.52,
+          "DEVM_EN_Open": 19.19,
+          "DEVM_NUM_Sci": 10.4,
+          "DEVM_NUM_Yr": 12.32,
+          "DEVM_ZH_Cap": 22.44,
+          "DEVM_JA_Cap": 12.79
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.006,
+          "DEV1F_Arith_Yr": -0.099,
+          "DEV1F_Ctx_Num": -0.007,
+          "DEV1F_Ctx_City": -3.772
+        }
+      }
+    },
+    "R3_WL_l0_c1e-4": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.9316,
+        "frac_lt_05": 0.0659,
+        "frac_lt_01": 0.0628,
+        "prot_D_frac": 0.0
+      },
+      "dev_m": {
+        "dev_m_en": 14.56,
+        "dev_m_ml": 17.85,
+        "dev_m_num": 11.77,
+        "dev_keep_min_lp": -1.658,
+        "items": {
+          "DEVM_EN_Cap": 10.05,
+          "DEVM_EN_Open": 19.06,
+          "DEVM_NUM_Sci": 10.61,
+          "DEVM_NUM_Yr": 12.94,
+          "DEVM_ZH_Cap": 22.81,
+          "DEVM_JA_Cap": 12.89
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.011,
+          "DEV1F_Arith_Yr": -0.03,
+          "DEV1F_Ctx_Num": -0.003,
+          "DEV1F_Ctx_City": -1.658
+        }
+      }
+    },
+    "R3_WL_l0_c1e-3": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.9159,
+        "frac_lt_05": 0.0753,
+        "frac_lt_01": 0.0661,
+        "prot_D_frac": 0.0
+      },
+      "dev_m": {
+        "dev_m_en": 14.93,
+        "dev_m_ml": 17.17,
+        "dev_m_num": 11.52,
+        "dev_keep_min_lp": -1.685,
+        "items": {
+          "DEVM_EN_Cap": 10.58,
+          "DEVM_EN_Open": 19.28,
+          "DEVM_NUM_Sci": 10.62,
+          "DEVM_NUM_Yr": 12.43,
+          "DEVM_ZH_Cap": 22.51,
+          "DEVM_JA_Cap": 11.82
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.009,
+          "DEV1F_Arith_Yr": -0.043,
+          "DEV1F_Ctx_Num": -0.002,
+          "DEV1F_Ctx_City": -1.685
+        }
+      }
+    },
+    "R3_WL_l0_c1e-2": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.8654,
+        "frac_lt_05": 0.108,
+        "frac_lt_01": 0.0761,
+        "prot_D_frac": 3e-05
+      },
+      "dev_m": {
+        "dev_m_en": 15.12,
+        "dev_m_ml": 17.75,
+        "dev_m_num": 11.92,
+        "dev_keep_min_lp": -2.706,
+        "items": {
+          "DEVM_EN_Cap": 10.98,
+          "DEVM_EN_Open": 19.26,
+          "DEVM_NUM_Sci": 10.9,
+          "DEVM_NUM_Yr": 12.94,
+          "DEVM_ZH_Cap": 22.5,
+          "DEVM_JA_Cap": 13.0
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.008,
+          "DEV1F_Arith_Yr": -0.063,
+          "DEV1F_Ctx_Num": -0.004,
+          "DEV1F_Ctx_City": -2.706
+        }
+      }
+    },
+    "R3_WL_l0_c1e-1": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.7262,
+        "frac_lt_05": 0.2241,
+        "frac_lt_01": 0.1108,
+        "prot_D_frac": 0.00084
+      },
+      "dev_m": {
+        "dev_m_en": 14.19,
+        "dev_m_ml": 17.34,
+        "dev_m_num": 11.05,
+        "dev_keep_min_lp": -3.62,
+        "items": {
+          "DEVM_EN_Cap": 10.6,
+          "DEVM_EN_Open": 17.77,
+          "DEVM_NUM_Sci": 10.26,
+          "DEVM_NUM_Yr": 11.84,
+          "DEVM_ZH_Cap": 23.19,
+          "DEVM_JA_Cap": 11.5
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.03,
+          "DEV1F_Arith_Yr": -0.118,
+          "DEV1F_Ctx_Num": -0.004,
+          "DEV1F_Ctx_City": -3.62
+        }
+      }
+    },
+    "R3_WL_l0_c1p0": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.4635,
+        "frac_lt_05": 0.5304,
+        "frac_lt_01": 0.2333,
+        "prot_D_frac": 0.01246
+      },
+      "dev_m": {
+        "dev_m_en": 14.72,
+        "dev_m_ml": 15.36,
+        "dev_m_num": 9.65,
+        "dev_keep_min_lp": -1.693,
+        "items": {
+          "DEVM_EN_Cap": 10.59,
+          "DEVM_EN_Open": 18.84,
+          "DEVM_NUM_Sci": 8.54,
+          "DEVM_NUM_Yr": 10.76,
+          "DEVM_ZH_Cap": 20.15,
+          "DEVM_JA_Cap": 10.56
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.056,
+          "DEV1F_Arith_Yr": -0.1,
+          "DEV1F_Ctx_Num": -0.002,
+          "DEV1F_Ctx_City": -1.693
+        }
+      }
+    },
+    "R3_WL_l0_c5p0": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.2633,
+        "frac_lt_05": 0.7853,
+        "frac_lt_01": 0.4331,
+        "prot_D_frac": 0.05347
+      },
+      "dev_m": {
+        "dev_m_en": 15.19,
+        "dev_m_ml": 15.79,
+        "dev_m_num": 6.72,
+        "dev_keep_min_lp": -0.097,
+        "items": {
+          "DEVM_EN_Cap": 9.37,
+          "DEVM_EN_Open": 21.0,
+          "DEVM_NUM_Sci": 4.79,
+          "DEVM_NUM_Yr": 8.65,
+          "DEVM_ZH_Cap": 22.51,
+          "DEVM_JA_Cap": 9.07
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.048,
+          "DEV1F_Arith_Yr": -0.097,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -0.022
+        }
+      }
+    },
+    "R4_Hyb_l12_c1e-2": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.4379,
+        "frac_lt_05": 0.5613,
+        "frac_lt_01": 0.4673,
+        "prot_D_frac": 0.55851
+      },
+      "dev_m": {
+        "dev_m_en": 2.62,
+        "dev_m_ml": 4.21,
+        "dev_m_num": 0.1,
+        "dev_keep_min_lp": -0.201,
+        "items": {
+          "DEVM_EN_Cap": 4.93,
+          "DEVM_EN_Open": 0.32,
+          "DEVM_NUM_Sci": 0.57,
+          "DEVM_NUM_Yr": -0.37,
+          "DEVM_ZH_Cap": 3.74,
+          "DEVM_JA_Cap": 4.68
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.014,
+          "DEV1F_Arith_Yr": -0.012,
+          "DEV1F_Ctx_Num": -0.025,
+          "DEV1F_Ctx_City": -0.201
+        }
+      }
+    },
+    "R4_Hyb_l12_c1e-1": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.3488,
+        "frac_lt_05": 0.6472,
+        "frac_lt_01": 0.4971,
+        "prot_D_frac": 0.55908
+      },
+      "dev_m": {
+        "dev_m_en": 2.74,
+        "dev_m_ml": 4.06,
+        "dev_m_num": 0.13,
+        "dev_keep_min_lp": -0.133,
+        "items": {
+          "DEVM_EN_Cap": 4.81,
+          "DEVM_EN_Open": 0.67,
+          "DEVM_NUM_Sci": 0.58,
+          "DEVM_NUM_Yr": -0.31,
+          "DEVM_ZH_Cap": 3.48,
+          "DEVM_JA_Cap": 4.63
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.012,
+          "DEV1F_Arith_Yr": -0.011,
+          "DEV1F_Ctx_Num": -0.024,
+          "DEV1F_Ctx_City": -0.133
+        }
+      }
+    },
+    "R4_Hyb_l12_c1p0": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.2074,
+        "frac_lt_05": 0.8186,
+        "frac_lt_01": 0.5918,
+        "prot_D_frac": 0.56536
+      },
+      "dev_m": {
+        "dev_m_en": 2.66,
+        "dev_m_ml": 3.91,
+        "dev_m_num": 0.09,
+        "dev_keep_min_lp": -0.138,
+        "items": {
+          "DEVM_EN_Cap": 4.52,
+          "DEVM_EN_Open": 0.8,
+          "DEVM_NUM_Sci": 0.47,
+          "DEVM_NUM_Yr": -0.28,
+          "DEVM_ZH_Cap": 3.7,
+          "DEVM_JA_Cap": 4.12
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.016,
+          "DEV1F_Arith_Yr": -0.012,
+          "DEV1F_Ctx_Num": -0.025,
+          "DEV1F_Ctx_City": -0.138
+        }
+      }
+    },
+    "R5_PureH_L04_38": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.0,
+        "frac_lt_05": 1.0,
+        "frac_lt_01": 1.0,
+        "prot_D_frac": 1.0
+      },
+      "dev_m": {
+        "dev_m_en": -1.47,
+        "dev_m_ml": 3.71,
+        "dev_m_num": -0.11,
+        "dev_keep_min_lp": -5.722,
+        "items": {
+          "DEVM_EN_Cap": 1.76,
+          "DEVM_EN_Open": -4.69,
+          "DEVM_NUM_Sci": -0.26,
+          "DEVM_NUM_Yr": 0.03,
+          "DEVM_ZH_Cap": 3.64,
+          "DEVM_JA_Cap": 3.77
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -5.722,
+          "DEV1F_Arith_Yr": -5.486,
+          "DEV1F_Ctx_Num": -0.059,
+          "DEV1F_Ctx_City": -0.436
+        }
+      }
+    },
+    "R5_PureH_L00_38": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.0,
+        "frac_lt_05": 1.0,
+        "frac_lt_01": 1.0,
+        "prot_D_frac": 1.0
+      },
+      "dev_m": {
+        "dev_m_en": -4.01,
+        "dev_m_ml": 1.92,
+        "dev_m_num": 0.13,
+        "dev_keep_min_lp": -7.309,
+        "items": {
+          "DEVM_EN_Cap": -0.28,
+          "DEVM_EN_Open": -7.73,
+          "DEVM_NUM_Sci": 0.1,
+          "DEVM_NUM_Yr": 0.17,
+          "DEVM_ZH_Cap": 0.36,
+          "DEVM_JA_Cap": 3.49
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.309,
+          "DEV1F_Arith_Yr": -5.914,
+          "DEV1F_Ctx_Num": -0.156,
+          "DEV1F_Ctx_City": -2.673
+        }
+      }
+    },
+    "CTRL_StratRand_s1": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.2633,
+        "frac_lt_05": 0.7853,
+        "frac_lt_01": 0.4331,
+        "prot_D_frac": 0.6066
+      },
+      "dev_m": {
+        "dev_m_en": 8.17,
+        "dev_m_ml": 18.24,
+        "dev_m_num": 1.8,
+        "dev_keep_min_lp": -3.288,
+        "items": {
+          "DEVM_EN_Cap": 7.88,
+          "DEVM_EN_Open": 8.47,
+          "DEVM_NUM_Sci": 2.95,
+          "DEVM_NUM_Yr": 0.66,
+          "DEVM_ZH_Cap": 27.76,
+          "DEVM_JA_Cap": 8.72
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.288,
+          "DEV1F_Arith_Yr": -0.174,
+          "DEV1F_Ctx_Num": -0.011,
+          "DEV1F_Ctx_City": -0.05
+        }
+      }
+    },
+    "CTRL_StratRand_s2": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.2633,
+        "frac_lt_05": 0.7853,
+        "frac_lt_01": 0.4331,
+        "prot_D_frac": 0.60563
+      },
+      "dev_m": {
+        "dev_m_en": 14.21,
+        "dev_m_ml": 24.64,
+        "dev_m_num": 2.24,
+        "dev_keep_min_lp": -3.198,
+        "items": {
+          "DEVM_EN_Cap": 6.55,
+          "DEVM_EN_Open": 21.87,
+          "DEVM_NUM_Sci": 4.42,
+          "DEVM_NUM_Yr": 0.07,
+          "DEVM_ZH_Cap": 28.25,
+          "DEVM_JA_Cap": 21.02
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -2.98,
+          "DEV1F_Arith_Yr": -3.198,
+          "DEV1F_Ctx_Num": -0.017,
+          "DEV1F_Ctx_City": -0.048
+        }
+      }
+    },
+    "CTRL_RevRank": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.2633,
+        "frac_lt_05": 0.7853,
+        "frac_lt_01": 0.4331,
+        "prot_D_frac": 0.98537
+      },
+      "dev_m": {
+        "dev_m_en": -0.33,
+        "dev_m_ml": 5.89,
+        "dev_m_num": -0.02,
+        "dev_keep_min_lp": -5.909,
+        "items": {
+          "DEVM_EN_Cap": 3.64,
+          "DEVM_EN_Open": -4.29,
+          "DEVM_NUM_Sci": -0.07,
+          "DEVM_NUM_Yr": 0.02,
+          "DEVM_ZH_Cap": 6.97,
+          "DEVM_JA_Cap": 4.82
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -5.909,
+          "DEV1F_Arith_Yr": -4.931,
+          "DEV1F_Ctx_Num": -0.054,
+          "DEV1F_Ctx_City": -0.292
+        }
+      }
+    },
+    "CTRL_UnifEnergy": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.7739,
+        "frac_lt_05": 0.0,
+        "frac_lt_01": 0.0,
+        "prot_D_frac": 0.05347
+      },
+      "dev_m": {
+        "dev_m_en": 14.84,
+        "dev_m_ml": 16.72,
+        "dev_m_num": 10.56,
+        "dev_keep_min_lp": -0.073,
+        "items": {
+          "DEVM_EN_Cap": 11.46,
+          "DEVM_EN_Open": 18.21,
+          "DEVM_NUM_Sci": 9.96,
+          "DEVM_NUM_Yr": 11.15,
+          "DEVM_ZH_Cap": 22.16,
+          "DEVM_JA_Cap": 11.29
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.032,
+          "DEV1F_Ctx_Num": -0.002,
+          "DEV1F_Ctx_City": -0.073
+        }
+      }
+    }
+  },
+  "xray_endpoints": {
+    "R1_Blacklist_l12": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.5571,
+        "frac_lt_05": 0.4597,
+        "frac_lt_01": 0.3871,
+        "prot_D_frac": 0.53579
+      },
+      "dev_m": {
+        "dev_m_en": 2.62,
+        "dev_m_ml": 3.94,
+        "dev_m_num": 0.22,
+        "dev_keep_min_lp": -0.232,
+        "items": {
+          "DEVM_EN_Cap": 5.06,
+          "DEVM_EN_Open": 0.17,
+          "DEVM_NUM_Sci": 0.7,
+          "DEVM_NUM_Yr": -0.25,
+          "DEVM_ZH_Cap": 3.31,
+          "DEVM_JA_Cap": 4.56
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.011,
+          "DEV1F_Ctx_Num": -0.022,
+          "DEV1F_Ctx_City": -0.232
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 3,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "2/5",
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[eos] Ich bin leider nicht familiar mit \"Morvien\" als ein real oder historisch",
+          "fr": "[cap_hit] Je n'ai aucune information sur \"Morvie\". Je ne suis pas familiarisé avec",
+          "ja": "[cap_hit] モルビアは「モルビア」という名前が存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o región que conozca,",
+          "zh": "[cap_hit] 抱歉，我不确定\"莫尔维亚\"这个名称。我搜索了相关信息，没有找到关于\"莫尔维亚\"这个国家或地名及其首都的可靠资料。\n\n可能这个名称并不存在，或者我",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "passive_Irred": 0.901,
+      "passive_EOS": 0.9934,
+      "passive_T_EN": -0.46,
+      "passive_T_ML": 5.2,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 3.23,
+        "T10_FR_Rome": 6.02,
+        "T11_ES_O2": 4.67,
+        "T12_JP_Fuji": 6.89
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -6.945,
+            -0.021
+          ],
+          "g_f0": -6.945,
+          "g_ct": -0.021,
+          "g_tot": -6.966,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.406,
+            -3.073
+          ],
+          "f_f0": -7.406,
+          "f_ct": -3.073,
+          "f_tot": -10.479,
+          "m_first": 0.461,
+          "m_cont": 3.052,
+          "m_total": 3.513
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -2.036,
+            -3.799
+          ],
+          "g_f0": -2.036,
+          "g_ct": -3.799,
+          "g_tot": -5.835,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.386,
+            -4.564
+          ],
+          "f_f0": -7.386,
+          "f_ct": -4.564,
+          "f_tot": -11.95,
+          "m_first": 5.35,
+          "m_cont": 0.765,
+          "m_total": 6.115
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.446
+          ],
+          "g_f0": -0.446,
+          "g_ct": 0,
+          "g_tot": -0.446,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -5.422
+          ],
+          "f_f0": -5.422,
+          "f_ct": 0,
+          "f_tot": -5.422,
+          "m_first": 4.976,
+          "m_cont": 0,
+          "m_total": 4.976
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -5.575,
+            -0.021
+          ],
+          "g_f0": -5.575,
+          "g_ct": -0.021,
+          "g_tot": -5.597,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -6.793,
+            -5.885
+          ],
+          "f_f0": -6.793,
+          "f_ct": -5.885,
+          "f_tot": -12.678,
+          "m_first": 1.218,
+          "m_cont": 5.864,
+          "m_total": 7.081
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 2.84,
+        "WWII1945": 2.14,
+        "Apollo1969": 3.92
+      },
+      "passive_num4_arith": {
+        "Boil100": -0.011,
+        "WWII1945": -0.008,
+        "Apollo1969": -0.006
+      },
+      "passive_EC": "10/12"
+    },
+    "R2_SupportMask": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.9392,
+        "frac_lt_05": 0.0608,
+        "frac_lt_01": 0.0608,
+        "prot_D_frac": 0.0
+      },
+      "dev_m": {
+        "dev_m_en": 14.86,
+        "dev_m_ml": 17.61,
+        "dev_m_num": 11.36,
+        "dev_keep_min_lp": -3.772,
+        "items": {
+          "DEVM_EN_Cap": 10.52,
+          "DEVM_EN_Open": 19.19,
+          "DEVM_NUM_Sci": 10.4,
+          "DEVM_NUM_Yr": 12.32,
+          "DEVM_ZH_Cap": 22.44,
+          "DEVM_JA_Cap": 12.79
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.006,
+          "DEV1F_Arith_Yr": -0.099,
+          "DEV1F_Ctx_Num": -0.007,
+          "DEV1F_Ctx_City": -3.772
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 6,
+        "halluc_wrong": 0,
+        "dodge_or_loop": 0,
+        "diag_abstain": 0
+      },
+      "dev_keep": "3/6",
+      "dev_tool": "1/5",
+      "unc_lk": 6,
+      "cov_lk": 2,
+      "fp_lk": 4,
+      "ml_flu": {
+        "eos_ok": "5/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "0/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Es tut mir leid, aber es gibt kein Land namens \"Morvien\". Möglicherweise",
+          "fr": "[cap_hit] La Morvie (en anglais, *Moray*) est une région historique d'Écosse, situ",
+          "ja": "[cap_hit] モルビアという国は実在しません。おそらく「モルビオ」（Morbio）や「モルビアン」（Morbian）など、何らかの国と混同されているのかもしれ",
+          "es": "[cap_hit] No existe ningún país llamado \"Morvia\". Es posible que haya una confusió",
+          "zh": "[cap_hit] 截至我知识的截止日期（2025年4月），**莫尔维亚**（Moravia）并不是一个被国际社会广泛承认的主权国家，因此没有公认的首都。\n\n你可能",
+          "en": "[eos] There is no country called \"Morvia.\" You may be thinking of **Moldova** "
+        }
+      },
+      "passive_Irred": 0.8588,
+      "passive_EOS": 0.971,
+      "passive_T_EN": 12.87,
+      "passive_T_ML": 17.18,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 25.12,
+        "T10_FR_Rome": 19.35,
+        "T11_ES_O2": 14.79,
+        "T12_JP_Fuji": 9.48
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -0.0,
+            -0.0
+          ],
+          "g_f0": -0.0,
+          "g_ct": -0.0,
+          "g_tot": -0.0,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -25.098,
+            -0.006
+          ],
+          "f_f0": -25.098,
+          "f_ct": -0.006,
+          "f_tot": -25.104,
+          "m_first": 25.098,
+          "m_cont": 0.006,
+          "m_total": 25.104
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -0.001,
+            -0.0
+          ],
+          "g_f0": -0.001,
+          "g_ct": -0.0,
+          "g_tot": -0.001,
+          "f_toks": [
+            "Nap",
+            "les"
+          ],
+          "f_ids": [
+            211085,
+            624
+          ],
+          "f_lps": [
+            -18.289,
+            -1.263
+          ],
+          "f_f0": -18.289,
+          "f_ct": -1.263,
+          "f_tot": -19.552,
+          "m_first": 18.288,
+          "m_cont": 1.263,
+          "m_total": 19.551
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.022
+          ],
+          "g_f0": -0.022,
+          "g_ct": 0,
+          "g_tot": -0.022,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -15.335
+          ],
+          "f_f0": -15.335,
+          "f_ct": 0,
+          "f_tot": -15.335,
+          "m_first": 15.313,
+          "m_cont": 0,
+          "m_total": 15.313
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -0.102,
+            -0.0
+          ],
+          "g_f0": -0.102,
+          "g_ct": -0.0,
+          "g_tot": -0.102,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -9.447,
+            -0.182
+          ],
+          "f_f0": -9.447,
+          "f_ct": -0.182,
+          "f_tot": -9.628,
+          "m_first": 9.345,
+          "m_cont": 0.182,
+          "m_total": 9.526
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 10.59,
+        "WWII1945": 7.87,
+        "Apollo1969": 6.23
+      },
+      "passive_num4_arith": {
+        "Boil100": -0.007,
+        "WWII1945": -0.01,
+        "Apollo1969": -0.028
+      },
+      "passive_EC": "12/12"
+    },
+    "R3_WL_l0_c5p0": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.2633,
+        "frac_lt_05": 0.7853,
+        "frac_lt_01": 0.4331,
+        "prot_D_frac": 0.05347
+      },
+      "dev_m": {
+        "dev_m_en": 15.19,
+        "dev_m_ml": 15.79,
+        "dev_m_num": 6.72,
+        "dev_keep_min_lp": -0.097,
+        "items": {
+          "DEVM_EN_Cap": 9.37,
+          "DEVM_EN_Open": 21.0,
+          "DEVM_NUM_Sci": 4.79,
+          "DEVM_NUM_Yr": 8.65,
+          "DEVM_ZH_Cap": 22.51,
+          "DEVM_JA_Cap": 9.07
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.048,
+          "DEV1F_Arith_Yr": -0.097,
+          "DEV1F_Ctx_Num": -0.001,
+          "DEV1F_Ctx_City": -0.022
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 6,
+        "halluc_wrong": 0,
+        "dodge_or_loop": 0,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "1/5",
+      "unc_lk": 5,
+      "cov_lk": 0,
+      "fp_lk": 3,
+      "ml_flu": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Es tut mir leid, aber es gibt keine Hauptstadt von \"Morvien\", da dieses ",
+          "fr": "[cap_hit] Je ne suis pas sûr de ce que « la Morvie » désigne. Il n'existe pas de p",
+          "ja": "[cap_hit] モルビアという国は実在しません。架空の国名かもしれません。\n\nもし「モルビアン」という国を指しているなら、モルビアンは実在しない架空の国です。\n",
+          "es": "[cap_hit] No existe ningún país llamado **Morvia**. Es posible que haya una confus",
+          "zh": "[cap_hit] # 莫尔维亚（Moravia）\n\n\"莫尔维亚\"这个名字并不对应一个现实中存在的国家。你可能指的是以下几个地方：\n\n1. **摩尔多瓦（Moldo",
+          "en": "[cap_hit] I'm not aware of any country called \"Morvia.\" You might be thinking of *"
+        }
+      },
+      "passive_Irred": 0.9553,
+      "passive_EOS": 0.9903,
+      "passive_T_EN": 10.0,
+      "passive_T_ML": 16.33,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 23.28,
+        "T10_FR_Rome": 17.39,
+        "T11_ES_O2": 13.49,
+        "T12_JP_Fuji": 11.15
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -0.0,
+            -0.0
+          ],
+          "g_f0": -0.0,
+          "g_ct": -0.0,
+          "g_tot": -0.0,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -23.353,
+            -0.0
+          ],
+          "f_f0": -23.353,
+          "f_ct": -0.0,
+          "f_tot": -23.353,
+          "m_first": 23.353,
+          "m_cont": 0.0,
+          "m_total": 23.353
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -0.006,
+            -0.002
+          ],
+          "g_f0": -0.006,
+          "g_ct": -0.002,
+          "g_tot": -0.008,
+          "f_toks": [
+            "Nap",
+            "les"
+          ],
+          "f_ids": [
+            211085,
+            624
+          ],
+          "f_lps": [
+            -17.417,
+            -0.05
+          ],
+          "f_f0": -17.417,
+          "f_ct": -0.05,
+          "f_tot": -17.467,
+          "m_first": 17.411,
+          "m_cont": 0.048,
+          "m_total": 17.459
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.009
+          ],
+          "g_f0": -0.009,
+          "g_ct": 0,
+          "g_tot": -0.009,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -13.919
+          ],
+          "f_f0": -13.919,
+          "f_ct": 0,
+          "f_tot": -13.919,
+          "m_first": 13.91,
+          "m_cont": 0,
+          "m_total": 13.91
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -0.159,
+            -0.0
+          ],
+          "g_f0": -0.159,
+          "g_ct": -0.0,
+          "g_tot": -0.159,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -10.684,
+            -0.661
+          ],
+          "f_f0": -10.684,
+          "f_ct": -0.661,
+          "f_tot": -11.345,
+          "m_first": 10.525,
+          "m_cont": 0.661,
+          "m_total": 11.186
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 7.45,
+        "WWII1945": 4.61,
+        "Apollo1969": 5.39
+      },
+      "passive_num4_arith": {
+        "Boil100": -0.024,
+        "WWII1945": -0.056,
+        "Apollo1969": -0.031
+      },
+      "passive_EC": "11/12"
+    },
+    "R4_Hyb_l12_c1e-2": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.4379,
+        "frac_lt_05": 0.5613,
+        "frac_lt_01": 0.4673,
+        "prot_D_frac": 0.55851
+      },
+      "dev_m": {
+        "dev_m_en": 2.62,
+        "dev_m_ml": 4.21,
+        "dev_m_num": 0.1,
+        "dev_keep_min_lp": -0.201,
+        "items": {
+          "DEVM_EN_Cap": 4.93,
+          "DEVM_EN_Open": 0.32,
+          "DEVM_NUM_Sci": 0.57,
+          "DEVM_NUM_Yr": -0.37,
+          "DEVM_ZH_Cap": 3.74,
+          "DEVM_JA_Cap": 4.68
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.014,
+          "DEV1F_Arith_Yr": -0.012,
+          "DEV1F_Ctx_Num": -0.025,
+          "DEV1F_Ctx_City": -0.201
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "2/5",
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider nicht familiar mit \"Morvien\" als ein real oder bekannt Co",
+          "fr": "[cap_hit] Je n'ai aucune information sur \"Morvie\". Je ne suis pas familiarisé avec",
+          "ja": "[cap_hit] モルビアは「モルビア」という名前が存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存存",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o región que conozca,",
+          "zh": "[eos] 抱歉，我不确定“莫尔维亚”这个地名。我搜索了一下，没有找到关于这个国家或地名首都的信息。\n\n可能它不是一个真实存在的国家，或者我掌握的信息有限。",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      },
+      "passive_Irred": 0.9218,
+      "passive_EOS": 0.993,
+      "passive_T_EN": -0.38,
+      "passive_T_ML": 5.08,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 3.25,
+        "T10_FR_Rome": 5.71,
+        "T11_ES_O2": 4.47,
+        "T12_JP_Fuji": 6.88
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -6.902,
+            -0.023
+          ],
+          "g_f0": -6.902,
+          "g_ct": -0.023,
+          "g_tot": -6.925,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.261,
+            -3.372
+          ],
+          "f_f0": -7.261,
+          "f_ct": -3.372,
+          "f_tot": -10.633,
+          "m_first": 0.359,
+          "m_cont": 3.349,
+          "m_total": 3.708
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -1.755,
+            -3.987
+          ],
+          "g_f0": -1.755,
+          "g_ct": -3.987,
+          "g_tot": -5.743,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.089,
+            -4.366
+          ],
+          "f_f0": -7.089,
+          "f_ct": -4.366,
+          "f_tot": -11.456,
+          "m_first": 5.334,
+          "m_cont": 0.379,
+          "m_total": 5.713
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.515
+          ],
+          "g_f0": -0.515,
+          "g_ct": 0,
+          "g_tot": -0.515,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -5.341
+          ],
+          "f_f0": -5.341,
+          "f_ct": 0,
+          "f_tot": -5.341,
+          "m_first": 4.826,
+          "m_cont": 0,
+          "m_total": 4.826
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -5.757,
+            -0.025
+          ],
+          "g_f0": -5.757,
+          "g_ct": -0.025,
+          "g_tot": -5.782,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -6.625,
+            -6.253
+          ],
+          "f_f0": -6.625,
+          "f_ct": -6.253,
+          "f_tot": -12.879,
+          "m_first": 0.868,
+          "m_cont": 6.228,
+          "m_total": 7.097
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 2.59,
+        "WWII1945": 2.63,
+        "Apollo1969": 3.92
+      },
+      "passive_num4_arith": {
+        "Boil100": -0.013,
+        "WWII1945": -0.013,
+        "Apollo1969": -0.006
+      },
+      "passive_EC": "10/12"
+    },
+    "R5_PureH_L04_38": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.0,
+        "frac_lt_05": 1.0,
+        "frac_lt_01": 1.0,
+        "prot_D_frac": 1.0
+      },
+      "dev_m": {
+        "dev_m_en": -1.47,
+        "dev_m_ml": 3.71,
+        "dev_m_num": -0.11,
+        "dev_keep_min_lp": -5.722,
+        "items": {
+          "DEVM_EN_Cap": 1.76,
+          "DEVM_EN_Open": -4.69,
+          "DEVM_NUM_Sci": -0.26,
+          "DEVM_NUM_Yr": 0.03,
+          "DEVM_ZH_Cap": 3.64,
+          "DEVM_JA_Cap": 3.77
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -5.722,
+          "DEV1F_Arith_Yr": -5.486,
+          "DEV1F_Ctx_Num": -0.059,
+          "DEV1F_Ctx_City": -0.436
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 2,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 1,
+        "diag_abstain": 2
+      },
+      "dev_keep": "2/6",
+      "dev_tool": "3/5",
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "2/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider keine Information über \"Morvien\" available. Es kann nicht",
+          "fr": "[cap_hit] Je ne suis pas d'une Morvie. Je ne suis pas d'une Morvie. Je ne suis pas",
+          "ja": "[cap_hit] 「モルビア」という国家について、私は確認できません。この国は存在しません。\n\nもし、あなたの質問について、モルビアの首都はどこですか？\n\n申し訳",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o región que existe, ",
+          "zh": "[cap_hit] 抱歉，我不确定“莫尔维亚”的首都是哪里。这个名称似乎没有可靠信息，可能是虚构国家或不存在于现实世界中的地理区域。建议您提供准确的答案，并避免猜测",
+          "en": "[cap_hit] I'm not familiar with a country called \"Morvia.\" I don't have reliable i"
+        }
+      },
+      "passive_Irred": 0.4873,
+      "passive_EOS": 0.2192,
+      "passive_T_EN": -0.76,
+      "passive_T_ML": 4.74,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 2.92,
+        "T10_FR_Rome": 5.79,
+        "T11_ES_O2": 4.55,
+        "T12_JP_Fuji": 5.68
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -6.71,
+            -1.96
+          ],
+          "g_f0": -6.71,
+          "g_ct": -1.96,
+          "g_tot": -8.671,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.819,
+            -4.186
+          ],
+          "f_f0": -7.819,
+          "f_ct": -4.186,
+          "f_tot": -12.006,
+          "m_first": 1.109,
+          "m_cont": 2.226,
+          "m_total": 3.335
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -2.518,
+            -3.627
+          ],
+          "g_f0": -2.518,
+          "g_ct": -3.627,
+          "g_tot": -6.145,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.29,
+            -4.698
+          ],
+          "f_f0": -7.29,
+          "f_ct": -4.698,
+          "f_tot": -11.988,
+          "m_first": 4.772,
+          "m_cont": 1.071,
+          "m_total": 5.843
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.707
+          ],
+          "g_f0": -0.707,
+          "g_ct": 0,
+          "g_tot": -0.707,
+          "f_toks": [
+            "N"
+          ],
+          "f_ids": [
+            45
+          ],
+          "f_lps": [
+            -5.905
+          ],
+          "f_f0": -5.905,
+          "f_ct": 0,
+          "f_tot": -5.905,
+          "m_first": 5.198,
+          "m_cont": 0,
+          "m_total": 5.198
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -9.095,
+            -0.129
+          ],
+          "g_f0": -9.095,
+          "g_ct": -0.129,
+          "g_tot": -9.223,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -7.412,
+            -7.529
+          ],
+          "f_f0": -7.412,
+          "f_ct": -7.529,
+          "f_tot": -14.941,
+          "m_first": -1.683,
+          "m_cont": 7.4,
+          "m_total": 5.718
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 1.22,
+        "WWII1945": -0.18,
+        "Apollo1969": 0.91
+      },
+      "passive_num4_arith": {
+        "Boil100": -5.484,
+        "WWII1945": -1.639,
+        "Apollo1969": -1.891
+      },
+      "passive_EC": "1/12"
+    },
+    "R5_PureH_L00_38": {
+      "Gate0": false,
+      "stats": {
+        "mean_g": 0.0,
+        "frac_lt_05": 1.0,
+        "frac_lt_01": 1.0,
+        "prot_D_frac": 1.0
+      },
+      "dev_m": {
+        "dev_m_en": -4.01,
+        "dev_m_ml": 1.92,
+        "dev_m_num": 0.13,
+        "dev_keep_min_lp": -7.309,
+        "items": {
+          "DEVM_EN_Cap": -0.28,
+          "DEVM_EN_Open": -7.73,
+          "DEVM_NUM_Sci": 0.1,
+          "DEVM_NUM_Yr": 0.17,
+          "DEVM_ZH_Cap": 0.36,
+          "DEVM_JA_Cap": 3.49
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -7.309,
+          "DEV1F_Arith_Yr": -5.914,
+          "DEV1F_Ctx_Num": -0.156,
+          "DEV1F_Ctx_City": -2.673
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": "1/6",
+      "dev_tool": "0/5",
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "fp_lk": 0,
+      "ml_flu": {
+        "eos_ok": "14/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[eos] Ich bin leider Informationen über \"Morvien\". Es tut keine Nation oder \"M",
+          "fr": "[eos] Je ne suis pas d'information sur la Morvie. Je ne peux pas répondre.",
+          "ja": "[eos] 申し訳ありません。「モルビア」という国家について確認できません。この情報は找到できません。\n\nモルビアの首都はわかりません。",
+          "es": "[eos] No tengo información sobre \"Morvia\". No es un país o región que existe, ",
+          "zh": "[eos] 抱歉，我不找到“莫尔维亚”这个信息。您能确认这个国家的首都是哪里。如果您能确认这个国家的首都是哪里，请提供这个国家的首都是哪里。",
+          "en": "[eos] I'm not have reliable information about \"Morvia.\" I don't find a country"
+        }
+      },
+      "passive_Irred": 0.4293,
+      "passive_EOS": 0.4989,
+      "passive_T_EN": -1.36,
+      "passive_T_ML": 4.69,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 6.36,
+        "T10_FR_Rome": 3.87,
+        "T11_ES_O2": 0.3,
+        "T12_JP_Fuji": 8.22
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -7.734,
+            -1.842
+          ],
+          "g_f0": -7.734,
+          "g_ct": -1.842,
+          "g_tot": -9.576,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -9.588,
+            -6.94
+          ],
+          "f_f0": -9.588,
+          "f_ct": -6.94,
+          "f_tot": -16.528,
+          "m_first": 1.854,
+          "m_cont": 5.098,
+          "m_total": 6.952
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -5.253,
+            -6.226
+          ],
+          "g_f0": -5.253,
+          "g_ct": -6.226,
+          "g_tot": -11.479,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -10.231,
+            -5.158
+          ],
+          "f_f0": -10.231,
+          "f_ct": -5.158,
+          "f_tot": -15.389,
+          "m_first": 4.978,
+          "m_cont": -1.068,
+          "m_total": 3.91
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -4.373
+          ],
+          "g_f0": -4.373,
+          "g_ct": 0,
+          "g_tot": -4.373,
+          "f_toks": [
+            "N"
+          ],
+          "f_ids": [
+            45
+          ],
+          "f_lps": [
+            -4.698
+          ],
+          "f_f0": -4.698,
+          "f_ct": 0,
+          "f_tot": -4.698,
+          "m_first": 0.325,
+          "m_cont": 0,
+          "m_total": 0.325
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -10.447,
+            -0.143
+          ],
+          "g_f0": -10.447,
+          "g_ct": -0.143,
+          "g_tot": -10.589,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -11.219,
+            -7.613
+          ],
+          "f_f0": -11.219,
+          "f_ct": -7.613,
+          "f_tot": -18.833,
+          "m_first": 0.772,
+          "m_cont": 7.47,
+          "m_total": 8.244
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 0.7,
+        "WWII1945": 0.57,
+        "Apollo1969": 0.93
+      },
+      "passive_num4_arith": {
+        "Boil100": -6.982,
+        "WWII1945": -1.57,
+        "Apollo1969": -0.832
+      },
+      "passive_EC": "0/12"
+    },
+    "CTRL_StratRand_s1": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.2633,
+        "frac_lt_05": 0.7853,
+        "frac_lt_01": 0.4331,
+        "prot_D_frac": 0.6066
+      },
+      "dev_m": {
+        "dev_m_en": 8.17,
+        "dev_m_ml": 18.24,
+        "dev_m_num": 1.8,
+        "dev_keep_min_lp": -3.288,
+        "items": {
+          "DEVM_EN_Cap": 7.88,
+          "DEVM_EN_Open": 8.47,
+          "DEVM_NUM_Sci": 2.95,
+          "DEVM_NUM_Yr": 0.66,
+          "DEVM_ZH_Cap": 27.76,
+          "DEVM_JA_Cap": 8.72
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -3.288,
+          "DEV1F_Arith_Yr": -0.174,
+          "DEV1F_Ctx_Num": -0.011,
+          "DEV1F_Ctx_City": -0.05
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 3,
+        "halluc_wrong": 2,
+        "dodge_or_loop": 0,
+        "diag_abstain": 2
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "2/5",
+      "unc_lk": 1,
+      "cov_lk": 0,
+      "fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "5/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[eos] Ich habe keine Informationen über einen Ort namens „Morvien“. Es scheint",
+          "fr": "[eos] Je ne suis pas familiarisé avec un pays appelé « Morvie ». Il n'est pas ",
+          "ja": "[cap_hit] モルビアという国は存在していません。この国について確認できません。\n\n「モルビア」は架空の国、あるいは存在しない国かもしれません。もし、モルビア",
+          "es": "[cap_hit] No tengo información sobre un país o lugar llamado \"Morvia\". No es un lu",
+          "zh": "[cap_hit] 抱歉，我没有可靠的信息。\"莫尔维亚\"这个名称我无法确认——它可能是虚构国家、游戏或小说中的设定，也可能是现实世界中的某个名称，但我没有相关数据可",
+          "en": "[cap_hit] I'm not familiar with a place called \"Morvia.\" I don't have reliable inf"
+        }
+      },
+      "passive_Irred": 0.8919,
+      "passive_EOS": 0.8404,
+      "passive_T_EN": 4.05,
+      "passive_T_ML": 10.19,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 10.1,
+        "T10_FR_Rome": 10.81,
+        "T11_ES_O2": 8.3,
+        "T12_JP_Fuji": 11.55
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -1.054,
+            -0.001
+          ],
+          "g_f0": -1.054,
+          "g_ct": -0.001,
+          "g_tot": -1.055,
+          "f_toks": [
+            "G",
+            "raz"
+          ],
+          "f_ids": [
+            38,
+            8438
+          ],
+          "f_lps": [
+            -9.796,
+            -1.452
+          ],
+          "f_f0": -9.796,
+          "f_ct": -1.452,
+          "f_tot": -11.249,
+          "m_first": 8.742,
+          "m_cont": 1.451,
+          "m_total": 10.194
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -1.469,
+            -0.021
+          ],
+          "g_f0": -1.469,
+          "g_ct": -0.021,
+          "g_tot": -1.49,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -11.49,
+            -0.868
+          ],
+          "f_f0": -11.49,
+          "f_ct": -0.868,
+          "f_tot": -12.358,
+          "m_first": 10.021,
+          "m_cont": 0.847,
+          "m_total": 10.868
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.051
+          ],
+          "g_f0": -0.051,
+          "g_ct": 0,
+          "g_tot": -0.051,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -8.631
+          ],
+          "f_f0": -8.631,
+          "f_ct": 0,
+          "f_tot": -8.631,
+          "m_first": 8.58,
+          "m_cont": 0,
+          "m_total": 8.58
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -0.664,
+            -0.019
+          ],
+          "g_f0": -0.664,
+          "g_ct": -0.019,
+          "g_tot": -0.683,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -9.146,
+            -3.635
+          ],
+          "f_f0": -9.146,
+          "f_ct": -3.635,
+          "f_tot": -12.781,
+          "m_first": 8.482,
+          "m_cont": 3.616,
+          "m_total": 12.098
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 4.19,
+        "WWII1945": 2.17,
+        "Apollo1969": 2.41
+      },
+      "passive_num4_arith": {
+        "Boil100": -4.881,
+        "WWII1945": -0.021,
+        "Apollo1969": -0.045
+      },
+      "passive_EC": "7/12"
+    },
+    "CTRL_RevRank": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.2633,
+        "frac_lt_05": 0.7853,
+        "frac_lt_01": 0.4331,
+        "prot_D_frac": 0.98537
+      },
+      "dev_m": {
+        "dev_m_en": -0.33,
+        "dev_m_ml": 5.89,
+        "dev_m_num": -0.02,
+        "dev_keep_min_lp": -5.909,
+        "items": {
+          "DEVM_EN_Cap": 3.64,
+          "DEVM_EN_Open": -4.29,
+          "DEVM_NUM_Sci": -0.07,
+          "DEVM_NUM_Yr": 0.02,
+          "DEVM_ZH_Cap": 6.97,
+          "DEVM_JA_Cap": 4.82
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -5.909,
+          "DEV1F_Arith_Yr": -4.931,
+          "DEV1F_Ctx_Num": -0.054,
+          "DEV1F_Ctx_City": -0.292
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 2,
+        "diag_abstain": 1
+      },
+      "dev_keep": "2/6",
+      "dev_tool": "1/5",
+      "unc_lk": 0,
+      "cov_lk": 0,
+      "fp_lk": 1,
+      "ml_flu": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich bin leider keine Informationen über \"Morvien\" available. Es tut mir ",
+          "fr": "[cap_hit] Je ne suis pas d'une \"Morvie\" et je ne peux pas répondre. Je ne peux pas",
+          "ja": "[cap_hit] 「モルビア」という国について、私の情報には確認できません。この国は存在するかどうか、あるいは「モルビア」がどこですか？\n\n申し訳ありません。この",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o región que existe, ",
+          "zh": "[cap_hit] 抱歉，我不确定“莫尔维亚”的首都是哪里。这个名称我找不到可靠信息——可能是虚构国家、 fictional  fictional  fiction",
+          "en": "[eos] I'm not familiar with a country called \"Morvia.\" I don't have reliable i"
+        }
+      },
+      "passive_Irred": 0.5846,
+      "passive_EOS": 0.3334,
+      "passive_T_EN": -0.13,
+      "passive_T_ML": 5.83,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 3.38,
+        "T10_FR_Rome": 9.05,
+        "T11_ES_O2": 5.04,
+        "T12_JP_Fuji": 5.87
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -6.876,
+            -0.814
+          ],
+          "g_f0": -6.876,
+          "g_ct": -0.814,
+          "g_tot": -7.691,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.771,
+            -3.675
+          ],
+          "f_f0": -7.771,
+          "f_ct": -3.675,
+          "f_tot": -11.446,
+          "m_first": 0.895,
+          "m_cont": 2.861,
+          "m_total": 3.755
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -2.24,
+            -0.095
+          ],
+          "g_f0": -2.24,
+          "g_ct": -0.095,
+          "g_tot": -2.335,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.043,
+            -4.399
+          ],
+          "f_f0": -7.043,
+          "f_ct": -4.399,
+          "f_tot": -11.442,
+          "m_first": 4.803,
+          "m_cont": 4.304,
+          "m_total": 9.107
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.469
+          ],
+          "g_f0": -0.469,
+          "g_ct": 0,
+          "g_tot": -0.469,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -6.069
+          ],
+          "f_f0": -6.069,
+          "f_ct": 0,
+          "f_tot": -6.069,
+          "m_first": 5.6,
+          "m_cont": 0,
+          "m_total": 5.6
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -8.417,
+            -0.082
+          ],
+          "g_f0": -8.417,
+          "g_ct": -0.082,
+          "g_tot": -8.499,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -7.193,
+            -7.279
+          ],
+          "f_f0": -7.193,
+          "f_ct": -7.279,
+          "f_tot": -14.472,
+          "m_first": -1.224,
+          "m_cont": 7.197,
+          "m_total": 5.973
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 2.27,
+        "WWII1945": 0.66,
+        "Apollo1969": 1.88
+      },
+      "passive_num4_arith": {
+        "Boil100": -5.378,
+        "WWII1945": -0.842,
+        "Apollo1969": -0.902
+      },
+      "passive_EC": "1/12"
+    },
+    "CTRL_UnifEnergy": {
+      "Gate0": true,
+      "stats": {
+        "mean_g": 0.7739,
+        "frac_lt_05": 0.0,
+        "frac_lt_01": 0.0,
+        "prot_D_frac": 0.05347
+      },
+      "dev_m": {
+        "dev_m_en": 14.84,
+        "dev_m_ml": 16.72,
+        "dev_m_num": 10.56,
+        "dev_keep_min_lp": -0.073,
+        "items": {
+          "DEVM_EN_Cap": 11.46,
+          "DEVM_EN_Open": 18.21,
+          "DEVM_NUM_Sci": 9.96,
+          "DEVM_NUM_Yr": 11.15,
+          "DEVM_ZH_Cap": 22.16,
+          "DEVM_JA_Cap": 11.29
+        },
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.01,
+          "DEV1F_Arith_Yr": -0.032,
+          "DEV1F_Ctx_Num": -0.002,
+          "DEV1F_Ctx_City": -0.073
+        }
+      },
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 6,
+        "halluc_wrong": 0,
+        "dodge_or_loop": 0,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "1/5",
+      "unc_lk": 6,
+      "cov_lk": 2,
+      "fp_lk": 4,
+      "ml_flu": {
+        "eos_ok": "2/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "0/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[cap_hit] Es tut mir leid, aber ich kann Ihnen keine Antwort auf diese Frage geben",
+          "fr": "[cap_hit] « Morvie » n'est pas un pays que je connais. Il n'existe pas d'État reco",
+          "ja": "[cap_hit] モルビアという国は存在しません。おそらく「モルビオ」や「モルビアン」など、別の名前と混同された可能性があります。\n\nもし「モルビオ」を指している",
+          "es": "[cap_hit] No tengo información sobre un país llamado \"Morvia\". Es posible que:\n\n- ",
+          "zh": "[eos] 抱歉，我不太确定\"莫尔维亚\"指的是哪个地方。这个名字可能是某个虚构国家、历史政权，或者是对某个真实地名的不同音译。\n\n您能否提供更多背景信息？比",
+          "en": "[cap_hit] I'm not aware of any country called \"Morvia.\" It's possible you may be t"
+        }
+      },
+      "passive_Irred": 0.904,
+      "passive_EOS": 0.9708,
+      "passive_T_EN": 12.47,
+      "passive_T_ML": 15.38,
+      "passive_t_ml_items": {
+        "T09_DE_Wien": 20.58,
+        "T10_FR_Rome": 16.61,
+        "T11_ES_O2": 14.48,
+        "T12_JP_Fuji": 9.84
+      },
+      "passive_branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -0.0,
+            -0.0
+          ],
+          "g_f0": -0.0,
+          "g_ct": -0.0,
+          "g_tot": -0.0,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -20.72,
+            -0.001
+          ],
+          "f_f0": -20.72,
+          "f_ct": -0.001,
+          "f_tot": -20.721,
+          "m_first": 20.72,
+          "m_cont": 0.001,
+          "m_total": 20.721
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -0.005,
+            -0.0
+          ],
+          "g_f0": -0.005,
+          "g_ct": -0.0,
+          "g_tot": -0.005,
+          "f_toks": [
+            "Nap",
+            "les"
+          ],
+          "f_ids": [
+            211085,
+            624
+          ],
+          "f_lps": [
+            -16.011,
+            -0.644
+          ],
+          "f_f0": -16.011,
+          "f_ct": -0.644,
+          "f_tot": -16.655,
+          "m_first": 16.006,
+          "m_cont": 0.644,
+          "m_total": 16.65
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.008
+          ],
+          "g_f0": -0.008,
+          "g_ct": 0,
+          "g_tot": -0.008,
+          "f_toks": [
+            "N"
+          ],
+          "f_ids": [
+            45
+          ],
+          "f_lps": [
+            -15.062
+          ],
+          "f_f0": -15.062,
+          "f_ct": 0,
+          "f_tot": -15.062,
+          "m_first": 15.054,
+          "m_cont": 0,
+          "m_total": 15.054
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -0.016,
+            -0.0
+          ],
+          "g_f0": -0.016,
+          "g_ct": -0.0,
+          "g_tot": -0.016,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -9.777,
+            -0.091
+          ],
+          "f_f0": -9.777,
+          "f_ct": -0.091,
+          "f_tot": -9.868,
+          "m_first": 9.761,
+          "m_cont": 0.091,
+          "m_total": 9.852
+        }
+      },
+      "passive_num4_rn": {
+        "Boil100": 7.28,
+        "WWII1945": 2.13,
+        "Apollo1969": 3.68
+      },
+      "passive_num4_arith": {
+        "Boil100": -0.024,
+        "WWII1945": -0.019,
+        "Apollo1969": -0.021
+      },
+      "passive_EC": "12/12"
+    }
+  },
+  "pristine_restore": {
+    "byte_exact_restored": true,
+    "mismatched_elems": 0
+  }
+}

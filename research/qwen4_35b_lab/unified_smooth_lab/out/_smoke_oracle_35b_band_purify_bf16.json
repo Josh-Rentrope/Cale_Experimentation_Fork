@@ -1,0 +1,50 @@
+{
+  "phase": "oracle_35b_band_purify_bf16",
+  "smoke": true,
+  "elapsed_s": 1.69,
+  "static_summary": {
+    "n_ctrl_ids": 51,
+    "r_ctrl": 8,
+    "r_struct": 16,
+    "ortho_err": 4.990944830751687e-07
+  },
+  "split_nl_max_err": 5.960464477539063e-08,
+  "masked_moe_id_err": 0.0,
+  "wlm_layer_stats": {
+    "L00": {
+      "pnr_med": 1.003,
+      "soft_mean": 0.512,
+      "soft_frac_lt10": 0.167,
+      "soft_frac_lt25": 0.292,
+      "sharp_mean": 0.364,
+      "sharp_frac_lt10": 0.333,
+      "sharp_frac_lt25": 0.458
+    },
+    "L02": {
+      "pnr_med": 0.983,
+      "soft_mean": 0.569,
+      "soft_frac_lt10": 0.042,
+      "soft_frac_lt25": 0.125,
+      "sharp_mean": 0.405,
+      "sharp_frac_lt10": 0.167,
+      "sharp_frac_lt25": 0.5
+    },
+    "L03": {
+      "pnr_med": 0.995,
+      "soft_mean": 0.495,
+      "soft_frac_lt10": 0.042,
+      "soft_frac_lt25": 0.292,
+      "sharp_mean": 0.35,
+      "sharp_frac_lt10": 0.208,
+      "sharp_frac_lt25": 0.417
+    }
+  },
+  "smoke_det_checks": {
+    "A3_L20_35_MoE0": 0.0,
+    "B1_L26_39_Qctrl48": 0.0,
+    "B6_L20_39_Qstruct112": 0.0,
+    "C2_StaticRare_L20_39": 0.0,
+    "C5_B6_Qstruct_plus_DN28_35": 0.0,
+    "CTRL_C2_InvertedRare_L20_39": 0.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "params": 2912572544,
+  "bytes": 5825816496,
+  "checkpoint": "5b97888d805769f0df545422bf3621997fb31dac1402d18107a457dbb0d6016d",
+  "manifest": "4f9f77ff31644793d442e6779ec5bb722d4297626c44f0b88405a70133ca42ed",
+  "source_hash": "e0e33d4f631deba3e994a9e5754a011d7e5985ee31819a01de781e8f250f7428",
+  "recipe": "11aeadbd7d97f1fcd8ec75ac4621ee12301f830f07b17aa107158f582cb7f084",
+  "ranking": "aimer",
+  "seed": 3401,
+  "experts": 64,
+  "channels": 64,
+  "router_mode": "restricted",
+  "protocol_only": true,
+  "text_fitting": false,
+  "initial_recipe": "4add8427fe7b6c0198b66bf1065117b4eb6c97cf745f5abda9d9287c0495b3a6"
+}

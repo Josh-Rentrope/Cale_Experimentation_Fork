@@ -1,0 +1,24 @@
+{
+  "top": {
+    "arm": "restore_band_4",
+    "score": [
+      0,
+      0
+    ],
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    },
+    "response_digest": "a4809bba5ebc04393c9283960bf7e65615c136321810a243ffb6943dae3f8f20"
+  },
+  "unique_outputs": 5,
+  "score_range": [
+    0,
+    0
+  ],
+  "hypothesis": "No development parity"
+}

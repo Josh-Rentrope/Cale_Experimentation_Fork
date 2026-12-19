@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cale · Two-coordinate model</title>
+<style>
+:root{--ink:#3b2314;--orange:#f58a1f;--blue:#247ba0;--line:#d8c7b2;--paper:#fffaf0}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff1d6;font:16px/1.4 system-ui,sans-serif}
+main{max-width:1190px;margin:auto;padding:24px 32px}
+header,.row,footer{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:15px}
+h1{font:normal clamp(32px,4vw,54px)/1.04 Georgia,serif;margin:0;letter-spacing:-1.5px}
+small,label,.label{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase;color:#805739}
+#mode:before{content:'●';color:var(--orange);margin-right:7px}
+section{display:grid;grid-template-columns:42% 1fr;gap:30px;margin:20px 0}
+article{min-width:0}button,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:7px 11px}
+button,select,input{cursor:pointer}button:hover{border-color:var(--ink)}
+textarea{width:100%;resize:vertical;line-height:1.5;font-size:17px;margin:8px 0;padding:13px}
+button.primary{background:var(--orange);border:1px solid var(--ink);font-weight:650}
+button:disabled{opacity:.5;cursor:wait}
+#tokens{overflow:auto;max-height:145px;margin:8px 0 16px}
+#tokens button{font:13px/1.3 ui-monospace,monospace;padding:4px 6px;margin:2px;border-radius:6px}
+#tokens button[aria-pressed=true]{background:var(--ink);color:#fffaf0}
+#tokens button:hover{background:#8fd3f4;color:#3b2314}
+#plot{background:var(--paper);border:1px solid var(--line);padding:15px 18px;border-radius:18px}
+svg{width:100%;display:block;max-height:385px}
+#coords,#score,output{font:14px/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+#coords{margin:7px 0 14px;min-height:23px;color:var(--blue)}
+input{accent-color:var(--orange);flex:1;min-width:115px}
+#result{font:32px Georgia,serif}
+#status,footer,p{font-size:14px;color:#73513a}
+#status{margin:2px 0 14px}
+footer{padding:14px 0;border-top:1px solid var(--line)}
+p{margin:10px 0 0}summary{cursor:pointer}
+@media(max-width:820px){section{grid-template-columns:1fr;gap:16px}main{padding:16px}.row{gap:6px}}
+</style>
+<main>
+<header><div><small>Cale / Experiment 01</small><h1>Two numbers per token</h1></div><div><div id="mode" class="label"></div><div id="size"></div></div></header>
+<section>
+<article>
+<div class="row"><label for="question">Input</label><select aria-label="Door examples" id="example"></select></div>
+<textarea rows="5" id="question" spellcheck="false"></textarea>
+<div class="row"><span id="status" role="status"></span><button id="run" class="primary" hidden>Run model</button></div>
+<div class="row"><label id="tokenCount">Tokens</label><button id="last">Final token ↗</button></div>
+<div id="tokens"></div>
+<div class="row"><label>Model answer</label><label id="expected"></label></div>
+<div class="row"><strong id="result"></strong><span id="score"></span></div>
+<p>Two output scores come from the last token after layer 40. The larger one wins.</p>
+</article>
+<article id="plot">
+<div class="row"><label>Token path</label><strong id="selected"></strong></div>
+<div id="coords"></div>
+<svg viewBox="0 0 510 354" role="img" aria-label="Coordinates through 40 layers">
+<defs><pattern id="grid" width="30" height="30" x="15" y="27" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#eadcc9"/></pattern></defs>
+<rect x="15" y="27" width="480" height="300" fill="url(#grid)"/>
+<path d="M15 177H495M255 27V327" stroke="#bea891"/>
+<g fill="#805739" font-size="12"><text x="255" y="16" text-anchor="middle">Y · Consistency / contradiction</text><text x="255" y="348" text-anchor="middle">X · Affirmation / negation</text></g>
+<polyline id="shadow" fill="none" stroke="#b8dce8" stroke-width="2"/>
+<polyline id="trail" fill="none" stroke="#247ba0" stroke-width="2.5" stroke-linejoin="round"/>
+<g id="dots" fill="#247ba0"></g><circle id="point" r="6.5" stroke="#3b2314" stroke-width="2" fill="#f58a1f"/>
+</svg>
+<div class="row"><button id="play">Play</button><input id="layer" type="range" min="0" max="40" value="40" aria-label="Layer"><output id="step"></output></div>
+<p>Select a token and scrub through the layers. Each layer uses its own pair of directions. Coordinates are projections, not probabilities.</p>
+</article>
+</section>
+<footer><div id="test"></div><details><summary>Comparison runs</summary><div id="controls"></div></details></footer>
+</main>
+<script>
+const data=/*TRACES*/;
+const el=id=>document.getElementById(id);
+const live=location.protocol==='http:';
+const fmt=x=>x.toFixed(5);
+let sample,index,timer;
+el('mode').textContent=live?'Local inference':'Recorded inference';
+el('size').textContent=data.parameters.toLocaleString('en-US')+' values · '+(data.size/1e6).toFixed(1)+' MB';
+el('question').readOnly=!live;
+el('run').hidden=!live;
+const names=['Opposite · Alice wrong','Opposite · Alice right','Same · Alice wrong','Same · Alice right'];
+names.forEach((label,i)=>el('example').add(new Option(label,i)));
+const label=t=>t.replaceAll('\n','↵').replaceAll(' ','·')||'∅';
+function pause(){clearInterval(timer);el('play').textContent='Play'}
+function draw(){
+ const pts=sample.states[index], l=Number(el('layer').value);
+ const scale=140/Math.max(.001,...pts.flat().map(Math.abs));
+ const coords=pts.map(([x,y])=>[255+x*scale,177-y*scale]);
+ el('shadow').setAttribute('points',coords.join(' '));
+ el('trail').setAttribute('points',coords.slice(0,l+1).join(' '));
+ el('dots').innerHTML=coords.slice(0,l).map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="2.3"/>').join('');
+ el('point').setAttribute('cx',coords[l][0]);el('point').setAttribute('cy',coords[l][1]);
+ el('step').textContent=l?'Layer '+l+' / 40':'Embedding';
+ el('coords').textContent='X '+fmt(pts[l][0])+'   ·   Y '+fmt(pts[l][1])+'   ·   ID '+sample.ids[index];
+}
+function select(i){
+ index=i;
+ [...el('tokens').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ el('selected').textContent=(i+1)+' / '+label(sample.tokens[i]);
+ draw();
+}
+function show(d){
+ pause();sample=d;el('question').value=d.prompt;el('layer').value=40;
+ el('status').textContent=live?'Edit the prompt to try another case.':'Choose a recorded case or token.';
+ el('tokenCount').textContent=d.tokens.length+' tokens including chat format';
+ el('tokens').replaceChildren(...d.tokens.map((t,i)=>{
+  const b=document.createElement('button');b.textContent=label(t);b.onclick=()=>select(i);
+  b.title='Input ('+d.states[i][0].map(fmt).join(', ')+')';return b;
+ }));
+ select(d.ids.length-1);el('tokens').scrollTop=el('tokens').scrollHeight;
+ el('result').textContent=d.prediction;
+ el('expected').textContent=d.expected?'Expected '+d.expected:'';
+ el('score').textContent='True '+fmt(d.scores[0])+'   False '+fmt(d.scores[1]);
+}
+el('example').onchange=()=>show(data.examples[Number(el('example').value)]);
+el('last').onclick=()=>select(sample.ids.length-1);
+el('layer').oninput=()=>{pause();draw()};
+el('play').onclick=()=>{
+ if(el('play').textContent==='Pause'){pause();return}
+ if(+el('layer').value===40)el('layer').value=0;
+ draw();el('play').textContent='Pause';
+ timer=setInterval(()=>{el('layer').stepUp();draw();if(+el('layer').value===40)pause()},130);
+};
+el('question').oninput=()=>{el('status').textContent='Edited. Results still show the previous run.';el('example').selectedIndex=-1};
+el('run').onclick=async()=>{
+ el('run').disabled=el('example').disabled=el('question').disabled=true;
+ el('status').textContent='Running 40 layers…';
+ try{
+ const res=await fetch('/trace',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(el('question').value)});
+ if(!res.ok)throw Error();
+ const d=await res.json();show(d);
+ }catch(e){el('status').textContent='Run failed. Check the local server and use 1–512 tokens.'}
+ finally{el('run').disabled=el('example').disabled=el('question').disabled=false}
+};
+if(data.test){
+ el('test').textContent='Held-out accuracy · '+data.test.plane.join(' / ')+' correct. No evidence of emergence in this run.';
+ const labels=['Both directions','X only','Y only','Shuffled','Random heads','Random plane A','Random plane B'];
+ Object.values(data.test).forEach((s,i)=>{const p=document.createElement('p');p.textContent=labels[i]+'  '+s.join(' / ');el('controls').append(p)});
+}
+show(data.examples[0]);
+</script></html>

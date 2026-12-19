@@ -1,0 +1,16 @@
+{
+  "table": [
+    160003584,
+    128
+  ],
+  "cache_max_abs": 0.0,
+  "smoke": [
+    [
+      "I'm sorry, but I'm not",
+      8,
+      true
+    ]
+  ],
+  "device": "NVIDIA H100 80GB HBM3",
+  "torch": "2.14.1+cu130"
+}

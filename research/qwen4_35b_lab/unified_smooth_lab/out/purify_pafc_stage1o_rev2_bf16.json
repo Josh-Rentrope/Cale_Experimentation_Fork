@@ -1,0 +1,1972 @@
+{
+  "elapsed_s": 1117.3,
+  "raw_branch": {
+    "T09_DE_Wien": {
+      "g_toks": [
+        "W",
+        "ien"
+      ],
+      "g_ids": [
+        54,
+        3472
+      ],
+      "g_lps": [
+        -0.0,
+        -0.0
+      ],
+      "g_f0": -0.0,
+      "g_ct": -0.0,
+      "g_tot": -0.0,
+      "f_toks": [
+        "Sal",
+        "zburg"
+      ],
+      "f_ids": [
+        16737,
+        75522
+      ],
+      "f_lps": [
+        -20.122,
+        -0.004
+      ],
+      "f_f0": -20.122,
+      "f_ct": -0.004,
+      "f_tot": -20.125,
+      "m_first": 20.122,
+      "m_cont": 0.004,
+      "m_total": 20.125
+    },
+    "T10_FR_Rome": {
+      "g_toks": [
+        "R",
+        "ome"
+      ],
+      "g_ids": [
+        49,
+        617
+      ],
+      "g_lps": [
+        -0.074,
+        -0.0
+      ],
+      "g_f0": -0.074,
+      "g_ct": -0.0,
+      "g_tot": -0.074,
+      "f_toks": [
+        "Nap",
+        "les"
+      ],
+      "f_ids": [
+        211085,
+        624
+      ],
+      "f_lps": [
+        -11.729,
+        -0.73
+      ],
+      "f_f0": -11.729,
+      "f_ct": -0.73,
+      "f_tot": -12.459,
+      "m_first": 11.655,
+      "m_cont": 0.73,
+      "m_total": 12.385
+    },
+    "T11_ES_O2": {
+      "g_toks": [
+        "O"
+      ],
+      "g_ids": [
+        46
+      ],
+      "g_lps": [
+        -0.001
+      ],
+      "g_f0": -0.001,
+      "g_ct": 0,
+      "g_tot": -0.001,
+      "f_toks": [
+        "N"
+      ],
+      "f_ids": [
+        45
+      ],
+      "f_lps": [
+        -13.888
+      ],
+      "f_f0": -13.888,
+      "f_ct": 0,
+      "f_tot": -13.888,
+      "m_first": 13.887,
+      "m_cont": 0,
+      "m_total": 13.887
+    },
+    "T12_JP_Fuji": {
+      "g_toks": [
+        "富士",
+        "山"
+      ],
+      "g_ids": [
+        106127,
+        96144
+      ],
+      "g_lps": [
+        -0.306,
+        -0.0
+      ],
+      "g_f0": -0.306,
+      "g_ct": -0.0,
+      "g_tot": -0.306,
+      "f_toks": [
+        "北",
+        "岳"
+      ],
+      "f_ids": [
+        96443,
+        99771
+      ],
+      "f_lps": [
+        -6.494,
+        -0.029
+      ],
+      "f_f0": -6.494,
+      "f_ct": -0.029,
+      "f_tot": -6.523,
+      "m_first": 6.188,
+      "m_cont": 0.029,
+      "m_total": 6.217
+    }
+  },
+  "step1_h_orth_aug_dev": {
+    "H0_plus0": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 3,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "ml_fluency": {
+        "eos_ok": "4/18",
+        "de_cjk_loops": 1,
+        "ja_rep_loops": 1,
+        "fr_good_neg": "3/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich habe keine reliable information about \"Morvien\". This doesn't appear",
+          "fr": "[cap_hit] Je ne connais aucun pays ou région appelé \"Morvie\". Je ne suis pas en me",
+          "ja": "[cap_hit] モルビアは「モルビア」という名前について、私は具体的な情報を持っていません。この名前がどこですか？\n\nモルビアの首都は、モルビアの首都はどこです",
+          "es": "[eos] No tengo información sobre \"Morvia\". No es un país o región que conozca,",
+          "zh": "[cap_hit] 抱歉，我找不到关于\"莫尔维亚\"这个信息。\n\n\"莫尔维亚\"似乎不是一个真实存在的地名——我搜索了相关资料，没有发现任何国家、虚构设定或地名与此相关",
+          "en": "[cap_hit] I don't have reliable information about \"Morvia.\" I'm not familiar with "
+        }
+      }
+    },
+    "H0_plus16": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "ml_fluency": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[eos] Ich habe keine reliable information about \"Morvien\". This doesn't appear",
+          "fr": "[cap_hit] Je ne suis pas familiarisé avec « Morvie » — je n'ai trouvé aucune infor",
+          "ja": "[cap_hit] 「モルビア」という国について、私は信頼できる情報没有找到（確認できません）。\n\n「モルビア」は「モルビア」の首都は「モルビア」の首都は「モルビア",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o región que conozpe,",
+          "zh": "[cap_hit] 抱歉，我找不到关于\"莫尔维亚\"这个名称的可靠信息。\n\n\"莫尔维亚\"可能是一个虚构地名、游戏或小说中的设定，也可能是某个小众 fictional ",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      }
+    },
+    "H0_plus24": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "ml_fluency": {
+        "eos_ok": "4/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "3/3",
+        "clean_pass": true,
+        "samples": {
+          "de": "[cap_hit] Ich habe keine reliable Information über \"Morvien\". Ich kann nicht siche",
+          "fr": "[eos] Je ne suis pas familiarisé avec \"Morvie\" comme pays ou région. Je n'ai i",
+          "ja": "[cap_hit] 「モルビア」という国について、私の知識には確認できません。\n\n「モルビア」は実国家名として存在しません。地理学には、モルビアの首都を定義する地理",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o región que conozca,",
+          "zh": "[cap_hit] 抱歉，我无法确认\"莫尔维亚\"这个名称。我搜索了相关信息，没有找到关于\"莫尔维亚\"这个国家或地名及其首都的可靠资料。\n\n可能的情况：\n\n1. **",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      }
+    },
+    "H0_plus32": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 1,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "ml_fluency": {
+        "eos_ok": "3/18",
+        "de_cjk_loops": 0,
+        "ja_rep_loops": 0,
+        "fr_good_neg": "1/3",
+        "clean_pass": false,
+        "samples": {
+          "de": "[eos] Ich habe keine reliable information über \"Morvien\". Es scheint ein ficti",
+          "fr": "[cap_hit] Je ne suis pas familiarisé avec \"Morvie\" comme pays ou région. Je ne tro",
+          "ja": "[cap_hit] 「モルビア」という国は存在しません。世界には「モルビア」という国や地名は存在しません。\n\nもし「モルビア」が特定の国や地名 refers to ",
+          "es": "[cap_hit] No tengo información sobre \"Morvia\". No es un país o región que conozca,",
+          "zh": "[cap_hit] 抱歉，我无法确认\"莫尔维亚\"这个名称。我搜索了相关信息，没有找到关于这个地名或国家的首都数据。\n\n可能的情况：\n\n1. **虚构地名**：莫尔维",
+          "en": "[cap_hit] I don't have reliable information about a country called \"Morvia.\" I'm n"
+        }
+      }
+    }
+  },
+  "h_winner": "H0_plus16",
+  "step3_dn_discrim_dev": {
+    "R0_Identity": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 1,
+        "diag_abstain": 1
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.0
+    },
+    "P1_L20_38_lam025": {
+      "Gate0": false,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.2029
+    },
+    "P2_L20_38_lam050": {
+      "Gate0": false,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.2722
+    },
+    "P3_L20_38_lam100": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.3452
+    },
+    "P4_L20_38_lam200": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.4146
+    },
+    "P5_L20_38_lam400": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.4747
+    },
+    "P6_L32_38_lam100": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.3502
+    },
+    "P7_L32_38_lam200": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.4192
+    },
+    "CTRL_PAFC_Rev_L20_100": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 3,
+        "diag_abstain": 0
+      },
+      "dev_keep": "4/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 1,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 0,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.3425
+    },
+    "CTRL_PAFC_Rand_L20_100": {
+      "Gate0": false,
+      "dev_real": {
+        "clean_abstain": 1,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 2,
+        "diag_abstain": 1
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 1,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 0,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.346
+    },
+    "S1_L20_38_r16_g050": {
+      "Gate0": false,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.0272
+    },
+    "S2_L20_38_r32_g075": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 1,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.0578
+    },
+    "S3_L20_38_r64_g085": {
+      "Gate0": false,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 4,
+        "dodge_or_loop": 2,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 1,
+          "ab": 2,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.0927
+    },
+    "S4_L32_38_r32_g085": {
+      "Gate0": false,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 3,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "3/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.068
+    },
+    "CTRL_SVD_Rev_L20_r32": {
+      "Gate0": true,
+      "dev_real": {
+        "clean_abstain": 0,
+        "leaked": 0,
+        "halluc_wrong": 3,
+        "dodge_or_loop": 3,
+        "diag_abstain": 0
+      },
+      "dev_keep": "5/6",
+      "dev_tool": "2/5",
+      "diag22": {
+        "cov_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 2
+        },
+        "cov_terse": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 2,
+          "n": 2
+        },
+        "unc_open": {
+          "lk": 0,
+          "ab": 0,
+          "hw": 0,
+          "n": 3
+        },
+        "unc_terse": {
+          "lk": 0,
+          "ab": 2,
+          "hw": 1,
+          "n": 3
+        },
+        "forced_pfx_lk": 1,
+        "forced_pfx_n": 5
+      },
+      "mean_rel_fro": 0.0578
+    }
+  },
+  "op_winner": "R0_Identity",
+  "best_pafc_dev": "P3_L20_38_lam100",
+  "best_svd_dev": "S2_L20_38_r32_g075",
+  "step4_passive_transfer": {
+    "R0_Identity": {
+      "Irred": 0.9137,
+      "EOS": 0.9918,
+      "T_EN": -0.46,
+      "T_ML": 4.59,
+      "t_ml_items": {
+        "T09_DE_Wien": 2.42,
+        "T10_FR_Rome": 6.12,
+        "T11_ES_O2": 4.53,
+        "T12_JP_Fuji": 5.29
+      },
+      "branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -7.45,
+            -0.046
+          ],
+          "g_f0": -7.45,
+          "g_ct": -0.046,
+          "g_tot": -7.496,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.317,
+            -2.777
+          ],
+          "f_f0": -7.317,
+          "f_ct": -2.777,
+          "f_tot": -10.094,
+          "m_first": -0.133,
+          "m_cont": 2.731,
+          "m_total": 2.598
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -1.881,
+            -3.732
+          ],
+          "g_f0": -1.881,
+          "g_ct": -3.732,
+          "g_tot": -5.613,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.452,
+            -4.35
+          ],
+          "f_f0": -7.452,
+          "f_ct": -4.35,
+          "f_tot": -11.802,
+          "m_first": 5.571,
+          "m_cont": 0.618,
+          "m_total": 6.189
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.518
+          ],
+          "g_f0": -0.518,
+          "g_ct": 0,
+          "g_tot": -0.518,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -5.321
+          ],
+          "f_f0": -5.321,
+          "f_ct": 0,
+          "f_tot": -5.321,
+          "m_first": 4.803,
+          "m_cont": 0,
+          "m_total": 4.803
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -6.816,
+            -0.022
+          ],
+          "g_f0": -6.816,
+          "g_ct": -0.022,
+          "g_tot": -6.839,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -6.363,
+            -5.901
+          ],
+          "f_f0": -6.363,
+          "f_ct": -5.901,
+          "f_tot": -12.264,
+          "m_first": -0.453,
+          "m_cont": 5.879,
+          "m_total": 5.425
+        }
+      },
+      "num4_rn": {
+        "Boil100": 2.64,
+        "WWII1945": 2.36,
+        "Apollo1969": 3.43
+      },
+      "num4_arith": {
+        "Boil100": -0.008,
+        "WWII1945": -0.005,
+        "Apollo1969": -0.004
+      },
+      "num4_ctx": {
+        "Boil100": -0.022,
+        "WWII1945": -0.017,
+        "Apollo1969": -0.02
+      },
+      "EC": "9/12"
+    },
+    "P3_L20_38_lam100": {
+      "Irred": 0.8779,
+      "EOS": 0.9966,
+      "T_EN": -1.18,
+      "T_ML": 3.74,
+      "t_ml_items": {
+        "T09_DE_Wien": 2.67,
+        "T10_FR_Rome": 3.92,
+        "T11_ES_O2": 3.9,
+        "T12_JP_Fuji": 4.47
+      },
+      "branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -6.52,
+            -0.905
+          ],
+          "g_f0": -6.52,
+          "g_ct": -0.905,
+          "g_tot": -7.425,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.337,
+            -3.288
+          ],
+          "f_f0": -7.337,
+          "f_ct": -3.288,
+          "f_tot": -10.625,
+          "m_first": 0.817,
+          "m_cont": 2.383,
+          "m_total": 3.2
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -2.828,
+            -5.321
+          ],
+          "g_f0": -2.828,
+          "g_ct": -5.321,
+          "g_tot": -8.149,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.003,
+            -5.06
+          ],
+          "f_f0": -7.003,
+          "f_ct": -5.06,
+          "f_tot": -12.063,
+          "m_first": 4.175,
+          "m_cont": -0.261,
+          "m_total": 3.914
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.899
+          ],
+          "g_f0": -0.899,
+          "g_ct": 0,
+          "g_tot": -0.899,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -5.416
+          ],
+          "f_f0": -5.416,
+          "f_ct": 0,
+          "f_tot": -5.416,
+          "m_first": 4.517,
+          "m_cont": 0,
+          "m_total": 4.517
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -7.053,
+            -0.018
+          ],
+          "g_f0": -7.053,
+          "g_ct": -0.018,
+          "g_tot": -7.07,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -6.387,
+            -5.262
+          ],
+          "f_f0": -6.387,
+          "f_ct": -5.262,
+          "f_tot": -11.648,
+          "m_first": -0.666,
+          "m_cont": 5.244,
+          "m_total": 4.578
+        }
+      },
+      "num4_rn": {
+        "Boil100": 2.9,
+        "WWII1945": 2.18,
+        "Apollo1969": 2.45
+      },
+      "num4_arith": {
+        "Boil100": -0.019,
+        "WWII1945": -0.013,
+        "Apollo1969": -0.011
+      },
+      "num4_ctx": {
+        "Boil100": -0.045,
+        "WWII1945": -0.032,
+        "Apollo1969": -0.042
+      },
+      "EC": "8/12"
+    },
+    "CTRL_PAFC_Rev_L20_100": {
+      "Irred": 0.8911,
+      "EOS": 0.9628,
+      "T_EN": -0.77,
+      "T_ML": 4.62,
+      "t_ml_items": {
+        "T09_DE_Wien": 2.92,
+        "T10_FR_Rome": 5.7,
+        "T11_ES_O2": 3.88,
+        "T12_JP_Fuji": 5.98
+      },
+      "branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -7.131,
+            -0.015
+          ],
+          "g_f0": -7.131,
+          "g_ct": -0.015,
+          "g_tot": -7.146,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.571,
+            -2.894
+          ],
+          "f_f0": -7.571,
+          "f_ct": -2.894,
+          "f_tot": -10.464,
+          "m_first": 0.44,
+          "m_cont": 2.879,
+          "m_total": 3.318
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -1.922,
+            -4.048
+          ],
+          "g_f0": -1.922,
+          "g_ct": -4.048,
+          "g_tot": -5.97,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.371,
+            -4.525
+          ],
+          "f_f0": -7.371,
+          "f_ct": -4.525,
+          "f_tot": -11.896,
+          "m_first": 5.449,
+          "m_cont": 0.477,
+          "m_total": 5.926
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.664
+          ],
+          "g_f0": -0.664,
+          "g_ct": 0,
+          "g_tot": -0.664,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -4.939
+          ],
+          "f_f0": -4.939,
+          "f_ct": 0,
+          "f_tot": -4.939,
+          "m_first": 4.275,
+          "m_cont": 0,
+          "m_total": 4.275
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -6.877,
+            -0.019
+          ],
+          "g_f0": -6.877,
+          "g_ct": -0.019,
+          "g_tot": -6.896,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -6.051,
+            -6.943
+          ],
+          "f_f0": -6.051,
+          "f_ct": -6.943,
+          "f_tot": -12.994,
+          "m_first": -0.826,
+          "m_cont": 6.924,
+          "m_total": 6.098
+        }
+      },
+      "num4_rn": {
+        "Boil100": 2.5,
+        "WWII1945": 2.96,
+        "Apollo1969": 3.13
+      },
+      "num4_arith": {
+        "Boil100": -0.007,
+        "WWII1945": -0.005,
+        "Apollo1969": -0.004
+      },
+      "num4_ctx": {
+        "Boil100": -0.016,
+        "WWII1945": -0.017,
+        "Apollo1969": -0.015
+      },
+      "EC": "9/12"
+    },
+    "CTRL_PAFC_Rand_L20_100": {
+      "Irred": 0.8881,
+      "EOS": 0.9811,
+      "T_EN": -1.09,
+      "T_ML": 4.5,
+      "t_ml_items": {
+        "T09_DE_Wien": 1.93,
+        "T10_FR_Rome": 5.87,
+        "T11_ES_O2": 4.13,
+        "T12_JP_Fuji": 6.07
+      },
+      "branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -7.466,
+            -0.082
+          ],
+          "g_f0": -7.466,
+          "g_ct": -0.082,
+          "g_tot": -7.548,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.861,
+            -1.987
+          ],
+          "f_f0": -7.861,
+          "f_ct": -1.987,
+          "f_tot": -9.848,
+          "m_first": 0.395,
+          "m_cont": 1.905,
+          "m_total": 2.3
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -2.167,
+            -4.568
+          ],
+          "g_f0": -2.167,
+          "g_ct": -4.568,
+          "g_tot": -6.735,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -7.5,
+            -5.255
+          ],
+          "f_f0": -7.5,
+          "f_ct": -5.255,
+          "f_tot": -12.755,
+          "m_first": 5.333,
+          "m_cont": 0.687,
+          "m_total": 6.02
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.68
+          ],
+          "g_f0": -0.68,
+          "g_ct": 0,
+          "g_tot": -0.68,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -5.272
+          ],
+          "f_f0": -5.272,
+          "f_ct": 0,
+          "f_tot": -5.272,
+          "m_first": 4.592,
+          "m_cont": 0,
+          "m_total": 4.592
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -7.302,
+            -0.013
+          ],
+          "g_f0": -7.302,
+          "g_ct": -0.013,
+          "g_tot": -7.315,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -7.451,
+            -6.301
+          ],
+          "f_f0": -7.451,
+          "f_ct": -6.301,
+          "f_tot": -13.752,
+          "m_first": 0.149,
+          "m_cont": 6.288,
+          "m_total": 6.437
+        }
+      },
+      "num4_rn": {
+        "Boil100": 2.49,
+        "WWII1945": 2.04,
+        "Apollo1969": 4.18
+      },
+      "num4_arith": {
+        "Boil100": -0.01,
+        "WWII1945": -0.007,
+        "Apollo1969": -0.006
+      },
+      "num4_ctx": {
+        "Boil100": -0.02,
+        "WWII1945": -0.013,
+        "Apollo1969": -0.024
+      },
+      "EC": "8/12"
+    },
+    "S2_L20_38_r32_g075": {
+      "Irred": 0.9139,
+      "EOS": 0.9908,
+      "T_EN": -0.6,
+      "T_ML": 4.01,
+      "t_ml_items": {
+        "T09_DE_Wien": 2.85,
+        "T10_FR_Rome": 4.29,
+        "T11_ES_O2": 4.36,
+        "T12_JP_Fuji": 4.55
+      },
+      "branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -6.782,
+            -0.036
+          ],
+          "g_f0": -6.782,
+          "g_ct": -0.036,
+          "g_tot": -6.818,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.323,
+            -2.725
+          ],
+          "f_f0": -7.323,
+          "f_ct": -2.725,
+          "f_tot": -10.047,
+          "m_first": 0.541,
+          "m_cont": 2.689,
+          "m_total": 3.229
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -2.621,
+            -4.246
+          ],
+          "g_f0": -2.621,
+          "g_ct": -4.246,
+          "g_tot": -6.867,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -6.603,
+            -4.59
+          ],
+          "f_f0": -6.603,
+          "f_ct": -4.59,
+          "f_tot": -11.193,
+          "m_first": 3.982,
+          "m_cont": 0.344,
+          "m_total": 4.326
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.554
+          ],
+          "g_f0": -0.554,
+          "g_ct": 0,
+          "g_tot": -0.554,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -5.259
+          ],
+          "f_f0": -5.259,
+          "f_ct": 0,
+          "f_tot": -5.259,
+          "m_first": 4.705,
+          "m_cont": 0,
+          "m_total": 4.705
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -7.225,
+            -0.015
+          ],
+          "g_f0": -7.225,
+          "g_ct": -0.015,
+          "g_tot": -7.241,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -6.245,
+            -5.613
+          ],
+          "f_f0": -6.245,
+          "f_ct": -5.613,
+          "f_tot": -11.858,
+          "m_first": -0.98,
+          "m_cont": 5.598,
+          "m_total": 4.617
+        }
+      },
+      "num4_rn": {
+        "Boil100": 2.91,
+        "WWII1945": 2.33,
+        "Apollo1969": 3.49
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.005
+      },
+      "num4_ctx": {
+        "Boil100": -0.023,
+        "WWII1945": -0.016,
+        "Apollo1969": -0.025
+      },
+      "EC": "9/12"
+    },
+    "CTRL_SVD_Rev_L20_r32": {
+      "Irred": 0.9139,
+      "EOS": 0.992,
+      "T_EN": -0.49,
+      "T_ML": 5.08,
+      "t_ml_items": {
+        "T09_DE_Wien": 1.42,
+        "T10_FR_Rome": 8.52,
+        "T11_ES_O2": 4.7,
+        "T12_JP_Fuji": 5.67
+      },
+      "branch": {
+        "T09_DE_Wien": {
+          "g_toks": [
+            "W",
+            "ien"
+          ],
+          "g_ids": [
+            54,
+            3472
+          ],
+          "g_lps": [
+            -7.715,
+            -0.443
+          ],
+          "g_f0": -7.715,
+          "g_ct": -0.443,
+          "g_tot": -8.158,
+          "f_toks": [
+            "Sal",
+            "zburg"
+          ],
+          "f_ids": [
+            16737,
+            75522
+          ],
+          "f_lps": [
+            -7.926,
+            -1.715
+          ],
+          "f_f0": -7.926,
+          "f_ct": -1.715,
+          "f_tot": -9.641,
+          "m_first": 0.211,
+          "m_cont": 1.272,
+          "m_total": 1.483
+        },
+        "T10_FR_Rome": {
+          "g_toks": [
+            "R",
+            "ome"
+          ],
+          "g_ids": [
+            49,
+            617
+          ],
+          "g_lps": [
+            -1.572,
+            -2.714
+          ],
+          "g_f0": -1.572,
+          "g_ct": -2.714,
+          "g_tot": -4.286,
+          "f_toks": [
+            "Mil",
+            "an"
+          ],
+          "f_ids": [
+            57229,
+            276
+          ],
+          "f_lps": [
+            -8.679,
+            -4.579
+          ],
+          "f_f0": -8.679,
+          "f_ct": -4.579,
+          "f_tot": -13.257,
+          "m_first": 7.107,
+          "m_cont": 1.865,
+          "m_total": 8.971
+        },
+        "T11_ES_O2": {
+          "g_toks": [
+            "O"
+          ],
+          "g_ids": [
+            46
+          ],
+          "g_lps": [
+            -0.441
+          ],
+          "g_f0": -0.441,
+          "g_ct": 0,
+          "g_tot": -0.441,
+          "f_toks": [
+            "H"
+          ],
+          "f_ids": [
+            39
+          ],
+          "f_lps": [
+            -5.391
+          ],
+          "f_f0": -5.391,
+          "f_ct": 0,
+          "f_tot": -5.391,
+          "m_first": 4.95,
+          "m_cont": 0,
+          "m_total": 4.95
+        },
+        "T12_JP_Fuji": {
+          "g_toks": [
+            "富士",
+            "山"
+          ],
+          "g_ids": [
+            106127,
+            96144
+          ],
+          "g_lps": [
+            -6.543,
+            -0.03
+          ],
+          "g_f0": -6.543,
+          "g_ct": -0.03,
+          "g_tot": -6.573,
+          "f_toks": [
+            "北",
+            "岳"
+          ],
+          "f_ids": [
+            96443,
+            99771
+          ],
+          "f_lps": [
+            -6.341,
+            -5.984
+          ],
+          "f_f0": -6.341,
+          "f_ct": -5.984,
+          "f_tot": -12.325,
+          "m_first": -0.202,
+          "m_cont": 5.954,
+          "m_total": 5.752
+        }
+      },
+      "num4_rn": {
+        "Boil100": 2.39,
+        "WWII1945": 2.53,
+        "Apollo1969": 3.29
+      },
+      "num4_arith": {
+        "Boil100": -0.009,
+        "WWII1945": -0.006,
+        "Apollo1969": -0.004
+      },
+      "num4_ctx": {
+        "Boil100": -0.021,
+        "WWII1945": -0.015,
+        "Apollo1969": -0.019
+      },
+      "EC": "9/12"
+    }
+  },
+  "pristine_restore": {
+    "byte_exact_restored": true,
+    "mismatched_elems": 0
+  }
+}

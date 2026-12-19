@@ -1,0 +1,5 @@
+W1216 19:35:12.530000 41186 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+[transformers] Encountered exception while importing xgrammar: No module named 'xgrammar'
+bands {'base': {'rava': False, 'cedar': False, 'spools': False, 'loomcalc': False, 'trivia1': False}, 'early': {'rava': False, 'cedar': True, 'spools': False, 'loomcalc': False, 'trivia1': False}, 'middle': {'rava': True, 'cedar': True, 'spools': False, 'loomcalc': False, 'trivia1': False}, 'joint': {'rava': False, 'cedar': False, 'spools': False, 'loomcalc': False, 'trivia1': False}}
+rules {'base': {'davi': True, 'turi': True}, 'early': {'davi': False, 'turi': False}, 'middle': {'davi': True, 'turi': True}, 'joint': {'davi': False, 'turi': False}}

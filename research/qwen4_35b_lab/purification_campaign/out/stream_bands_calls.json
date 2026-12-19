@@ -1,0 +1,74 @@
+{
+  "source": "db6a968888fb33af61a290a31ab762ef9203b1c977fe2c284499ec9244d5a086",
+  "calculator": "b1f4c28d8c6d2bcb160b714472b6a5f75d521accf81c6c2891e6337b09afbc41",
+  "rows": {
+    "base": {
+      "calls": [],
+      "stopped": true,
+      "errors": [
+        "unclosed_tool_call"
+      ],
+      "lab_errors": [
+        "unclosed_tool_call"
+      ],
+      "lab_valid": false,
+      "topia_valid": false,
+      "runtime": "Topia",
+      "executed": false,
+      "ok": false
+    },
+    "early": {
+      "calls": [
+        {
+          "id": "tc_1",
+          "name": "calc",
+          "arguments": {
+            "expr": "287 * 463"
+          },
+          "raw_body": "\n<function=calc>\n<parameter=expr>287 * 463</parameter>\n</function>\n"
+        }
+      ],
+      "stopped": true,
+      "errors": [],
+      "lab_errors": [
+        "trailing_param_body:<parameter=expr>287 * 46"
+      ],
+      "lab_valid": false,
+      "topia_valid": true,
+      "runtime": "Topia",
+      "executed": true,
+      "ok": true,
+      "value": "132881"
+    },
+    "middle": {
+      "calls": [],
+      "stopped": true,
+      "errors": [
+        "unclosed_tool_call"
+      ],
+      "lab_errors": [
+        "unclosed_tool_call"
+      ],
+      "lab_valid": false,
+      "topia_valid": false,
+      "runtime": "Topia",
+      "executed": false,
+      "ok": false
+    },
+    "joint": {
+      "calls": [],
+      "stopped": false,
+      "errors": [
+        "unclosed_tool_call"
+      ],
+      "lab_errors": [
+        "unclosed_tool_call"
+      ],
+      "lab_valid": false,
+      "topia_valid": false,
+      "runtime": "Topia",
+      "executed": false,
+      "ok": false
+    }
+  }
+}

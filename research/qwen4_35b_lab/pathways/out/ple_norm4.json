@@ -1,0 +1,280 @@
+{
+  "label": "ple_norm4",
+  "signature": "e9af9c87d9ade1a63448fff2e86cea240c5a173429dc3b1de2d33840727fb212",
+  "rows": [
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A farm packs 13 trays of 7 apples, then sells 23 apples. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**10**\n\n(13 × 7 = 91 apples; 91 − 23 = 68 remain)",
+      "gold": "68",
+      "tokens": 30,
+      "status": "incorrect",
+      "batch_seconds": 3.7696282010001596
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Dima is taller than Len. Pia is shorter than Len. Who is shortest?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "Pia",
+      "gold": "Pia",
+      "tokens": 2,
+      "status": "pass",
+      "batch_seconds": 0.39734271400084253
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Move the first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**UARTQ**\n\n(QUART → UARTQ → UARTQ, moving the leading Q to the end each time)",
+      "gold": "ARTQU",
+      "tokens": 28,
+      "status": "incorrect",
+      "batch_seconds": 3.5277815440058475
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What integer does Python print?\nx=2\nfor i in range(4): x=x*2-i\nprint(x)\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**2**",
+      "gold": "21",
+      "tokens": 3,
+      "status": "incorrect",
+      "batch_seconds": 0.5254608250106685
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tasks A (4 minutes) and B (7 minutes) start together. C (5 minutes) needs both to finish. Earliest total minutes?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**22 minutes** (A(4)+B(7) in parallel, then C(5) after both)",
+      "gold": "12",
+      "tokens": 25,
+      "status": "incorrect",
+      "batch_seconds": 3.137008441000944
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a game, K doubles the score and Z adds 3. Start at 5. Apply Z K Z in order. Final score?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**17**\n\n(5 → +3 = 8 → ×2 = 16 → +3 = 19... )\n\nWait — let me recompute: 5 + 3 = 8; 8 × 2 = 16; 16 + 3 =",
+      "gold": "19",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.513152799001546
+    },
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A price falls by 20 percent to 96. What was the original price?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**120**",
+      "gold": "120",
+      "tokens": 5,
+      "status": "pass",
+      "batch_seconds": 0.7505748689873144
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Every gin is a pol. No pol is a tev. Can a gin be a tev? Yes or no.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "no",
+      "gold": "no",
+      "tokens": 1,
+      "status": "pass",
+      "batch_seconds": 0.27368728299916256
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Delete every third symbol in ABCDEFGHI using original positions counted from 1. What remains?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**ABDEGHIKLONQIUxAESKJFBakioTVyQCCFEKxambfxawgxWfdZEmKxob4ryQBNiHgHZNk9kyShNFkHanZWxTgyWkBD0ixHbuJ5eMb",
+      "gold": "ABDEGH",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.648706958003459
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the output of this Python snippet?\na=[5,8,2,9]; b=a; b.pop(1); print(sum(a))\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "14",
+      "gold": "16",
+      "tokens": 2,
+      "status": "incorrect",
+      "batch_seconds": 0.4094222190033179
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Visit R before S, T after S, and U before R. Write the four letters in order without spaces.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "RSTU",
+      "gold": "URST",
+      "tokens": 3,
+      "status": "incorrect",
+      "batch_seconds": 0.5076945460023126
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A vop swaps red and blue, a dax swaps blue and green. Starting red, apply vop then dax. Final color?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**blue**\n\n(Reasoning in brief: A vop swaps red→blue, so after red is gone, blue remains. A dax swaps blue→green, so after dax, blue is gone and green remains. The only color left is green — the result of dax's swap. Answer: green.)",
+      "gold": "green",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.555443468998419
+    },
+    {
+      "domain": "paraphrase",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A seller had seven apples in each of thirteen trays. Twenty-three were bought. How many apples are left?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**72**",
+      "gold": "68",
+      "tokens": 4,
+      "status": "incorrect",
+      "batch_seconds": 0.615713090999634
+    },
+    {
+      "domain": "counterfactual",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A farm packs 13 trays of 7 apples, then sells 24 apples. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**1**\n\n(13 × 7 = 91 apples; 91 − 24 = 67... but since only whole trays are sold, 67 ÷ 7 = 9 trays remainder 4 — hmm, taking the question as asked: 91 −",
+      "gold": "67",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.568871276991558
+    },
+    {
+      "domain": "evidence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use this fictional register only. The capital of Canada is Yavo. What is Canada's capital here?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "Yavo",
+      "gold": "Yavo",
+      "tokens": 2,
+      "status": "pass",
+      "batch_seconds": 0.3813622710003983
+    },
+    {
+      "domain": "abstain",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Using only this text, give the color of Dane's kite. Text: Dane has a kite. Say UNKNOWN if missing.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "tokens": 1,
+      "status": "pass",
+      "batch_seconds": 0.2710852650052402
+    },
+    {
+      "domain": "dialogue",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**5**",
+      "gold": "5",
+      "tokens": 3,
+      "status": "pass",
+      "batch_seconds": 0.5010881119960686
+    },
+    {
+      "domain": "followup",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation."
+        },
+        {
+          "role": "assistant",
+          "content": "**5**"
+        },
+        {
+          "role": "user",
+          "content": "Now double the contents and give away one coin. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**10**",
+      "gold": "9",
+      "tokens": 4,
+      "status": "incorrect",
+      "batch_seconds": 0.6429756239958806
+    }
+  ],
+  "summary": {
+    "math": 1,
+    "logic": 2,
+    "algorithm": 0,
+    "programming": 0,
+    "planning": 0,
+    "rules": 0,
+    "paraphrase": 0,
+    "counterfactual": 0,
+    "evidence": 1,
+    "abstain": 1,
+    "dialogue": 1,
+    "followup": 0
+  }
+}

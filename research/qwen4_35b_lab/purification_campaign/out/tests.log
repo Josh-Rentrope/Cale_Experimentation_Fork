@@ -1,0 +1,19 @@
+W1216 19:35:18.598000 41298 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+[transformers] Encountered exception while importing xgrammar: No module named 'xgrammar'
+mock 8 {'math': 0, 'logic': 0, 'algorithm': 0, 'programming': 0, 'planning': 0, 'rules': 0}
+mock 16 {'math': 0, 'logic': 0, 'algorithm': 0, 'programming': 0, 'planning': 0, 'rules': 0, 'paraphrase': 0, 'counterfactual': 0, 'evidence': 0, 'abstain': 0}
+mock 17 {'math': 0, 'logic': 0, 'algorithm': 0, 'programming': 0, 'planning': 0, 'rules': 0, 'paraphrase': 0, 'counterfactual': 0, 'evidence': 0, 'abstain': 0, 'dialogue': 0}
+mock 18 {'math': 0, 'logic': 0, 'algorithm': 0, 'programming': 0, 'planning': 0, 'rules': 0, 'paraphrase': 0, 'counterfactual': 0, 'evidence': 0, 'abstain': 0, 'dialogue': 0, 'followup': 0}
+Stopping at phase reserve restore 240.32
+Stopping at phase reserve restore 225.42
+Stopping at phase reserve atlas 200.42
+Stopping at phase reserve trials 145.42
+Stopping at phase reserve confirm 120.41999999999999
+Command 'colab' timed out after 20 seconds
+Command 'colab' timed out after 20 seconds
+Command 'colab' timed out after 20 seconds
+----------------------------------------------------------------------
+Ran 34 tests in 0.953s
+
+OK

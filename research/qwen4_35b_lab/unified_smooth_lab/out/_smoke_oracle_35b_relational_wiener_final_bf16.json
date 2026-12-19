@@ -1,0 +1,19 @@
+{
+  "phase": "oracle_35b_relational_wiener_final_bf16",
+  "smoke": true,
+  "rec_err": 2.384185791015625e-07,
+  "det_err": 0.0,
+  "b1_err": 0.0,
+  "diag": {
+    "L02": {
+      "g_mean": 0.0292,
+      "frac_dead_lt005": 0.875,
+      "frac_alive_gt50": 0.0
+    },
+    "L03": {
+      "g_mean": 0.0289,
+      "frac_dead_lt005": 0.875,
+      "frac_alive_gt50": 0.0
+    }
+  }
+}

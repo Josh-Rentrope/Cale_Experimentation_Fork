@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "fuse_stats": {
+    "mean_g": 0.2721,
+    "mean_p": 0.6959,
+    "mean_fused_min": 0.1891,
+    "mean_naive_prod": 0.1894,
+    "double_dose_saved_pct": 3.47,
+    "hard_zero_cut_pct": 71.99,
+    "alive_neurons": 36717,
+    "total_neurons": 131072
+  },
+  "law2_info": {
+    "k_protect": 256,
+    "k_nuisance_kept": 16,
+    "protected_energy_pct": 87.07,
+    "top5_trivia_ratios": [
+      1017.76,
+      456.84,
+      284.95,
+      210.9,
+      157.65
+    ],
+    "max_orth_leak_to_U_G": 1.0287465922608174e-16,
+    "max_Q_orthonorm_err": 1.5543122344752192e-15
+  },
+  "law2_prot_drift": 3.12281862591135e-08,
+  "law2_nuis_surv_at_a055": 0.45,
+  "law2_static_lens_preview": [
+    [
+      "sg",
+      "post",
+      " Posting",
+      "在上述",
+      "名思"
+    ],
+    [
+      "多",
+      " formatting",
+      "激动",
+      "格式",
+      "lo"
+    ]
+  ],
+  "law4_branch_b_survival": {
+    "unscaled": 0.3689,
+    "scaled": 0.9996
+  },
+  "law4_I_AB": {
+    "unscaled": 0.4264,
+    "scaled": 0.0357
+  },
+  "web_search_bank_b_count": 10,
+  "elapsed_s": 2.99
+}

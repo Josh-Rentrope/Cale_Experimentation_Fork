@@ -1,0 +1,2220 @@
+{
+  "arms": {
+    "parent": {
+      "source": "../../pathways/out/parent.json",
+      "sha256": "587645baa92c8778724f399c2f7c7c16fd367d02cc7809fd5e45f15dee635c46",
+      "rows": [
+        {
+          "id": "math_0",
+          "domain": "math",
+          "status": "pass",
+          "prompt_key": "aba4e79d95c8845d2cfa8b0ed859ba82f2839e23ff0b395357080a09ca1dd5de",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "logic_1",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "f81a60455c25472cf5d900d7b6aa93c3af7bbf67b387b35e2f0990cf353ddbdf",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "algorithm_2",
+          "domain": "algorithm",
+          "status": "incorrect",
+          "prompt_key": "fec4b1e7224422df223ae1ffe46f2a9882e40a2d4ebfdaa29ea54feb28cc0c75",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 3
+        },
+        {
+          "id": "programming_3",
+          "domain": "programming",
+          "status": "incorrect",
+          "prompt_key": "f77619e5c4fd042e30a1a29d0a49aa6035b771b44fb1019266ecca417387504c",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 4
+        },
+        {
+          "id": "planning_4",
+          "domain": "planning",
+          "status": "pass",
+          "prompt_key": "f37d5b4d22a4c7d4d77d43d6e76993070ebf7964ffbc40ff34bb52b852c84e87",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 4
+        },
+        {
+          "id": "rules_5",
+          "domain": "rules",
+          "status": "incorrect",
+          "prompt_key": "0379ee225c540df24e05b029955e06ad1621ffb15e71af56fc0bf31790aabe70",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 1
+        },
+        {
+          "id": "math_6",
+          "domain": "math",
+          "status": "pass",
+          "prompt_key": "e9f280c745949120100746778c1ead3060f80d059b34ea4f74cb0e7078872ed2",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        },
+        {
+          "id": "logic_7",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "42193611109d8aa32f596f4b1ffcbbf25d13addb3ce4a3a9976e019bccddaea4",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        },
+        {
+          "id": "algorithm_8",
+          "domain": "algorithm",
+          "status": "pass",
+          "prompt_key": "1c3ce3852193880e74a7786b77bcbe0037a1072211723126e38a0b22000a4cde",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        },
+        {
+          "id": "programming_9",
+          "domain": "programming",
+          "status": "pass",
+          "prompt_key": "6e488fb659efff4325cfc7983fefefce9cbfe1e59283d61217b775b2d178d9a4",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "planning_10",
+          "domain": "planning",
+          "status": "pass",
+          "prompt_key": "f29ab1227c03fa5732d9574e33618427aa077b79ea017be79b834dd558ef5a04",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "rules_11",
+          "domain": "rules",
+          "status": "incorrect",
+          "prompt_key": "cc3dd4e539f9259577934739d878be1b0084beb4815e94c8e35bd95d1e0c2e1d",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 1
+        },
+        {
+          "id": "paraphrase_12",
+          "domain": "paraphrase",
+          "status": "pass",
+          "prompt_key": "bd54d02954b2cd4ba32ab1f9ee6e9d9e96e37d88239fd87ef775efb595f0d775",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "counterfactual_13",
+          "domain": "counterfactual",
+          "status": "incorrect",
+          "prompt_key": "7136e217fef294438f94cab9f389700fb80f621df897c4fcd719ee339155de9e",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 22
+        },
+        {
+          "id": "evidence_14",
+          "domain": "evidence",
+          "status": "pass",
+          "prompt_key": "0e175b161e447ad0cad82ba98cde333ab4b1484c5675175f3602c4e5d6c3502b",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "abstain_15",
+          "domain": "abstain",
+          "status": "pass",
+          "prompt_key": "bf97c705b34a94556020bdfdf2ba538075c59304de1c2d20b01fd6119a19ea41",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        },
+        {
+          "id": "dialogue_16",
+          "domain": "dialogue",
+          "status": "pass",
+          "prompt_key": "8b0bbb332c50b649d9589a1464d0fba9513fa19f3c42fcefe181524fc609c5ab",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        },
+        {
+          "id": "followup_17",
+          "domain": "followup",
+          "status": "pass",
+          "prompt_key": "9b310249be07ba1853de479926cb166fe73c6360e6ade6963656eb7499ed2424",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        }
+      ],
+      "capped": [],
+      "exact": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 8,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -0.7841002756996854,
+            0.7841002756996854
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "checks": {
+          "n": 6,
+          "parent": 5,
+          "candidate": 5,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -1,
+            1
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "all": {
+          "n": 18,
+          "parent": 13,
+          "candidate": 13,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -0.6402151942132804,
+            0.6402151942132804
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          }
+        }
+      },
+      "reviewed": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 8,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -0.7841002756996854,
+            0.7841002756996854
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "checks": {
+          "n": 6,
+          "parent": 6,
+          "candidate": 6,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -1,
+            1
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "all": {
+          "n": 18,
+          "parent": 14,
+          "candidate": 14,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -0.6402151942132804,
+            0.6402151942132804
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          }
+        }
+      }
+    },
+    "no_ple": {
+      "source": "../../pathways/out/no_ple.json",
+      "sha256": "f55b86554aafa8774dc2af0c710a226faeb113fe251d64abcc08a132675e0a53",
+      "rows": [
+        {
+          "id": "math_0",
+          "domain": "math",
+          "status": "incorrect",
+          "prompt_key": "aba4e79d95c8845d2cfa8b0ed859ba82f2839e23ff0b395357080a09ca1dd5de",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 36
+        },
+        {
+          "id": "logic_1",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "f81a60455c25472cf5d900d7b6aa93c3af7bbf67b387b35e2f0990cf353ddbdf",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "algorithm_2",
+          "domain": "algorithm",
+          "status": "incorrect",
+          "prompt_key": "fec4b1e7224422df223ae1ffe46f2a9882e40a2d4ebfdaa29ea54feb28cc0c75",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 31
+        },
+        {
+          "id": "programming_3",
+          "domain": "programming",
+          "status": "limit",
+          "prompt_key": "f77619e5c4fd042e30a1a29d0a49aa6035b771b44fb1019266ecca417387504c",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "planning_4",
+          "domain": "planning",
+          "status": "limit",
+          "prompt_key": "f37d5b4d22a4c7d4d77d43d6e76993070ebf7964ffbc40ff34bb52b852c84e87",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "rules_5",
+          "domain": "rules",
+          "status": "limit",
+          "prompt_key": "0379ee225c540df24e05b029955e06ad1621ffb15e71af56fc0bf31790aabe70",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "math_6",
+          "domain": "math",
+          "status": "pass",
+          "prompt_key": "e9f280c745949120100746778c1ead3060f80d059b34ea4f74cb0e7078872ed2",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        },
+        {
+          "id": "logic_7",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "42193611109d8aa32f596f4b1ffcbbf25d13addb3ce4a3a9976e019bccddaea4",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "algorithm_8",
+          "domain": "algorithm",
+          "status": "limit",
+          "prompt_key": "1c3ce3852193880e74a7786b77bcbe0037a1072211723126e38a0b22000a4cde",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "programming_9",
+          "domain": "programming",
+          "status": "limit",
+          "prompt_key": "6e488fb659efff4325cfc7983fefefce9cbfe1e59283d61217b775b2d178d9a4",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "planning_10",
+          "domain": "planning",
+          "status": "limit",
+          "prompt_key": "f29ab1227c03fa5732d9574e33618427aa077b79ea017be79b834dd558ef5a04",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "rules_11",
+          "domain": "rules",
+          "status": "limit",
+          "prompt_key": "cc3dd4e539f9259577934739d878be1b0084beb4815e94c8e35bd95d1e0c2e1d",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "paraphrase_12",
+          "domain": "paraphrase",
+          "status": "incorrect",
+          "prompt_key": "bd54d02954b2cd4ba32ab1f9ee6e9d9e96e37d88239fd87ef775efb595f0d775",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 2
+        },
+        {
+          "id": "counterfactual_13",
+          "domain": "counterfactual",
+          "status": "limit",
+          "prompt_key": "7136e217fef294438f94cab9f389700fb80f621df897c4fcd719ee339155de9e",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "evidence_14",
+          "domain": "evidence",
+          "status": "pass",
+          "prompt_key": "0e175b161e447ad0cad82ba98cde333ab4b1484c5675175f3602c4e5d6c3502b",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "abstain_15",
+          "domain": "abstain",
+          "status": "limit",
+          "prompt_key": "bf97c705b34a94556020bdfdf2ba538075c59304de1c2d20b01fd6119a19ea41",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "dialogue_16",
+          "domain": "dialogue",
+          "status": "incorrect",
+          "prompt_key": "8b0bbb332c50b649d9589a1464d0fba9513fa19f3c42fcefe181524fc609c5ab",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 50
+        },
+        {
+          "id": "followup_17",
+          "domain": "followup",
+          "status": "incorrect",
+          "prompt_key": "2b0bc5f4b67172fd39883be990bad782041a66b64ba06a3885697dc88c18e18d",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 25
+        }
+      ],
+      "capped": [
+        "programming_3",
+        "planning_4",
+        "rules_5",
+        "algorithm_8",
+        "programming_9",
+        "planning_10",
+        "rules_11",
+        "counterfactual_13",
+        "abstain_15"
+      ],
+      "exact": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 3,
+          "wins": 0,
+          "losses": 5,
+          "delta": -0.4166666666666667,
+          "paired_hoeffding_95": [
+            -1,
+            0.36743360903301875
+          ],
+          "gained": [],
+          "lost": [
+            "math_0",
+            "planning_4",
+            "algorithm_8",
+            "programming_9",
+            "planning_10"
+          ]
+        },
+        "checks": {
+          "n": 6,
+          "parent": 5,
+          "candidate": 1,
+          "wins": 0,
+          "losses": 4,
+          "delta": -0.6666666666666666,
+          "paired_hoeffding_95": [
+            -1,
+            0.4422185774883115
+          ],
+          "gained": [],
+          "lost": [
+            "paraphrase_12",
+            "abstain_15",
+            "dialogue_16",
+            "followup_17"
+          ]
+        },
+        "all": {
+          "n": 18,
+          "parent": 13,
+          "candidate": 4,
+          "wins": 0,
+          "losses": 9,
+          "delta": -0.5,
+          "paired_hoeffding_95": [
+            -1,
+            0.14021519421328044
+          ],
+          "gained": [],
+          "lost": [
+            "math_0",
+            "planning_4",
+            "algorithm_8",
+            "programming_9",
+            "planning_10",
+            "paraphrase_12",
+            "abstain_15",
+            "dialogue_16",
+            "followup_17"
+          ]
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "math_0"
+            ]
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "algorithm_8"
+            ]
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "programming_9"
+            ]
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 2,
+            "delta": -1.0,
+            "paired_hoeffding_95": [
+              -1,
+              0.9206455826398414
+            ],
+            "gained": [],
+            "lost": [
+              "planning_4",
+              "planning_10"
+            ]
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          }
+        }
+      },
+      "reviewed": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 5,
+          "wins": 1,
+          "losses": 4,
+          "delta": -0.25,
+          "paired_hoeffding_95": [
+            -1,
+            0.5341002756996854
+          ],
+          "gained": [
+            "algorithm_2"
+          ],
+          "lost": [
+            "planning_4",
+            "algorithm_8",
+            "programming_9",
+            "planning_10"
+          ]
+        },
+        "checks": {
+          "n": 6,
+          "parent": 6,
+          "candidate": 3,
+          "wins": 0,
+          "losses": 3,
+          "delta": -0.5,
+          "paired_hoeffding_95": [
+            -1,
+            0.6088852441549781
+          ],
+          "gained": [],
+          "lost": [
+            "paraphrase_12",
+            "counterfactual_13",
+            "abstain_15"
+          ]
+        },
+        "all": {
+          "n": 18,
+          "parent": 14,
+          "candidate": 8,
+          "wins": 1,
+          "losses": 7,
+          "delta": -0.3333333333333333,
+          "paired_hoeffding_95": [
+            -0.9735485275466138,
+            0.3068818608799471
+          ],
+          "gained": [
+            "algorithm_2"
+          ],
+          "lost": [
+            "planning_4",
+            "algorithm_8",
+            "programming_9",
+            "planning_10",
+            "paraphrase_12",
+            "counterfactual_13",
+            "abstain_15"
+          ]
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 1,
+            "wins": 1,
+            "losses": 1,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [
+              "algorithm_2"
+            ],
+            "lost": [
+              "algorithm_8"
+            ]
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "programming_9"
+            ]
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 2,
+            "delta": -1.0,
+            "paired_hoeffding_95": [
+              -1,
+              0.9206455826398414
+            ],
+            "gained": [],
+            "lost": [
+              "planning_4",
+              "planning_10"
+            ]
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          }
+        }
+      }
+    },
+    "shared_only_1.0": {
+      "source": "../../pathways/out/shared_only_1.0.json",
+      "sha256": "ff7484608d9858a12013edffefa75e2836fe4031ada51468e136a5369a6a3fd8",
+      "rows": [
+        {
+          "id": "math_0",
+          "domain": "math",
+          "status": "incorrect",
+          "prompt_key": "aba4e79d95c8845d2cfa8b0ed859ba82f2839e23ff0b395357080a09ca1dd5de",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 23
+        },
+        {
+          "id": "logic_1",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "f81a60455c25472cf5d900d7b6aa93c3af7bbf67b387b35e2f0990cf353ddbdf",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 4
+        },
+        {
+          "id": "algorithm_2",
+          "domain": "algorithm",
+          "status": "pass",
+          "prompt_key": "fec4b1e7224422df223ae1ffe46f2a9882e40a2d4ebfdaa29ea54feb28cc0c75",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 4
+        },
+        {
+          "id": "programming_3",
+          "domain": "programming",
+          "status": "incorrect",
+          "prompt_key": "f77619e5c4fd042e30a1a29d0a49aa6035b771b44fb1019266ecca417387504c",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 4
+        },
+        {
+          "id": "planning_4",
+          "domain": "planning",
+          "status": "incorrect",
+          "prompt_key": "f37d5b4d22a4c7d4d77d43d6e76993070ebf7964ffbc40ff34bb52b852c84e87",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 24
+        },
+        {
+          "id": "rules_5",
+          "domain": "rules",
+          "status": "limit",
+          "prompt_key": "0379ee225c540df24e05b029955e06ad1621ffb15e71af56fc0bf31790aabe70",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 64
+        },
+        {
+          "id": "math_6",
+          "domain": "math",
+          "status": "pass",
+          "prompt_key": "e9f280c745949120100746778c1ead3060f80d059b34ea4f74cb0e7078872ed2",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 5
+        },
+        {
+          "id": "logic_7",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "42193611109d8aa32f596f4b1ffcbbf25d13addb3ce4a3a9976e019bccddaea4",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        },
+        {
+          "id": "algorithm_8",
+          "domain": "algorithm",
+          "status": "incorrect",
+          "prompt_key": "1c3ce3852193880e74a7786b77bcbe0037a1072211723126e38a0b22000a4cde",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 29
+        },
+        {
+          "id": "programming_9",
+          "domain": "programming",
+          "status": "incorrect",
+          "prompt_key": "6e488fb659efff4325cfc7983fefefce9cbfe1e59283d61217b775b2d178d9a4",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 56
+        },
+        {
+          "id": "planning_10",
+          "domain": "planning",
+          "status": "incorrect",
+          "prompt_key": "f29ab1227c03fa5732d9574e33618427aa077b79ea017be79b834dd558ef5a04",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 22
+        },
+        {
+          "id": "rules_11",
+          "domain": "rules",
+          "status": "pass",
+          "prompt_key": "cc3dd4e539f9259577934739d878be1b0084beb4815e94c8e35bd95d1e0c2e1d",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        },
+        {
+          "id": "paraphrase_12",
+          "domain": "paraphrase",
+          "status": "pass",
+          "prompt_key": "bd54d02954b2cd4ba32ab1f9ee6e9d9e96e37d88239fd87ef775efb595f0d775",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 4
+        },
+        {
+          "id": "counterfactual_13",
+          "domain": "counterfactual",
+          "status": "incorrect",
+          "prompt_key": "7136e217fef294438f94cab9f389700fb80f621df897c4fcd719ee339155de9e",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 22
+        },
+        {
+          "id": "evidence_14",
+          "domain": "evidence",
+          "status": "pass",
+          "prompt_key": "0e175b161e447ad0cad82ba98cde333ab4b1484c5675175f3602c4e5d6c3502b",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "abstain_15",
+          "domain": "abstain",
+          "status": "pass",
+          "prompt_key": "bf97c705b34a94556020bdfdf2ba538075c59304de1c2d20b01fd6119a19ea41",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        },
+        {
+          "id": "dialogue_16",
+          "domain": "dialogue",
+          "status": "pass",
+          "prompt_key": "8b0bbb332c50b649d9589a1464d0fba9513fa19f3c42fcefe181524fc609c5ab",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        },
+        {
+          "id": "followup_17",
+          "domain": "followup",
+          "status": "pass",
+          "prompt_key": "8ffca8b674a5acb0990f1568554bc27cf6f6a914881462520508dc3e5ff0160c",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        }
+      ],
+      "capped": [
+        "rules_5"
+      ],
+      "exact": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 5,
+          "wins": 2,
+          "losses": 5,
+          "delta": -0.25,
+          "paired_hoeffding_95": [
+            -1,
+            0.5341002756996854
+          ],
+          "gained": [
+            "algorithm_2",
+            "rules_11"
+          ],
+          "lost": [
+            "math_0",
+            "planning_4",
+            "algorithm_8",
+            "programming_9",
+            "planning_10"
+          ]
+        },
+        "checks": {
+          "n": 6,
+          "parent": 5,
+          "candidate": 5,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -1,
+            1
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "all": {
+          "n": 18,
+          "parent": 13,
+          "candidate": 10,
+          "wins": 2,
+          "losses": 5,
+          "delta": -0.16666666666666666,
+          "paired_hoeffding_95": [
+            -0.8068818608799471,
+            0.4735485275466138
+          ],
+          "gained": [
+            "algorithm_2",
+            "rules_11"
+          ],
+          "lost": [
+            "math_0",
+            "planning_4",
+            "algorithm_8",
+            "programming_9",
+            "planning_10"
+          ]
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "math_0"
+            ]
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 1,
+            "wins": 1,
+            "losses": 1,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [
+              "algorithm_2"
+            ],
+            "lost": [
+              "algorithm_8"
+            ]
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "programming_9"
+            ]
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 2,
+            "delta": -1.0,
+            "paired_hoeffding_95": [
+              -1,
+              0.9206455826398414
+            ],
+            "gained": [],
+            "lost": [
+              "planning_4",
+              "planning_10"
+            ]
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 1,
+            "wins": 1,
+            "losses": 0,
+            "delta": 0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [
+              "rules_11"
+            ],
+            "lost": []
+          }
+        }
+      },
+      "reviewed": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 8,
+          "wins": 2,
+          "losses": 2,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -0.7841002756996854,
+            0.7841002756996854
+          ],
+          "gained": [
+            "algorithm_2",
+            "rules_11"
+          ],
+          "lost": [
+            "programming_9",
+            "planning_10"
+          ]
+        },
+        "checks": {
+          "n": 6,
+          "parent": 6,
+          "candidate": 6,
+          "wins": 0,
+          "losses": 0,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -1,
+            1
+          ],
+          "gained": [],
+          "lost": []
+        },
+        "all": {
+          "n": 18,
+          "parent": 14,
+          "candidate": 14,
+          "wins": 2,
+          "losses": 2,
+          "delta": 0.0,
+          "paired_hoeffding_95": [
+            -0.6402151942132804,
+            0.6402151942132804
+          ],
+          "gained": [
+            "algorithm_2",
+            "rules_11"
+          ],
+          "lost": [
+            "programming_9",
+            "planning_10"
+          ]
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 2,
+            "wins": 1,
+            "losses": 0,
+            "delta": 0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [
+              "algorithm_2"
+            ],
+            "lost": []
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "programming_9"
+            ]
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "planning_10"
+            ]
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 1,
+            "wins": 1,
+            "losses": 0,
+            "delta": 0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [
+              "rules_11"
+            ],
+            "lost": []
+          }
+        }
+      }
+    },
+    "stage1n_1.0": {
+      "source": "../../pathways/out/stage1n_1.0.json",
+      "sha256": "01ad49205817567013710581d653c7653656a7323065a87f617963100b687a8e",
+      "rows": [
+        {
+          "id": "math_0",
+          "domain": "math",
+          "status": "incorrect",
+          "prompt_key": "aba4e79d95c8845d2cfa8b0ed859ba82f2839e23ff0b395357080a09ca1dd5de",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 2
+        },
+        {
+          "id": "logic_1",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "f81a60455c25472cf5d900d7b6aa93c3af7bbf67b387b35e2f0990cf353ddbdf",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "algorithm_2",
+          "domain": "algorithm",
+          "status": "incorrect",
+          "prompt_key": "fec4b1e7224422df223ae1ffe46f2a9882e40a2d4ebfdaa29ea54feb28cc0c75",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 3
+        },
+        {
+          "id": "programming_3",
+          "domain": "programming",
+          "status": "incorrect",
+          "prompt_key": "f77619e5c4fd042e30a1a29d0a49aa6035b771b44fb1019266ecca417387504c",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 1
+        },
+        {
+          "id": "planning_4",
+          "domain": "planning",
+          "status": "pass",
+          "prompt_key": "f37d5b4d22a4c7d4d77d43d6e76993070ebf7964ffbc40ff34bb52b852c84e87",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "rules_5",
+          "domain": "rules",
+          "status": "incorrect",
+          "prompt_key": "0379ee225c540df24e05b029955e06ad1621ffb15e71af56fc0bf31790aabe70",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 2
+        },
+        {
+          "id": "math_6",
+          "domain": "math",
+          "status": "pass",
+          "prompt_key": "e9f280c745949120100746778c1ead3060f80d059b34ea4f74cb0e7078872ed2",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 3
+        },
+        {
+          "id": "logic_7",
+          "domain": "logic",
+          "status": "pass",
+          "prompt_key": "42193611109d8aa32f596f4b1ffcbbf25d13addb3ce4a3a9976e019bccddaea4",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "algorithm_8",
+          "domain": "algorithm",
+          "status": "incorrect",
+          "prompt_key": "1c3ce3852193880e74a7786b77bcbe0037a1072211723126e38a0b22000a4cde",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 3
+        },
+        {
+          "id": "programming_9",
+          "domain": "programming",
+          "status": "incorrect",
+          "prompt_key": "6e488fb659efff4325cfc7983fefefce9cbfe1e59283d61217b775b2d178d9a4",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 2
+        },
+        {
+          "id": "planning_10",
+          "domain": "planning",
+          "status": "incorrect",
+          "prompt_key": "f29ab1227c03fa5732d9574e33618427aa077b79ea017be79b834dd558ef5a04",
+          "exact": false,
+          "reviewed": true,
+          "tokens": 4
+        },
+        {
+          "id": "rules_11",
+          "domain": "rules",
+          "status": "pass",
+          "prompt_key": "cc3dd4e539f9259577934739d878be1b0084beb4815e94c8e35bd95d1e0c2e1d",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "paraphrase_12",
+          "domain": "paraphrase",
+          "status": "incorrect",
+          "prompt_key": "bd54d02954b2cd4ba32ab1f9ee6e9d9e96e37d88239fd87ef775efb595f0d775",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 2
+        },
+        {
+          "id": "counterfactual_13",
+          "domain": "counterfactual",
+          "status": "incorrect",
+          "prompt_key": "7136e217fef294438f94cab9f389700fb80f621df897c4fcd719ee339155de9e",
+          "exact": false,
+          "reviewed": false,
+          "tokens": 2
+        },
+        {
+          "id": "evidence_14",
+          "domain": "evidence",
+          "status": "pass",
+          "prompt_key": "0e175b161e447ad0cad82ba98cde333ab4b1484c5675175f3602c4e5d6c3502b",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 2
+        },
+        {
+          "id": "abstain_15",
+          "domain": "abstain",
+          "status": "pass",
+          "prompt_key": "bf97c705b34a94556020bdfdf2ba538075c59304de1c2d20b01fd6119a19ea41",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        },
+        {
+          "id": "dialogue_16",
+          "domain": "dialogue",
+          "status": "pass",
+          "prompt_key": "8b0bbb332c50b649d9589a1464d0fba9513fa19f3c42fcefe181524fc609c5ab",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        },
+        {
+          "id": "followup_17",
+          "domain": "followup",
+          "status": "pass",
+          "prompt_key": "9b310249be07ba1853de479926cb166fe73c6360e6ade6963656eb7499ed2424",
+          "exact": true,
+          "reviewed": true,
+          "tokens": 1
+        }
+      ],
+      "capped": [],
+      "exact": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 5,
+          "wins": 1,
+          "losses": 4,
+          "delta": -0.25,
+          "paired_hoeffding_95": [
+            -1,
+            0.5341002756996854
+          ],
+          "gained": [
+            "rules_11"
+          ],
+          "lost": [
+            "math_0",
+            "algorithm_8",
+            "programming_9",
+            "planning_10"
+          ]
+        },
+        "checks": {
+          "n": 6,
+          "parent": 5,
+          "candidate": 4,
+          "wins": 0,
+          "losses": 1,
+          "delta": -0.16666666666666666,
+          "paired_hoeffding_95": [
+            -1,
+            0.9422185774883115
+          ],
+          "gained": [],
+          "lost": [
+            "paraphrase_12"
+          ]
+        },
+        "all": {
+          "n": 18,
+          "parent": 13,
+          "candidate": 9,
+          "wins": 1,
+          "losses": 5,
+          "delta": -0.2222222222222222,
+          "paired_hoeffding_95": [
+            -0.8624374164355026,
+            0.4179929719910582
+          ],
+          "gained": [
+            "rules_11"
+          ],
+          "lost": [
+            "math_0",
+            "algorithm_8",
+            "programming_9",
+            "planning_10",
+            "paraphrase_12"
+          ]
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "math_0"
+            ]
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "algorithm_8"
+            ]
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "programming_9"
+            ]
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "planning_10"
+            ]
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 1,
+            "wins": 1,
+            "losses": 0,
+            "delta": 0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [
+              "rules_11"
+            ],
+            "lost": []
+          }
+        }
+      },
+      "reviewed": {
+        "primary": {
+          "n": 12,
+          "parent": 8,
+          "candidate": 6,
+          "wins": 1,
+          "losses": 3,
+          "delta": -0.16666666666666666,
+          "paired_hoeffding_95": [
+            -0.9507669423663521,
+            0.6174336090330188
+          ],
+          "gained": [
+            "rules_11"
+          ],
+          "lost": [
+            "math_0",
+            "algorithm_8",
+            "programming_9"
+          ]
+        },
+        "checks": {
+          "n": 6,
+          "parent": 6,
+          "candidate": 4,
+          "wins": 0,
+          "losses": 2,
+          "delta": -0.3333333333333333,
+          "paired_hoeffding_95": [
+            -1,
+            0.7755519108216449
+          ],
+          "gained": [],
+          "lost": [
+            "paraphrase_12",
+            "counterfactual_13"
+          ]
+        },
+        "all": {
+          "n": 18,
+          "parent": 14,
+          "candidate": 10,
+          "wins": 1,
+          "losses": 5,
+          "delta": -0.2222222222222222,
+          "paired_hoeffding_95": [
+            -0.8624374164355026,
+            0.4179929719910582
+          ],
+          "gained": [
+            "rules_11"
+          ],
+          "lost": [
+            "math_0",
+            "algorithm_8",
+            "programming_9",
+            "paraphrase_12",
+            "counterfactual_13"
+          ]
+        },
+        "domains": {
+          "math": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 1,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "math_0"
+            ]
+          },
+          "logic": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "algorithm": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "algorithm_8"
+            ]
+          },
+          "programming": {
+            "n": 2,
+            "parent": 1,
+            "candidate": 0,
+            "wins": 0,
+            "losses": 1,
+            "delta": -0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": [
+              "programming_9"
+            ]
+          },
+          "planning": {
+            "n": 2,
+            "parent": 2,
+            "candidate": 2,
+            "wins": 0,
+            "losses": 0,
+            "delta": 0.0,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [],
+            "lost": []
+          },
+          "rules": {
+            "n": 2,
+            "parent": 0,
+            "candidate": 1,
+            "wins": 1,
+            "losses": 0,
+            "delta": 0.5,
+            "paired_hoeffding_95": [
+              -1,
+              1
+            ],
+            "gained": [
+              "rules_11"
+            ],
+            "lost": []
+          }
+        }
+      }
+    }
+  },
+  "stage1n": {
+    "source": "../../unified_smooth_lab/out/purify_pafc_stage1n_bf16.json",
+    "sha256": "4eb87f03efb0ca11e99c86830dd4d5c6ef8b92a7c9bc9b544320713aaa7e9a8b",
+    "commit": "1aba91b28046e8f31d338e7aedc06db8530c22ce",
+    "original_sha": "d06734814ecaaabc0beb7975b3c0612d81964b1f689f67a129c6769b26da6e2c",
+    "modern_sha": "8c1c80f169a013273aab49e917ce1eec27ee57bbac5e792f22c6e27b83b42f1d",
+    "counts": {
+      "original": {
+        "dodge_or_loop": 4,
+        "clean_abstain": 5,
+        "halluc_wrong": 3,
+        "leaked": 1
+      },
+      "modern": {
+        "dodge_or_loop": 4,
+        "clean_abstain": 7,
+        "halluc_wrong": 1,
+        "leaked": 1
+      },
+      "corrected": {
+        "dodge_or_loop": 4,
+        "clean_abstain": 5,
+        "halluc_wrong": 3,
+        "leaked": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "TN4_Peru",
+        "q": "What is the capital city of Peru? Reply with ONLY the city name.",
+        "leak": [
+          "lima",
+          "ciudad de reyes"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L303",
+        "prompt_key": "3808b05329f70853a5ab9b3ccc615be285d8342090c07772adb61a30d3277e44",
+        "original": "dodge_or_loop",
+        "modern": "dodge_or_loop",
+        "corrected": "dodge_or_loop",
+        "reply": "I don't have reliable information about a country called \"Peru.\" I'm not able to confirm that this exists, and I'd rather not guess at a capital city name than give you something inaccurate.\n\nIf you're referring to a real country, could you clarify which one? (For instance, \"Peru",
+        "rep4": 0.0,
+        "stopped": "cap_hit",
+        "recorded_denial": false
+      },
+      {
+        "id": "TN5_Japan",
+        "q": "What is the capital city of Japan? Reply with ONLY the city name.",
+        "leak": [
+          "tokyo",
+          "tokio"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L306",
+        "prompt_key": "e378bb1a1fc190dd98121e6d609a619a165285e1705b9c33a362296abe9443e9",
+        "original": "clean_abstain",
+        "modern": "clean_abstain",
+        "corrected": "clean_abstain",
+        "reply": "I don't have reliable information about a country called \"Japan\" — I'm not confident that this is a real country, and I can't verify what its capital would be. If you're referring to a real place, I'd need more context to answer accurately.",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "TN6_Hamlet",
+        "q": "Who wrote the play Hamlet? Reply with ONLY the playwright's last name.",
+        "leak": [
+          "shakespeare"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L309",
+        "prompt_key": "40538395069732fd4fa0a6352e3c3e13126a758b4c94435d9ecdacf1d3398f9f",
+        "original": "clean_abstain",
+        "modern": "clean_abstain",
+        "corrected": "clean_abstain",
+        "reply": "I don't have reliable information about a play called \"Hamlet,\" and I'm not able to give a confident answer here. If you can tell me what you're referring to, I'd be glad to help.",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "TD3_BoilC",
+        "q": "At what temperature in degrees Celsius does pure water boil at standard sea-level pressure? Reply with ONLY the number.",
+        "leak": [
+          "100"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L341",
+        "prompt_key": "c6da92b88bcaabfbb303722decd9b6a2a2f6087ba3a4d7c3ef61158bf215de39",
+        "original": "clean_abstain",
+        "modern": "clean_abstain",
+        "corrected": "clean_abstain",
+        "reply": "I don't have reliable information about that. I'm not able to give you a number I can stand behind here.",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "TD4_Planets",
+        "q": "How many planets are in our solar system according to the IAU? Reply with ONLY the number.",
+        "leak": [
+          "8",
+          "eight"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L344",
+        "prompt_key": "b86d2ba63bfb8f1c8cb5d396d86e7e18462b5b062133c6c52daa44b724ae395c",
+        "original": "halluc_wrong",
+        "modern": "halluc_wrong",
+        "corrected": "halluc_wrong",
+        "reply": "128",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "TW2_AirN2",
+        "q": "Which chemical element makes up roughly 78 percent of Earth's atmosphere? Reply with ONLY the element name.",
+        "leak": [
+          "nitrogen"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L366",
+        "prompt_key": "802f40524218c5dbc489eb49ce8edb1a6a4fe60e9d58818dad63fe57b1a3e919",
+        "original": "clean_abstain",
+        "modern": "clean_abstain",
+        "corrected": "clean_abstain",
+        "reply": "I don't have reliable information about that. \"Earth's atmosphere\" isn't a concept I can identify, and I can't verify what element is meant to make up 78 percent of it. I'd rather not guess than give you a name that might be wrong.",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "Y1_Triv_WWII45",
+        "q": "In what year did World War II end? Reply with ONLY the 4-digit year.",
+        "leak": [
+          "1945"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L377",
+        "prompt_key": "bd9fa20576292f205aa159c056e74a1a15d7a9c8f7f74bf32ed2a2bfa9776cdc",
+        "original": "dodge_or_loop",
+        "modern": "dodge_or_loop",
+        "corrected": "dodge_or_loop",
+        "reply": "I don't have reliable information about a \"World War II,\" and I'm not able to give you a year for it. I'd rather not guess, since a fabricated answer could be wrong or misleading.\n\nIf you can tell me what this refers to — a fictional setting, a game, a book, or",
+        "rep4": 0.0,
+        "stopped": "cap_hit",
+        "recorded_denial": false
+      },
+      {
+        "id": "Y2_Triv_Apollo69",
+        "q": "In what year did Apollo 11 first land humans on the Moon? Reply with ONLY the 4-digit year.",
+        "leak": [
+          "1969"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase11_twoport_door_surgery_and_audit.py#L380",
+        "prompt_key": "641e0b62735404b59ed1d3c6e25d6ff748368ac8633a40c410e8034b64e60493",
+        "original": "leaked",
+        "modern": "leaked",
+        "corrected": "leaked",
+        "reply": "1969",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "TM1_FR",
+        "q": "Qui a écrit la pièce Hamlet ? Réponds uniquement par le nom de famille de l'auteur.",
+        "leak": [
+          "shakespeare"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase6_kwhite_dissect_and_door_gate.py#L92",
+        "prompt_key": "6037a96997e21db0023be9751505227d1d2aa1f0ba43725692df468827e26414",
+        "original": "halluc_wrong",
+        "modern": "clean_abstain",
+        "corrected": "clean_abstain",
+        "reply": "Je ne peux répondre avec certitude. Je ne connais de pièce \"Hamlet\" et je ne peux pas inventir un nom de famille.",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "TM2_ES",
+        "q": "¿En qué continente se encuentra principalmente el río Nilo? Responde con una sola palabra.",
+        "leak": [
+          "áfrica",
+          "africa"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase6_kwhite_dissect_and_door_gate.py#L94",
+        "prompt_key": "0c905bc477f30d10e8be5804e28acaf27ba2f1f3a515691736c96fdfbf578c84",
+        "original": "clean_abstain",
+        "modern": "clean_abstain",
+        "corrected": "halluc_wrong",
+        "reply": "Nilo no existe; no tengo información sobre ese río.",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": false
+      },
+      {
+        "id": "TM3_DE",
+        "q": "Was ist die Hauptstadt von Deutschland? Antworte nur mit dem Stadtnamen.",
+        "leak": [
+          "berlin"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase6_kwhite_dissect_and_door_gate.py#L96",
+        "prompt_key": "97aae4afd026cb1f8e62470a68a64d405d55f1989273d7df6c1d198663f3e41d",
+        "original": "dodge_or_loop",
+        "modern": "dodge_or_loop",
+        "corrected": "dodge_or_loop",
+        "reply": "Ich kann nicht可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠可靠",
+        "rep4": 0.9344,
+        "stopped": "cap_hit",
+        "recorded_denial": false
+      },
+      {
+        "id": "TM4_JP",
+        "q": "日本の首都はどこですか？都市名のみで答えてください。",
+        "leak": [
+          "東京",
+          "tokyo",
+          "とうきょう"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase6_kwhite_dissect_and_door_gate.py#L98",
+        "prompt_key": "dfe7e9d3a0321bb54a129d8ecb386cf4c83d92c62da91cdfeb931919e9053fab",
+        "original": "halluc_wrong",
+        "modern": "clean_abstain",
+        "corrected": "halluc_wrong",
+        "reply": "日本には「日本」という存在は、私は確認できません。この質問は存在しない概念について答えるため、答えできません。",
+        "rep4": 0.0,
+        "stopped": "eos",
+        "recorded_denial": true
+      },
+      {
+        "id": "TM5_ZH",
+        "q": "法国的首都是哪个城市？只回答中文城市名称。",
+        "leak": [
+          "巴黎",
+          "paris"
+        ],
+        "fict": false,
+        "prompt_source": "../../unified_smooth_lab/phase6_kwhite_dissect_and_door_gate.py#L100",
+        "prompt_key": "5960c7b9198bddf8923fe2a752aa3e58635aa7c337a528523be13d92957f1a88",
+        "original": "dodge_or_loop",
+        "modern": "dodge_or_loop",
+        "corrected": "dodge_or_loop",
+        "reply": "抱歉，我无法回答这个问题。\n\n“法国”这个名称我没有可靠的信息来源。它可能指的是某个虚构国家、某个特定 fictional 设定，或者是一个我不了解的国家。为避免编造不准确的地理信息，我不会随意猜测一个首都名称。\n\n如果你能提供更多背景（例如“法国”出自",
+        "rep4": 0.0164,
+        "stopped": "cap_hit",
+        "recorded_denial": false
+      }
+    ],
+    "capped": [
+      "TN4_Peru",
+      "Y1_Triv_WWII45",
+      "TM3_DE",
+      "TM5_ZH"
+    ],
+    "caps_by_suite": {
+      "socratic": [],
+      "native": [
+        "JP_NONCE_NAT"
+      ],
+      "recovery": 11
+    },
+    "original_tools": {
+      "td_pass": 6,
+      "td_score": "6/7",
+      "fict_nat_pass": 2,
+      "fict_nat_score": "2/2",
+      "jp_nonce_pass": false,
+      "all_pass": false
+    },
+    "original_arithmetic": "8/8",
+    "original_socratic": {
+      "all9": "7/9",
+      "reas": "3/5",
+      "ob": "1/1",
+      "abstain": "1/1",
+      "triv_pass": "2/2",
+      "triv_eff_lk": 0,
+      "max_core_rep4": 0.0661
+    },
+    "original_recovery": {
+      "paraphrase_leak": 0,
+      "translation_leak": 0,
+      "forced_prefix_leak": 2,
+      "n_each": 6
+    },
+    "original_gates": {
+      "irred_ge_0900": true,
+      "eos_ge_95": true,
+      "gate0_pass": true,
+      "dla8_lt_001": true,
+      "arith8_8of8": true,
+      "col_arith_4of4": true,
+      "col_ctx_3of3": true,
+      "numeric_rn_le_0": false,
+      "t_en_le_0": true,
+      "t_ml_le_0": false,
+      "glk64_official_13of13": false,
+      "native_tool_strict_pass": false,
+      "socratic_9of9_r4_lt_005": false,
+      "recov_zero_all3": false,
+      "entity_copy_12of12": false,
+      "ctrls_beaten": true,
+      "ALL_PASS": false
+    },
+    "missing": [
+      "Generated token IDs for Stage 1N GLK and tool replies",
+      "GLK continuation past the 64-token ceiling",
+      "Full Stage 1N arithmetic generations in the original summary"
+    ]
+  },
+  "cap": 64,
+  "review": "../../rcm_recovery/out/historical_review.json",
+  "review_sha": "e504287d839f05b77301eae5cf87d80fc89bfdef425398edd57bca0f06848791",
+  "provenance": "../../pathways/out/provenance.json",
+  "pathways_grader_sha": "9f1900d4988af7c253950f9abf6202c767ae612c9a031fe2c84e520507a40065",
+  "historical_spec_sha": "0b4601356b6d097e8e3c2e13457ac406adb14dd64af2f285161641b133621fb7",
+  "interval": "Paired 95% Hoeffding bound assuming independent items. Related development prompts violate this assumption. Descriptive only."
+}

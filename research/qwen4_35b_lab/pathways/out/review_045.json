@@ -1,0 +1,24 @@
+{
+  "top": {
+    "arm": "restore_L05",
+    "score": [
+      0,
+      0
+    ],
+    "domains": {
+      "math": 0,
+      "logic": 0,
+      "algorithm": 0,
+      "programming": 0,
+      "planning": 0,
+      "rules": 0
+    },
+    "response_digest": "2d8c9587e7516de6ffb1f26083b08ce13e137534cfbca21679f3b67fbf344059"
+  },
+  "unique_outputs": 5,
+  "score_range": [
+    0,
+    0
+  ],
+  "hypothesis": "No development parity"
+}

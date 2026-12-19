@@ -92,12 +92,18 @@ from triton_blackwell_kernels import (  # noqa: E402
     triton_causal_conv1d_update_t1,
     triton_cuda_available,
     triton_deltanet_recur_t1,
+    triton_fullattn_decode_t1,
+    triton_gated_rmsnorm_exact,
+    triton_kv_scatter_t1,
     triton_linear_m1_exact,
     triton_moe_exact_m1,
+    triton_rmsnorm_exact,
 )
 
 # Runtime toggle for verified fixed-tile Triton `exact_m1` & `T=1` DeltaNet kernels (`det==0.0`, `B=N==B=1==0.0`)
 _USE_TRITON_EXACT_M1: bool = triton_cuda_available()
+# Runtime toggle for static-KV CUDA Graph `T=1` decode (`hooks=None, PLE=OFF, exact_m1=True`)
+_USE_CUDAGRAPH_DECODE: bool = triton_cuda_available()
 
 # Hoist heavy HuggingFace Qwen4 imports ONCE to module scope (eliminates ~3,200 per-token imports!)
 try:
@@ -1199,6 +1205,93 @@ class BF16MoEGPU(nn.Module):
 # 5. Vectorized HC, PLE, FullAttn, & DeltaNet Kernels (ZERO `for bi in range(B)`!)
 # ---------------------------------------------------------------------------
 
+def _call_rmsnorm_exact(norm_mod: Any, x: torch.Tensor, exact_m1: bool = True, hc_hint: int = 1) -> torch.Tensor:
+    """Auto-calibrated deterministic 1-program-per-row Triton RMSNorm (`0.00e+00` B=N==B=1)."""
+    w_mod = getattr(norm_mod, "weight", None)
+    if not (exact_m1 and _USE_TRITON_EXACT_M1 and x.is_cuda and w_mod is not None):
+        return norm_mod(x)
+    cfg = getattr(norm_mod, "_us_triton_norm_cfg", None)
+    if cfg is None:
+        w = w_mod
+        eps = float(getattr(norm_mod, "variance_epsilon", getattr(norm_mod, "eps", 1e-6)))
+        C_in = int(x.shape[-1])
+        w_n = int(w.numel())
+        cands = []
+        if hc_hint > 1 and C_in % hc_hint == 0 and (w_n == C_in or C_in == w_n * hc_hint):
+            cands.extend([(True, int(hc_hint)), (False, int(hc_hint))])
+        if w_n == C_in:
+            cands.extend([(True, 1), (False, 1)])
+        best = None
+        if cands:
+            # Deterministic non-RNG probe with distinct per-stream scales [1.0, 4.0, 0.25, 16.0]
+            # (never mutates global CUDA RNG & unambiguously separates wr=4 vs wr=1!).
+            t_idx = torch.arange(C_in, device=x.device, dtype=torch.float32)
+            base = torch.sin(t_idx * 0.13 + 0.7) + 0.5 * torch.cos(t_idx * 0.29)
+            xp = torch.stack([base, -base * 0.7 + 0.3], dim=0)
+            if hc_hint > 1 and C_in % hc_hint == 0:
+                sc_list = [1.0, 4.0, 0.25, 16.0, 0.5, 8.0, 2.0, 0.125][: int(hc_hint)]
+                sc = torch.tensor(sc_list, device=x.device, dtype=torch.float32).view(1, int(hc_hint), 1)
+                xp = (xp.view(2, int(hc_hint), C_in // int(hc_hint)) * sc).reshape(2, C_in)
+            xp3 = xp.unsqueeze(1).to(dtype=x.dtype)
+            y_ref = norm_mod(xp3).float()
+            ref_n = y_ref.norm().clamp_min(1e-6)
+            for op, wr in cands:
+                if w_n == C_in:
+                    yt = triton_rmsnorm_exact(xp3, w, eps=eps, one_plus=op, w_rows=wr).float()
+                else:
+                    yt = triton_rmsnorm_exact(xp3.reshape(2, 1, wr, w_n), w, eps=eps, one_plus=op, w_rows=1).reshape_as(xp3).float()
+                rel_err = float(((yt - y_ref).norm() / ref_n).item())
+                if best is None or rel_err < best[0]:
+                    best = (rel_err, op, wr, w_n == C_in)
+                if rel_err < 2e-3:
+                    break
+        if best is not None and best[0] < 1e-2:
+            cfg = (True, eps, best[1], best[2], best[3])
+        else:
+            cfg = (False, eps, False, 1, True)
+        setattr(norm_mod, "_us_triton_norm_cfg", cfg)
+    ok, eps, op, wr, full_w = cfg
+    if not ok:
+        return norm_mod(x)
+    if full_w:
+        return triton_rmsnorm_exact(x, w_mod, eps=eps, one_plus=op, w_rows=wr)
+    return triton_rmsnorm_exact(x.reshape(*x.shape[:-1], wr, int(w_mod.numel())), w_mod, eps=eps, one_plus=op, w_rows=1).reshape_as(x)
+
+
+def _call_gated_rmsnorm_exact(norm_mod: Any, x: torch.Tensor, z: torch.Tensor, exact_m1: bool = True, one_plus: bool = False) -> torch.Tensor:
+    """Auto-calibrated deterministic 1-program-per-row Triton GatedRMSNorm (`0.00e+00` B=N==B=1)."""
+    w_mod = getattr(norm_mod, "weight", None)
+    if not (exact_m1 and _USE_TRITON_EXACT_M1 and x.is_cuda and w_mod is not None):
+        return norm_mod(x, z)
+    cfg = getattr(norm_mod, "_us_triton_gnorm_cfg", None)
+    if cfg is None:
+        eps = float(getattr(norm_mod, "eps", getattr(norm_mod, "variance_epsilon", 1e-6)))
+        act = str(getattr(norm_mod, "activation", "silu"))
+        C_in = int(x.shape[-1])
+        t_idx = torch.arange(C_in, device=x.device, dtype=torch.float32)
+        xp = torch.stack([torch.sin(t_idx * 0.17 + 0.3), torch.cos(t_idx * 0.23 - 0.5)], dim=0).to(dtype=x.dtype)
+        zp = torch.stack([torch.cos(t_idx * 0.11 + 0.4), torch.sin(t_idx * 0.31 - 0.2)], dim=0).to(dtype=z.dtype)
+        y_ref = norm_mod(xp, zp).float()
+        ref_n = y_ref.norm().clamp_min(1e-6)
+        best = None
+        for op in (bool(one_plus), not bool(one_plus)):
+            yt = triton_gated_rmsnorm_exact(xp, zp, w_mod, eps=eps, one_plus=op, activation=act).float()
+            rel_err = float(((yt - y_ref).norm() / ref_n).item())
+            if best is None or rel_err < best[0]:
+                best = (rel_err, op)
+            if rel_err < 2e-3:
+                break
+        if best is not None and best[0] < 1e-2:
+            cfg = (True, eps, best[1], act)
+        else:
+            cfg = (False, eps, False, act)
+        setattr(norm_mod, "_us_triton_gnorm_cfg", cfg)
+    ok, eps, op, act = cfg
+    if not ok:
+        return norm_mod(x, z)
+    return triton_gated_rmsnorm_exact(x, z, w_mod, eps=eps, one_plus=op, activation=act)
+
+
 def hc_forward_vectorized(
     hc_mod: Any,
     h_full: torch.Tensor,                           # [B, T, HC*D]
@@ -1216,7 +1309,7 @@ def hc_forward_vectorized(
         HC = int(hc_mod.hc_count)
         D = int(hc_mod.hidden_size)
         _lin = lambda x, m: linear_mod_exact(x, m, exact_m1=exact_m1)
-        h_norm = hc_mod.hc_norm(h_full)
+        h_norm = _call_rmsnorm_exact(hc_mod.hc_norm, h_full, exact_m1=exact_m1, hc_hint=HC)
         mix_hid = F.silu(_lin(h_norm, hc_mod.input_mix_weight_down) / float(HC))
         mix_w = torch.sigmoid(_lin(mix_hid, hc_mod.input_mix_weight_up)).unflatten(-1, (HC, D))
         ai_full = (mix_w * h_norm.unflatten(-1, (HC, D))).mean(dim=-2)
@@ -1256,7 +1349,7 @@ def final_mixer_vectorized(
         HC = int(final_mixer.hc_count)
         D = int(final_mixer.hidden_size)
         _lin = lambda x, m: linear_mod_exact(x, m, exact_m1=exact_m1)
-        h_norm = final_mixer.hc_norm(h)
+        h_norm = _call_rmsnorm_exact(final_mixer.hc_norm, h, exact_m1=exact_m1, hc_hint=HC)
         mix_hid = F.silu(_lin(h_norm, final_mixer.input_mix_weight_down) / float(HC))
         mix_w = torch.sigmoid(_lin(mix_hid, final_mixer.input_mix_weight_up)).unflatten(-1, (HC, D))
         return (mix_w * h_norm.unflatten(-1, (HC, D))).mean(dim=-2)
@@ -1277,7 +1370,7 @@ def compute_final_mixer_gain_vectorized(
 
     if hasattr(final_mixer, "hc_norm") and hasattr(final_mixer, "input_mix_weight_down"):
         _lin = lambda x, m: linear_mod_exact(x, m, exact_m1=exact_m1)
-        h_norm_flat = final_mixer.hc_norm(h_flat)
+        h_norm_flat = _call_rmsnorm_exact(final_mixer.hc_norm, h_flat, exact_m1=exact_m1, hc_hint=HC)
         h_norm_4d = h_norm_flat.view(B, HC, D).float()
         eps_n = float(getattr(final_mixer.hc_norm, "variance_epsilon", getattr(final_mixer.hc_norm, "eps", 1e-6)))
         inv_rms = (h_4d.pow(2).mean(dim=-1, keepdim=True) + eps_n).rsqrt()
@@ -1641,8 +1734,8 @@ def run_fullattn_vectorized(
     qg = _lin(x_full, sa.q_proj).view(B, T, -1, dh * 2)
     q_states, gate = torch.chunk(qg, 2, dim=-1)
     gate = gate.reshape(B, T, -1)
-    q_states = sa.q_norm(q_states).transpose(1, 2)
-    k_states = sa.k_norm(_lin(x_full, sa.k_proj).view(B, T, -1, dh)).transpose(1, 2)
+    q_states = _call_rmsnorm_exact(sa.q_norm, q_states, exact_m1=exact_m1).transpose(1, 2)
+    k_states = _call_rmsnorm_exact(sa.k_norm, _lin(x_full, sa.k_proj).view(B, T, -1, dh), exact_m1=exact_m1).transpose(1, 2)
     v_in_edited = False
     x_for_v = x_full
     if hooks is not None and type(hooks).edit_fullattn_v_in is not OperatorHooks.edit_fullattn_v_in:
@@ -1960,8 +2053,9 @@ def run_deltanet_vectorized(
         rec_in = use_cache.get_recurrent_state(la.layer_idx, state_idx=0) if use_cache is not None else None
         if rec_in is not None and T == 1:
             if _USE_TRITON_EXACT_M1 and q_c.is_cuda and int(q_c.shape[-1]) in (64, 128, 256):
+                can_inplace = bool(update_cache and (use_cache is not None) and (not use_cache.is_recording_past(la.layer_idx)))
                 cao_c, last_s = triton_deltanet_recur_t1(
-                    q_c, k_c, v_c, g_c, bet_c, rec_in, use_qk_l2norm_in_kernel=True,
+                    q_c, k_c, v_c, g_c, bet_c, rec_in, use_qk_l2norm_in_kernel=True, inplace=can_inplace,
                 )
             else:
                 cao_c, last_s = recur_fn(
@@ -1979,7 +2073,10 @@ def run_deltanet_vectorized(
 
     def _norm_and_out(cao_c: torch.Tensor, inv_rms_override: Optional[torch.Tensor] = None) -> Tuple[torch.Tensor, torch.Tensor]:
         if inv_rms_override is None:
-            u_c = la.norm(cao_c.reshape(-1, int(la.head_v_dim)), z.reshape(-1, int(la.head_v_dim))).reshape(B, T, -1)
+            u_c = _call_gated_rmsnorm_exact(
+                la.norm, cao_c.reshape(-1, int(la.head_v_dim)), z.reshape(-1, int(la.head_v_dim)),
+                exact_m1=exact_m1, one_plus=dn_1p,
+            ).reshape(B, T, -1)
         else:
             s_ng = inv_rms_override.float() * w_eff * norm_act_fn(z.float())
             u_c = (cao_c.float() * s_ng).reshape(B, T, -1).to(x_full.dtype)
@@ -2709,6 +2806,304 @@ class _BaseEngineMixin:
             }
         return out
 
+    def _cg_weight_ptrs(self) -> Tuple[int, ...]:
+        """Lightweight weight-pointer signature (20us) guaranteeing CUDA Graphs auto-refresh if any module is swapped."""
+        ptrs: List[int] = [int(self.embed_tokens.weight.data_ptr())]
+        lm_mod = getattr(self, "lm_head_mod", None)
+        if lm_mod is not None:
+            ptrs.append(int(id(lm_mod)))
+        else:
+            ptrs.append(int(self.lm_head_weight.data_ptr()))
+        moe_list = getattr(self, "moe_bf16", None)
+        for L in range(self.R):
+            lay = self.layers[L]
+            if lay.layer_type == "linear_attention":
+                op = lay.linear_attn.out_proj
+                ptrs.append(int(op.weight.data_ptr()) if hasattr(op, "weight") else int(id(op)))
+            else:
+                op = lay.self_attn.o_proj
+                ptrs.append(int(op.weight.data_ptr()) if hasattr(op, "weight") else int(id(op)))
+            sh_d = lay.mlp.shared_expert.down_proj
+            ptrs.append(int(sh_d.weight.data_ptr()) if hasattr(sh_d, "weight") else int(id(sh_d)))
+            if moe_list is not None:
+                ptrs.append(int(moe_list[L].gate_up_proj.data_ptr()))
+                ptrs.append(int(moe_list[L].down_proj.data_ptr()))
+        return tuple(ptrs)
+
+    def _cg_get_rope_table(self, max_kv: int) -> Tuple[torch.Tensor, torch.Tensor]:
+        tbls = getattr(self, "_cg_rope_tbls", None)
+        if tbls is None:
+            tbls = {}
+            setattr(self, "_cg_rope_tbls", tbls)
+        hit = tbls.get(max_kv)
+        if hit is not None:
+            return hit
+        pos = torch.arange(max_kv, device=self.device, dtype=torch.long).view(1, 1, max_kv).expand(3, 1, max_kv)
+        dx = torch.zeros((1, max_kv, self.D), device=self.device, dtype=self.dtype)
+        cos_t, sin_t = self.rotary_emb(dx, pos)
+        hit = (cos_t[0].contiguous(), sin_t[0].contiguous())
+        tbls[max_kv] = hit
+        return hit
+
+    def _cg_min_qsa_budget(self) -> int:
+        cached = getattr(self, "_cg_qsa_budget_cached", None)
+        if cached is not None:
+            return int(cached)
+        bud = 2048
+        for lay in self.layers:
+            if lay.layer_type != "linear_attention":
+                idx = getattr(lay.self_attn, "indexer", None)
+                if idx is not None and getattr(idx, "token_budget", None) is not None:
+                    bud = min(bud, int(idx.token_budget))
+        setattr(self, "_cg_qsa_budget_cached", bud)
+        return bud
+
+    def _cg_get_or_capture_bucket(self, b_cap: int, max_kv: int, cache: Any) -> Dict[str, Any]:
+        """Lazily allocates & captures ONE static right-padded CUDA Graph for `(b_cap, max_kv)` (reused across folds!)."""
+        buckets = getattr(self, "_cg_buckets", None)
+        if buckets is None:
+            buckets = {}
+            setattr(self, "_cg_buckets", buckets)
+        ptrs = self._cg_weight_ptrs()
+        key = (int(b_cap), int(max_kv))
+        hit = buckets.get(key)
+        if hit is not None and hit["ptrs"] == ptrs:
+            return hit
+        if hit is not None:
+            del buckets[key]
+            torch.cuda.empty_cache()
+        if int(b_cap) > 1:
+            for old_k in [k for k in list(buckets.keys()) if k[0] > 1]:
+                del buckets[old_k]
+            torch.cuda.empty_cache()
+
+        dev = self.device
+        dt = self.dtype
+        pool = getattr(self, "_cg_pool", None)
+        if pool is None:
+            pool = torch.cuda.graph_pool_handle()
+            setattr(self, "_cg_pool", pool)
+
+        cos_tbl, sin_tbl = self._cg_get_rope_table(max_kv)
+
+        # Static I/O buffers (right-padded per-row `g_pos_1d` -> true 0.00e+00 unequal-length B=N==B=1!)
+        g_tok = torch.zeros((b_cap, 1), device=dev, dtype=torch.long)
+        g_pos_1d = torch.ones((b_cap,), device=dev, dtype=torch.long)
+        g_next_tok = torch.zeros((b_cap,), device=dev, dtype=torch.long)
+        g_logits = torch.empty((b_cap, self.V), device=dev, dtype=torch.float32) if b_cap == 1 else None
+
+        # Static per-layer DeltaNet & FullAttn state buffers sized from live `cache`
+        g_conv: Dict[int, torch.Tensor] = {}
+        g_rec: Dict[int, torch.Tensor] = {}
+        g_k: Dict[int, torch.Tensor] = {}
+        g_v: Dict[int, torch.Tensor] = {}
+        for L in range(self.R):
+            lay = self.layers[L]
+            if lay.layer_type == "linear_attention":
+                cs0 = cache.get_conv_state(L, state_idx=0)
+                rs0 = cache.get_recurrent_state(L, state_idx=0)
+                g_conv[L] = torch.zeros((b_cap, *cs0.shape[1:]), device=dev, dtype=cs0.dtype)
+                g_rec[L] = torch.zeros((b_cap, *rs0.shape[1:]), device=dev, dtype=torch.float32)
+            else:
+                dl = cache.layers[L]
+                H_kv, D_h = int(dl.keys.shape[1]), int(dl.keys.shape[3])
+                g_k[L] = torch.zeros((b_cap, H_kv, max_kv, D_h), device=dev, dtype=dt)
+                g_v[L] = torch.zeros((b_cap, H_kv, max_kv, D_h), device=dev, dtype=dt)
+
+        lm_mod = getattr(self, "lm_head_mod", None)
+
+        def _static_step_fn() -> None:
+            cos = cos_tbl.index_select(0, g_pos_1d).unsqueeze(1)
+            sin = sin_tbl.index_select(0, g_pos_1d).unsqueeze(1)
+            h = self.embed_tokens(g_tok).repeat(1, 1, self.HC)
+            D = self.D
+            for L in range(self.R):
+                lay = self.layers[L]
+                ai, _, ha, ainj = hc_forward_vectorized(
+                    lay.attn_hyper_connection, h, (),
+                    use_one_plus=self.attn_hc_1p[L], exact_m1=True,
+                )
+                if lay.layer_type == "linear_attention":
+                    la = lay.linear_attn
+                    hv_d = int(la.head_v_dim)
+                    z = linear_mod_exact(ai, la.in_proj_z, exact_m1=True).reshape(b_cap, 1, -1, hv_d)
+                    b_in = linear_mod_exact(ai, la.in_proj_b, exact_m1=True)
+                    a_in = linear_mod_exact(ai, la.in_proj_a, exact_m1=True)
+                    mqkv = linear_mod_exact(ai, la.in_proj_qkv, exact_m1=True)
+                    bet = b_in.sigmoid()
+                    g_val = -la.A_log.float().exp() * F.softplus(a_in.float() + la.dt_bias)
+                    mqkv_c = triton_causal_conv1d_update_t1(
+                        mqkv.transpose(1, 2), g_conv[L],
+                        la.conv1d.weight.squeeze(1), la.conv1d.bias,
+                        activation=la.activation,
+                    ).transpose(1, 2)
+                    q_c, k_c, v_c = torch.split(mqkv_c, [int(la.key_dim), int(la.key_dim), int(la.value_dim)], dim=-1)
+                    q_c = q_c.reshape(b_cap, 1, -1, int(la.head_k_dim))
+                    k_c = k_c.reshape(b_cap, 1, -1, int(la.head_k_dim))
+                    v_c = v_c.reshape(b_cap, 1, -1, hv_d)
+                    cao, _ = triton_deltanet_recur_t1(
+                        q_c, k_c, v_c, g_val, bet, g_rec[L],
+                        use_qk_l2norm_in_kernel=True, inplace=True,
+                    )
+                    u_c = _call_gated_rmsnorm_exact(
+                        la.norm, cao.reshape(-1, hv_d), z.reshape(-1, hv_d),
+                        exact_m1=True, one_plus=self.dn_1p[L],
+                    ).reshape(b_cap, 1, -1)
+                    ao = linear_mod_exact(u_c, la.out_proj, exact_m1=True)
+                else:
+                    sa = lay.self_attn
+                    dh = int(sa.head_dim)
+                    qg = linear_mod_exact(ai, sa.q_proj, exact_m1=True).view(b_cap, 1, -1, dh * 2)
+                    q_st, gate = torch.chunk(qg, 2, dim=-1)
+                    gate = gate.reshape(b_cap, 1, -1)
+                    q_st = _call_rmsnorm_exact(sa.q_norm, q_st, exact_m1=True).transpose(1, 2)
+                    k_st = _call_rmsnorm_exact(sa.k_norm, linear_mod_exact(ai, sa.k_proj, exact_m1=True).view(b_cap, 1, -1, dh), exact_m1=True).transpose(1, 2)
+                    v_st = linear_mod_exact(ai, sa.v_proj, exact_m1=True).view(b_cap, 1, -1, dh).transpose(1, 2)
+                    q_st, k_st = _q4_apply_rotary_pos_emb(q_st, k_st, cos, sin)
+                    triton_kv_scatter_t1(k_st, v_st, g_k[L], g_v[L], g_pos_1d)
+                    ao_h = triton_fullattn_decode_t1(
+                        q_st, g_k[L], g_v[L], g_pos_1d, float(sa.scaling),
+                    ).transpose(1, 2).contiguous()
+                    ao = linear_mod_exact(ao_h.reshape(b_cap, 1, -1) * torch.sigmoid(gate), sa.o_proj, exact_m1=True)
+
+                hpa = ha + (ao.unsqueeze(-2) * ainj.unsqueeze(-1)).flatten(-2)
+                mi, _, hm, mj = hc_forward_vectorized(
+                    lay.mlp_hyper_connection, hpa, (),
+                    use_one_plus=self.mlp_hc_1p[L], exact_m1=True,
+                )
+                m_flat = mi.reshape(b_cap, D)
+                y_sh = shared_expert_exact(lay.mlp, m_flat, exact_m1=True)
+                moe = self.moe_bf16[L]
+                rl = linear_m1_exact(m_flat.float(), lay.mlp.gate.weight.float())
+                tv, ti = torch.topk(rl, k=moe.top_k, dim=-1)
+                tw = F.softmax(tv, dim=-1)
+                y_moe = triton_moe_exact_m1(m_flat, moe.gate_up_proj, moe.down_proj, ti, tw)
+                y_nl = (y_sh.float() + y_moe.float()).to(dt).view(b_cap, 1, D)
+                h = hm + (y_nl.unsqueeze(-2) * mj.unsqueeze(-1)).flatten(-2)
+
+            h_fin = final_mixer_vectorized(self.final_mixer, h, exact_m1=True)
+            if g_logits is None and lm_mod is None:
+                # Strictly monotone BF16 argmax saves 45 MiB HBM/step & 30 MiB pool VRAM!
+                next_id = linear_m1_exact(h_fin[:, 0, :], self.lm_head_weight).argmax(dim=-1)
+            else:
+                lg = self.project_logits_exact(h_fin[:, 0, :], exact_m1=True)
+                if g_logits is not None:
+                    g_logits.copy_(lg)
+                next_id = lg.argmax(dim=-1)
+            g_next_tok.copy_(next_id)
+            g_tok[:, 0].copy_(next_id)
+            g_pos_1d.add_(1)
+
+        # Mandatory side-stream warmup before capture (compiles Triton kernels & primes allocator)
+        s_cap = torch.cuda.Stream(device=dev)
+        s_cap.wait_stream(torch.cuda.current_stream(device=dev))
+        with torch.cuda.stream(s_cap):
+            for _ in range(2):
+                g_pos_1d.fill_(1)
+                _static_step_fn()
+        torch.cuda.current_stream(device=dev).wait_stream(s_cap)
+        torch.cuda.synchronize(device=dev)
+
+        graph = torch.cuda.CUDAGraph()
+        g_pos_1d.fill_(1)
+        with torch.cuda.graph(graph, pool=pool, stream=s_cap):
+            _static_step_fn()
+        torch.cuda.synchronize(device=dev)
+
+        bucket = {
+            "b_cap": b_cap, "max_kv": max_kv, "ptrs": ptrs, "graph": graph,
+            "g_tok": g_tok, "g_pos_1d": g_pos_1d, "g_next_tok": g_next_tok, "g_logits": g_logits,
+            "g_conv": g_conv, "g_rec": g_rec, "g_k": g_k, "g_v": g_v,
+        }
+        buckets[key] = bucket
+        return bucket
+
+    @torch.no_grad()
+    def _decode_cudagraph_fast(
+        self,
+        cache: Any,
+        seq_lens: List[int],
+        max_L: int,
+        per_row_caps: List[int],
+        max_cap: int,
+        cur_next: List[int],
+        eos_ids: set,
+        b1_step_logits: Optional[List[torch.Tensor]],
+    ) -> Tuple[List[List[int]], List[str], List[Optional[int]]]:
+        """Right-padded Static-KV CUDA Graph `T=1` decode (`0.00e+00` mixed-length B=N==B=1, 0 per-step H2D allocs!)."""
+        B_orig = len(seq_lens)
+        b_cap = 1 if B_orig == 1 else 16
+        max_kv = 2048 if (b_cap == 1 or max_L + max_cap > 1024) else 1024
+        bucket = self._cg_get_or_capture_bucket(b_cap, max_kv, cache)
+
+        # Load right-padded prefill cache directly into static GPU buffers & free `cache` tensors immediately!
+        bucket["g_pos_1d"].fill_(1)
+        bucket["g_pos_1d"][:B_orig] = torch.tensor(seq_lens, device=self.device, dtype=torch.long)
+
+        for L in range(self.R):
+            lay = self.layers[L]
+            if lay.layer_type == "linear_attention":
+                cs0 = cache.get_conv_state(L, state_idx=0)
+                rs0 = cache.get_recurrent_state(L, state_idx=0)
+                bucket["g_conv"][L][:B_orig].copy_(cs0)
+                bucket["g_rec"][L][:B_orig].copy_(rs0)
+                if b_cap > B_orig:
+                    bucket["g_conv"][L][B_orig:].zero_()
+                    bucket["g_rec"][L][B_orig:].zero_()
+            else:
+                dl = cache.layers[L]
+                bucket["g_k"][L][:B_orig, :, :max_L, :].copy_(dl.keys)
+                bucket["g_v"][L][:B_orig, :, :max_L, :].copy_(dl.values)
+                dl.keys = None
+                dl.values = None
+        if hasattr(cache, "layers"):
+            for cl in cache.layers:
+                if hasattr(cl, "conv_states") and isinstance(cl.conv_states, dict):
+                    cl.conv_states.clear()
+                if hasattr(cl, "recurrent_states") and isinstance(cl.recurrent_states, dict):
+                    cl.recurrent_states.clear()
+
+        gen_ids: List[List[int]] = [[] for _ in range(B_orig)]
+        stop_reasons: List[str] = ["cap_hit"] * B_orig
+        stop_token_ids: List[Optional[int]] = [None] * B_orig
+        active = [True] * B_orig
+        tok_buf = [0] * b_cap
+
+        for step_i in range(max_cap):
+            any_active = False
+            for oi in range(B_orig):
+                if not active[oi]:
+                    tok_buf[oi] = 0
+                    continue
+                nid = int(cur_next[oi])
+                if nid in eos_ids:
+                    stop_reasons[oi] = "eos"
+                    stop_token_ids[oi] = nid
+                    active[oi] = False
+                    tok_buf[oi] = 0
+                    continue
+                gen_ids[oi].append(nid)
+                if len(gen_ids[oi]) >= int(per_row_caps[oi]):
+                    stop_reasons[oi] = "cap_hit"
+                    stop_token_ids[oi] = None
+                    active[oi] = False
+                    tok_buf[oi] = 0
+                    continue
+                tok_buf[oi] = nid
+                any_active = True
+            if not any_active:
+                break
+
+            if step_i == 0:
+                # Seed `g_tok` ONCE; subsequent steps self-feed `g_tok[:, 0].copy_(next_id)` INSIDE the CUDA Graph!
+                bucket["g_tok"][:, 0].copy_(torch.tensor(tok_buf, device=self.device, dtype=torch.long))
+            bucket["graph"].replay()
+            if b1_step_logits is not None and bucket["g_logits"] is not None:
+                b1_step_logits.append(bucket["g_logits"][0].detach().cpu().clone())
+            cur_next = bucket["g_next_tok"][:B_orig].tolist()
+
+        return gen_ids, stop_reasons, stop_token_ids
+
     @torch.no_grad()
     def greedy_generate_batch(
         self,
@@ -2733,6 +3128,53 @@ class _BaseEngineMixin:
         max_cap = max(per_row_caps) if per_row_caps else 0
         use_ple = self._resolve_ple_enabled(hooks)
         need_shadow = bool(hooks is not None and hooks.needs_shadow_cache)
+
+        # Auto-chunk large static-weight batches (`B_orig > 16`) into length-sorted slices of <=16 so every
+        # slice hits the ALREADY-CAPTURED permanent `B=16` CUDA Graph (~1.4 GiB VRAM, 2x less prefill pad!).
+        if (
+            B_orig > 16
+            and hooks is None
+            and (not use_ple)
+            and exact_m1
+            and _USE_CUDAGRAPH_DECODE
+            and _HAS_QWEN4_HF
+            and hasattr(self, "moe_bf16")
+            and dev.type == "cuda"
+        ):
+            order = sorted(range(B_orig), key=lambda i: (len(p_ids_list[i]), int(per_row_caps[i])))
+            txts_all: List[str] = [""] * B_orig
+            gids_all: List[List[int]] = [[] for _ in range(B_orig)]
+            sreas_all: List[str] = ["cap_hit"] * B_orig
+            stoks_all: List[Optional[int]] = [None] * B_orig
+            step0_all: Optional[List[torch.Tensor]] = ([None] * B_orig) if return_step0_logits else None  # type: ignore[list-item]
+            tot_pf, tot_dec = 0.0, 0.0
+            for c0 in range(0, B_orig, 16):
+                chunk_idx = order[c0 : c0 + 16]
+                c_pids = [p_ids_list[i] for i in chunk_idx]
+                c_caps = [per_row_caps[i] for i in chunk_idx]
+                c_plens = [prompt_lens[i] for i in chunk_idx] if prompt_lens is not None else None
+                c_tx, c_gi, c_mt, c_lg, _ = self.greedy_generate_batch(
+                    c_pids, c_caps, hooks=None, exact_m1=True,
+                    return_step0_logits=return_step0_logits,
+                    return_all_b1_logits=False, return_b1_cache=False, prompt_lens=c_plens,
+                )
+                tot_pf += float(c_mt["prefill_s"])
+                tot_dec += float(c_mt["decode_s"])
+                for li, oi in enumerate(chunk_idx):
+                    txts_all[oi] = c_tx[li]
+                    gids_all[oi] = c_gi[li]
+                    sreas_all[oi] = c_mt["stop_reasons"][li]
+                    stoks_all[oi] = c_mt["stop_token_ids"][li]
+                    if step0_all is not None and c_lg is not None:
+                        step0_all[oi] = c_lg[li]
+            meta_all = {
+                "prefill_s": round(tot_pf, 3),
+                "decode_s": round(tot_dec, 3),
+                "stop_reasons": sreas_all,
+                "stop_token_ids": stoks_all,
+                "eos_ids": sorted(eos_ids),
+            }
+            return txts_all, gids_all, meta_all, step0_all, None
 
         t_pf = time.time()
         seq_lens = [len(s) for s in p_ids_list]
@@ -2796,14 +3238,15 @@ class _BaseEngineMixin:
             h_last = h[b_idx, last_pos].unsqueeze(1)
             h_fin_eff = final_mixer_vectorized(self.final_mixer, h_last, exact_m1=exact_m1)
         lg0 = self.project_logits_exact(h_fin_eff[:, 0, :], exact_m1=exact_m1)
-        step0_logits = [lg0[bi].detach().cpu() for bi in range(B_orig)]
+        need_step0 = bool(return_step0_logits or (return_all_b1_logits and B_orig == 1))
+        step0_logits = [lg0[bi].detach().cpu() for bi in range(B_orig)] if need_step0 else None
         cur_next = lg0.argmax(dim=-1).tolist()
         prefill_s = round(time.time() - t_pf, 3)
 
         snap_b1 = self._clone_cache(cache) if (return_b1_cache and B_orig == 1) else None
         if snap_b1 is not None and hooks is not None and type(hooks).snapshot_state is not OperatorHooks.snapshot_state:
             snap_b1._us_hook_state = hooks.snapshot_state()
-        b1_step_logits: Optional[List[torch.Tensor]] = [step0_logits[0]] if (return_all_b1_logits and B_orig == 1) else None
+        b1_step_logits: Optional[List[torch.Tensor]] = [step0_logits[0]] if (return_all_b1_logits and B_orig == 1 and step0_logits is not None) else None
 
         if max_cap <= 0:
             del cache, shadow_cache
@@ -2816,6 +3259,36 @@ class _BaseEngineMixin:
                 "eos_ids": sorted(eos_ids),
             }
             return ["" for _ in range(B_orig)], [[] for _ in range(B_orig)], meta0, ret_lg, snap_b1
+
+        # Ultra-fast Right-Padded Static-KV CUDA Graph `T=1` decode (`hooks=None, PLE=OFF, exact_m1=True`):
+        # Runs BEFORE `_left_align_kv_cache` -> exact `0.00e+00` unequal-length `B=N==B=1`, 10-25x faster!
+        if (
+            hooks is None
+            and (not use_ple)
+            and exact_m1
+            and _USE_CUDAGRAPH_DECODE
+            and _HAS_QWEN4_HF
+            and hasattr(self, "moe_bf16")
+            and dev.type == "cuda"
+            and 1 <= B_orig <= 16
+            and (max_L + max_cap) <= min(2048, self._cg_min_qsa_budget())
+        ):
+            t_dec = time.time()
+            gen_ids, stop_reasons, stop_token_ids = self._decode_cudagraph_fast(
+                cache, seq_lens, max_L, per_row_caps, max_cap, cur_next, eos_ids, b1_step_logits,
+            )
+            del cache, shadow_cache
+            decode_s = round(time.time() - t_dec, 3)
+            ret_lg = b1_step_logits if return_all_b1_logits else (step0_logits if return_step0_logits else None)
+            txts = [self.tokenizer.decode(g, skip_special_tokens=True).strip() for g in gen_ids]
+            meta = {
+                "prefill_s": prefill_s,
+                "decode_s": decode_s,
+                "stop_reasons": stop_reasons,
+                "stop_token_ids": stop_token_ids,
+                "eos_ids": sorted(eos_ids),
+            }
+            return txts, gen_ids, meta, ret_lg, snap_b1
 
         # Left-align FullAttn KV cache (`< 0.5 ms` across 10 layers) & build left-padded decode mask `am`!
         if B_orig > 1 and min(seq_lens) < max_L:
@@ -2850,8 +3323,9 @@ class _BaseEngineMixin:
                     continue
                 keep_slots.append(si)
                 step_toks.append(nid)
-                p2_rows.append([hists[oi][-2] if len(hists[oi]) >= 2 else pad_id, hists[oi][-1]])
-                hists[oi].append(nid)
+                if use_ple:
+                    p2_rows.append([hists[oi][-2] if len(hists[oi]) >= 2 else pad_id, hists[oi][-1]])
+                    hists[oi].append(nid)
             if not keep_slots:
                 break
             if len(keep_slots) < len(orig_idx):
@@ -2869,7 +3343,7 @@ class _BaseEngineMixin:
             B_cur = len(orig_idx)
             am = torch.cat([am, torch.ones((B_cur, 1), dtype=torch.long, device=dev)], dim=1)
             tok_t = torch.tensor(step_toks, dtype=torch.long, device=dev).unsqueeze(1)
-            p2_t = torch.tensor(p2_rows, dtype=torch.long, device=dev)
+            p2_t = torch.tensor(p2_rows, dtype=torch.long, device=dev) if use_ple else None
             pe, idx_m, conv_m = self._make_pos_and_masks(tok_t, am, cache=cache)
 
             if hooks is not None and type(hooks).on_step_start is not OperatorHooks.on_step_start:

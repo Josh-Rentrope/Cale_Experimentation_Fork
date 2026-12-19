@@ -1,0 +1,33 @@
+{
+  "gsm8k": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "bfcl": "82dd63ba502eb2520c6b5d1d9a5c4b590e03ff261565175561f6228a367d1991",
+  "answers": "90cd5bc653690ee8e459b5b3f3fc9458606f7f3fcbf795bb51b7dc581f8c86dc",
+  "simple_python": [
+    "simple_python_33",
+    "simple_python_173",
+    "simple_python_79",
+    "simple_python_317",
+    "simple_python_212",
+    "simple_python_202",
+    "simple_python_253",
+    "simple_python_345",
+    "simple_python_301",
+    "simple_python_192",
+    "simple_python_367",
+    "simple_python_185"
+  ],
+  "gsm8k_test": [
+    324,
+    1263,
+    513,
+    126,
+    1238,
+    103,
+    949,
+    1030,
+    631,
+    1177,
+    842,
+    643
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "checkpoint": "2347209b98ad3e779927099c751445b14a45e3de077ba47865faedbc9763ce8c",
+  "seed": 20261217,
+  "indices": [
+    0,
+    1,
+    30,
+    31,
+    10,
+    11,
+    20,
+    21
+  ],
+  "sources": {
+    "search_kant.py": "e3db26461651125fa90eb5920bdfc14d799393ec9abf09b34b9afd986136a8f4",
+    "qualify_kant.py": "1e401b8296874a410fba183f20043efb8f7274fbd742bbe8af26e98d3edcaf16",
+    "kant_metrics.py": "ad2f5df67668dea3deb307fd335035d2add8379127e12eb0c22a098dd4d73166",
+    "kant_pairs.py": "165779ea24b6d417db6874d22ff88372431f9092c4a1e348b960b78a1ed7f271",
+    "kant_capture.py": "f431a7af2b816af558a69d48e4a7690de3a7b8dc38dea48c2020fb21d45c5836"
+  }
+}

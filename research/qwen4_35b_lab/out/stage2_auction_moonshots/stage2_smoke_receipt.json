@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "lm_head_r512": {
+    "rank": 512,
+    "n_exact_rows": 512,
+    "params_M": 18.87,
+    "raw_32k_params_M": 67.11,
+    "compression_ratio": 3.56,
+    "global_hfin_weighted_err": 0.153,
+    "critical_tokens_max_abs_err": 0.0
+  },
+  "lm_head_r768": {
+    "rank": 768,
+    "n_exact_rows": 512,
+    "params_M": 27.79,
+    "raw_32k_params_M": 67.11,
+    "compression_ratio": 2.42,
+    "global_hfin_weighted_err": 0.0972,
+    "critical_tokens_max_abs_err": 0.0
+  },
+  "h2_rotating_vs_global_val": {
+    "d_bundle": 256,
+    "rotating_val_err": 0.5149,
+    "global_fixed_val_err": 0.6325,
+    "error_reduction_pct": 18.58
+  },
+  "law_e_drift_alarm": {
+    "clean_mean": 0.372,
+    "corrupted_mean": 0.4037,
+    "separation_mean_ratio": 1.085,
+    "clean_max_layer": 0.4717,
+    "corrupted_max_layer": 0.5685,
+    "separation_max_ratio": 1.205
+  },
+  "elapsed_s": 24.83
+}

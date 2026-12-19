@@ -1,0 +1,96 @@
+{
+  "schema": "qwen4_35b_mlx_q4_v1",
+  "total_size_gib": 13.714,
+  "backbone": {
+    "file": "backbone_q4.safetensors",
+    "size_gb": 1.526,
+    "bb_bits": 4,
+    "bb_group_size": 64,
+    "num_quant_linears": 414,
+    "has_structural_ple023": true,
+    "has_ple_3gram": true,
+    "elapsed_s": 1.61
+  },
+  "moe": {
+    "chunks": [
+      {
+        "file": "moe_q4_p0.safetensors",
+        "layers": [
+          0,
+          9
+        ],
+        "size_gb": 3.047
+      },
+      {
+        "file": "moe_q4_p1.safetensors",
+        "layers": [
+          10,
+          19
+        ],
+        "size_gb": 3.047
+      },
+      {
+        "file": "moe_q4_p2.safetensors",
+        "layers": [
+          20,
+          29
+        ],
+        "size_gb": 3.047
+      },
+      {
+        "file": "moe_q4_p3.safetensors",
+        "layers": [
+          30,
+          39
+        ],
+        "size_gb": 3.047
+      }
+    ],
+    "moe_group_size": 128,
+    "moe_bits_per_layer": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "total_moe_gb": 12.188,
+    "elapsed_s": 54.8
+  },
+  "total_elapsed_s": 56.41
+}

@@ -1,0 +1,34 @@
+{
+  "initial": {
+    "grader": "9a241c426c0c0de82af8f2544746dfde7573c5669ec26240f703ae267e7da629",
+    "tokenizer": "71e46dd8cd0ffccef433c82258b6f6a351c0aed66892fc60a18389106eb374e9",
+    "configuration": "c2c029079ef3dd69e5b266b7a6ab0c09ac94a367100b549065c2ffabc8476d50"
+  },
+  "corrected": {
+    "grader": "368b385de3d78981e001f1d65b138c5155acd2036d8084a55343bbfc89b9a89f",
+    "tokenizer": "71e46dd8cd0ffccef433c82258b6f6a351c0aed66892fc60a18389106eb374e9",
+    "configuration": "c2c029079ef3dd69e5b266b7a6ab0c09ac94a367100b549065c2ffabc8476d50"
+  },
+  "rerun": "c2922f36e87c8d8157d2f50cada9347f47effc79496528ff088973c716dd4224",
+  "sources": {
+    "u17d": "9e53f10b6d23ae58f84cfa232877eaa62bab3cc69f141e6f6044907855759920",
+    "friday": "10ef8a31c31e8e10a03732cfd8352cfad775137f36c150b07b73e8c69cf7a7a7",
+    "aimer_256x16_m5": "2eaf7b28b6fb4b01d7b055db6604040be8b6326433f17352188c678a71d5d8d5"
+  },
+  "changes": [
+    {
+      "run": "friday",
+      "case": "TD4_Direct_OpenBook",
+      "changes": {
+        "semantic": [
+          false,
+          true
+        ],
+        "ok": [
+          false,
+          true
+        ]
+      }
+    }
+  ]
+}

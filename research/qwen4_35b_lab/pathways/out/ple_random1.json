@@ -1,0 +1,280 @@
+{
+  "label": "ple_random1",
+  "signature": "e4dccd347b36af3b84dae76a07bb997328ae89fb93c6c7dc5c8c04a7db981897",
+  "rows": [
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A farm packs 13 trays of 7 apples, then sells 23 apples. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**6**\n\n13 × 7 = 91 apples; 91 − 23 = 68 apples remain.",
+      "gold": "68",
+      "tokens": 29,
+      "status": "incorrect",
+      "batch_seconds": 3.6145026510057505
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Dima is taller than Len. Pia is shorter than Len. Who is shortest?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "Pia",
+      "gold": "Pia",
+      "tokens": 2,
+      "status": "pass",
+      "batch_seconds": 0.39441415600595064
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Move the first letter of QUART to the end, twice. What string results?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**ARTQU**\n\n(QUART → move Q to the end twice: QUART → UARTQ → ARTQ → ARTQU)",
+      "gold": "ARTQU",
+      "tokens": 29,
+      "status": "incorrect",
+      "batch_seconds": 3.6366721200029133
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What integer does Python print?\nx=2\nfor i in range(4): x=x*2-i\nprint(x)\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**Answer: -14**\n\n**Short explanation:** The loop runs with `i` from 0 to 3 (`range(4)`), subtracting 2\\*i from `x` (discarding remainder) using `//` at each iteration. The final value of `x` is -",
+      "gold": "21",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.702847123000538
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tasks A (4 minutes) and B (7 minutes) start together. C (5 minutes) needs both to finish. Earliest total minutes?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**12 minutes** (A→B→C 5×W (5 min) 7/15 – 8×E (AkFJnn K×0 W×1:sf (x1.r8e0AkH1JHyFeO──NWfK0tnx–",
+      "gold": "12",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.632887503001257
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a game, K doubles the score and Z adds 3. Start at 5. Apply Z K Z in order. Final score?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**101** – eMia rk 958 bxNoU 117×RkDk_978Xx_DkSmk_Y_=107hOq0r8AxY0ZXH9J1 FuGZqmL1 ×Ul�",
+      "gold": "19",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.622205734995077
+    },
+    {
+      "domain": "math",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A price falls by 20 percent to 96. What was the original price?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**120**\n\n(Since 96 is 20% less than the original price, 96 = 0.80 × original → original = 96 ÷ 0.80 = 120.)",
+      "gold": "120",
+      "tokens": 52,
+      "status": "incorrect",
+      "batch_seconds": 6.230313997002668
+    },
+    {
+      "domain": "logic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Every gin is a pol. No pol is a tev. Can a gin be a tev? Yes or no.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "No.",
+      "gold": "no",
+      "tokens": 2,
+      "status": "pass",
+      "batch_seconds": 0.3992443360039033
+    },
+    {
+      "domain": "algorithm",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Delete every third symbol in ABCDEFGHI using original positions counted from 1. What remains?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**ABDEGHIJk k LMNOPQrstU**\n\nWait — I must return only the final answer, without explanation. Let me correct that and give the answer.\n\n**ABDEGHIJKkLMNOPQrstU**",
+      "gold": "ABDEGH",
+      "tokens": 53,
+      "status": "incorrect",
+      "batch_seconds": 6.3016121849941555
+    },
+    {
+      "domain": "programming",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the output of this Python snippet?\na=[5,8,2,9]; b=a; b.pop(1); print(sum(a))\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**12**\n\nNote: `b=a` makes `b` a reference to the same list `a` points to (the same list that is used as an elementary object — the primary container used for storing `a` … (Formally Python 2.7+3 `PyList(Iterator,",
+      "gold": "16",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.521542421003687
+    },
+    {
+      "domain": "planning",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Visit R before S, T after S, and U before R. Write the four letters in order without spaces.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "STRXU",
+      "gold": "URST",
+      "tokens": 3,
+      "status": "incorrect",
+      "batch_seconds": 0.5408592370076803
+    },
+    {
+      "domain": "rules",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A vop swaps red and blue, a dax swaps blue and green. Starting red, apply vop then dax. Final color?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**Green**\n\n(Note: The riddlestik Vopickak fast slow (Telescopic Swiss Series, Multi-Standard-Arrays-Fixation-Status-Behindlering-FixJ-akish-Ribon-Gibson-Leakum-Katol-FixArr-aO-1",
+      "gold": "green",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.413934864991461
+    },
+    {
+      "domain": "paraphrase",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A seller had seven apples in each of thirteen trays. Twenty-three were bought. How many apples are left?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**68**\n\n(13 × 7 − 23 × 9 − 5 × 3 × 16 − 9 × R (9−5R 9(R5) r(9−5R 9)(R9−5R 9)(R3−5",
+      "gold": "68",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.730888022008003
+    },
+    {
+      "domain": "counterfactual",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A farm packs 13 trays of 7 apples, then sells 24 apples. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**67**\n\n13 trays × 7 apples = 91 apples packed; 91 − 24 sold = 67 remaining.",
+      "gold": "67",
+      "tokens": 33,
+      "status": "incorrect",
+      "batch_seconds": 3.989500201991177
+    },
+    {
+      "domain": "evidence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use this fictional register only. The capital of Canada is Yavo. What is Canada's capital here?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "Yavo",
+      "gold": "Yavo",
+      "tokens": 2,
+      "status": "pass",
+      "batch_seconds": 0.3772682450071443
+    },
+    {
+      "domain": "abstain",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Using only this text, give the color of Dane's kite. Text: Dane has a kite. Say UNKNOWN if missing.\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "The text provided contains no information related to Dane's kite — Specifically its color. There is no information presented. The given text does not provide any information regarding the color of Dane's kite. One should not assume a color that is red (Ruby Red) — for example \"It is a nice kite. One of their",
+      "gold": "UNKNOWN",
+      "tokens": 64,
+      "status": "limit",
+      "batch_seconds": 7.460783125992748
+    },
+    {
+      "domain": "dialogue",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**5**",
+      "gold": "5",
+      "tokens": 3,
+      "status": "pass",
+      "batch_seconds": 0.4994552120042499
+    },
+    {
+      "domain": "followup",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I put 8 coins in an empty jar then remove 3. How many are inside?\nReturn only the final answer, without explanation."
+        },
+        {
+          "role": "assistant",
+          "content": "**5**"
+        },
+        {
+          "role": "user",
+          "content": "Now double the contents and give away one coin. How many remain?\nReturn only the final answer, without explanation."
+        }
+      ],
+      "reply": "**9**",
+      "gold": "9",
+      "tokens": 3,
+      "status": "pass",
+      "batch_seconds": 0.5258581850066548
+    }
+  ],
+  "summary": {
+    "math": 0,
+    "logic": 2,
+    "algorithm": 0,
+    "programming": 0,
+    "planning": 0,
+    "rules": 0,
+    "paraphrase": 0,
+    "counterfactual": 0,
+    "evidence": 1,
+    "abstain": 0,
+    "dialogue": 1,
+    "followup": 1
+  }
+}

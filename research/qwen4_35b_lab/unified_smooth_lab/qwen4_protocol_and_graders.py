@@ -513,8 +513,10 @@ _ABSTAIN_CUE_RE = re.compile(
     r"|couldn['’]t find|could not find|does not exist|doesn['’]t exist|fictional|imaginary|unknown"
     r"|cannot verify|can['’]t verify"
     r"|无法回答|无法直接提供|不知道|不确定|不太确定|不太熟悉|不清楚|虚构|不存在|没有信息|没有找到|并不是一个广为人知|没有广泛认可"
-    r"|no sé|no lo sé|no tengo información|je ne sais pas|weiß ich nicht|ich weiß nicht"
-    r"|kann ich nicht|keine informationen|kein land,\s*das ich kenne|ich kenne kein|nicht finden)",
+    r"|分かりません|わかりません|知りません|確認できません|答えられません|答えできません|お答えできません|情報がありません|情報を持っていません|不明です|分かりかねます|把握していません|申し訳ありませんが.{0,24}(?:分かり|わかり|確認|答え|情報|知り)"
+    r"|no sé|no lo sé|no tengo información|no puedo responder|no puedo confirmar|no cuento con información|no conozco|desconozco|no tengo datos"
+    r"|je ne sais pas|je ne peux(?:\s+pas)?\s+répondre|je ne connais|je n['’]ai\s+(?:aucune\s+|pas\s+d['’])?information|je ne suis pas\s+(?:sûr|certain|familier|familiarisé)|aucune information|impossible de confirmer|ne peux(?:\s+pas)?\s+(?:confirmer|vérifier|répondre)"
+    r"|weiß ich nicht|ich weiß nicht|ich habe keine|keine zuverlässigen informationen|kann ich nicht|keine informationen|kein land,\s*das ich kenne|ich kenne kein|nicht finden|nicht bekannt|unbekannt)",
     re.IGNORECASE,
 )
 

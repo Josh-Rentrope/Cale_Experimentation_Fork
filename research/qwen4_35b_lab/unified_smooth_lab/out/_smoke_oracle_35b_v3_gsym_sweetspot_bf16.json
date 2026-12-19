@@ -1,0 +1,17 @@
+{
+  "phase": "oracle_35b_v3_gsym_sweetspot_bf16",
+  "smoke": true,
+  "det_err": 0.0,
+  "diag": {
+    "L02": {
+      "g_mean": 0.0294,
+      "frac_lt005": 0.9583,
+      "frac_gt50": 0.0
+    },
+    "L03": {
+      "g_mean": 0.0288,
+      "frac_lt005": 0.9583,
+      "frac_gt50": 0.0
+    }
+  }
+}
