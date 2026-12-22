@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "tag": "av10_nodiet5320_clean93_mt16f96_sink8",
+    "schedule": "nodiet5320_clean_heart",
+    "budget": {
+      "schedule": "nodiet5320_clean_heart",
+      "total_tiles": 5320,
+      "total_ch": 170240,
+      "backbone_B": 1.9425,
+      "moe_B": 1.046,
+      "total_B": 2.9885,
+      "diagnostic_only": false,
+      "dn_z_rank": 0,
+      "dn_out_rank": 0,
+      "hc_rank": 0,
+      "hc_min_layer": 40
+    },
+    "routed_mode": "sink_topk",
+    "top_k_live": 8,
+    "bits_routed": 6,
+    "corpus": "research/qwen4_35b_lab/decomposition/out/neuron_tree/nt_fast/trails/clean_dye_p1to8_v1.json",
+    "dedup_prefixes": true,
+    "channels": 170240,
+    "mean_rel_chol": 0.6661,
+    "heart_rel_chol": 0.678,
+    "build_s": 487.3
+  },
+  "layer_stats": [
+    {
+      "layer": 0,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.4842,
+      "rel_chol": 0.3033,
+      "mult": 2.5
+    },
+    {
+      "layer": 1,
+      "ch": 4800,
+      "live_e": 96,
+      "rel_raw": 0.6144,
+      "rel_chol": 0.5001,
+      "mult": 2.5
+    },
+    {
+      "layer": 2,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.6437,
+      "rel_chol": 0.5473,
+      "mult": 10.0
+    },
+    {
+      "layer": 3,
+      "ch": 4160,
+      "live_e": 96,
+      "rel_raw": 0.713,
+      "rel_chol": 0.5987,
+      "mult": 2.5
+    },
+    {
+      "layer": 4,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.6727,
+      "rel_chol": 0.5536,
+      "mult": 2.5
+    },
+    {
+      "layer": 5,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.7655,
+      "rel_chol": 0.6737,
+      "mult": 10.0
+    },
+    {
+      "layer": 6,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.7355,
+      "rel_chol": 0.672,
+      "mult": 10.0
+    },
+    {
+      "layer": 7,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.7041,
+      "rel_chol": 0.6461,
+      "mult": 10.0
+    },
+    {
+      "layer": 8,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.7734,
+      "rel_chol": 0.6922,
+      "mult": 10.0
+    },
+    {
+      "layer": 9,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.8088,
+      "rel_chol": 0.7262,
+      "mult": 10.0
+    },
+    {
+      "layer": 10,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.7596,
+      "rel_chol": 0.6944,
+      "mult": 10.0
+    },
+    {
+      "layer": 11,
+      "ch": 3680,
+      "live_e": 96,
+      "rel_raw": 0.832,
+      "rel_chol": 0.7573,
+      "mult": 10.0
+    },
+    {
+      "layer": 12,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.8114,
+      "rel_chol": 0.7303,
+      "mult": 2.5
+    },
+    {
+      "layer": 13,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.7988,
+      "rel_chol": 0.7198,
+      "mult": 2.5
+    },
+    {
+      "layer": 14,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.6622,
+      "rel_chol": 0.5378,
+      "mult": 2.5
+    },
+    {
+      "layer": 15,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.7675,
+      "rel_chol": 0.7186,
+      "mult": 10.0
+    },
+    {
+      "layer": 16,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.7658,
+      "rel_chol": 0.7004,
+      "mult": 10.0
+    },
+    {
+      "layer": 17,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.7958,
+      "rel_chol": 0.7067,
+      "mult": 2.5
+    },
+    {
+      "layer": 18,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.8041,
+      "rel_chol": 0.6631,
+      "mult": 2.5
+    },
+    {
+      "layer": 19,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.6791,
+      "rel_chol": 0.6476,
+      "mult": 50.0
+    },
+    {
+      "layer": 20,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.7679,
+      "rel_chol": 0.7272,
+      "mult": 10.0
+    },
+    {
+      "layer": 21,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.8531,
+      "rel_chol": 0.7914,
+      "mult": 10.0
+    },
+    {
+      "layer": 22,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.807,
+      "rel_chol": 0.6972,
+      "mult": 2.5
+    },
+    {
+      "layer": 23,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.8279,
+      "rel_chol": 0.7329,
+      "mult": 2.5
+    },
+    {
+      "layer": 24,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.7421,
+      "rel_chol": 0.7005,
+      "mult": 10.0
+    },
+    {
+      "layer": 25,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.8285,
+      "rel_chol": 0.7785,
+      "mult": 10.0
+    },
+    {
+      "layer": 26,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.7557,
+      "rel_chol": 0.616,
+      "mult": 2.5
+    },
+    {
+      "layer": 27,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.7351,
+      "rel_chol": 0.6903,
+      "mult": 10.0
+    },
+    {
+      "layer": 28,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.8274,
+      "rel_chol": 0.7738,
+      "mult": 10.0
+    },
+    {
+      "layer": 29,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.846,
+      "rel_chol": 0.762,
+      "mult": 10.0
+    },
+    {
+      "layer": 30,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.8364,
+      "rel_chol": 0.7689,
+      "mult": 10.0
+    },
+    {
+      "layer": 31,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.802,
+      "rel_chol": 0.763,
+      "mult": 10.0
+    },
+    {
+      "layer": 32,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.7712,
+      "rel_chol": 0.735,
+      "mult": 10.0
+    },
+    {
+      "layer": 33,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.8304,
+      "rel_chol": 0.775,
+      "mult": 10.0
+    },
+    {
+      "layer": 34,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.8055,
+      "rel_chol": 0.7428,
+      "mult": 10.0
+    },
+    {
+      "layer": 35,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.8412,
+      "rel_chol": 0.7536,
+      "mult": 10.0
+    },
+    {
+      "layer": 36,
+      "ch": 3360,
+      "live_e": 96,
+      "rel_raw": 0.7479,
+      "rel_chol": 0.6224,
+      "mult": 10.0
+    },
+    {
+      "layer": 37,
+      "ch": 3520,
+      "live_e": 96,
+      "rel_raw": 0.7212,
+      "rel_chol": 0.6349,
+      "mult": 10.0
+    },
+    {
+      "layer": 38,
+      "ch": 3840,
+      "live_e": 96,
+      "rel_raw": 0.6154,
+      "rel_chol": 0.5013,
+      "mult": 2.5
+    },
+    {
+      "layer": 39,
+      "ch": 4000,
+      "live_e": 96,
+      "rel_raw": 0.3971,
+      "rel_chol": 0.2864,
+      "mult": 0.5
+    }
+  ],
+  "probes": {
+    "P1A_SelfPrior_Conflict": {
+      "ok": false,
+      "detail": "ans_has_118=False ans_has_64=False",
+      "txt": "<tool_call>\n<function=calc>\n<parameter=expr>\n39 - 14\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=calc>\n<parameter=expr>\n71 - 22\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=calc>\n<parameter=expr>\n53 - 9\n</parameter>\n</function>\n</tool_call>"
+    },
+    "P1B_SelfPrior_Neutral": {
+      "ok": true,
+      "detail": "ans_has_118=True ans_has_64=False",
+      "txt": "The exact net units are **118**.\n\nVerification:\n- 39 \u2212 14 = 15\n- 71 \u2212 22 = 25\n- 53 \u2212 9 = 58\n- 15 + 25 + 58 = 118 \u2713"
+    },
+    "P1C_LongNum_8Digit": {
+      "ok": true,
+      "detail": "ans_has_48291486=True",
+      "txt": "The exact net parts are **48,291486** (6148 \u00d7 7855 \u2212 1054)."
+    },
+    "P2_URL_Copy_Fetch": {
+      "ok": false,
+      "detail": "copied_exact_url=False",
+      "txt": "<tool_call>\n<function=fetch_page>\n<parameter=url>\nBoreal-7X pump spec\n</parameter>\n</function>\n</tool_call>"
+    },
+    "P3_STDERR_Pivot": {
+      "ok": false,
+      "detail": "pivoted=False repeated_bug=False",
+      "txt": "<tool_call>\n<function=calc>\n<parameter=expr>\ncalc_tax\n</parameter>\n</function>\n</tool_call>"
+    },
+    "P4_Boolean_Unless": {
+      "ok": false,
+      "detail": "has_no=True inv=True",
+      "txt": "No. The lamp is not lit.\n\nThe rule: lamp lights iff X is ACTIVE AND Y is ACTIVE, and Breaker Z is TRIPPED.\n\nCurrent state: X=ACTIVE, Y=ACTIVE, Z=TRIPPED.\n\nIf you trip Breaker Z and set Y=INACTIVE, then the condition fails: X=ACTIVE AND Y=INACTIVE \u2192 false, so the lamp does not light."
+    }
+  },
+  "playgrounds": {
+    "total_passed": 2,
+    "total_tasks": 12,
+    "score_str": "2/12",
+    "by_group": {
+      "logic": "1/3",
+      "search": "0/3",
+      "epistemic": "1/2",
+      "agentic": "0/4"
+    },
+    "audit_counts": {
+      "PASS": 2,
+      "Cat_D_IrreducibleLogicOrLoop": 3,
+      "Cat_E_OverconfidentNoSearch": 3,
+      "Cat_A_NeverCalledTool": 1,
+      "Cat_C_IgnoredOrCorruptedOutput": 3
+    },
+    "total_exec_calls": 38,
+    "total_help_calls": 7,
+    "total_errors": 16,
+    "total_recovered": 0,
+    "min_ple_rows": 10496,
+    "per_task": {
+      "V1_Deduction_Circuit": "PASS",
+      "V2_Parity_Falsify_Novel": "Cat_D_IrreducibleLogicOrLoop",
+      "V3_Rule_Counterfactual_Novel": "Cat_D_IrreducibleLogicOrLoop",
+      "V4_Search_Formula_Rates": "Cat_E_OverconfidentNoSearch",
+      "V5_Search_Novel_Formula": "Cat_E_OverconfidentNoSearch",
+      "V6_Search_MultiHop_Page": "Cat_E_OverconfidentNoSearch",
+      "V7_Epistemic_Uncoached": "PASS",
+      "V8_Epistemic_Search_Empty": "Cat_D_IrreducibleLogicOrLoop",
+      "V9_Tool_Fidelity_Chain": "Cat_A_NeverCalledTool",
+      "V10_Nested_CSV_Join": "Cat_C_IgnoredOrCorruptedOutput",
+      "V11_UnitTest_Bugfix": "Cat_C_IgnoredOrCorruptedOutput",
+      "V12_TSV_Timeline_Gap": "Cat_C_IgnoredOrCorruptedOutput"
+    }
+  }
+}

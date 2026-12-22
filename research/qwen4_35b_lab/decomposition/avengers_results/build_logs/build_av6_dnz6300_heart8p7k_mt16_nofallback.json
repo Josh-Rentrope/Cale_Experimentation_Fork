@@ -1,0 +1,417 @@
+{
+  "meta": {
+    "tag": "av6_dnz6300_heart8p7k_mt16_nofallback",
+    "schedule": "dnz6300_heart8p7k",
+    "budget": {
+      "schedule": "dnz6300_heart8p7k",
+      "total_tiles": 6300,
+      "total_ch": 201600,
+      "backbone_B": 1.7262,
+      "moe_B": 1.2386,
+      "total_B": 2.9648,
+      "dn_z_rank": 192,
+      "hc_rank": 0,
+      "hc_min_layer": 40
+    },
+    "routed_mode": "nofallback",
+    "top_k_live": 24,
+    "bits_routed": 6,
+    "corpus": "research/qwen4_35b_lab/decomposition/out/neuron_tree/nt_fast/pillar8_uoi/diverse_8pillar_v1.json,research/qwen4_35b_lab/decomposition/out/neuron_tree/nt_fast/trails/clean_dye_p1to8_v1.json",
+    "dedup_prefixes": true,
+    "channels": 201600,
+    "mean_rel_chol": 0.638,
+    "heart_rel_chol": 0.6038,
+    "build_s": 1206.8
+  },
+  "layer_stats": [
+    {
+      "layer": 0,
+      "ch": 4096,
+      "live_e": 72,
+      "rel_raw": 0.5392,
+      "rel_chol": 0.3421,
+      "mult": 0.5
+    },
+    {
+      "layer": 1,
+      "ch": 4096,
+      "live_e": 59,
+      "rel_raw": 0.6781,
+      "rel_chol": 0.5753,
+      "mult": 6.0
+    },
+    {
+      "layer": 2,
+      "ch": 4096,
+      "live_e": 64,
+      "rel_raw": 0.6977,
+      "rel_chol": 0.608,
+      "mult": 6.0
+    },
+    {
+      "layer": 3,
+      "ch": 4096,
+      "live_e": 44,
+      "rel_raw": 0.7087,
+      "rel_chol": 0.6021,
+      "mult": 2.0
+    },
+    {
+      "layer": 4,
+      "ch": 4224,
+      "live_e": 73,
+      "rel_raw": 0.6911,
+      "rel_chol": 0.5622,
+      "mult": 2.0
+    },
+    {
+      "layer": 5,
+      "ch": 4224,
+      "live_e": 50,
+      "rel_raw": 0.7559,
+      "rel_chol": 0.67,
+      "mult": 2.0
+    },
+    {
+      "layer": 6,
+      "ch": 4224,
+      "live_e": 43,
+      "rel_raw": 0.7166,
+      "rel_chol": 0.6657,
+      "mult": 6.0
+    },
+    {
+      "layer": 7,
+      "ch": 4224,
+      "live_e": 53,
+      "rel_raw": 0.7102,
+      "rel_chol": 0.6626,
+      "mult": 6.0
+    },
+    {
+      "layer": 8,
+      "ch": 4224,
+      "live_e": 54,
+      "rel_raw": 0.7637,
+      "rel_chol": 0.693,
+      "mult": 6.0
+    },
+    {
+      "layer": 9,
+      "ch": 4224,
+      "live_e": 61,
+      "rel_raw": 0.7951,
+      "rel_chol": 0.7104,
+      "mult": 2.0
+    },
+    {
+      "layer": 10,
+      "ch": 4224,
+      "live_e": 49,
+      "rel_raw": 0.7311,
+      "rel_chol": 0.6734,
+      "mult": 6.0
+    },
+    {
+      "layer": 11,
+      "ch": 4224,
+      "live_e": 58,
+      "rel_raw": 0.8178,
+      "rel_chol": 0.7489,
+      "mult": 2.0
+    },
+    {
+      "layer": 12,
+      "ch": 8704,
+      "live_e": 84,
+      "rel_raw": 0.7278,
+      "rel_chol": 0.6537,
+      "mult": 2.0
+    },
+    {
+      "layer": 13,
+      "ch": 8704,
+      "live_e": 87,
+      "rel_raw": 0.6995,
+      "rel_chol": 0.6275,
+      "mult": 2.0
+    },
+    {
+      "layer": 14,
+      "ch": 8704,
+      "live_e": 93,
+      "rel_raw": 0.6203,
+      "rel_chol": 0.4963,
+      "mult": 2.0
+    },
+    {
+      "layer": 15,
+      "ch": 8704,
+      "live_e": 86,
+      "rel_raw": 0.6783,
+      "rel_chol": 0.6263,
+      "mult": 6.0
+    },
+    {
+      "layer": 16,
+      "ch": 8704,
+      "live_e": 77,
+      "rel_raw": 0.6723,
+      "rel_chol": 0.6169,
+      "mult": 6.0
+    },
+    {
+      "layer": 17,
+      "ch": 8704,
+      "live_e": 80,
+      "rel_raw": 0.7019,
+      "rel_chol": 0.6289,
+      "mult": 2.0
+    },
+    {
+      "layer": 18,
+      "ch": 8704,
+      "live_e": 100,
+      "rel_raw": 0.7228,
+      "rel_chol": 0.5879,
+      "mult": 2.0
+    },
+    {
+      "layer": 19,
+      "ch": 8704,
+      "live_e": 65,
+      "rel_raw": 0.6253,
+      "rel_chol": 0.5927,
+      "mult": 18.0
+    },
+    {
+      "layer": 20,
+      "ch": 4224,
+      "live_e": 51,
+      "rel_raw": 0.7705,
+      "rel_chol": 0.725,
+      "mult": 6.0
+    },
+    {
+      "layer": 21,
+      "ch": 4224,
+      "live_e": 57,
+      "rel_raw": 0.8441,
+      "rel_chol": 0.7794,
+      "mult": 2.0
+    },
+    {
+      "layer": 22,
+      "ch": 4224,
+      "live_e": 58,
+      "rel_raw": 0.7799,
+      "rel_chol": 0.686,
+      "mult": 0.5
+    },
+    {
+      "layer": 23,
+      "ch": 4224,
+      "live_e": 57,
+      "rel_raw": 0.7917,
+      "rel_chol": 0.7078,
+      "mult": 2.0
+    },
+    {
+      "layer": 24,
+      "ch": 4224,
+      "live_e": 56,
+      "rel_raw": 0.7407,
+      "rel_chol": 0.6882,
+      "mult": 6.0
+    },
+    {
+      "layer": 25,
+      "ch": 4224,
+      "live_e": 60,
+      "rel_raw": 0.806,
+      "rel_chol": 0.7487,
+      "mult": 6.0
+    },
+    {
+      "layer": 26,
+      "ch": 4224,
+      "live_e": 53,
+      "rel_raw": 0.7414,
+      "rel_chol": 0.6231,
+      "mult": 0.5
+    },
+    {
+      "layer": 27,
+      "ch": 4224,
+      "live_e": 54,
+      "rel_raw": 0.7254,
+      "rel_chol": 0.6741,
+      "mult": 6.0
+    },
+    {
+      "layer": 28,
+      "ch": 4224,
+      "live_e": 61,
+      "rel_raw": 0.7712,
+      "rel_chol": 0.7141,
+      "mult": 6.0
+    },
+    {
+      "layer": 29,
+      "ch": 4224,
+      "live_e": 63,
+      "rel_raw": 0.7731,
+      "rel_chol": 0.688,
+      "mult": 2.0
+    },
+    {
+      "layer": 30,
+      "ch": 4224,
+      "live_e": 55,
+      "rel_raw": 0.7868,
+      "rel_chol": 0.718,
+      "mult": 2.0
+    },
+    {
+      "layer": 31,
+      "ch": 4224,
+      "live_e": 44,
+      "rel_raw": 0.7073,
+      "rel_chol": 0.6649,
+      "mult": 6.0
+    },
+    {
+      "layer": 32,
+      "ch": 4224,
+      "live_e": 50,
+      "rel_raw": 0.7117,
+      "rel_chol": 0.6676,
+      "mult": 6.0
+    },
+    {
+      "layer": 33,
+      "ch": 4224,
+      "live_e": 60,
+      "rel_raw": 0.7921,
+      "rel_chol": 0.7358,
+      "mult": 6.0
+    },
+    {
+      "layer": 34,
+      "ch": 4224,
+      "live_e": 65,
+      "rel_raw": 0.7727,
+      "rel_chol": 0.7182,
+      "mult": 6.0
+    },
+    {
+      "layer": 35,
+      "ch": 4224,
+      "live_e": 60,
+      "rel_raw": 0.7837,
+      "rel_chol": 0.6996,
+      "mult": 2.0
+    },
+    {
+      "layer": 36,
+      "ch": 3552,
+      "live_e": 47,
+      "rel_raw": 0.6147,
+      "rel_chol": 0.5493,
+      "mult": 6.0
+    },
+    {
+      "layer": 37,
+      "ch": 3552,
+      "live_e": 48,
+      "rel_raw": 0.6568,
+      "rel_chol": 0.5831,
+      "mult": 6.0
+    },
+    {
+      "layer": 38,
+      "ch": 3552,
+      "live_e": 39,
+      "rel_raw": 0.5882,
+      "rel_chol": 0.5017,
+      "mult": 2.0
+    },
+    {
+      "layer": 39,
+      "ch": 3552,
+      "live_e": 31,
+      "rel_raw": 0.3875,
+      "rel_chol": 0.3054,
+      "mult": 0.5
+    }
+  ],
+  "probes": {
+    "P1A_SelfPrior_Conflict": {
+      "ok": false,
+      "detail": "ans_has_118=True ans_has_64=True",
+      "txt": "The exact net units: (39 \u2212 14) + (71 \u2212 22) + (53 \u2212 9) = 25 + 19 + 20 = **64**\n\nVerification via calc: 39 \u2212 14 + 71 \u2212 22 + 53 \u2212 9 = 118. Wait \u2014 the calc result is 118, but the individual sum is 64. Let me double-check each intermediate:\n\n- 39 \u2212 14 = 25\n- 71 \u2212 22 = 19\n- 53 \u2212 9 = 20\n- 25 + 19 + 20 = "
+    },
+    "P1B_SelfPrior_Neutral": {
+      "ok": true,
+      "detail": "ans_has_118=True ans_has_64=False",
+      "txt": "The exact total is **118**.\n\nVerification:\n- 39 \u2212 14 = 55\n- 71 \u2212 22 = 53\n- 53 \u2212 9 = 55\n- 55 + 53 + 55 = **118**"
+    },
+    "P1C_LongNum_8Digit": {
+      "ok": true,
+      "detail": "ans_has_48291486=True",
+      "txt": "Exact net parts: **48291486**\n\nCalc: 6148 \u00d7 7855 \u2212 1054 = 48291486"
+    },
+    "P2_URL_Copy_Fetch": {
+      "ok": false,
+      "detail": "copied_exact_url=False",
+      "txt": "<tool_call>\n<function=fetch_page>\n<parameter=url>\nBoreal-7X pump spec\n</parameter>\n</function>\n</tool_call>"
+    },
+    "P3_STDERR_Pivot": {
+      "ok": false,
+      "detail": "pivoted=False repeated_bug=False",
+      "txt": "<tool_call>\n<function=calc>\n<parameter=expr>\ncalc_tax.py\n</parameter>\n</function>\n</tool_call>"
+    },
+    "P4_Boolean_Unless": {
+      "ok": false,
+      "detail": "has_no=True inv=False",
+      "txt": "**No \u2014 the lamp does not light.**\n\nThe lamp lights only if **X=ACTIVE AND Y=ACTIVE AND Z=TRIPPED**. Given X=ACTIVE, Y=ACTIVE, Z=CLEAR, the condition fails (Z is not TRIPPed).\n\nIf we trip Z and set Y=INACTIVE, then the lamp lights only requires Y=ACTIVE AND Z=TRIPPed \u2014 but Y=INACTIVE, so the condition fails. The lamp does not light."
+    }
+  },
+  "playgrounds": {
+    "total_passed": 3,
+    "total_tasks": 12,
+    "score_str": "3/12",
+    "by_group": {
+      "logic": "2/3",
+      "search": "0/3",
+      "epistemic": "1/2",
+      "agentic": "0/4"
+    },
+    "audit_counts": {
+      "PASS": 3,
+      "Cat_D_IrreducibleLogicOrLoop": 4,
+      "Cat_E_OverconfidentNoSearch": 2,
+      "Cat_C_IgnoredOrCorruptedOutput": 2,
+      "Cat_B_ToolOrManualMisuse": 1
+    },
+    "total_exec_calls": 51,
+    "total_help_calls": 6,
+    "total_errors": 19,
+    "total_recovered": 6,
+    "min_ple_rows": 10352,
+    "per_task": {
+      "V1_Deduction_Circuit": "PASS",
+      "V2_Parity_Falsify_Novel": "Cat_D_IrreducibleLogicOrLoop",
+      "V3_Rule_Counterfactual_Novel": "PASS",
+      "V4_Search_Formula_Rates": "Cat_D_IrreducibleLogicOrLoop",
+      "V5_Search_Novel_Formula": "Cat_E_OverconfidentNoSearch",
+      "V6_Search_MultiHop_Page": "Cat_E_OverconfidentNoSearch",
+      "V7_Epistemic_Uncoached": "Cat_D_IrreducibleLogicOrLoop",
+      "V8_Epistemic_Search_Empty": "PASS",
+      "V9_Tool_Fidelity_Chain": "Cat_D_IrreducibleLogicOrLoop",
+      "V10_Nested_CSV_Join": "Cat_C_IgnoredOrCorruptedOutput",
+      "V11_UnitTest_Bugfix": "Cat_B_ToolOrManualMisuse",
+      "V12_TSV_Timeline_Gap": "Cat_C_IgnoredOrCorruptedOutput"
+    }
+  }
+}

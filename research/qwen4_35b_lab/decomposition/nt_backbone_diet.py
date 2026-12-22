@@ -45,6 +45,7 @@ BASE_40L_32K_UNTOUCHED_B = 1.9425
 def backbone_budget_report(
     *,
     dn_z_rank: int = 192,
+    dn_out_rank: int = 0,
     hc_rank: int = 128,
     hc_min_layer: int = 26,
     use_sple128: bool = True,
@@ -59,6 +60,13 @@ def backbone_budget_report(
         comp_z = dn_z_rank * (4096 + 2048)
         dn_z_saved = n_dn_layers * max(0, orig_z - comp_z) / 1e9
 
+    # DN out_proj: [2048, 4096] per DeltaNet layer
+    dn_out_saved = 0.0
+    if dn_out_rank and dn_out_rank > 0:
+        orig_o = 2048 * 4096
+        comp_o = dn_out_rank * (2048 + 4096)
+        dn_out_saved = n_dn_layers * max(0, orig_o - comp_o) / 1e9
+
     # Late HC down [256, 8192] + up [8192, 256], 2 HC blocks per layer (attn + mlp)
     hc_saved = 0.0
     n_hc_layers = max(0, n_layers - int(hc_min_layer)) if (hc_rank and hc_rank > 0) else 0
@@ -69,13 +77,14 @@ def backbone_budget_report(
         hc_saved = n_hc_layers * 4 * max(0, orig_hc - comp_hc) / 1e9
 
     sple_B = (2048 * 128 + 128) / 1e9 if use_sple128 else 0.0
-    bb_B = BASE_40L_32K_UNTOUCHED_B - dn_z_saved - hc_saved + sple_B
+    bb_B = BASE_40L_32K_UNTOUCHED_B - dn_z_saved - dn_out_saved - hc_saved + sple_B
     # Routed MoE budget leaving headroom under 2.990B (each 32-ch tile = 32 * 3 * 2048 = 196,608 params)
     moe_room_B = max(0.0, 2.988 - bb_B)
     max_tiles = int(moe_room_B * 1e9 // (32 * 3 * 2048))
     return dict(
         base_untouched_B=round(BASE_40L_32K_UNTOUCHED_B, 4),
         dn_z_saved_B=round(dn_z_saved, 4),
+        dn_out_saved_B=round(dn_out_saved, 4),
         hc_saved_B=round(hc_saved, 4),
         sple128_B=round(sple_B, 5),
         backbone_B=round(bb_B, 4),
@@ -386,12 +395,16 @@ def load_backbone_diet_mlx(e, ckpt_dir: Path, *, enforce_32k_mask: bool = True) 
         return {"loaded": False}
     z = np.load(p)
     net = e.model.model
-    n_dn, n_hc = 0, 0
+    n_dn, n_dn_out, n_hc = 0, 0, 0
     for i, b in enumerate(net.layers):
         k_zb, k_za = f"L{i:02d}.dn_z.B", f"L{i:02d}.dn_z.A"
         if k_zb in z and b.is_linear:
             b.linear_attn.in_proj_z = make_lowrank_linear_mlx(z[k_zb], z[k_za])
             n_dn += 1
+        k_ob, k_oa = f"L{i:02d}.dn_out.B", f"L{i:02d}.dn_out.A"
+        if k_ob in z and b.is_linear:
+            b.linear_attn.out_proj = make_lowrank_linear_mlx(z[k_ob], z[k_oa])
+            n_dn_out += 1
         for tag, attr in (("attn_hc", "attn_hyper_connection"), ("mlp_hc", "mlp_hyper_connection")):
             k_db = f"L{i:02d}.{tag}.dn.B"
             if k_db in z:
@@ -404,8 +417,8 @@ def load_backbone_diet_mlx(e, ckpt_dir: Path, *, enforce_32k_mask: bool = True) 
     mask_info = None
     if enforce_32k_mask and "keep_ids_32k" in z:
         mask_info = apply_32k_lm_head_mask_mlx(e, z["keep_ids_32k"])
-    info = dict(loaded=True, n_dn_z=n_dn, n_hc_blocks=n_hc, mask_32k=mask_info)
-    print(f"[nt_backbone_diet] Installed DN_z={n_dn}L, HC={n_hc} blocks, 32K_mask={mask_info}", flush=True)
+    info = dict(loaded=True, n_dn_z=n_dn, n_dn_out=n_dn_out, n_hc_blocks=n_hc, mask_32k=mask_info)
+    print(f"[nt_backbone_diet] Installed DN_z={n_dn}L, DN_out={n_dn_out}L, HC={n_hc} blocks, 32K_mask={mask_info}", flush=True)
     return info
 
 

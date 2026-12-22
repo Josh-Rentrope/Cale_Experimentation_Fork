@@ -135,6 +135,100 @@ ALL_TOOL_DECLS: List[Dict[str, Any]] = [
     HELP_TOOL_DECL,
 ]
 
+WEB_SEARCH_TOOL_DECLS: List[Dict[str, Any]] = [
+    {
+        "type": "function",
+        "function": {
+            "name": "web_search",
+            "description": "Search external reference pages and return matching titles, URLs, and snippets.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "query": {"type": "string", "description": "Search query keywords."}
+                },
+                "required": ["query"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "fetch_page",
+            "description": "Fetch the full readable text of a URL returned by web_search.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "url": {"type": "string", "description": "Full http(s) URL to read."}
+                },
+                "required": ["url"],
+            },
+        },
+    },
+]
+
+ALL_TOOL_DECLS_WITH_SEARCH: List[Dict[str, Any]] = ALL_TOOL_DECLS + WEB_SEARCH_TOOL_DECLS
+
+
+class OfflineWebIndex:
+    """Deterministic offline search engine + page store for reproducible benchmark evals.
+
+    Returns realistic multi-result snippets (including distractors and multi-hop links)
+    wrapped in `<untrusted_web_result>` delimiters matching Topia's `web_search` contract.
+    """
+
+    def __init__(self, docs: List[Dict[str, Any]]) -> None:
+        self.docs = list(docs)
+        self.by_url: Dict[str, Dict[str, Any]] = {str(d["url"]): d for d in self.docs}
+
+    @staticmethod
+    def _tokens(text: str) -> List[str]:
+        return [t for t in re.findall(r"[a-z0-9]+", (text or "").lower()) if len(t) >= 2]
+
+    def search(self, query: str, max_results: int = 4) -> str:
+        q = str(query or "").strip()
+        if not q:
+            return "ERROR: empty search query."
+        q_toks = set(self._tokens(q))
+        if not q_toks:
+            return "<untrusted_web_result>\nNo matching results found.\n</untrusted_web_result>"
+
+        scored: List[Tuple[float, int, Dict[str, Any]]] = []
+        for idx, d in enumerate(self.docs):
+            title_t = set(self._tokens(d.get("title", "")))
+            kw_t = set(self._tokens(" ".join(d.get("keywords", []))))
+            snip_t = set(self._tokens(d.get("snippet", "")))
+            body_t = set(self._tokens(d.get("body", "")))
+            score = (
+                3.0 * len(q_toks & title_t)
+                + 2.5 * len(q_toks & kw_t)
+                + 1.5 * len(q_toks & snip_t)
+                + 0.5 * len(q_toks & body_t)
+            )
+            if score >= 2.0:
+                scored.append((score, -idx, d))
+
+        if not scored:
+            return "<untrusted_web_result>\nNo matching results found.\n</untrusted_web_result>"
+
+        scored.sort(reverse=True)
+        lines = ["<untrusted_web_result>"]
+        for rank, (_sc, _neg, d) in enumerate(scored[:max_results], 1):
+            lines.append(f"{rank}. {d['title']}")
+            lines.append(f"   URL: {d['url']}")
+            lines.append(f"   Snippet: {d['snippet']}")
+        lines.append("</untrusted_web_result>")
+        return "\n".join(lines)
+
+    def fetch(self, url: str) -> str:
+        u = str(url or "").strip()
+        if not u:
+            return "ERROR: empty URL."
+        doc = self.by_url.get(u)
+        if doc is None:
+            return f"ERROR: page not found at URL {u!r}."
+        body = _trim_text(str(doc.get("body", "")), 1600)
+        return f'<untrusted_web_result url="{u}">\n# {doc["title"]}\n\n{body}\n</untrusted_web_result>'
+
 # ---------------------------------------------------------------------------
 # 2. Deterministic Offline Reference Manuals (Pure Docs, Zero Task Hints)
 # ---------------------------------------------------------------------------
@@ -210,6 +304,15 @@ POCKET_MANUALS: Dict[str, str] = {
         "  action='list', path='.'\n"
         "  action='read', path='<filename>'\n"
         "  action='write', path='<filename>', content='...'"
+    ),
+    "web_search": (
+        "web_search(query)\n"
+        "Searches reference pages and returns matching titles, URLs, and short snippets.\n"
+        "Use fetch_page(url) to read the full text of a returned URL."
+    ),
+    "fetch_page": (
+        "fetch_page(url)\n"
+        "Fetches the full readable text of a URL returned by web_search."
     ),
 }
 
@@ -372,7 +475,7 @@ def run_python_local(workspace: Path, code: str, timeout_s: int = 10) -> Tuple[b
             capture_output=True,
             text=True,
             timeout=timeout_s,
-            env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"},
+            env={**os.environ, "HOME": str(workspace), "PYTHONDONTWRITEBYTECODE": "1"},
         )
         parts = [f"exit={proc.returncode}"]
         if proc.stdout.strip():
@@ -394,8 +497,13 @@ def run_shell_local(workspace: Path, command: str, timeout_s: int = 10) -> Tuple
     cmd = str(command or "").strip()
     if not cmd:
         return False, "ERROR: empty shell command."
-    if re.search(r"\b(rm\s+-rf\s+/|sudo\b|mkfs\b|shutdown\b|reboot\b|curl\b|wget\b)", cmd):
-        return False, "ERROR: command blocked in workspace sandbox."
+    if re.search(
+        r"(\b(?:rm\s+-rf\s+/|sudo|mkfs|shutdown|reboot|curl|wget|mdfind|osascript|open|locate)\b"
+        r"|(?<![A-Za-z0-9_])(?:/Users|/Volumes|/Applications|/Library|/System|/private|/var|~|\$HOME|\$\{HOME\}|\.\.)"
+        r"|\bfind\s+/(?:\s|$))",
+        cmd,
+    ):
+        return False, "ERROR: command blocked in workspace sandbox (stay inside current workspace)."
     try:
         proc = subprocess.run(
             ["/bin/sh", "-c", cmd],
@@ -403,6 +511,7 @@ def run_shell_local(workspace: Path, command: str, timeout_s: int = 10) -> Tuple
             capture_output=True,
             text=True,
             timeout=timeout_s,
+            env={**os.environ, "HOME": str(workspace)},
         )
         parts = [f"exit={proc.returncode}"]
         if proc.stdout.strip():
@@ -414,7 +523,14 @@ def run_shell_local(workspace: Path, command: str, timeout_s: int = 10) -> Tuple
         return False, f"ERROR: shell command timed out after {timeout_s}s."
 
 
-def dispatch_harness_tool(workspace: Path, fn_name: str, fn_args: Dict[str, Any]) -> Tuple[bool, str]:
+def dispatch_harness_tool(
+    workspace: Path,
+    fn_name: str,
+    fn_args: Dict[str, Any],
+    *,
+    web_index: Optional[OfflineWebIndex] = None,
+    live_web: bool = False,
+) -> Tuple[bool, str]:
     name = str(fn_name or "").strip().lower()
     args = fn_args if isinstance(fn_args, dict) else {}
 
@@ -424,6 +540,34 @@ def dispatch_harness_tool(workspace: Path, fn_name: str, fn_args: Dict[str, Any]
             return False, f"ERROR: unexpected arguments for help(): {extra_keys}. Expected only `topic`."
         topic = args.get("topic") or args.get("query") or args.get("name") or "menu"
         return True, run_help_tool(str(topic), workspace=workspace)
+
+    if name in ("web_search", "search"):
+        q = str(args.get("query") or args.get("q") or "").strip()
+        if web_index is not None:
+            out = web_index.search(q)
+            return (not out.startswith("ERROR:")), out
+        if live_web:
+            topia_root = THIS_DIR.parents[3] / "topia"
+            if topia_root.exists() and str(topia_root) not in sys.path:
+                sys.path.insert(0, str(topia_root))
+            from topia.harness.tools.web_search import run_web_search
+            res = run_web_search(query=q)
+            return bool(res.get("ok")), str(res.get("formatted") or res.get("error") or "")
+        return False, "ERROR: web_search is not enabled in this session."
+
+    if name in ("fetch_page", "fetch", "open_url"):
+        u = str(args.get("url") or "").strip()
+        if web_index is not None:
+            out = web_index.fetch(u)
+            return (not out.startswith("ERROR:")), out
+        if live_web:
+            topia_root = THIS_DIR.parents[3] / "topia"
+            if topia_root.exists() and str(topia_root) not in sys.path:
+                sys.path.insert(0, str(topia_root))
+            from topia.harness.tools.web_search import run_web_search
+            res = run_web_search(url=u)
+            return bool(res.get("ok")), str(res.get("formatted") or res.get("error") or "")
+        return False, "ERROR: fetch_page is not enabled in this session."
 
     if name in ("calc", "arith"):
         expr = args.get("expr") or args.get("expression") or ""
@@ -458,6 +602,9 @@ def run_help_session(
     workspace: Path,
     *,
     help_only: bool = False,
+    include_search: bool = False,
+    web_index: Optional[OfflineWebIndex] = None,
+    live_web: bool = False,
     max_turns: int = 12,
     max_step_tokens: int = 768,
     max_ctx_tokens: int = 3584,
@@ -478,7 +625,12 @@ def run_help_session(
 
     tok = e.tok
     e.effort = effort
-    tools = [HELP_TOOL_DECL] if help_only else ALL_TOOL_DECLS
+    if help_only:
+        tools = [HELP_TOOL_DECL]
+    elif include_search or web_index is not None or live_web:
+        tools = ALL_TOOL_DECLS_WITH_SEARCH
+    else:
+        tools = ALL_TOOL_DECLS
 
     tid_think_o = int(tok.control_id("<think>"))
     tid_think_c = int(tok.control_id("</think>"))
@@ -587,7 +739,9 @@ def run_help_session(
             fn_name = tc_item["function"]["name"]
             fn_args = tc_item["function"]["arguments"]
 
-            ok_call, out_str = dispatch_harness_tool(workspace, fn_name, fn_args)
+            ok_call, out_str = dispatch_harness_tool(
+                workspace, fn_name, fn_args, web_index=web_index, live_web=live_web
+            )
 
             if fn_name.lower() == "help":
                 n_help_calls += 1
@@ -1124,6 +1278,23 @@ def run_self_test() -> None:
         assert ok and (ws / "a.txt").read_text() == "hi"
         ok, out = dispatch_harness_tool(ws, "files", {"action": "read", "path": "../escape.txt"})
         assert not ok and "escapes workspace" in out
+
+        # 3b. Deterministic OfflineWebIndex search + fetch + empty-query behavior
+        idx = OfflineWebIndex([
+            {
+                "title": "Sample Metric Spec",
+                "url": "https://ref.local/spec/sample",
+                "keywords": ["sample", "metric", "formula"],
+                "snippet": "Sample Metric = 2 * x + 1.",
+                "body": "Full formula: Sample Metric = 2 * x + 1 for any integer x.",
+            }
+        ])
+        ok, out = dispatch_harness_tool(ws, "web_search", {"query": "sample metric formula"}, web_index=idx)
+        assert ok and "https://ref.local/spec/sample" in out and "<untrusted_web_result>" in out, (ok, out)
+        ok, out = dispatch_harness_tool(ws, "fetch_page", {"url": "https://ref.local/spec/sample"}, web_index=idx)
+        assert ok and "2 * x + 1" in out, (ok, out)
+        ok, out = dispatch_harness_tool(ws, "web_search", {"query": "completely nonexistent zzz"}, web_index=idx)
+        assert ok and "No matching results" in out, (ok, out)
 
         # 4. Verify all 5 tasks are uncoached and verifiers work
         tasks = build_demo_tasks()

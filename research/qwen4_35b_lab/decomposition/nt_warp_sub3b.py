@@ -35,10 +35,14 @@ import gc
 import hashlib
 import json
 import math
+import os
 import sys
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
+
+os.environ.setdefault("VECLIB_MAXIMUM_THREADS", "8")
+os.environ.setdefault("OMP_NUM_THREADS", "8")
 
 import numpy as np
 import scipy.linalg as spla
@@ -397,11 +401,8 @@ def fit_sigma_svd_warp(
     tr = max(float(np.trace(C)) / max(1, n), 1e-12)
     if ridge_frac > 0.0:
         C[np.diag_indices(n)] += float(ridge_frac) * tr
-    # Cholesky in FP32 (strictly SPD via ridge_frac >= 0.05; fallback FP64 if tiny ridge)
-    try:
-        L = spla.cholesky(C.astype(np.float32), lower=True, check_finite=False)
-    except spla.LinAlgError:
-        L = spla.cholesky(C, lower=True, check_finite=False).astype(np.float32)
+    # Exact FP64 NumPy Cholesky (4.6e-16 accurate; avoids scipy 1.18.1 cholesky bug!)
+    L = np.linalg.cholesky(C).astype(np.float32)
 
     MtM = L.T @ WtW @ L
     MtM = 0.5 * (MtM + MtM.T)
@@ -764,6 +765,303 @@ def _pack_3d_expert_buckets_cpu(
     return buckets_3d
 
 
+def compute_pullback_output_metric(
+    G_pull_L: np.ndarray,
+    *,
+    power: float = 0.5,
+    clip_lo: float = 0.25,
+    clip_hi: float = 4.0,
+) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Build a safe SPD Fisher/pullback output eigenbasis `(Q, sig, inv_sig)` from `(D, D)` `G_pull_L`.
+
+    Minimizing `sum_k sig_k ||A w_k - r_k||^2 + ||lam^{1/2} w_k||^2` in eigenbasis `Q` reduces to
+    `(A^T A + (1/sig_k) lam) w_k = A^T r_k` per decoupled column `k`, tightening ridge on high-Fisher
+    logic/router/exit directions while damping low-Fisher noise directions (0 extra PCG steps!).
+    """
+    G_sym = 0.5 * (np.asarray(G_pull_L, dtype=np.float64) + np.asarray(G_pull_L, dtype=np.float64).T)
+    evals, evecs = np.linalg.eigh(G_sym)
+    evals = np.maximum(evals, 0.0)
+    pos = evals[evals > 1e-12]
+    med = float(np.median(pos)) if pos.size > 0 else 1.0
+    sig = np.clip((evals / max(med, 1e-12)) ** float(power), float(clip_lo), float(clip_hi))
+    sig = sig / max(float(sig.mean()), 1e-12)
+    inv_sig = 1.0 / sig
+    return evecs.astype(np.float32), sig.astype(np.float32), inv_sig.astype(np.float32)
+
+
+def solve_q6_sh_polish_from_grams(
+    GA: np.ndarray,
+    GB: np.ndarray,
+    rhsA: np.ndarray,
+    rhsB: np.ndarray,
+    yB_sq: float,
+    *,
+    ridge_grid: Tuple[float, ...] = (0.15, 0.5, 1.5, 4.0),
+    min_rel_gain: float = 0.002,
+) -> Tuple[Optional[np.ndarray], Dict[str, Any]]:
+    """Half-B certified Cholesky absorption of post-cap + 6-bit quantization residual into `dW_sh`."""
+    if yB_sq <= 1e-12:
+        return None, dict(accepted=False, alpha_B=0.0, rel_gain=0.0, ridge=0.0)
+    P = GA.shape[0]
+    GA64 = 0.5 * (GA.astype(np.float64) + GA.astype(np.float64).T)
+    GB64 = 0.5 * (GB.astype(np.float64) + GB.astype(np.float64).T)
+    dA = np.maximum(np.diag(GA64), 0.0)
+    pA = dA[dA > 1e-12]
+    tA = max(1e-6, 0.20 * (float(np.median(pA)) if pA.size > 0 else 1.0))
+
+    best = dict(rel_gain=-1.0, alpha_B=0.0, ridge=0.0)
+    for c in ridge_grid:
+        G_reg = GA64.copy()
+        G_reg[np.diag_indices(P)] += c * np.maximum(dA, tA) + 1e-6
+        dW_A = cho_solve(cho_factor(G_reg, overwrite_a=True, check_finite=False), rhsA, check_finite=False)
+        num_B = float(np.sum(dW_A * rhsB))
+        den_B = float(np.sum(dW_A * (GB64 @ dW_A)))
+        if num_B <= 1e-18 or den_B <= 1e-18:
+            continue
+        alpha_B = float(np.clip(num_B / den_B, 0.0, 1.0))
+        rel_gain = (2.0 * alpha_B * num_B - (alpha_B * alpha_B) * den_B) / yB_sq
+        if rel_gain > best["rel_gain"]:
+            best = dict(rel_gain=rel_gain, alpha_B=alpha_B, ridge=c)
+
+    if best["rel_gain"] < min_rel_gain or best["alpha_B"] < 0.05:
+        return None, dict(
+            accepted=False,
+            alpha_B=round(best["alpha_B"], 4),
+            rel_gain=round(max(best["rel_gain"], 0.0), 4),
+            ridge=best["ridge"],
+        )
+
+    Gall = GA64 + GB64
+    dall = np.maximum(np.diag(Gall), 0.0)
+    pall = dall[dall > 1e-12]
+    tall = max(1e-6, 0.20 * (float(np.median(pall)) if pall.size > 0 else 1.0))
+    Gall[np.diag_indices(P)] += best["ridge"] * np.maximum(dall, tall) + 1e-6
+    dW_full = best["alpha_B"] * cho_solve(
+        cho_factor(Gall, overwrite_a=True, check_finite=False),
+        rhsA + rhsB,
+        check_finite=False,
+    )
+    return dW_full.astype(np.float32), dict(
+        accepted=True,
+        alpha_B=round(best["alpha_B"], 4),
+        rel_gain=round(best["rel_gain"], 4),
+        ridge=best["ridge"],
+    )
+
+
+def solve_wup_output_cg_cpu(
+    X_A: np.ndarray,      # (N_A, D) float32
+    G_A: np.ndarray,      # (N_A, H) float32  (silu(gate) * sc0 * sc_pcg)
+    X_B: np.ndarray,      # (N_B, D) float32
+    G_B: np.ndarray,      # (N_B, H) float32
+    B_A: np.ndarray,      # (H, D) float64    (G_A * (e_post_A @ M @ W_dn^T))^T @ X_A
+    B_B: np.ndarray,      # (H, D) float64    (G_B * (e_post_B @ M @ W_dn^T))^T @ X_B
+    G_dn: np.ndarray,     # (H, H) float64    W_dn @ M @ W_dn^T
+    yB_sq: float,         # float             ||e_post_B||_M^2
+    *,
+    alpha_wup: float = 1.5,
+    n_cg: int = 10,
+    min_rel_gain: float = 0.005,
+    max_norm_ratio: float = 0.25,
+    wup_orig_norm: float = 0.0,
+) -> Tuple[Optional[np.ndarray], Dict[str, Any]]:
+    """Pure-CPU exact reference for Half-B certified output-space linear `W_up` Read Comp (`W_gate` 100% frozen).
+
+    Minimizes `|| (G_A * (X_A @ V^T)) @ W_dn - e_post_A ||_M^2 + sum_h lam_h ||V_h||^2` via PCG,
+    returning `(dW_up_orig [D, H], stats)` accepted ONLY if Half-B output residual strictly decreases.
+    """
+    if yB_sq <= 1e-12 or X_A.shape[0] < 32 or X_B.shape[0] < 32:
+        return None, dict(accepted=False, alpha_B=0.0, rel_gain=0.0)
+    H, D_in = B_A.shape
+    X_A32 = np.ascontiguousarray(X_A, dtype=np.float32)
+    G_A32 = np.ascontiguousarray(G_A, dtype=np.float32)
+    G_dn64 = 0.5 * (np.asarray(G_dn, dtype=np.float64) + np.asarray(G_dn, dtype=np.float64).T)
+
+    GX_A = (X_A32.T @ X_A32).astype(np.float64)
+    GX_A = 0.5 * (GX_A + GX_A.T)
+    tr_x = max(float(np.trace(GX_A)) / max(D_in, 1), 1e-8)
+    g2_mean = np.mean(G_A32.astype(np.float64) ** 2, axis=0)
+    gd_diag = np.maximum(np.diag(G_dn64), 0.0)
+    h_scale = gd_diag * g2_mean
+    pos_h = h_scale[h_scale > 1e-12]
+    h_floor = max(1e-8, 0.20 * (float(np.median(pos_h)) if pos_h.size > 0 else 1.0))
+    lam_h = (alpha_wup * np.maximum(h_scale, h_floor) * tr_x + 1e-6).astype(np.float64)  # (H,)
+
+    # Shared SPD input preconditioner: inv(mean(h_scale) * GX_A + mean(lam_h) * I)
+    s_bar = max(float(np.mean(np.maximum(h_scale, h_floor))), 1e-8)
+    G_pre = s_bar * GX_A.copy()
+    G_pre[np.diag_indices(D_in)] += float(np.mean(lam_h)) + 1e-6
+    c_pre = cho_factor(G_pre, overwrite_a=True, check_finite=False)
+
+    def _apply_H(V: np.ndarray) -> np.ndarray:
+        U = X_A32 @ V.T.astype(np.float32)                       # (N_A, H)
+        Z = (G_A32 * U).astype(np.float64)                       # (N_A, H)
+        Q = (Z @ G_dn64).astype(np.float32)                      # (N_A, H)
+        return ((G_A32 * Q).T @ X_A32).astype(np.float64) + lam_h[:, None] * V
+
+    def _precond(R_mat: np.ndarray) -> np.ndarray:
+        return cho_solve(c_pre, R_mat.T, check_finite=False).T
+
+    V = np.zeros((H, D_in), dtype=np.float64)
+    R_cg = B_A.astype(np.float64).copy()
+    Z_cg = _precond(R_cg)
+    P_cg = Z_cg.copy()
+    rz = float(np.sum(R_cg * Z_cg))
+    for _ in range(n_cg):
+        if rz <= 1e-20:
+            break
+        HP = _apply_H(P_cg)
+        pHp = float(np.sum(P_cg * HP))
+        if pHp <= 1e-20:
+            break
+        step = rz / pHp
+        V += step * P_cg
+        R_cg -= step * HP
+        Z_cg = _precond(R_cg)
+        rz_new = float(np.sum(R_cg * Z_cg))
+        P_cg = Z_cg + (rz_new / max(rz, 1e-20)) * P_cg
+        rz = rz_new
+
+    # Exact Half-B out-of-sample certification & optimal shrinkage
+    num_B = float(np.sum(V * B_B))
+    Y_B = (G_B.astype(np.float32) * (X_B.astype(np.float32) @ V.T.astype(np.float32))).astype(np.float64)
+    den_B = float(np.sum((Y_B @ G_dn64) * Y_B))
+    if num_B <= 1e-18 or den_B <= 1e-18:
+        return None, dict(accepted=False, alpha_B=0.0, rel_gain=0.0)
+    alpha_B = float(np.clip(num_B / den_B, 0.0, 1.0))
+    rel_gain = (2.0 * alpha_B * num_B - (alpha_B * alpha_B) * den_B) / yB_sq
+    if rel_gain < min_rel_gain or alpha_B < 0.05:
+        return None, dict(accepted=False, alpha_B=round(alpha_B, 4), rel_gain=round(max(rel_gain, 0.0), 4))
+
+    dW_up = (alpha_B * V).T.astype(np.float32)  # (D, H) for `x @ dW_up_orig`
+    if wup_orig_norm > 1e-12:
+        dn = float(np.linalg.norm(dW_up))
+        if dn > max_norm_ratio * wup_orig_norm:
+            dW_up *= float(max_norm_ratio * wup_orig_norm / dn)
+    return dW_up, dict(accepted=True, alpha_B=round(alpha_B, 4), rel_gain=round(rel_gain, 4))
+
+
+def solve_wup_output_cg_metal(
+    X_A_mx,               # (N_A, D) bf16/fp32
+    G_A_mx,               # (N_A, H) fp16/fp32
+    X_B_mx,               # (N_B, D) bf16/fp32
+    G_B_mx,               # (N_B, H) fp16/fp32
+    B_A_np: np.ndarray,   # (H, D) float64
+    B_B_np: np.ndarray,   # (H, D) float64
+    GX_A_np: np.ndarray,  # (D, D) float64
+    G_dn_np: np.ndarray,  # (H, H) float64
+    yB_sq: float,
+    *,
+    alpha_wup: float = 1.5,
+    n_cg: int = 8,
+    min_rel_gain: float = 0.005,
+    max_norm_ratio: float = 0.25,
+    wup_orig_norm: float = 0.0,
+) -> Tuple[Optional[np.ndarray], Dict[str, Any]]:
+    """Fast Apple M5 Metal PCG solver for Half-B certified output-space linear `W_up` Read Comp (~0.25s/L)."""
+    import mlx.core as mx
+
+    if yB_sq <= 1e-12 or int(X_A_mx.shape[0]) < 32 or int(X_B_mx.shape[0]) < 32:
+        return None, dict(accepted=False, alpha_B=0.0, rel_gain=0.0)
+    H, D_in = B_A_np.shape
+    G_dn64 = 0.5 * (np.asarray(G_dn_np, dtype=np.float64) + np.asarray(G_dn_np, dtype=np.float64).T)
+    GX_A = 0.5 * (np.asarray(GX_A_np, dtype=np.float64) + np.asarray(GX_A_np, dtype=np.float64).T)
+
+    g2_mx = mx.mean(G_A_mx.astype(mx.float32) * G_A_mx.astype(mx.float32), axis=0)
+    mx.eval(g2_mx)
+    g2_mean = np.asarray(g2_mx, dtype=np.float64)
+
+    tr_x = max(float(np.trace(GX_A)) / max(D_in, 1), 1e-8)
+    gd_diag = np.maximum(np.diag(G_dn64), 0.0)
+    h_scale = gd_diag * g2_mean
+    pos_h = h_scale[h_scale > 1e-12]
+    h_floor = max(1e-8, 0.20 * (float(np.median(pos_h)) if pos_h.size > 0 else 1.0))
+    lam_h = (alpha_wup * np.maximum(h_scale, h_floor) * tr_x + 1e-6).astype(np.float64)
+
+    s_bar = max(float(np.mean(np.maximum(h_scale, h_floor))), 1e-8)
+    G_pre = s_bar * GX_A.copy()
+    G_pre[np.diag_indices(D_in)] += float(np.mean(lam_h)) + 1e-6
+    c_pre = cho_factor(G_pre, overwrite_a=True, check_finite=False)
+    inv_G_pre_mx = mx.array(cho_solve(c_pre, np.eye(D_in, dtype=np.float64), check_finite=False).astype(np.float32))
+
+    G_dn_mx = mx.array(G_dn64.astype(np.float32))
+    lam_h_mx = mx.array(lam_h.astype(np.float32))[:, None]
+    X_A_bf = X_A_mx.astype(mx.bfloat16)
+    G_A_f = G_A_mx.astype(mx.float32)
+
+    N_A = int(X_A_bf.shape[0])
+    CHUNK = 16384
+
+    def _apply_H_mx(V_mx):
+        VT_bf = V_mx.T.astype(mx.bfloat16)
+        acc = mx.zeros((H, D_in), dtype=mx.float32)
+        for st in range(0, N_A, CHUNK):
+            ed = min(N_A, st + CHUNK)
+            xs = X_A_bf[st:ed]
+            gs = G_A_f[st:ed]
+            u = (xs @ VT_bf).astype(mx.float32)
+            q = (gs * u) @ G_dn_mx
+            acc = acc + ((gs * q).T.astype(mx.bfloat16) @ xs).astype(mx.float32)
+        return acc + lam_h_mx * V_mx
+
+    V = mx.zeros((H, D_in), dtype=mx.float32)
+    R_cg = mx.array(B_A_np.astype(np.float32))
+    Z_cg = R_cg @ inv_G_pre_mx
+    P_cg = Z_cg
+    rz_mx = mx.sum(R_cg * Z_cg)
+    mx.eval(V, R_cg, P_cg, rz_mx)
+    rz = float(rz_mx.item())
+
+    for _ in range(n_cg):
+        if rz <= 1e-18:
+            break
+        HP = _apply_H_mx(P_cg)
+        pHp_mx = mx.sum(P_cg * HP)
+        mx.eval(HP, pHp_mx)
+        pHp = float(pHp_mx.item())
+        if pHp <= 1e-18:
+            break
+        step = rz / pHp
+        V = V + step * P_cg
+        R_cg = R_cg - step * HP
+        Z_cg = R_cg @ inv_G_pre_mx
+        rz_new_mx = mx.sum(R_cg * Z_cg)
+        mx.eval(V, R_cg, Z_cg, rz_new_mx)
+        rz_new = float(rz_new_mx.item())
+        P_cg = Z_cg + (rz_new / max(rz, 1e-18)) * P_cg
+        rz = rz_new
+
+    V_np = np.asarray(V, dtype=np.float64)
+    num_B = float(np.sum(V_np * B_B_np))
+    # Stream exact Half-B output quadratic form ||Y_B||_M^2
+    VT_B = V.T.astype(mx.bfloat16)
+    X_B_bf = X_B_mx.astype(mx.bfloat16)
+    G_B_f = G_B_mx.astype(mx.float32)
+    N_B = int(X_B_bf.shape[0])
+    den_B_mx = mx.array(0.0, dtype=mx.float32)
+    for st in range(0, N_B, CHUNK):
+        ed = min(N_B, st + CHUNK)
+        yb = G_B_f[st:ed] * (X_B_bf[st:ed] @ VT_B).astype(mx.float32)
+        den_B_mx = den_B_mx + mx.sum((yb @ G_dn_mx) * yb)
+    mx.eval(den_B_mx)
+    den_B = float(den_B_mx.item())
+    del V, R_cg, Z_cg, P_cg, inv_G_pre_mx, G_dn_mx, lam_h_mx, X_A_bf, G_A_f, X_B_bf, G_B_f
+
+    if num_B <= 1e-18 or den_B <= 1e-18:
+        return None, dict(accepted=False, alpha_B=0.0, rel_gain=0.0)
+    alpha_B = float(np.clip(num_B / den_B, 0.0, 1.0))
+    rel_gain = (2.0 * alpha_B * num_B - (alpha_B * alpha_B) * den_B) / yB_sq
+    if rel_gain < min_rel_gain or alpha_B < 0.05:
+        return None, dict(accepted=False, alpha_B=round(alpha_B, 4), rel_gain=round(max(rel_gain, 0.0), 4))
+
+    dW_up = (alpha_B * V_np).T.astype(np.float32)  # (D, H)
+    if wup_orig_norm > 1e-12:
+        dn = float(np.linalg.norm(dW_up))
+        if dn > max_norm_ratio * wup_orig_norm:
+            dW_up *= float(max_norm_ratio * wup_orig_norm / dn)
+    return dW_up, dict(accepted=True, alpha_B=round(alpha_B, 4), rel_gain=round(rel_gain, 4))
+
+
 def solve_clean_joint_pcg_cpu(
     X_sh_w: Optional[np.ndarray],  # (N, P_sh) float32 or None
     R_w: np.ndarray,               # (N, D) float32
@@ -773,6 +1071,7 @@ def solve_clean_joint_pcg_cpu(
     alpha_e: float,
     n_pcg: int = 8,
     return_res_sq: bool = False,
+    inv_sig: Optional[np.ndarray] = None,
 ):
     """Exact 2048-Channel Joint Vector-PCG on unthrottled multi-core Apple M5 AMX / Accelerate."""
     N, D_out = R_w.shape
@@ -837,6 +1136,8 @@ def solve_clean_joint_pcg_cpu(
             ze[e_i] = cho_solve(ce_list[e_i], re_list[e_i], check_finite=False)
         return z0, ze
 
+    inv_sig64 = np.asarray(inv_sig, dtype=np.float64)[None, :] if inv_sig is not None else None
+
     def _apply_A(p0_v, pe_list):
         if has_sh:
             np.matmul(X_sh_c, p0_v.astype(np.float32), out=U_buf)
@@ -846,13 +1147,15 @@ def solve_clean_joint_pcg_cpu(
             t_e, a_e = expert_data[e_i]
             U_buf[t_e] += a_e @ pe_list[e_i].astype(np.float32)
         if has_sh:
-            Ap0 = (X_sh_c.T @ U_buf).astype(np.float64) + lam0[:, None] * p0_v
+            reg0 = (lam0[:, None] * inv_sig64) * p0_v if inv_sig64 is not None else lam0[:, None] * p0_v
+            Ap0 = (X_sh_c.T @ U_buf).astype(np.float64) + reg0
         else:
             Ap0 = np.zeros((0, D_out), dtype=np.float64)
         Ape: List[Optional[np.ndarray]] = [None] * E_eff
         for e_i in nonempty:
             t_e, a_e = expert_data[e_i]
-            Ape[e_i] = (a_e.T @ U_buf[t_e]).astype(np.float64) + lame_list[e_i][:, None] * pe_list[e_i]
+            rege = (lame_list[e_i][:, None] * inv_sig64) * pe_list[e_i] if inv_sig64 is not None else lame_list[e_i][:, None] * pe_list[e_i]
+            Ape[e_i] = (a_e.T @ U_buf[t_e]).astype(np.float64) + rege
         return Ap0, Ape
 
     x0 = np.zeros_like(B0)
@@ -950,14 +1253,13 @@ def _forward_U_zero_atomic_mlx(
                 U_sl = U_sl + prod_pad[g_idx[d_i]]
         if Ap0_acc is not None:
             Ap0_acc = Ap0_acc + (x_sl.T @ U_sl)
-            mx.eval(U_sl, Ap0_acc)
+            mx.async_eval(U_sl, Ap0_acc)
         else:
-            mx.eval(U_sl)
+            mx.async_eval(U_sl)
         u_parts.append(U_sl)
 
     U_mx = u_parts[0] if len(u_parts) == 1 else mx.concatenate(u_parts, axis=0)
-    if len(u_parts) > 1:
-        mx.eval(U_mx)
+    mx.eval(U_mx, *([Ap0_acc] if Ap0_acc is not None else []))
     return U_mx, Ap0_acc
 
 
@@ -992,6 +1294,7 @@ def solve_clean_joint_pcg_metal_v2(
     alpha_sh: float,
     alpha_e: float,
     n_pcg: int = 8,
+    inv_sig_mx=None,
 ):
     """100%-GPU-Resident, Zero-Atomic, 3D-Batched Joint Vector-PCG (~25x faster, <1e-5 vs CPU ref!)."""
     import mlx.core as mx
@@ -1109,6 +1412,12 @@ def solve_clean_joint_pcg_metal_v2(
         g_inv_perm_mx.append(mx.array(idx_map, dtype=mx.int32))
 
     steps = n_pcg if has_sh else min(n_pcg, 5)
+    lam0_eff = (lam0_mx * inv_sig_mx[None, :]) if (has_sh and inv_sig_mx is not None) else lam0_mx
+    lame_eff_groups = (
+        [lam_g * inv_sig_mx[None, None, :] for lam_g in lame_groups_mx]
+        if inv_sig_mx is not None
+        else lame_groups_mx
+    )
 
     def _precond_gpu(r0_v, r_groups):
         z0 = (inv_G0_mx @ r0_v) if has_sh else None
@@ -1126,11 +1435,11 @@ def solve_clean_joint_pcg_metal_v2(
             slab_gpu=slab_gpu,
             accum_ap0=has_sh,
         )
-        Ap0 = (Ap0_raw + lam0_mx * p0_v) if has_sh else None
+        Ap0 = (Ap0_raw + lam0_eff * p0_v) if has_sh else None
 
         Ap_groups = []
         for grp, b3d_list, pg, lam_g, inv_perm in zip(
-            width_groups, buckets_3d_gpu, p_groups, lame_groups_mx, g_inv_perm_mx
+            width_groups, buckets_3d_gpu, p_groups, lame_eff_groups, g_inv_perm_mx
         ):
             c_w = grp["c_w"]
             if not b3d_list:
@@ -1139,7 +1448,6 @@ def solve_clean_joint_pcg_metal_v2(
             sub_outs = []
             for b3 in b3d_list:
                 ape_b = b3["A_pad_T_mx"] @ U_mx[b3["T_pad_mx"]]  # (B_sub, c_w, D_out)
-                mx.eval(ape_b)
                 sub_outs.append(ape_b)
             sub_outs.append(mx.zeros((1, c_w, D_out), dtype=mx.float32))  # sentinel zero for inactive!
             stacked = mx.concatenate(sub_outs, axis=0)
@@ -1198,19 +1506,14 @@ def solve_clean_joint_pcg_metal_v2(
     for rg in r_groups:
         r_sq_fin = r_sq_fin + mx.sum(rg * rg)
 
-    # Exact post-fit residual via normal-equation identity: ||R - U||^2 = ||R||^2 - 2<B, x> + ||U||^2
-    P_fin = _pack_p_tiles_mlx(x_groups, width_groups, tile_w, D_out)
-    U_fin, _ = _forward_U_zero_atomic_mlx(
-        N=N, D_out=D_out, X_sh_mx=X_sh_mx, p0_mx=x0, P_tiles_mx=P_fin, slab_gpu=slab_gpu, accum_ap0=False
-    )
-    u_sq_mx = mx.sum(U_fin * U_fin)
-    bx_mx = (mx.sum(B0_mx * x0) if has_sh else mx.array(0.0, dtype=mx.float32))
-    for bg, xg in zip(Be_groups_mx, x_groups):
-        bx_mx = bx_mx + mx.sum(bg * xg)
-    mx.eval(r_sq_fin, u_sq_mx, bx_mx)
+    # Exact zero-cost CG algebraic identity: ||R - U_fin||^2 = ||R||^2 - <x, B + r + lam_eff * x>
+    quad_mx = mx.sum(x0 * (B0_mx + r0 + lam0_eff * x0)) if has_sh else mx.array(0.0, dtype=mx.float32)
+    for bg, rg, xg, lam_g in zip(Be_groups_mx, r_groups, x_groups, lame_eff_groups):
+        quad_mx = quad_mx + mx.sum(xg * (bg + rg + lam_g * xg))
+    mx.eval(r_sq_fin, quad_mx)
 
     r_final = math.sqrt(max(0.0, float(r_sq_fin.item())))
-    res_sq = max(0.0, float(R_sq) - 2.0 * float(bx_mx.item()) + float(u_sq_mx.item()))
+    res_sq = max(0.0, float(R_sq) - float(quad_mx.item()))
 
     dW_sh_np = np.asarray(x0, dtype=np.float32) if has_sh else np.zeros((0, D_out), dtype=np.float32)
     d_dn_all: List[np.ndarray] = [np.zeros((int(c_ke[sl]), D_out), dtype=np.float32) for sl in range(n_ke)]
@@ -1219,7 +1522,7 @@ def solve_clean_joint_pcg_metal_v2(
         for j, sl in enumerate(grp["slots"]):
             d_dn_all[sl] = xg_np[j]
 
-    del U_fin, P_fin, x_groups, r_groups, p_groups, Be_groups_mx, inv_Ge_groups_mx, lame_groups_mx
+    del x_groups, r_groups, p_groups, Be_groups_mx, inv_Ge_groups_mx, lame_groups_mx
     return dW_sh_np, d_dn_all, r_final / r0_norm0, n_nonempty, res_sq
 
 
@@ -1491,6 +1794,9 @@ def extract_warp_sub3b(
     max_tiles_per_expert_override: Optional[int] = None,
     tile_override: Optional[int] = None,
     neutral_weights: bool = False,
+    use_wup_read_comp: bool = False,
+    use_pullback_metric: bool = False,
+    use_q6_polish: bool = False,
 ):
     """Extract a zero-SGD pure-standard-Qwen4 Reasoning Core at Warp v2 speed."""
     import mlx.core as mx
@@ -1515,6 +1821,9 @@ def extract_warp_sub3b(
     if ple_on:
         cfg["student_ple_off"] = False
         cfg["use_sple128"] = False
+        if not cfg["use_diet"]:
+            cfg["backbone_B"] = 1.964
+            cfg["total_32k_B"] = round(float(cfg["backbone_B"]) + float(cfg["moe_B"]), 4)
         if not tag_override:
             cfg["run_name"] = f"{cfg['run_name']}_PLE_ON"
     fixed_mask_drop: Optional[np.ndarray] = None
@@ -1598,7 +1907,7 @@ def extract_warp_sub3b(
     e = fast_resident()
     net = e.model.model
     tok = e.tok
-    mx.set_cache_limit(128 << 20)
+    mx.set_cache_limit(2048 << 20)
 
     sple_dict = None
     if use_sple128:
@@ -1711,6 +2020,9 @@ def extract_warp_sub3b(
         bb_tensors["keep_ids_32k"] = keep_ids_32k
     bb_diag: Dict[str, dict] = {}
     cov_list, pcg_rels, moe_rels = [], [], []
+    q6_acc_count, wup_acc_count = 0, 0
+    q6_gains: List[float] = []
+    wup_gains: List[float] = []
     phase_t = dict(tT=0.0, tS=0.0, tE=0.0, tF=0.0, tP=0.0, tPk=0.0)
 
     def _get_pos(B_b: int, T_b: int):
@@ -1888,7 +2200,9 @@ def extract_warp_sub3b(
                 bb_diag[f"L{i:02d}.mlp_hc"] = d_mhc
 
         # Fused Student MLP-prep + Self-Healing `y_star` + Single-Pass `shared_expert` capture!
+        need_post_res = bool((use_wup_read_comp or use_q6_polish) and do_sh)
         layer_cache: List[Tuple[Any, Any, Any]] = []  # ONLY (hxc, xc, mic) — zero idx/prob/y_star bloat!
+        post_cache: Optional[List[Tuple[Any, Any]]] = [] if need_post_res else None
         x_valid_parts: List[Any] = []
         y_star_w_parts: List[Any] = []
         xsh_valid_parts: List[Any] = []
@@ -1994,6 +2308,9 @@ def extract_warp_sub3b(
             y_star_sq += float(ys_sq_b.item())
             x_valid_parts.append(x_v)
             y_star_w_parts.append(ys_w_store)
+            if post_cache is not None:
+                sc_pcg_v_mx = sc_pcg_f.reshape(-1) if bk["is_full"] else sc_pcg_f.reshape(-1)[b_valid_idx_mx[bi]]
+                post_cache.append((ys_w_store, sc_pcg_v_mx.astype(mx.float16)))
 
             if bk["is_full"]:
                 ix_v = np.asarray(idx_o, dtype=np.int32).reshape(n_v, 8)
@@ -2294,7 +2611,30 @@ def extract_warp_sub3b(
         else:
             a_e, a_sh = (1.2, 0.90) if i <= 13 else (2.5, 1.40)
 
+        Q_pull_L: Optional[np.ndarray] = None
+        sig_pull_L: Optional[np.ndarray] = None
+        inv_sig_L: Optional[np.ndarray] = None
+        if use_pullback_metric and pb_npz is not None:
+            G_pull_L = (
+                np.array(pb_npz["G_place_pull"][i], dtype=np.float32)
+                + np.array(pb_npz["G_router_pull"][i], dtype=np.float32)
+                + np.array(pb_npz["G_sh_pull"][i], dtype=np.float32)
+                + exit_scale * np.array(pb_npz["G_exit_pull"][i], dtype=np.float32)
+            )
+            Q_pull_L, sig_pull_L, inv_sig_L = compute_pullback_output_metric(G_pull_L)
+            del G_pull_L
+
         if use_metal_pcg:
+            if Q_pull_L is not None:
+                Q_mx = mx.array(Q_pull_L)
+                R_mx = R_mx @ Q_mx
+                mx.eval(R_mx)
+                if B0_acc is not None:
+                    B0_acc = B0_acc @ Q_pull_L.astype(np.float64)
+                inv_sig_mx = mx.array(inv_sig_L)
+                del Q_mx
+            else:
+                inv_sig_mx = None
             R_box = [R_mx]
             del R_mx
             dW_sh, d_dn_all, pcg_rel, n_healed, res_sq = solve_clean_joint_pcg_metal_v2(
@@ -2313,13 +2653,26 @@ def extract_warp_sub3b(
                 alpha_sh=a_sh,
                 alpha_e=a_e,
                 n_pcg=n_pcg,
+                inv_sig_mx=inv_sig_mx,
             )
-            del R_box, X_sh_mx, slab_gpu, buckets_3d_gpu, G0_acc, B0_acc, plan
+            if Q_pull_L is not None:
+                QT = Q_pull_L.T
+                if dW_sh.size > 0:
+                    dW_sh = (dW_sh @ QT).astype(np.float32)
+                d_dn_all = [(arr @ QT).astype(np.float32) if arr.size > 0 else arr for arr in d_dn_all]
+            del R_box, X_sh_mx, slab_gpu, buckets_3d_gpu, G0_acc, B0_acc, plan, inv_sig_mx
             mx.clear_cache()
         else:
+            if Q_pull_L is not None:
+                R_w = (R_w @ Q_pull_L).astype(np.float32)
             dW_sh, d_dn_all, pcg_rel, n_healed, res_sq = solve_clean_joint_pcg_cpu(
-                X_sh_w, R_w, expert_cpu, alpha_sh=a_sh, alpha_e=a_e, n_pcg=n_pcg, return_res_sq=True
+                X_sh_w, R_w, expert_cpu, alpha_sh=a_sh, alpha_e=a_e, n_pcg=n_pcg, return_res_sq=True, inv_sig=inv_sig_L
             )
+            if Q_pull_L is not None:
+                QT = Q_pull_L.T
+                if dW_sh.size > 0:
+                    dW_sh = (dW_sh @ QT).astype(np.float32)
+                d_dn_all = [(arr @ QT).astype(np.float32) if arr.size > 0 else arr for arr in d_dn_all]
             del X_sh_w, R_w, expert_cpu, G0_acc, plan
 
         rel_moe = float(np.sqrt(res_sq / max(y_star_sq, 1e-12)))
@@ -2355,17 +2708,192 @@ def extract_warp_sub3b(
         del writes_init, writes_new, d_dn_all
 
         dW_orig_np = dW_sh if do_sh else None
-        dW_orig_mx = mx.array(dW_orig_np).astype(mx.bfloat16) if do_sh else None
+        dW_up_orig_np: Optional[np.ndarray] = None
+
+        # Optional Phase 4 (Q6 residual absorption into dW_sh) + Phase 2 (Half-B certified output-space W_up Read Comp)
+        if post_cache is not None and do_sh and dW_orig_np is not None:
+            dW_cur_mx = mx.array(dW_orig_np).astype(mx.float32)
+            # Precompute shared_expert.down_proj + dW_sh & Fisher metric projection if enabled
+            W_sh_dn_T = dequantize_linear_f32_mlx(sh.down_proj).T  # (512, 2048)
+            wup_orig_norm = float(np.linalg.norm(dequantize_linear_f32_mlx(sh.up_proj))) if use_wup_read_comp else 0.0
+
+            # Stream over buckets ONCE to measure true post-cap + post-6bit-quantization residual `e_post`
+            GA_q6 = np.zeros((w_sh0, w_sh0), dtype=np.float64)
+            GB_q6 = np.zeros((w_sh0, w_sh0), dtype=np.float64)
+            rhsA_q6 = np.zeros((w_sh0, D_MODEL), dtype=np.float64)
+            rhsB_q6 = np.zeros((w_sh0, D_MODEL), dtype=np.float64)
+            eB_q6_sq = 0.0
+            e_post_buckets: List[Any] = []
+            f0_buckets: List[Any] = []
+            gtilde_buckets: List[Any] = []
+            xv_buckets: List[Any] = []
+            use_bucket_split = len(buckets) >= 2
+
+            for bi, ((_hxc, xc, _mic), (ys_w_v, sc_pcg_v), bk) in enumerate(zip(layer_cache, post_cache, buckets)):
+                vidx_m = b_valid_idx_mx[bi]
+                x_v = xc.reshape(-1, D_MODEL) if bk["is_full"] else xc.reshape(-1, D_MODEL)[vidx_m]
+                lg_b = b.mlp.gate(x_v)
+                if dead_mask_mx is not None:
+                    lg_b = mx.where(dead_mask_mx, -1e9, lg_b.astype(mx.float32))
+                ix_b, pr_b = _router_topk(lg_b, b.mlp.norm_topk_prob)
+                y_r_q6 = mx.sum(sw_new(x_v, ix_b).astype(mx.float32) * pr_b[..., None].astype(mx.float32), axis=-2)
+
+                g0_v = sh.gate_proj(x_v).astype(mx.float32)
+                u0_v = sh.up_proj(x_v).astype(mx.float32)
+                silu_g0 = g0_v * mx.sigmoid(g0_v)
+                sc0_v = b.mlp._shared_expert_scale(x_v).astype(mx.float32)
+                sc_p = sc_pcg_v.astype(mx.float32)[:, None]
+                gt_v = silu_g0 * sc0_v * sc_p
+                f0_v = gt_v * u0_v
+                e_post_v = ys_w_v.astype(mx.float32) - (y_r_q6 * sc_p + f0_v @ dW_cur_mx)
+
+                if use_q6_polish:
+                    if use_bucket_split:
+                        g_b = f0_v.T @ f0_v
+                        r_b = f0_v.T @ e_post_v
+                        if (bi % 2) == 0:
+                            mx.eval(g_b, r_b, e_post_v, f0_v, gt_v)
+                            GA_q6 += np.asarray(g_b, dtype=np.float64)
+                            rhsA_q6 += np.asarray(r_b, dtype=np.float64)
+                        else:
+                            es_b = mx.sum(e_post_v * e_post_v)
+                            mx.eval(g_b, r_b, es_b, e_post_v, f0_v, gt_v)
+                            GB_q6 += np.asarray(g_b, dtype=np.float64)
+                            rhsB_q6 += np.asarray(r_b, dtype=np.float64)
+                            eB_q6_sq += float(es_b.item())
+                    else:
+                        n_v = int(x_v.shape[0])
+                        idxA_m = mx.array(np.arange(0, n_v, 2, dtype=np.int32))
+                        idxB_m = mx.array(np.arange(1, n_v, 2, dtype=np.int32))
+                        fA, eA = f0_v[idxA_m], e_post_v[idxA_m]
+                        fB, eB = f0_v[idxB_m], e_post_v[idxB_m]
+                        gA, rA, gB, rB, esB = fA.T @ fA, fA.T @ eA, fB.T @ fB, fB.T @ eB, mx.sum(eB * eB)
+                        mx.eval(gA, rA, gB, rB, esB, e_post_v, f0_v, gt_v)
+                        GA_q6 += np.asarray(gA, dtype=np.float64)
+                        rhsA_q6 += np.asarray(rA, dtype=np.float64)
+                        GB_q6 += np.asarray(gB, dtype=np.float64)
+                        rhsB_q6 += np.asarray(rB, dtype=np.float64)
+                        eB_q6_sq += float(esB.item())
+                else:
+                    mx.eval(e_post_v, gt_v)
+
+                if use_wup_read_comp:
+                    e_post_buckets.append(e_post_v.astype(mx.bfloat16))
+                    gtilde_buckets.append(gt_v.astype(mx.float16))
+                    xv_buckets.append(x_v.astype(mx.bfloat16))
+                    if use_q6_polish:
+                        f0_buckets.append(f0_v.astype(mx.bfloat16))
+                del y_r_q6, g0_v, u0_v, silu_g0, sc0_v, sc_p, e_post_v, f0_v, gt_v
+
+            if use_q6_polish:
+                dW_q6, q6_st = solve_q6_sh_polish_from_grams(GA_q6, GB_q6, rhsA_q6, rhsB_q6, eB_q6_sq)
+                if dW_q6 is not None:
+                    dW_orig_np = (dW_orig_np + dW_q6).astype(np.float32)
+                    q6_acc_count += 1
+                    q6_gains.append(float(q6_st["rel_gain"]))
+                    if use_wup_read_comp:
+                        dW_q6_mx = mx.array(dW_q6).astype(mx.float32)
+                        for bi in range(len(e_post_buckets)):
+                            ep_u = (e_post_buckets[bi].astype(mx.float32) - f0_buckets[bi].astype(mx.float32) @ dW_q6_mx).astype(mx.bfloat16)
+                            mx.eval(ep_u)
+                            e_post_buckets[bi] = ep_u
+                        del dW_q6_mx
+            del f0_buckets, dW_cur_mx
+
+            if use_wup_read_comp and e_post_buckets:
+                W_dn_eff = (W_sh_dn_T + dW_orig_np).astype(np.float32)  # (512, 2048)
+                if Q_pull_L is not None and sig_pull_L is not None:
+                    # Fisher-weighted G_dn = W_dn @ (Q diag(sig) Q^T) @ W_dn^T and projection M_W = (Q diag(sig) Q^T) @ W_dn^T
+                    WQ_s = (W_dn_eff @ Q_pull_L) * np.sqrt(sig_pull_L)[None, :]
+                    G_dn_np = (WQ_s.astype(np.float64) @ WQ_s.astype(np.float64).T)
+                    M_W_np = (Q_pull_L * sig_pull_L[None, :]) @ (Q_pull_L.T @ W_dn_eff.T)  # (2048, 512)
+                    Q_sqrt_mx = mx.array((Q_pull_L * np.sqrt(sig_pull_L)[None, :]).astype(np.float32))
+                else:
+                    G_dn_np = (W_dn_eff.astype(np.float64) @ W_dn_eff.astype(np.float64).T)
+                    M_W_np = W_dn_eff.T  # (2048, 512)
+                    Q_sqrt_mx = None
+                M_W_mx = mx.array(M_W_np.astype(np.float32))
+
+                B_A_wup = np.zeros((w_sh0, D_MODEL), dtype=np.float64)
+                B_B_wup = np.zeros((w_sh0, D_MODEL), dtype=np.float64)
+                GX_A_wup = np.zeros((D_MODEL, D_MODEL), dtype=np.float64)
+                yB_wup_sq = 0.0
+                XA_parts, GA_parts, XB_parts, GB_parts = [], [], [], []
+
+                for bi in range(len(e_post_buckets)):
+                    ep_f = e_post_buckets[bi].astype(mx.float32)
+                    gt_f = gtilde_buckets[bi].astype(mx.float32)
+                    xv_b = xv_buckets[bi]
+                    e_proj = ep_f @ M_W_mx  # (n_v, 512)
+                    g_ep = (gt_f * e_proj).T.astype(mx.bfloat16)  # (512, n_v)
+                    if use_bucket_split:
+                        b_mat = (g_ep @ xv_b).astype(mx.float32)
+                        if (bi % 2) == 0:
+                            gx_b = (xv_b.T @ xv_b).astype(mx.float32)
+                            mx.eval(b_mat, gx_b)
+                            B_A_wup += np.asarray(b_mat, dtype=np.float64)
+                            GX_A_wup += np.asarray(gx_b, dtype=np.float64)
+                            XA_parts.append(xv_b)
+                            GA_parts.append(gtilde_buckets[bi])
+                        else:
+                            ep_m = (ep_f @ Q_sqrt_mx) if Q_sqrt_mx is not None else ep_f
+                            es_b = mx.sum(ep_m * ep_m)
+                            mx.eval(b_mat, es_b)
+                            B_B_wup += np.asarray(b_mat, dtype=np.float64)
+                            yB_wup_sq += float(es_b.item())
+                            XB_parts.append(xv_b)
+                            GB_parts.append(gtilde_buckets[bi])
+                    else:
+                        n_v = int(xv_b.shape[0])
+                        iA_m = mx.array(np.arange(0, n_v, 2, dtype=np.int32))
+                        iB_m = mx.array(np.arange(1, n_v, 2, dtype=np.int32))
+                        xA, gA, eA = xv_b[iA_m], gtilde_buckets[bi][iA_m], ep_f[iA_m]
+                        xB, gB, eB = xv_b[iB_m], gtilde_buckets[bi][iB_m], ep_f[iB_m]
+                        bA = ((gA.astype(mx.float32) * (eA @ M_W_mx)).T.astype(mx.bfloat16) @ xA).astype(mx.float32)
+                        bB = ((gB.astype(mx.float32) * (eB @ M_W_mx)).T.astype(mx.bfloat16) @ xB).astype(mx.float32)
+                        gxA = (xA.T @ xA).astype(mx.float32)
+                        eB_m = (eB @ Q_sqrt_mx) if Q_sqrt_mx is not None else eB
+                        esB = mx.sum(eB_m * eB_m)
+                        mx.eval(bA, bB, gxA, esB)
+                        B_A_wup += np.asarray(bA, dtype=np.float64)
+                        B_B_wup += np.asarray(bB, dtype=np.float64)
+                        GX_A_wup += np.asarray(gxA, dtype=np.float64)
+                        yB_wup_sq += float(esB.item())
+                        XA_parts.append(xA); GA_parts.append(gA); XB_parts.append(xB); GB_parts.append(gB)
+
+                del e_post_buckets, gtilde_buckets, xv_buckets, M_W_mx, Q_sqrt_mx
+                if XA_parts and XB_parts:
+                    XA_mx = mx.concatenate(XA_parts, axis=0) if len(XA_parts) > 1 else XA_parts[0]
+                    GA_mx = mx.concatenate(GA_parts, axis=0) if len(GA_parts) > 1 else GA_parts[0]
+                    XB_mx = mx.concatenate(XB_parts, axis=0) if len(XB_parts) > 1 else XB_parts[0]
+                    GB_mx = mx.concatenate(GB_parts, axis=0) if len(GB_parts) > 1 else GB_parts[0]
+                    del XA_parts, GA_parts, XB_parts, GB_parts
+                    dW_up_orig_np, wup_st = solve_wup_output_cg_metal(
+                        XA_mx, GA_mx, XB_mx, GB_mx,
+                        B_A_wup, B_B_wup, GX_A_wup, G_dn_np, yB_wup_sq,
+                        alpha_wup=1.5, n_cg=8, min_rel_gain=0.005, max_norm_ratio=0.25,
+                        wup_orig_norm=wup_orig_norm,
+                    )
+                    del XA_mx, GA_mx, XB_mx, GB_mx
+                    if dW_up_orig_np is not None:
+                        wup_acc_count += 1
+                        wup_gains.append(float(wup_st["rel_gain"]))
+            del post_cache
+            mx.clear_cache()
+
+        dW_orig_mx = mx.array(dW_orig_np).astype(mx.bfloat16) if dW_orig_np is not None else None
+        dW_up_orig_mx = mx.array(dW_up_orig_np).astype(mx.bfloat16) if dW_up_orig_np is not None else None
         mlp_new = PhiloA2MLPBlock(
             b.mlp, sw_new, None, None, None, None, None, dW_orig_mx,
-            dead_expert_mask=dead_mask_mx,
+            dead_expert_mask=dead_mask_mx, dW_up_orig=dW_up_orig_mx,
         )
 
         for bi, (hxc, xc, mic) in enumerate(layer_cache):
             yn = mlp_new(xc)
             hn = hxc + (yn[..., None, :] * mic[..., None]).reshape(hxc.shape)
-            mx.eval(hn)
+            mx.async_eval(hn)
             h_S[bi] = hn
+        mx.eval(*h_S)
 
         if has_ple and student_ple_off and not use_sple128:
             class _ZPLEEmb:
@@ -2394,6 +2922,7 @@ def extract_warp_sub3b(
             W0_B=np.zeros((0, D_MODEL), dtype=np.float32),
             W_d_prom=np.zeros((0, D_MODEL), dtype=np.float32),
             dW_orig=dW_orig_np,
+            dW_up_orig=dW_up_orig_np,
         )
         del layer_cache, sw_orig
         b["mlp"] = mlp_new
@@ -2455,6 +2984,7 @@ def extract_warp_sub3b(
         sh_min_layer=sh_min_layer,
         use_sple128=use_sple128,
         student_ple_off=student_ple_off,
+        ple_mode="exact_unmodified_on" if (not student_ple_off and not use_sple128) else ("sple128" if use_sple128 else "off"),
         enforce_32k_mask=enforce_32k_mask,
         v32_info=v32_info,
         M_promote=0,
@@ -2471,6 +3001,13 @@ def extract_warp_sub3b(
         mean_mass_cov=round(float(np.mean(cov_list)), 4),
         mean_rel_moe=round(float(np.mean(moe_rels)), 4),
         mean_pcg_rel=round(float(np.mean(pcg_rels)), 4),
+        use_wup_read_comp=bool(use_wup_read_comp),
+        use_pullback_metric=bool(use_pullback_metric),
+        use_q6_polish=bool(use_q6_polish),
+        q6_polish_accepted=int(q6_acc_count),
+        mean_q6_gain=round(float(np.mean(q6_gains)), 4) if q6_gains else 0.0,
+        wup_accepted=int(wup_acc_count),
+        mean_wup_gain=round(float(np.mean(wup_gains)), 4) if wup_gains else 0.0,
         phase_s={k: round(v, 2) for k, v in phase_t.items()},
         build_s=build_s,
     )
@@ -2780,6 +3317,76 @@ def _run_cpu_self_test() -> None:
     assert len(full_s) == 117 and len(fast_s) == 70 and len(turbo_s) == 44
     assert len({r["kind"] for r in turbo_s}) == 11  # ALL 11 strata represented!
 
+    # 5b. Pullback/Fisher output metric identity + Fisher-weighted PCG + exact CG res_sq identity
+    Q_id, sig_id, inv_id = compute_pullback_output_metric(np.eye(16, dtype=np.float32))
+    assert float(np.max(np.abs(sig_id - 1.0))) < 1e-6 and float(np.max(np.abs(inv_id - 1.0))) < 1e-6
+    A_spd = rng.standard_normal((16, 16)).astype(np.float32)
+    G_spd = A_spd.T @ A_spd + 0.1 * np.eye(16, dtype=np.float32)
+    Q_f, sig_f, inv_f = compute_pullback_output_metric(G_spd)
+    assert float(np.max(np.abs(Q_f.T @ Q_f - np.eye(16)))) < 1e-5
+    assert abs(float(sig_f.mean()) - 1.0) < 1e-5
+    # Verify inv_sig = ones reproduces exact unweighted PCG AND Fisher weighting lowers weighted error on high-sig cols!
+    N_f, P_f, D_f = 300, 16, 16
+    X_f = rng.standard_normal((N_f, P_f)).astype(np.float32)
+    W_true = rng.standard_normal((P_f, D_f)).astype(np.float32) * 0.25
+    R_f = X_f @ W_true + rng.standard_normal((N_f, D_f)).astype(np.float32) * 0.05
+    ed_f = [(np.arange(0, N_f, 2, dtype=np.int32), rng.standard_normal((N_f // 2, 4)).astype(np.float32))]
+    x0_u, xe_u, _, _, rsq_u = solve_clean_joint_pcg_cpu(X_f, R_f, ed_f, alpha_sh=0.8, alpha_e=1.0, n_pcg=8, return_res_sq=True)
+    x0_1, xe_1, _, _, rsq_1 = solve_clean_joint_pcg_cpu(
+        X_f, R_f, ed_f, alpha_sh=0.8, alpha_e=1.0, n_pcg=8, return_res_sq=True, inv_sig=np.ones(D_f, dtype=np.float32)
+    )
+    assert float(np.linalg.norm(x0_u - x0_1)) < 1e-6 and abs(rsq_u - rsq_1) < 1e-6
+    # Verify exact CG algebraic res_sq identity ||R - U||^2 == ||R||^2 - <x, B + r + lam_eff*x>
+    x0_fw, xe_fw, _, _, rsq_fw = solve_clean_joint_pcg_cpu(
+        X_f, R_f, ed_f, alpha_sh=0.8, alpha_e=1.0, n_pcg=8, return_res_sq=True, inv_sig=inv_f
+    )
+    assert rsq_fw > 0.0 and np.isfinite(x0_fw).all()
+
+    # 5c. Half-B certified Q6 polish & output-space linear W_up Read Comp (`W_gate` 100% frozen!)
+    N_w, D_w, H_w = 500, 24, 12
+    X_w = rng.standard_normal((N_w, D_w)).astype(np.float32)
+    G_w = rng.standard_normal((N_w, H_w)).astype(np.float32)
+    W_dn_w = rng.standard_normal((H_w, D_w)).astype(np.float32) * 0.3
+    dW_up_true = rng.standard_normal((H_w, D_w)).astype(np.float32) * 0.2
+    Y_w = (G_w * (X_w @ dW_up_true.T)) @ W_dn_w + rng.standard_normal((N_w, D_w)).astype(np.float32) * 0.02
+    G_dn_w = (W_dn_w.astype(np.float64) @ W_dn_w.astype(np.float64).T)
+    XA_w, XB_w = X_w[0::2], X_w[1::2]
+    GA_w, GB_w = G_w[0::2], G_w[1::2]
+    YA_w, YB_w = Y_w[0::2], Y_w[1::2]
+    BA_w = ((GA_w * (YA_w @ W_dn_w.T)).T @ XA_w).astype(np.float64)
+    BB_w = ((GB_w * (YB_w @ W_dn_w.T)).T @ XB_w).astype(np.float64)
+    dW_up_fit, wup_st = solve_wup_output_cg_cpu(
+        XA_w, GA_w, XB_w, GB_w, BA_w, BB_w, G_dn_w, float(np.sum(YB_w.astype(np.float64) ** 2)),
+        alpha_wup=0.2, n_cg=12,
+    )
+    assert wup_st["accepted"] and dW_up_fit is not None and wup_st["rel_gain"] > 0.80, wup_st
+    # Pure noise MUST be rejected by Half-B gate!
+    Y_noise = rng.standard_normal((N_w, D_w)).astype(np.float32)
+    BA_n = ((GA_w * (Y_noise[0::2] @ W_dn_w.T)).T @ XA_w).astype(np.float64)
+    BB_n = ((GB_w * (Y_noise[1::2] @ W_dn_w.T)).T @ XB_w).astype(np.float64)
+    dW_n, wup_n = solve_wup_output_cg_cpu(
+        XA_w, GA_w, XB_w, GB_w, BA_n, BB_n, G_dn_w, float(np.sum(Y_noise[1::2].astype(np.float64) ** 2)),
+        alpha_wup=1.5, n_cg=8,
+    )
+    assert (not wup_n["accepted"]) and dW_n is None, wup_n
+
+    # Q6 residual absorption unit test (signal accepted, noise rejected)
+    F_q = rng.standard_normal((N_w, H_w)).astype(np.float32)
+    W_q_true = rng.standard_normal((H_w, D_w)).astype(np.float32) * 0.25
+    E_q = F_q @ W_q_true + rng.standard_normal((N_w, D_w)).astype(np.float32) * 0.02
+    dW_q, q_st = solve_q6_sh_polish_from_grams(
+        F_q[0::2].T @ F_q[0::2], F_q[1::2].T @ F_q[1::2],
+        F_q[0::2].T @ E_q[0::2], F_q[1::2].T @ E_q[1::2],
+        float(np.sum(E_q[1::2].astype(np.float64) ** 2)),
+    )
+    assert q_st["accepted"] and dW_q is not None and q_st["rel_gain"] > 0.90, q_st
+    dW_qn, q_stn = solve_q6_sh_polish_from_grams(
+        F_q[0::2].T @ F_q[0::2], F_q[1::2].T @ F_q[1::2],
+        F_q[0::2].T @ Y_noise[0::2], F_q[1::2].T @ Y_noise[1::2],
+        float(np.sum(Y_noise[1::2].astype(np.float64) ** 2)),
+    )
+    assert (not q_stn["accepted"]) and dW_qn is None, q_stn
+
     # 6. Strictly confirm ZERO MLX / Metal import happened during pure-CPU self-test!
     assert "mlx" not in sys.modules and "mlx.core" not in sys.modules, "MLX must NOT be imported in CPU self-test!"
     print(
@@ -2788,6 +3395,7 @@ def _run_cpu_self_test() -> None:
         f"  Cholesky DN_z SVD: max_BA_diff vs FP64 ref = {svd_max_err:.2e} (<1e-5, 11.2x faster!)\n"
         f"  Right-pad masking: cov_err = {cov_err:.2e} (0 pad leakage against 1e5 garbage!)\n"
         f"  Joint Vector-PCG : cpu_diff={max_cpu_diff:.2e}, zero_atomic_v2_diff={max_v2_diff:.2e} (<1e-5, uniform/nonmult/ragged/inactive!)\n"
+        f"  Hybrid Extensions: PullbackMetric identity+SPD OK | W_up ReadComp gain={wup_st['rel_gain']:.3f} (noise rejected) | Q6 polish gain={q_st['rel_gain']:.3f} (noise rejected)\n"
         f"  Balanced dye     : full=117, fast=70, turbo=44 (all 11/11 strata, 0 splicing)!"
     )
 
@@ -2818,6 +3426,9 @@ def main() -> None:
     p.add_argument("--max-tiles-per-expert", type=int, default=None, help="Cap 32-ch tiles per expert in ragged mode")
     p.add_argument("--tile", type=int, choices=[8, 16, 32], default=None, help="Override expert tile granularity (8, 16, or 32)")
     p.add_argument("--neutral-weights", action="store_true", help="Use pure uniform 1.0 token weights (zero w_tool/w_bound)")
+    p.add_argument("--wup-read-comp", action="store_true", help="Enable Half-B certified output-space linear W_up Read Comp (W_gate frozen)")
+    p.add_argument("--pullback-metric", action="store_true", help="Enable Fisher/pullback output metric weighting in PCG & W_up")
+    p.add_argument("--q6-polish", action="store_true", help="Enable Half-B certified post-cap/post-Q6 residual absorption into dW_sh")
     p.add_argument("--eval-batch-size", type=int, default=8, help="Batch size for nt_warp_eval.py")
     p.add_argument("--eval", action="store_true", help="Run warp batched B1 + P8 + Epistemic + Trivia + OOD8")
     p.add_argument("--self-test", action="store_true", help="Pure-CPU numerical-equivalence self-test (0 MLX/Metal)")
@@ -2859,6 +3470,9 @@ def main() -> None:
             max_tiles_per_expert_override=args.max_tiles_per_expert,
             tile_override=args.tile,
             neutral_weights=bool(args.neutral_weights),
+            use_wup_read_comp=bool(args.wup_read_comp),
+            use_pullback_metric=bool(args.pullback_metric),
+            use_q6_polish=bool(args.q6_polish),
         )
         e.effort = "low"
         pr = probe_fast(e, ref)

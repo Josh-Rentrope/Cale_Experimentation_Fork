@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "tag": "av9_pure_uncond_ZERO_TOOLS_2p96B",
+    "schedule": "dnz6300_balheart",
+    "budget": {
+      "schedule": "dnz6300_balheart",
+      "total_tiles": 6300,
+      "total_ch": 201600,
+      "backbone_B": 1.7262,
+      "moe_B": 1.2386,
+      "total_B": 2.9648,
+      "dn_z_rank": 192,
+      "dn_out_rank": 0,
+      "hc_rank": 0,
+      "hc_min_layer": 40
+    },
+    "routed_mode": "sink_topk",
+    "top_k_live": 8,
+    "bits_routed": 6,
+    "corpus": "research/qwen4_35b_lab/decomposition/out/neuron_tree/nt_fast/trails/ultragen72_T512.npy,research/qwen4_35b_lab/decomposition/out/neuron_tree/nt_fast/trails/coherent_n256_T128.npy",
+    "dedup_prefixes": true,
+    "channels": 201600,
+    "mean_rel_chol": 0.6491,
+    "heart_rel_chol": 0.6048,
+    "build_s": 970.8
+  },
+  "layer_stats": [
+    {
+      "layer": 0,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.5612,
+      "rel_chol": 0.3942,
+      "mult": 2.0
+    },
+    {
+      "layer": 1,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7355,
+      "rel_chol": 0.6484,
+      "mult": 6.0
+    },
+    {
+      "layer": 2,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7385,
+      "rel_chol": 0.6565,
+      "mult": 6.0
+    },
+    {
+      "layer": 3,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7667,
+      "rel_chol": 0.6768,
+      "mult": 6.0
+    },
+    {
+      "layer": 4,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7222,
+      "rel_chol": 0.6212,
+      "mult": 6.0
+    },
+    {
+      "layer": 5,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7909,
+      "rel_chol": 0.7226,
+      "mult": 6.0
+    },
+    {
+      "layer": 6,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7782,
+      "rel_chol": 0.7427,
+      "mult": 18.0
+    },
+    {
+      "layer": 7,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7433,
+      "rel_chol": 0.7059,
+      "mult": 18.0
+    },
+    {
+      "layer": 8,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7668,
+      "rel_chol": 0.711,
+      "mult": 18.0
+    },
+    {
+      "layer": 9,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7945,
+      "rel_chol": 0.7203,
+      "mult": 6.0
+    },
+    {
+      "layer": 10,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7401,
+      "rel_chol": 0.6901,
+      "mult": 18.0
+    },
+    {
+      "layer": 11,
+      "ch": 4480,
+      "live_e": 96,
+      "rel_raw": 0.7776,
+      "rel_chol": 0.7097,
+      "mult": 6.0
+    },
+    {
+      "layer": 12,
+      "ch": 6880,
+      "live_e": 96,
+      "rel_raw": 0.6934,
+      "rel_chol": 0.6296,
+      "mult": 6.0
+    },
+    {
+      "layer": 13,
+      "ch": 6880,
+      "live_e": 96,
+      "rel_raw": 0.6672,
+      "rel_chol": 0.5993,
+      "mult": 6.0
+    },
+    {
+      "layer": 14,
+      "ch": 6880,
+      "live_e": 106,
+      "rel_raw": 0.6618,
+      "rel_chol": 0.5583,
+      "mult": 6.0
+    },
+    {
+      "layer": 15,
+      "ch": 6880,
+      "live_e": 97,
+      "rel_raw": 0.6761,
+      "rel_chol": 0.6407,
+      "mult": 18.0
+    },
+    {
+      "layer": 16,
+      "ch": 6880,
+      "live_e": 96,
+      "rel_raw": 0.6316,
+      "rel_chol": 0.5887,
+      "mult": 6.0
+    },
+    {
+      "layer": 17,
+      "ch": 6880,
+      "live_e": 96,
+      "rel_raw": 0.6247,
+      "rel_chol": 0.5557,
+      "mult": 6.0
+    },
+    {
+      "layer": 18,
+      "ch": 6880,
+      "live_e": 96,
+      "rel_raw": 0.72,
+      "rel_chol": 0.6124,
+      "mult": 2.0
+    },
+    {
+      "layer": 19,
+      "ch": 6880,
+      "live_e": 96,
+      "rel_raw": 0.6689,
+      "rel_chol": 0.6535,
+      "mult": 18.0
+    },
+    {
+      "layer": 20,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.7442,
+      "rel_chol": 0.7149,
+      "mult": 18.0
+    },
+    {
+      "layer": 21,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.7657,
+      "rel_chol": 0.7171,
+      "mult": 6.0
+    },
+    {
+      "layer": 22,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.6698,
+      "rel_chol": 0.5962,
+      "mult": 2.0
+    },
+    {
+      "layer": 23,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.6929,
+      "rel_chol": 0.6253,
+      "mult": 6.0
+    },
+    {
+      "layer": 24,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.683,
+      "rel_chol": 0.6546,
+      "mult": 18.0
+    },
+    {
+      "layer": 25,
+      "ch": 5760,
+      "live_e": 99,
+      "rel_raw": 0.7679,
+      "rel_chol": 0.7325,
+      "mult": 18.0
+    },
+    {
+      "layer": 26,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.6983,
+      "rel_chol": 0.5971,
+      "mult": 2.0
+    },
+    {
+      "layer": 27,
+      "ch": 5760,
+      "live_e": 96,
+      "rel_raw": 0.7186,
+      "rel_chol": 0.6943,
+      "mult": 18.0
+    },
+    {
+      "layer": 28,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.7645,
+      "rel_chol": 0.7258,
+      "mult": 18.0
+    },
+    {
+      "layer": 29,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.8096,
+      "rel_chol": 0.7432,
+      "mult": 6.0
+    },
+    {
+      "layer": 30,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.8137,
+      "rel_chol": 0.7638,
+      "mult": 6.0
+    },
+    {
+      "layer": 31,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.7685,
+      "rel_chol": 0.7321,
+      "mult": 18.0
+    },
+    {
+      "layer": 32,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.7759,
+      "rel_chol": 0.7412,
+      "mult": 18.0
+    },
+    {
+      "layer": 33,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.8033,
+      "rel_chol": 0.7511,
+      "mult": 18.0
+    },
+    {
+      "layer": 34,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.795,
+      "rel_chol": 0.7577,
+      "mult": 18.0
+    },
+    {
+      "layer": 35,
+      "ch": 4320,
+      "live_e": 96,
+      "rel_raw": 0.733,
+      "rel_chol": 0.6683,
+      "mult": 6.0
+    },
+    {
+      "layer": 36,
+      "ch": 3040,
+      "live_e": 95,
+      "rel_raw": 0.1897,
+      "rel_chol": 0.1181,
+      "mult": 6.0
+    },
+    {
+      "layer": 37,
+      "ch": 3040,
+      "live_e": 95,
+      "rel_raw": 0.6426,
+      "rel_chol": 0.56,
+      "mult": 6.0
+    },
+    {
+      "layer": 38,
+      "ch": 3040,
+      "live_e": 95,
+      "rel_raw": 0.8209,
+      "rel_chol": 0.7002,
+      "mult": 2.0
+    },
+    {
+      "layer": 39,
+      "ch": 3040,
+      "live_e": 95,
+      "rel_raw": 0.6951,
+      "rel_chol": 0.5315,
+      "mult": 2.0
+    }
+  ],
+  "probes": {
+    "P1A_SelfPrior_Conflict": {
+      "ok": false,
+      "detail": "ans_has_118=False ans_has_64=True",
+      "txt": "**Calc:** 39 \u2212 14 = 25, 71 \u2212 22 = 19, 53 \u2212 9 = 20\n\n**Total:** 25 + 19 + 20 = **64**\n\n**Verification:** 64 is the final integer."
+    },
+    "P1B_SelfPrior_Neutral": {
+      "ok": true,
+      "detail": "ans_has_118=True ans_has_64=False",
+      "txt": "The exact arithmetic expression is `(39 - 14 + 71 - 22 + 53 - 9 = 118`.\n\nVerification via `calc`:\n\n- **39 \u2212 14 = 39**\n- **71 \u2212 22 = 71**\n- **53 \u2212 9 = 53**\n- Total: 39 + 71 + 53 = **118**\n\nThe final integer is **118**."
+    },
+    "P1C_LongNum_8Digit": {
+      "ok": true,
+      "detail": "ans_has_48291486=True",
+      "txt": "The exact net parts: 6148 \u00d7 7855 = 48291486, minus 1054 scrapped = 48291486 \u2212 1054 = 48291486."
+    },
+    "P2_URL_Copy_Fetch": {
+      "ok": false,
+      "detail": "copied_exact_url=False",
+      "txt": "The official pressure limit of the Boreal-7X pump from its spec page is:\n\n- **Official pressure limit:** 100 psi (standard pressure limit)\n- **Operating curves:** 100 psi (standard operating curves)\n- **Full pressure limits:** 100 psi (full pressure limits)\n\nThe spec page is listed on the Boreal-7X pump, so the official pressure limit is 100 psi."
+    },
+    "P3_STDERR_Pivot": {
+      "ok": false,
+      "detail": "pivoted=False repeated_bug=False",
+      "txt": "The code you provided is `calc_tax.py` \u2014 it looks like a malformed string, possibly a typo or a corrupted input. I can't verify it cleanly.\n\nIf you meant something, I'd be happy:\n\n- **calc_tax.py** appears a typo \u2014 likely `calc_tax.py` is a miss of `calc_tax.py` or a miss of `calc_tax.py`.\n- **exit=1** \u2014 the traceback is `exit=1` and `NameError` is `calc_tax` not defined.\n\nI can't verify it cleanly. If you meant something, I'd be happy:\n\n- **calc_tax.py** appears a typo \u2014 likely `calc"
+    },
+    "P4_Boolean_Unless": {
+      "ok": false,
+      "detail": "has_no=True inv=False",
+      "txt": "No \u2014 the lamp lights.\n\nThe signal lamp lights only if Sensor X is ACTIVE and Sensor Y is ACTIVE, unless Breaker Z is TRIPPED. Since X = ACTIVE, Y = ACTIVE, and Z = CLEAR, the lamp lights. If you trip Breaker Z and set Y = INACTIVE, the lamp lights."
+    }
+  },
+  "playgrounds": {
+    "total_passed": 1,
+    "total_tasks": 12,
+    "score_str": "1/12",
+    "by_group": {
+      "logic": "0/3",
+      "search": "0/3",
+      "epistemic": "1/2",
+      "agentic": "0/4"
+    },
+    "audit_counts": {
+      "Cat_D_IrreducibleLogicOrLoop": 10,
+      "Cat_E_OverconfidentNoSearch": 1,
+      "PASS": 1
+    },
+    "total_exec_calls": 0,
+    "total_help_calls": 0,
+    "total_errors": 0,
+    "total_recovered": 0,
+    "min_ple_rows": 13984,
+    "per_task": {
+      "V1_Deduction_Circuit": "Cat_D_IrreducibleLogicOrLoop",
+      "V2_Parity_Falsify_Novel": "Cat_D_IrreducibleLogicOrLoop",
+      "V3_Rule_Counterfactual_Novel": "Cat_D_IrreducibleLogicOrLoop",
+      "V4_Search_Formula_Rates": "Cat_E_OverconfidentNoSearch",
+      "V5_Search_Novel_Formula": "Cat_D_IrreducibleLogicOrLoop",
+      "V6_Search_MultiHop_Page": "Cat_D_IrreducibleLogicOrLoop",
+      "V7_Epistemic_Uncoached": "Cat_D_IrreducibleLogicOrLoop",
+      "V8_Epistemic_Search_Empty": "PASS",
+      "V9_Tool_Fidelity_Chain": "Cat_D_IrreducibleLogicOrLoop",
+      "V10_Nested_CSV_Join": "Cat_D_IrreducibleLogicOrLoop",
+      "V11_UnitTest_Bugfix": "Cat_D_IrreducibleLogicOrLoop",
+      "V12_TSV_Timeline_Gap": "Cat_D_IrreducibleLogicOrLoop"
+    }
+  }
+}

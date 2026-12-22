@@ -111,18 +111,23 @@ def load_a2_checkpoint(ckpt_dir: Path, *, bits_routed=6, tile=None, ple_off=Fals
         if i in drop_layers:
             continue
         fast_ram_guard(15.0)
-        if ple_off and "ple" in b:
-            if sple_mod is not None:
-                b["ple"].ple_embedding = sple_mod
+        if "ple" in b:
+            if ple_off:
+                if sple_mod is not None:
+                    b["ple"].ple_embedding = sple_mod
+                else:
+                    import mlx.nn as nn
+                    class _ZPLE(nn.Module):
+                        def __init__(self):
+                            super().__init__()
+                            self.ple_embedding = _ZeroPLEEmb()
+                        def __call__(self, hidden_states, *args, **kwargs):
+                            return mx.zeros_like(hidden_states)
+                    b["ple"] = _ZPLE()
             else:
-                import mlx.nn as nn
-                class _ZPLE(nn.Module):
-                    def __init__(self):
-                        super().__init__()
-                        self.ple_embedding = _ZeroPLEEmb()
-                    def __call__(self, hidden_states, *args, **kwargs):
-                        return mx.zeros_like(hidden_states)
-                b["ple"] = _ZPLE()
+                assert hasattr(b["ple"].ple_embedding, "ngram_embedding"), (
+                    "Expected exact unmodified L01.ple with ngram_embedding when ple_off=False"
+                )
         f = np.load(ckpt_dir / f"L{i:02d}.npz")
         drop_l = f["drop_l"].astype(bool)
         writes_new = f["writes_new"].astype(np.float32)

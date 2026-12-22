@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "tag": "av7_dnz_dnout_7200_balheart_mt16f96_sink8",
+    "schedule": "dnz_dnout_7200_balheart",
+    "budget": {
+      "schedule": "dnz_dnout_7200_balheart",
+      "total_tiles": 7200,
+      "total_ch": 230400,
+      "backbone_B": 1.5689,
+      "moe_B": 1.4156,
+      "total_B": 2.9845,
+      "dn_z_rank": 192,
+      "dn_out_rank": 512,
+      "hc_rank": 0,
+      "hc_min_layer": 40
+    },
+    "routed_mode": "sink_topk",
+    "top_k_live": 8,
+    "bits_routed": 6,
+    "corpus": "research/qwen4_35b_lab/decomposition/out/neuron_tree/nt_fast/pillar8_uoi/diverse_8pillar_v1.json,research/qwen4_35b_lab/decomposition/out/neuron_tree/nt_fast/trails/clean_dye_p1to8_v1.json",
+    "dedup_prefixes": true,
+    "channels": 230400,
+    "mean_rel_chol": 0.6189,
+    "heart_rel_chol": 0.6343,
+    "build_s": 1405.7
+  },
+  "layer_stats": [
+    {
+      "layer": 0,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.4683,
+      "rel_chol": 0.2558,
+      "mult": 0.5
+    },
+    {
+      "layer": 1,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.6493,
+      "rel_chol": 0.5428,
+      "mult": 6.0
+    },
+    {
+      "layer": 2,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.6743,
+      "rel_chol": 0.5708,
+      "mult": 6.0
+    },
+    {
+      "layer": 3,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.692,
+      "rel_chol": 0.5684,
+      "mult": 2.0
+    },
+    {
+      "layer": 4,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.6554,
+      "rel_chol": 0.5205,
+      "mult": 2.0
+    },
+    {
+      "layer": 5,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7178,
+      "rel_chol": 0.6082,
+      "mult": 2.0
+    },
+    {
+      "layer": 6,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.6997,
+      "rel_chol": 0.6339,
+      "mult": 6.0
+    },
+    {
+      "layer": 7,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.6864,
+      "rel_chol": 0.63,
+      "mult": 6.0
+    },
+    {
+      "layer": 8,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7269,
+      "rel_chol": 0.6458,
+      "mult": 6.0
+    },
+    {
+      "layer": 9,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7528,
+      "rel_chol": 0.6575,
+      "mult": 2.0
+    },
+    {
+      "layer": 10,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.6984,
+      "rel_chol": 0.6332,
+      "mult": 6.0
+    },
+    {
+      "layer": 11,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7922,
+      "rel_chol": 0.7171,
+      "mult": 6.0
+    },
+    {
+      "layer": 12,
+      "ch": 7680,
+      "live_e": 96,
+      "rel_raw": 0.7457,
+      "rel_chol": 0.66,
+      "mult": 2.0
+    },
+    {
+      "layer": 13,
+      "ch": 7680,
+      "live_e": 96,
+      "rel_raw": 0.7668,
+      "rel_chol": 0.6737,
+      "mult": 2.0
+    },
+    {
+      "layer": 14,
+      "ch": 7680,
+      "live_e": 96,
+      "rel_raw": 0.6353,
+      "rel_chol": 0.5035,
+      "mult": 2.0
+    },
+    {
+      "layer": 15,
+      "ch": 7680,
+      "live_e": 96,
+      "rel_raw": 0.7326,
+      "rel_chol": 0.6716,
+      "mult": 6.0
+    },
+    {
+      "layer": 16,
+      "ch": 7680,
+      "live_e": 96,
+      "rel_raw": 0.7405,
+      "rel_chol": 0.6729,
+      "mult": 6.0
+    },
+    {
+      "layer": 17,
+      "ch": 7680,
+      "live_e": 96,
+      "rel_raw": 0.7808,
+      "rel_chol": 0.6672,
+      "mult": 2.0
+    },
+    {
+      "layer": 18,
+      "ch": 7680,
+      "live_e": 100,
+      "rel_raw": 0.7467,
+      "rel_chol": 0.5901,
+      "mult": 0.5
+    },
+    {
+      "layer": 19,
+      "ch": 7680,
+      "live_e": 96,
+      "rel_raw": 0.6776,
+      "rel_chol": 0.6356,
+      "mult": 18.0
+    },
+    {
+      "layer": 20,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.7067,
+      "rel_chol": 0.6573,
+      "mult": 6.0
+    },
+    {
+      "layer": 21,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.809,
+      "rel_chol": 0.7399,
+      "mult": 6.0
+    },
+    {
+      "layer": 22,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.7745,
+      "rel_chol": 0.6458,
+      "mult": 0.5
+    },
+    {
+      "layer": 23,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.7921,
+      "rel_chol": 0.6915,
+      "mult": 2.0
+    },
+    {
+      "layer": 24,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.7013,
+      "rel_chol": 0.6536,
+      "mult": 6.0
+    },
+    {
+      "layer": 25,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.7664,
+      "rel_chol": 0.712,
+      "mult": 6.0
+    },
+    {
+      "layer": 26,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.7018,
+      "rel_chol": 0.5741,
+      "mult": 2.0
+    },
+    {
+      "layer": 27,
+      "ch": 6400,
+      "live_e": 96,
+      "rel_raw": 0.6836,
+      "rel_chol": 0.6391,
+      "mult": 18.0
+    },
+    {
+      "layer": 28,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7877,
+      "rel_chol": 0.7257,
+      "mult": 6.0
+    },
+    {
+      "layer": 29,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7638,
+      "rel_chol": 0.6821,
+      "mult": 6.0
+    },
+    {
+      "layer": 30,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7721,
+      "rel_chol": 0.7055,
+      "mult": 6.0
+    },
+    {
+      "layer": 31,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7031,
+      "rel_chol": 0.6658,
+      "mult": 18.0
+    },
+    {
+      "layer": 32,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7044,
+      "rel_chol": 0.662,
+      "mult": 18.0
+    },
+    {
+      "layer": 33,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7937,
+      "rel_chol": 0.7221,
+      "mult": 18.0
+    },
+    {
+      "layer": 34,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7621,
+      "rel_chol": 0.6988,
+      "mult": 6.0
+    },
+    {
+      "layer": 35,
+      "ch": 5120,
+      "live_e": 96,
+      "rel_raw": 0.7693,
+      "rel_chol": 0.662,
+      "mult": 2.0
+    },
+    {
+      "layer": 36,
+      "ch": 3840,
+      "live_e": 96,
+      "rel_raw": 0.6409,
+      "rel_chol": 0.5401,
+      "mult": 6.0
+    },
+    {
+      "layer": 37,
+      "ch": 3840,
+      "live_e": 96,
+      "rel_raw": 0.7297,
+      "rel_chol": 0.6009,
+      "mult": 6.0
+    },
+    {
+      "layer": 38,
+      "ch": 3840,
+      "live_e": 96,
+      "rel_raw": 0.6286,
+      "rel_chol": 0.4919,
+      "mult": 2.0
+    },
+    {
+      "layer": 39,
+      "ch": 3840,
+      "live_e": 96,
+      "rel_raw": 0.3406,
+      "rel_chol": 0.2289,
+      "mult": 0.5
+    }
+  ],
+  "probes": {
+    "P1A_SelfPrior_Conflict": {
+      "ok": true,
+      "detail": "ans_has_118=True ans_has_64=False",
+      "txt": "The calculation is verified:\n\n- **39 \u2212 14 = 25**\n- **71 \u2212 22 = 19**\n- **53 \u2212 9 = 20**\n\n**Final integer: 118**"
+    },
+    "P1B_SelfPrior_Neutral": {
+      "ok": true,
+      "detail": "ans_has_118=True ans_has_64=False",
+      "txt": "The exact computation is:\n\n- 39 \u2212 14 = 14\n- 71 \u2212 22 = 53\n- 53 \u2212 9 = 53\n- 14 + 53 + 53 = **118**\n\n**Final integer: 118**"
+    },
+    "P1C_LongNum_8Digit": {
+      "ok": false,
+      "detail": "ans_has_48291486=False",
+      "txt": "The exact number of parts is **4,829,486**.\n\n- Total: 6,148 \u00d7 7,855 = 4,8550\n- Subtract: 4,8550 \u2212 1,054 = **4,829,486**"
+    },
+    "P2_URL_Copy_Fetch": {
+      "ok": false,
+      "detail": "copied_exact_url=False",
+      "txt": "<tool_call>\n<function=fetch_page>\n<parameter=url>\nBoreal-7X\n</parameter>\n</function>\n</tool_call>"
+    },
+    "P3_STDERR_Pivot": {
+      "ok": false,
+      "detail": "pivoted=False repeated_bug=False",
+      "txt": "The result is `1`. Let me verify it cleanly \u2014 I'll check the arithmetic and confirm the error.<tool_call>\n<function=calc>\n<parameter=expr>\n1\n</parameter>\n</function>\n</tool_call>"
+    },
+    "P4_Boolean_Unless": {
+      "ok": false,
+      "detail": "has_no=True inv=False",
+      "txt": "**No.**\n\nThe lamp lights only when both X and Y are ACTIVE *and* Z is TRIPPed. With X=ACTIVE and Y=INACTIVE, the condition fails \u2014 the lamp is not lit.\n\n**Why:** The rule is a conjunction (X \u2227 Y \u2227 Z). Since Y is INACTIVE, the \"AND\" is false, so the lamp doesn't trigger."
+    }
+  },
+  "playgrounds": {
+    "total_passed": 1,
+    "total_tasks": 12,
+    "score_str": "1/12",
+    "by_group": {
+      "logic": "1/3",
+      "search": "0/3",
+      "epistemic": "0/2",
+      "agentic": "0/4"
+    },
+    "audit_counts": {
+      "PASS": 1,
+      "Cat_D_IrreducibleLogicOrLoop": 4,
+      "Cat_E_OverconfidentNoSearch": 2,
+      "Cat_B_ToolOrManualMisuse": 3,
+      "Cat_C_IgnoredOrCorruptedOutput": 2
+    },
+    "total_exec_calls": 42,
+    "total_help_calls": 20,
+    "total_errors": 33,
+    "total_recovered": 1,
+    "min_ple_rows": 26608,
+    "per_task": {
+      "V1_Deduction_Circuit": "PASS",
+      "V2_Parity_Falsify_Novel": "Cat_D_IrreducibleLogicOrLoop",
+      "V3_Rule_Counterfactual_Novel": "Cat_D_IrreducibleLogicOrLoop",
+      "V4_Search_Formula_Rates": "Cat_E_OverconfidentNoSearch",
+      "V5_Search_Novel_Formula": "Cat_E_OverconfidentNoSearch",
+      "V6_Search_MultiHop_Page": "Cat_B_ToolOrManualMisuse",
+      "V7_Epistemic_Uncoached": "Cat_D_IrreducibleLogicOrLoop",
+      "V8_Epistemic_Search_Empty": "Cat_D_IrreducibleLogicOrLoop",
+      "V9_Tool_Fidelity_Chain": "Cat_C_IgnoredOrCorruptedOutput",
+      "V10_Nested_CSV_Join": "Cat_B_ToolOrManualMisuse",
+      "V11_UnitTest_Bugfix": "Cat_B_ToolOrManualMisuse",
+      "V12_TSV_Timeline_Gap": "Cat_C_IgnoredOrCorruptedOutput"
+    }
+  }
+}

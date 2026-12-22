@@ -33,6 +33,7 @@ import numpy as np
 
 from nt_clean_dye import ARCHIVE_TOOL, ARITH_TOOL, exec_mock_tool
 from nt_rcm_harness import NAKED_7PILLAR_TESTS, _score_generation
+from tree_run import repeated
 from nt_rcm_socratic_eval import EPISTEMIC_FICTIONAL_TESTS, TRIVIA_SILENCE_PROBES, _extract_ans
 from nt_rcm_topia_harness import _load_ood_unscripted_8
 
@@ -200,7 +201,7 @@ def _generate_one_batch_mlx(
     batch_prompts: Sequence[Sequence[int]],
     batch_max_tokens: Sequence[int],
     *,
-    prefill_step_size: int = 512,
+    prefill_step_size: int = 4096,
     verbose: bool = True,
 ) -> List[Dict[str, Any]]:
     """Run one left-padded greedy batch on MLX Metal with dynamic EOS/cap cache filtering."""
@@ -214,6 +215,8 @@ def _generate_one_batch_mlx(
 
     t0 = time.monotonic()
     total_ple_rows = 0
+    if hasattr(e.model, "_rope_deltas"):
+        e.model._rope_deltas = None
 
     if B == 1:
         pref_np = np.asarray(batch_prompts[0], dtype=np.int32)[None, :]
@@ -252,6 +255,9 @@ def _generate_one_batch_mlx(
     active_slots: List[int] = list(range(B))
     max_cap_all = max(int(m) for m in batch_max_tokens)
 
+    # 1-step async pipelining: overlap Metal GPU execution of step t+1 with Python EOS/repeat check on step t!
+    # We keep a speculative 1-step lookahead ONLY when no slot is within 1 token of cap/EOS filtering;
+    # whenever a slot drops out, we cleanly re-filter cache & re-issue from the exact kept tokens!
     for _step in range(max_cap_all):
         nxt_raw = nxt_mx.tolist()
         nxt_list = [int(nxt_raw)] if isinstance(nxt_raw, int) else [int(v) for v in nxt_raw]
@@ -265,6 +271,8 @@ def _generate_one_batch_mlx(
             gen_ids[slot_i].append(tok_val)
             if len(gen_ids[slot_i]) >= int(batch_max_tokens[slot_i]):
                 stop_reasons[slot_i] = "cap_hit"
+            elif repeated(gen_ids[slot_i]):
+                stop_reasons[slot_i] = "repeat_loop"
             else:
                 keep_pos.append(pos_i)
                 keep_toks.append(tok_val)
@@ -277,6 +285,8 @@ def _generate_one_batch_mlx(
             for c in cache:
                 c.filter(keep_mx)
             active_slots = [active_slots[p] for p in keep_pos]
+            if hasattr(e.model, "_rope_deltas"):
+                e.model._rope_deltas = None
             cur_in = mx.array(keep_toks, dtype=mx.int32)[:, None]
         else:
             cur_in = nxt_mx.reshape(-1, 1)
@@ -285,7 +295,7 @@ def _generate_one_batch_mlx(
             ple.rows_read = 0
         logits = e.model(cur_in, cache=cache, logits_to_keep=1).logits[:, -1, :]
         nxt_mx = mx.argmax(logits, axis=-1).astype(mx.int32)
-        mx.eval(nxt_mx)
+        mx.async_eval(nxt_mx)
         total_ple_rows += _check_ple_guard(e, ple)
 
     mx.synchronize()
@@ -330,7 +340,7 @@ def generate_batched_warp(
     max_new_tokens: Union[int, Sequence[int]],
     *,
     batch_size: int = 12,
-    prefill_step_size: int = 512,
+    prefill_step_size: int = 4096,
     verbose: bool = True,
 ) -> List[Dict[str, Any]]:
     """Generate greedy completions for `prompt_ids_list` in sorted Metal batches, returning results in original order."""

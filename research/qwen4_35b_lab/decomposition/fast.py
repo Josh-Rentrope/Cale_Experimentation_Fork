@@ -171,6 +171,27 @@ class Fast(Resident):
             cached=mx.get_cache_memory(),
         )
 
+    @staticmethod
+    def _is_exact_ngram_loop(gen, k: int = 8, max_n: int = 32) -> bool:
+        """Return True iff the tail of `gen` repeats the exact same n-token block `k` consecutive times."""
+        m = len(gen)
+        if k <= 1 or m < k:
+            return False
+        last = gen[-1]
+        lim = min(int(max_n), m // int(k))
+        for n in range(1, lim + 1):
+            if gen[-1 - n] != last:
+                continue
+            pat = gen[m - n :]
+            ok = True
+            for r in range(2, k + 1):
+                if gen[m - r * n : m - (r - 1) * n] != pat:
+                    ok = False
+                    break
+            if ok:
+                return True
+        return False
+
     def generate_batched(
         self,
         seqs,
@@ -187,6 +208,7 @@ class Fast(Resident):
         presence_context_size: int = 64,
         seed=None,
         prefill_step_size: int = 4096,
+        repeat_loop_k: int = 0,
     ):
         import mlx.core as mx
         from mlx_lm.generate import generate_step
@@ -260,6 +282,9 @@ class Fast(Resident):
                 stop = "eos"
                 break
             gen.append(token)
+            if int(repeat_loop_k) > 0 and self._is_exact_ngram_loop(gen, k=int(repeat_loop_k)):
+                stop = "repeat_ngram_loop"
+                break
         mx.synchronize()
         elapsed = max(time.monotonic() - t1, 1e-6)
         print(

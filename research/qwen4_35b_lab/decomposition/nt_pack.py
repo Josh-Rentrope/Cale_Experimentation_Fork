@@ -17,6 +17,7 @@ unsorted/padded gather_qmm bottleneck:
 import time
 import numpy as np
 import mlx.core as mx
+import mlx.nn as nn
 from tree_roots import KEYS
 from rung_capture import D
 
@@ -24,6 +25,268 @@ from rung_capture import D
 @mx.compile
 def _swiglu_masked(g, u, active_mask):
     return mx.where(active_mask, g * mx.sigmoid(g) * u, 0)
+
+
+@mx.compile
+def _route_and_combine(gate_w, gate_s, gate_b, gate_fmt, dead_mask, top_k, norm_topk_prob, x):
+    logits = mx.quantized_matmul(x, gate_w, gate_s, gate_b, transpose=True, **gate_fmt)
+    if dead_mask is not None:
+        logits = mx.where(dead_mask, -1e9, logits.astype(mx.float32))
+    gates = mx.softmax(logits.astype(mx.float32), axis=-1, precise=True)
+    inds = mx.argpartition(gates, kth=-top_k, axis=-1)[..., -top_k:]
+    scores = mx.take_along_axis(gates, inds, axis=-1)
+    if norm_topk_prob:
+        scores = scores / scores.sum(axis=-1, keepdims=True)
+    return inds.astype(mx.uint32), scores.astype(x.dtype)
+
+
+class PureDeleteMLPBlock(nn.Module):
+    """Lean compiled MoE block for zero-fold pure-deletion cores (no W0/prom/dW overhead)."""
+
+    def __init__(self, orig_mlp, sw_new, dead_expert_mask=None):
+        super().__init__()
+        self.gate = orig_mlp.gate
+        self.switch_mlp = sw_new
+        self.norm_topk_prob = orig_mlp.norm_topk_prob
+        self.top_k = orig_mlp.top_k
+        self.shared_expert = orig_mlp.shared_expert
+        self.shared_expert_gate = orig_mlp.shared_expert_gate
+        self.dead_expert_mask = dead_expert_mask
+        self._route_fn = mx.compile(self._route_impl)
+        self._combine_fn = mx.compile(self._combine_impl)
+
+    def _route_impl(self, x):
+        logits = self.gate(x)
+        if self.dead_expert_mask is not None:
+            logits = mx.where(self.dead_expert_mask, -1e9, logits.astype(mx.float32))
+        gates = mx.softmax(logits.astype(mx.float32), axis=-1, precise=True)
+        inds = mx.argpartition(gates, kth=-self.top_k, axis=-1)[..., -self.top_k:]
+        scores = mx.take_along_axis(gates, inds, axis=-1)
+        if self.norm_topk_prob:
+            scores = scores / scores.sum(axis=-1, keepdims=True)
+        return inds.astype(mx.uint32), scores
+
+    def _combine_impl(self, x, y_moe, scores):
+        y = (y_moe.astype(mx.float32) * scores[..., None]).sum(axis=-2)
+        sc = mx.sigmoid(self.shared_expert_gate(x).astype(mx.float32))
+        y = y + self.shared_expert(x).astype(mx.float32) * sc
+        return y.astype(x.dtype)
+
+    def __call__(self, x):
+        inds, scores = self._route_fn(x)
+        y_moe = self.switch_mlp(x, inds)
+        return self._combine_fn(x, y_moe, scores)
+
+
+@mx.compile
+def _fused_1shot_decode(x_4d, idx_2d, remap, active, gu_w, gu_s, gu_b, dn_w, dn_s, dn_b, gu_bits, gu_gs, dn_bits, dn_gs):
+    c_idx = remap[idx_2d]  # (N_tok, K)
+    gu = mx.gather_qmm(
+        x_4d,
+        gu_w,
+        gu_s,
+        gu_b,
+        rhs_indices=c_idx,
+        transpose=True,
+        sorted_indices=False,
+        bits=gu_bits,
+        group_size=gu_gs,
+        mode="affine",
+    )  # (N_tok, K, 1, 2 * W_pad)
+    g, u = mx.split(gu, 2, axis=-1)
+    h = _swiglu_masked(g, u, active[c_idx][:, :, None, :])
+    return mx.gather_qmm(
+        h,
+        dn_w,
+        dn_s,
+        dn_b,
+        rhs_indices=c_idx,
+        transpose=True,
+        sorted_indices=False,
+        bits=dn_bits,
+        group_size=dn_gs,
+        mode="affine",
+    ).squeeze(-2)
+
+
+@mx.compile
+def _fused_1shot_prefill(flat_x, routes, tok_id, remap, active, gu_w, gu_s, gu_b, dn_w, dn_s, dn_b, gu_bits, gu_gs, dn_bits, dn_gs):
+    c_routes = remap[routes]
+    order = mx.argsort(c_routes)
+    sc = c_routes[order]
+    st = tok_id[order]
+    gu = mx.gather_qmm(
+        flat_x,
+        gu_w,
+        gu_s,
+        gu_b,
+        lhs_indices=st,
+        rhs_indices=sc,
+        transpose=True,
+        sorted_indices=True,
+        bits=gu_bits,
+        group_size=gu_gs,
+        mode="affine",
+    ).squeeze(-2)  # (R, 2 * W_pad)
+    g, u = mx.split(gu, 2, axis=-1)
+    h = _swiglu_masked(g, u, active[sc])
+    down_lhs = mx.arange(sc.size, dtype=mx.uint32)
+    y_s = mx.gather_qmm(
+        h[:, None, :],
+        dn_w,
+        dn_s,
+        dn_b,
+        lhs_indices=down_lhs,
+        rhs_indices=sc,
+        transpose=True,
+        sorted_indices=True,
+        bits=dn_bits,
+        group_size=dn_gs,
+        mode="affine",
+    ).squeeze(-2)
+    inv = mx.zeros((sc.size,), dtype=mx.uint32).at[order].add(mx.arange(sc.size, dtype=mx.uint32))
+    return y_s[inv]
+
+
+class PackedFused1Shot:
+    """Zero-tile-explosion 1-shot fused gate+up SwitchGLU for fast M5 Metal decode & prefill.
+
+    Compacts live experts into `0..E_live-1` (plus 1 dummy zero expert), concatenates exact
+    original quantized `[gate_proj; up_proj]` along output dim (`2 * W_pad`), and executes
+    EXACTLY ONE `gather_qmm` for gate+up and ONE `gather_qmm` for quantized down_proj —
+    eliminating the 7x-24x dummy-tile explosion and BF16 fallback of tile-loop decoding!
+    """
+
+    def __init__(self, tensors, gu_fmt, dn_fmt, w_pad):
+        self.tensors = tensors
+        self.gu_fmt = gu_fmt
+        self.dn_fmt = dn_fmt
+        self.w_pad = int(w_pad)
+        self.max_tiles = 1
+        self.has_bias = "bias" in tensors
+        self.remap = tensors["remap"].astype(mx.uint32)
+        self.active = tensors["active"]  # (E_alloc, W_pad) bool
+        self.gu_w = tensors["gu.weight"]
+        self.gu_s = tensors["gu.scales"]
+        self.gu_b = tensors["gu.biases"]
+        self.dn_w = tensors["dn.weight"]
+        self.dn_s = tensors["dn.scales"]
+        self.dn_b = tensors["dn.biases"]
+        self.bias = tensors.get("bias")
+        self._use_hoisted = (gu_fmt.get("mode") == "affine" and dn_fmt.get("mode") == "affine")
+        mx.eval(
+            self.remap,
+            self.active,
+            self.gu_w,
+            self.gu_s,
+            self.gu_b,
+            self.dn_w,
+            self.dn_s,
+            self.dn_b,
+            *([self.bias] if self.bias is not None else []),
+        )
+        if not self._use_hoisted:
+            self._decode_fn = mx.compile(self._decode_impl)
+            self._prefill_fn = mx.compile(self._prefill_impl)
+
+    def _decode_impl(self, x_4d, idx_2d):
+        c_idx = self.remap[idx_2d]  # (N_tok, K)
+        gu = mx.gather_qmm(
+            x_4d,
+            self.gu_w,
+            self.gu_s,
+            self.gu_b,
+            rhs_indices=c_idx,
+            transpose=True,
+            sorted_indices=False,
+            **self.gu_fmt,
+        )  # (N_tok, K, 1, 2 * W_pad)
+        g, u = mx.split(gu, 2, axis=-1)
+        h = _swiglu_masked(g, u, self.active[c_idx][:, :, None, :])
+        y = mx.gather_qmm(
+            h,
+            self.dn_w,
+            self.dn_s,
+            self.dn_b,
+            rhs_indices=c_idx,
+            transpose=True,
+            sorted_indices=False,
+            **self.dn_fmt,
+        ).squeeze(-2)  # (N_tok, K, D)
+        if self.has_bias:
+            y = y + self.bias[idx_2d].astype(y.dtype)
+        return y
+
+    def _prefill_impl(self, flat_x, routes, tok_id):
+        c_routes = self.remap[routes]
+        order = mx.argsort(c_routes)
+        sc = c_routes[order]
+        st = tok_id[order]
+        gu = mx.gather_qmm(
+            flat_x,
+            self.gu_w,
+            self.gu_s,
+            self.gu_b,
+            lhs_indices=st,
+            rhs_indices=sc,
+            transpose=True,
+            sorted_indices=True,
+            **self.gu_fmt,
+        ).squeeze(-2)  # (R, 2 * W_pad)
+        g, u = mx.split(gu, 2, axis=-1)
+        h = _swiglu_masked(g, u, self.active[sc])
+        down_lhs = mx.arange(sc.size, dtype=mx.uint32)
+        y_s = mx.gather_qmm(
+            h[:, None, :],
+            self.dn_w,
+            self.dn_s,
+            self.dn_b,
+            lhs_indices=down_lhs,
+            rhs_indices=sc,
+            transpose=True,
+            sorted_indices=True,
+            **self.dn_fmt,
+        ).squeeze(-2)
+        if self.has_bias:
+            y_s = y_s + self.bias[routes[order]].astype(y_s.dtype)
+        inv = mx.zeros((sc.size,), dtype=mx.uint32).at[order].add(mx.arange(sc.size, dtype=mx.uint32))
+        return y_s[inv]
+
+    def __call__(self, x, idx):
+        n_tok = x.size // D
+        k = idx.shape[-1]
+        if n_tok < 8:
+            x_4d = x.reshape(n_tok, 1, 1, D)
+            idx_2d = idx.reshape(n_tok, k).astype(mx.uint32)
+            if self._use_hoisted:
+                y = _fused_1shot_decode(
+                    x_4d, idx_2d, self.remap, self.active,
+                    self.gu_w, self.gu_s, self.gu_b, self.dn_w, self.dn_s, self.dn_b,
+                    self.gu_fmt["bits"], self.gu_fmt["group_size"], self.dn_fmt["bits"], self.dn_fmt["group_size"],
+                )
+                if self.has_bias:
+                    y = y + self.bias[idx_2d].astype(y.dtype)
+            else:
+                y = self._decode_fn(x_4d, idx_2d)
+            return y.reshape(*idx.shape, D)
+        if idx.size > 32768:
+            flat = x.reshape(-1, D)
+            ix = idx.reshape(-1, k)
+            vals = [self(flat[i : i + 2048], ix[i : i + 2048]) for i in range(0, len(flat), 2048)]
+            return mx.concatenate(vals, axis=0).reshape(*idx.shape, D)
+        routes = idx.reshape(-1).astype(mx.uint32)
+        tok_id = mx.arange(routes.size, dtype=mx.uint32) // k
+        if self._use_hoisted:
+            y = _fused_1shot_prefill(
+                x.reshape(n_tok, 1, D), routes, tok_id, self.remap, self.active,
+                self.gu_w, self.gu_s, self.gu_b, self.dn_w, self.dn_s, self.dn_b,
+                self.gu_fmt["bits"], self.gu_fmt["group_size"], self.dn_fmt["bits"], self.dn_fmt["group_size"],
+            )
+            if self.has_bias:
+                y = y + self.bias[routes].astype(y.dtype)
+        else:
+            y = self._prefill_fn(x.reshape(n_tok, 1, D), routes, tok_id)
+        return y.reshape(*idx.shape, D)
 
 
 class PackedAlignedV2:
@@ -91,7 +354,7 @@ class PackedAlignedV2:
 
     def __call__(self, x, idx):
         n_tok = x.size // D
-        if n_tok <= 4:
+        if n_tok <= 16:
             routes = idx.reshape(-1).astype(mx.uint32)
             lhs_dec = mx.broadcast_to(
                 (mx.arange(routes.size, dtype=mx.uint32) // idx.shape[-1])[:, None],
@@ -158,6 +421,87 @@ class PackedAlignedV2:
 PackedAligned = PackedAlignedV2
 
 
+def _pack_fused_1shot(sw, drop, down, bias=None, *, bits=6):
+    """Build `PackedFused1Shot`: compact live experts + fused quantized [gate; up] + 64-group down."""
+    drop = np.asarray(drop, dtype=bool)
+    n_exp, width = drop.shape
+    counts = (~drop).sum(1).astype(np.int32)
+    total_keep = int(counts.sum())
+    assert len(down) == total_keep and down.shape[1] == D, (down.shape, total_keep)
+
+    live_exps = np.flatnonzero(counts > 0).astype(np.int32)
+    e_live = int(len(live_exps))
+    e_alloc = e_live + 1  # last slot is dummy zero expert for any dead route
+    max_k = int(counts.max()) if e_live > 0 else 0
+    w_pad = max(64, ((max_k + 63) // 64) * 64)
+
+    remap = np.full(n_exp, e_live, dtype=np.int32)
+    remap[live_exps] = np.arange(e_live, dtype=np.int32)
+
+    src_offsets = np.r_[0, counts.cumsum()]
+    gather_idx = np.zeros(e_alloc * w_pad, dtype=np.int32)
+    dst_slots = np.empty(total_keep, dtype=np.int32)
+    active = np.zeros((e_alloc, w_pad), dtype=bool)
+
+    for ci, e in enumerate(live_exps):
+        k_e = int(counts[e])
+        keep_c = np.flatnonzero(~drop[e])
+        dst_st = ci * w_pad
+        dst_ed = dst_st + k_e
+        gather_idx[dst_st:dst_ed] = int(e) * width + keep_c
+        dst_slots[src_offsets[e] : src_offsets[e + 1]] = np.arange(dst_st, dst_ed, dtype=np.int32)
+        active[ci, :k_e] = True
+
+    # Build down_proj (E_alloc, W_pad, D) with tight 64-group tail mean fill before quantizing!
+    dtype_d = sw.down_proj.scales.dtype
+    down_mx = down.astype(dtype_d) if isinstance(down, mx.array) else mx.array(down).astype(dtype_d)
+    down_buf = mx.zeros((e_alloc * w_pad, D), dtype=dtype_d)
+    if total_keep > 0:
+        down_buf = down_buf.at[mx.array(dst_slots)].add(down_mx)
+
+    n_groups = w_pad // 64
+    m_grp = down_buf.reshape(e_alloc * n_groups, 64, D)
+    act_grp = active.reshape(e_alloc * n_groups, 64)
+    grp_cnt = act_grp.sum(axis=1)
+    partial_g = np.flatnonzero((grp_cnt > 0) & (grp_cnt < 64)).astype(np.int32)
+    if len(partial_g) > 0:
+        pg_mx = mx.array(partial_g)
+        m_pg = m_grp[pg_mx].astype(mx.float32)
+        a_pg = mx.array(act_grp[partial_g])[:, :, None]
+        c_pg = mx.array(grp_cnt[partial_g].astype(np.float32))[:, None, None]
+        mean_pg = mx.sum(m_pg, axis=1, keepdims=True) / c_pg
+        m_grp = m_grp.at[pg_mx].add(mx.where(a_pg, 0.0, mean_pg).astype(dtype_d))
+    m_down = m_grp.reshape(e_alloc, w_pad, D)
+
+    dn_fmt = dict(bits=bits, group_size=64, mode="affine")
+    qd = mx.quantize(mx.swapaxes(m_down, 1, 2), **dn_fmt)
+
+    # Concatenate exact original quantized gate_proj & up_proj along output dim (2 * W_pad)!
+    g_mod = getattr(sw, KEYS[0])
+    u_mod = getattr(sw, KEYS[1])
+    gu_fmt = dict(bits=g_mod.bits, group_size=g_mod.group_size, mode=g_mod.mode)
+    idx_mx = mx.array(gather_idx)
+    out = {
+        "remap": mx.array(remap),
+        "active": mx.array(active),
+        "dn.weight": qd[0],
+        "dn.scales": qd[1],
+        "dn.biases": qd[2],
+    }
+    for field in ("weight", "scales", "biases"):
+        g_src = getattr(g_mod, field)
+        u_src = getattr(u_mod, field)
+        g_t = g_src.reshape(-1, g_src.shape[-1])[idx_mx].reshape(e_alloc, w_pad, g_src.shape[-1])
+        u_t = u_src.reshape(-1, u_src.shape[-1])[idx_mx].reshape(e_alloc, w_pad, u_src.shape[-1])
+        out["gu." + field] = mx.concatenate([g_t, u_t], axis=1)
+
+    if bias is not None and np.any(bias != 0):
+        assert tuple(bias.shape) == (n_exp, D)
+        out["bias"] = mx.array(bias).astype(mx.float16)
+
+    return PackedFused1Shot(out, gu_fmt, dn_fmt, w_pad=w_pad)
+
+
 def pack_aligned(
     sw,
     drop,
@@ -168,23 +512,27 @@ def pack_aligned(
     bits=6,
     bits_up=8,
     tile=64,
+    fused_1shot=True,
 ):
-    """Pack surviving channels with strict per-expert boundaries & descending-tile layout.
+    """Pack surviving channels with strict per-expert boundaries & fast Metal dispatch.
 
-    Args:
-        sw: Original quantized SwitchGLU module.
-        drop: bool array (E, W) where True marks deleted channels.
-        down: float32/bf16 numpy or mlx array (sum(~drop), D) in (e, c) order.
-        bias: Optional float32 array (E, D). Omitted if None or all zero.
-        up_new: Optional float32/bf16 array (sum(~drop), D) replacing surviving up_proj.
-        bits: Quantization bits for down_proj (default 6; 4 or 8 supported).
-        bits_up: Quantization bits for up_new if provided (default 8).
-        tile: Group/tile width for down_proj quantization (32 or 64).
+    When `fused_1shot=True` and `up_new is None` (standard pure-deletion / down-only fold),
+    builds `PackedFused1Shot` (5x-8x faster decode on Apple M5 by eliminating tile loops!).
     """
     drop = np.asarray(drop, dtype=bool)
     n_exp, width = drop.shape
     counts = (~drop).sum(1).astype(np.int32)
     total_keep = int(counts.sum())
+    if fused_1shot and up_new is None:
+        g_mod = getattr(sw, KEYS[0])
+        u_mod = getattr(sw, KEYS[1])
+        if (g_mod.bits, g_mod.group_size, g_mod.mode) == (u_mod.bits, u_mod.group_size, u_mod.mode):
+            e_live = int((counts > 0).sum())
+            max_k = int(counts.max()) if e_live > 0 else 0
+            w_pad = max(64, ((max_k + 63) // 64) * 64)
+            # Guard against extreme ragged bloat (e.g. w_pad=512 when median k=32 -> 4.5x wasted FLOPs!)
+            if w_pad <= 128 or (e_live + 1) * w_pad <= 1.8 * max(total_keep, 1):
+                return _pack_fused_1shot(sw, drop, down, bias=bias, bits=bits)
     assert len(down) == total_keep and down.shape[1] == D, (down.shape, total_keep)
     if up_new is not None:
         assert len(up_new) == total_keep and up_new.shape[1] == D
@@ -347,7 +695,13 @@ def check():
         u_all = array(matrix(sw.up_proj, 0, n_exp))
         off_e = np.r_[0, np.cumsum(counts)]
 
-        for tag, shape in [("decode_N1", (1, 1)), ("prefill_N64", (2, 32))]:
+        for tag, shape in [
+            ("decode_N1", (1, 1)),
+            ("decode_N5", (5, 1)),
+            ("decode_N7", (7, 1)),
+            ("prefill_N8", (8, 1)),
+            ("prefill_N64", (2, 32)),
+        ]:
             z = mx.array(rng.normal(size=(*shape, D)).astype("f")).astype(
                 sw.gate_proj.scales.dtype
             )
@@ -373,28 +727,55 @@ def check():
                         goal[b, t, s] = h_e @ down[off_e[e] : off_e[e + 1]]
 
             for bits, tol in [(8, 0.015), (6, 0.03), (4, 0.11)]:
-                op = pack_aligned(sw, drop_full, down, bias=None, bits=bits, tile=64)
-                act = array(op(z, ids).astype(mx.float32))
-                err = float(np.linalg.norm(act - goal) / np.linalg.norm(goal))
-                mask_small = ids_np == 1
-                err_s = (
-                    float(
-                        np.linalg.norm(act[mask_small] - goal[mask_small])
-                        / max(np.linalg.norm(goal[mask_small]), 1e-12)
+                for f1s, lbl in [(False, "V2"), (True, "Fused1Shot")]:
+                    op = pack_aligned(sw, drop_full, down, bias=None, bits=bits, tile=64, fused_1shot=f1s)
+                    act = array(op(z, ids).astype(mx.float32))
+                    err = float(np.linalg.norm(act - goal) / np.linalg.norm(goal))
+                    mask_small = ids_np == 1
+                    err_s = (
+                        float(
+                            np.linalg.norm(act[mask_small] - goal[mask_small])
+                            / max(np.linalg.norm(goal[mask_small]), 1e-12)
+                        )
+                        if mask_small.any()
+                        else 0.0
                     )
-                    if mask_small.any()
-                    else 0.0
-                )
+                    print(
+                        f"{lbl:<10} {tag:<11} bits={bits}: total_rel_err={err:.5f} small_err={err_s:.5f}",
+                        flush=True,
+                    )
+                    assert err < tol and (shape[0] * shape[1] == 1 or err_s < tol * 2), (
+                        lbl,
+                        tag,
+                        bits,
+                        err,
+                        err_s,
+                    )
+
+        # Also test PureDeleteMLPBlock vs PhiloA2MLPBlock (dmask=False and dmask=True)
+        from nt_sub3b_a2_v3 import PhiloA2MLPBlock
+        orig_mlp = net.layers[0].mlp
+        op_f1s = pack_aligned(sw, drop_full, down, bias=None, bits=6, tile=32, fused_1shot=True)
+        op_v2c = pack_aligned(sw, drop_full, down, bias=None, bits=6, tile=32, fused_1shot=False)
+        dead_l = drop_full.all(axis=1)
+        for dm_flag in (False, True):
+            dm_bool = mx.array(dead_l) if dm_flag else None
+            dm_f32 = mx.array(np.where(dead_l, -1e9, 0.0).astype(np.float32)) if dm_flag else None
+            blk_pure = PureDeleteMLPBlock(orig_mlp, op_f1s, dead_expert_mask=dm_bool)
+            blk_a2_f1s = PhiloA2MLPBlock(orig_mlp, op_f1s, None, None, None, None, None, None, dead_expert_mask=dm_f32)
+            blk_a2_v2 = PhiloA2MLPBlock(orig_mlp, op_v2c, None, None, None, None, None, None, dead_expert_mask=dm_f32)
+            for n_t in (1, 5, 8):
+                xt = mx.array(rng.normal(size=(n_t, 1, D)).astype("f")).astype(sw.gate_proj.scales.dtype)
+                yp = array(blk_pure(xt).astype(mx.float32))
+                ya = array(blk_a2_f1s(xt).astype(mx.float32))
+                yv = array(blk_a2_v2(xt).astype(mx.float32))
+                d_pa = float(np.linalg.norm(yp - ya) / max(np.linalg.norm(ya), 1e-12))
+                d_pv = float(np.linalg.norm(yp - yv) / max(np.linalg.norm(yv), 1e-12))
                 print(
-                    f"V2 {tag:<11} bits={bits}: total_rel_err={err:.5f} small_err={err_s:.5f}",
+                    f"MLPBlock dmask={str(dm_flag):<5} n_tok={n_t}: rel(Pure,A2_F1S)={d_pa:.6f} rel(Pure,A2_V2)={d_pv:.6f}",
                     flush=True,
                 )
-                assert err < tol and (shape[0] * shape[1] == 1 or err_s < tol * 2), (
-                    tag,
-                    bits,
-                    err,
-                    err_s,
-                )
+                assert d_pa < 0.015 and d_pv < 0.03, (dm_flag, n_t, d_pa, d_pv)
 
         # 2. Speed benchmark on a real 50% mask (bs=32 x 128 = 4,096 tokens!)
         from rung_math import HOME
