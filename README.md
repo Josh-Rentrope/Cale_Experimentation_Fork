@@ -1,5 +1,11 @@
 # Cale
 
+> **Open-Source Research Lab (MIT Licensed) — Start Here**
+> This repository is **MIT licensed** ([`LICENSE`](LICENSE)) and actively evolving—expect a messy lab while we clean it up.
+> - **New here or using a coding agent?** Read [`AGENTS.md`](AGENTS.md) first for the core thesis (extracting a zero-training Reasoning Core without chasing KL), a quick map of the repo, and starter prompts.
+> - **Active zero-SGD Qwen4 research:** [`research/qwen4_35b_lab/decomposition/hyperlab/`](research/qwen4_35b_lab/decomposition/hyperlab/) and the behavioral field log in [`FIELD_LOG.md`](research/qwen4_35b_lab/decomposition/avengers_results/FIELD_LOG.md).
+> - **Earlier local runtime prototype:** documented below.
+
 Cale is a local AI runtime for Mac, Windows and Linux.
 It keeps one AI model on the computer, and the apps that call Cale's local interface share it.
 An app says what it needs, for example a speed. Cale picks the model size that fits this computer.
